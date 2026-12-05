@@ -1,6 +1,7 @@
 # Neurogenesis checkpoint
 
 ## Phase 0.2A • protocol freeze
+Figure 7 reconstruction executed. Independent WT drive factors are 0.558939 (B) and 0.555080 (C). Cross-panel and four-genotype scores, raster diagnostics, log sensitivities and both Km interpretations for D are in results/phase-0.2A. Physical origin remains unidentified.
 
 Verified main at fd62311. All 16 pre-existing tests passed in the current environment. Starting source hashes, dependency versions and actual stdout are in results/phase-0.2A. Measurement mappings and H1 predictions are frozen in experiments/phase02a/PREREGISTRATION.md. The separate external_reference.csv now records the unchanged-model score. Published electrical stimulus and tissue normalization do not identify k; no fit is authorized by the measurement protocol.
 
