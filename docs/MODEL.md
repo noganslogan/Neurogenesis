@@ -79,3 +79,11 @@ At equilibrium, $P=k_{\mathrm{in,pool}}T/(k_{\mathrm{out,pool}}+k_P)$, and $V=V_
 ## Evidence and context
 
 The model represents an effective mammalian dopamine terminal. Major WT/DAT-altered benchmarks involve mice and striatal preparations, and prolonged stimulation comparisons involve rat striatum. Some rates are constrained with human recombinant TH, serum tyrosine, or liver enzyme assays. The fitted parameters, experimental preparations, mathematical states and tissue-level observables carry different meanings. [Study context](../evidence/studies.tsv) · [Bibliography](../evidence/bibliography.csv) · [Original publication](https://doi.org/10.1186/1742-4682-6-21)
+
+## Scope of the normalization • Phase 0.2A
+
+The autoreceptor term contains auto_weight × (EDA / auto_ref)^auto_power. The 0.002024 µM setpoint normalizes to the model's own rounded WT equilibrium. Agreement at that point partly recovers a calibration choice. It is not an independently measured receptor threshold. At fixed exponent n, the transformation auto_ref → a·auto_ref and auto_weight → a^n·auto_weight leaves the entire feedback curve invariant. Refitting the setpoint for every genotype would erase part of the prediction. All experiments here retain the original normalization.
+
+The release coefficient fire (h⁻¹) is the fractional loss rate of the modeled vesicular pool. Hz counts electrical events per second. Unit conversion gives a fractional rate per second; converting it to spikes requires release probability, available pool fraction and a mapping from stimulation to active terminals. The Fig 10 impulse construction adopts a tonic mean explicitly. It does not calibrate the sustained activity protocols or Fig 7 to a neuronal firing frequency.
+
+The printed MAT law subtracts a linear leak. The archived SBML multiplies two saturations. Its vesicular concentration argument and effective units change the algebra, including the possible sign of net transport. See the Phase 0.1 matched-number probes. Mixed-species and mixed-preparation provenance in parameters.tsv limits interpretation of this single effective compartment. A new equilibrium after changing DAT capacity permits metabolic re-equilibration, while a lifelong BAC genotype may also alter protein abundance and surviving innervation. An acute switch at the old equilibrium is a third, distinct experiment.

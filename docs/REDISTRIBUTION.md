@@ -12,3 +12,5 @@
 | Dependencies and CI actions | Dependencies are installed externally per requirements. No wheels, vendored dependency code or action payloads are distributed. Audit the exact distributions and bundled native software if a release later ships binaries. |
 
 [Best et al. PDF](https://pmc.ncbi.nlm.nih.gov/articles/PMC2755466/pdf/) · [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/) · [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) · [West dataset rights](https://zenodo.org/records/10630239) · [Yao/Kim archive](https://github.com/rubyshkim/YaoKim_DA)
+
+The [BSD-3-Clause owner-review draft](BSD-3-Clause-proposal.txt) is ready for confirmation of holder, year and scope. Project-wide adoption remains pending. Phase 0.2A adds original scripts, model-derived data and plots, bibliographic links, and paraphrased experimental measurements. Published raster-derived coordinates retain their original attribution to Best et al.; no third-party manuscript or experimental figure was added.

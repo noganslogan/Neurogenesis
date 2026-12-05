@@ -8,3 +8,5 @@
 | Phase 0.3 model identifiability | Compare full time-series observable sets, estimate measurement noise, study practical identifiability, and evaluate separately named hypotheses for release and compartment geometry. Quantify how strongly measurements constrain each proposed change. |
 
 Advance model scope only after the spatial and measurement assumptions of this terminal model are documented and an independent benchmark can be rerun. Preserve failed and inconclusive experiments at each milestone.
+
+Phase 0.2A supplements the Phase 0.2 independent dynamic milestone. The next biological discriminator is an independently calibrated, terminal-density-normalized measurement of evoked release, uptake and vesicular loading in matched WT and DAT-tg preparations. Independent time-resolved recovery and perturbations separating acute transport from chronic expression are needed. Keep the reference and experimental variants separately addressable.

@@ -1,0 +1,15 @@
+# Discovery registry
+
+The [machine-readable register](evidence/discoveries.json) contains protocols, commits, evidence, alternatives, commands and independent falsifiers. Dates mark registration. Rejected entries are permanent. NG-H1 status applies to the tested instantaneous variant and preregistered joint criteria.
+
+| ID | Claim | Status |
+|---|---|---|
+| NG-001 | KO half-decay disagrees with printed horizontal scale | Numerical or methodological discrepancy |
+| NG-002 | Geometry alters KO basal ratio | Reproduced computational finding |
+| NG-003 | Recovery time is supralinearly sensitive near the nominal protocol | Reproduced computational finding |
+| NG-004 | Reference uptake capacity transfers unevenly across West dlCPu groups | Inconclusive |
+| NG-005 | Eight summaries cannot locally identify 39 inputs | Reproduced computational finding |
+| NG-006 | One fitted drive predicts B and C WT peak amplitudes | Reproduced computational finding |
+| NG-H1 | Flux-linked loading cost may yield lower TG stores while preserving WT dynamics | Falsified hypothesis |
+
+Status vocabulary includes Established prior knowledge, Reproduced computational finding, Numerical or methodological discrepancy, Experimental contradiction, Unvalidated mechanistic hypothesis, Candidate novel prediction, Independently supported prediction, Falsified hypothesis and Inconclusive.

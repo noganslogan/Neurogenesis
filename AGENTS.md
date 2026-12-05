@@ -10,3 +10,6 @@
 - Add tests for substantive changes. Run the existing suite and preserve its output. Keep reference-model changes reviewable separately from exploratory scenarios.
 - Audit attribution and redistribution before adding external artifacts. Keep third-party licenses attached to their files.
 - Keep Phase 0 work scoped to this dopamine terminal. Commit coherent milestones and update CHECKPOINT.md. Clinical applicability remains outside project scope.
+
+- Read DISCOVERIES.md before designing an experiment. Inspect unexpected findings in the actual traces and check numerical artifacts, equation structure, bounds, measurement definitions, prior literature and a prospective independent falsifier.
+- Update the machine-readable discovery registry and its index when evidence or status changes. Record the originating commit and an executable command. Keep rejected hypotheses and contradictory outcomes permanently. Register acceptance rules before estimating parameters. Locks on earlier hypotheses and reference results survive later phases.
