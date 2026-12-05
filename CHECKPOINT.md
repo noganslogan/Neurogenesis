@@ -2,7 +2,7 @@
 
 ## Phase 0.2A • protocol freeze
 
-Verified main at fd62311. All 16 pre-existing tests passed in the current environment. Starting source hashes, dependency versions and actual stdout are in results/phase-0.2A. Measurement mappings and H1 predictions are frozen in experiments/phase02a/PREREGISTRATION.md. Experiments pending at this commit.
+Verified main at fd62311. All 16 pre-existing tests passed in the current environment. Starting source hashes, dependency versions and actual stdout are in results/phase-0.2A. Measurement mappings and H1 predictions are frozen in experiments/phase02a/PREREGISTRATION.md. The separate external_reference.csv now records the unchanged-model score. Published electrical stimulus and tissue normalization do not identify k; no fit is authorized by the measurement protocol.
 
 ## Phase 0.1 · December 5, 2026
 
