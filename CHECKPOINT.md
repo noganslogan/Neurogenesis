@@ -1,5 +1,9 @@
 # Neurogenesis checkpoint
 
+## Phase 0.2A • protocol freeze
+
+Verified main at fd62311. All 16 pre-existing tests passed in the current environment. Starting source hashes, dependency versions and actual stdout are in results/phase-0.2A. Measurement mappings and H1 predictions are frozen in experiments/phase02a/PREREGISTRATION.md. Experiments pending at this commit.
+
 ## Phase 0.1 · December 5, 2026
 
 The Phase 0 reference is tagged as [phase-0-reference](https://github.com/noganslogan/Neurogenesis/releases/tag/phase-0-reference) at commit 05b742bf1a5469d0fc60adbc29703a3d2f436369. The tag is published as an archival pre-release through GitHub. The original model, parameters, tests, evidence and original run files remain byte-identical. The first checkpoint and file inventory are preserved at that tag and retained below.
