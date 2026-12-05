@@ -1,0 +1,14 @@
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "/workspace/scratch/c61d879cf0b7/Neurogenesis/experiments/phase02a/scenarios.py", line 173, in <module>
+    run()
+  File "/workspace/scratch/c61d879cf0b7/Neurogenesis/experiments/phase02a/scenarios.py", line 116, in run
+    p,y=nominal(dat,mat,leak,k)
+        ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/scratch/c61d879cf0b7/Neurogenesis/experiments/phase02a/scenarios.py", line 22, in nominal
+    return p,steady(p,k)
+             ^^^^^^^^^^^
+  File "/workspace/scratch/c61d879cf0b7/Neurogenesis/experiments/phase02a/h1.py", line 44, in steady
+    raise RuntimeError('Equilibrium residual exceeded 1e-8 µM/h')
+RuntimeError: Equilibrium residual exceeded 1e-8 µM/h

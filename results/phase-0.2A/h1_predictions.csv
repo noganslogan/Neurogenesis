@@ -1,0 +1,9 @@
+k,P1,P2_grid_maxima,P3,P4_ratio_relative_to_reference,high_low_half_ratio,TG_eda_nM,P4
+0.0,False,,True,1.0,0.3751855066946556,1.6506808131759028,False
+0.05,False,,False,0.8974707709281138,0.33671802593430755,1.625789917452946,False
+0.1,False,,False,0.7833313286469752,0.2938945614482132,1.5941969875331075,False
+0.25,False,,False,nan,nan,nan,undefined
+0.5,True,1.0,False,nan,nan,2.5643687439141263e-73,undefined
+1.0,False,,False,nan,nan,-1.1997767485567454e-85,undefined
+2.0,False,,False,nan,nan,5.201176729900301e-86,undefined
+4.0,False,,False,nan,nan,5.79103739422528e-86,undefined

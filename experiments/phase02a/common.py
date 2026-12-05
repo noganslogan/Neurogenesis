@@ -1,9 +1,10 @@
 """Shared phase-specific output locations and tabular IO."""
 import csv
+import os
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[2]
-OUT = ROOT / "results/phase-0.2A"
+OUT = Path(os.environ.get("NEUROGENESIS_02A_OUT", ROOT / "results/phase-0.2A"))
 
 
 def save(name, rows):

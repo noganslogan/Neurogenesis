@@ -2,7 +2,6 @@
 from functools import lru_cache
 
 import numpy as np
-import pymupdf
 from scipy.integrate import solve_ivp
 from scipy.optimize import brentq, minimize_scalar
 
@@ -19,6 +18,7 @@ ZERO = {'B':495,'C':831,'D':1144}
 
 
 def digitized():
+    import pymupdf
     with pymupdf.open(ROOT/'evidence/Best2009.pdf') as pdf:
         page = pdf[11]
         rect = page.get_image_rects(page.get_images()[0][0])[0]

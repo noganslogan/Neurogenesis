@@ -1,0 +1,17 @@
+Beginning k 0
+Beginning k 0.05
+Beginning k 0.1
+Beginning k 0.25
+Beginning k 0.5
+Beginning k 1.0
+Beginning k 2.0
+Beginning k 4.0
+Scenarios 279 scalar roots 460 alternative starts 87
+{'k': 0, 'P1': np.False_, 'P2_grid_maxima': '', 'P3': True, 'P4_ratio_relative_to_reference': np.float64(1.0), 'high_low_half_ratio': np.float64(0.3751855066946556), 'TG_eda_nM': np.float64(1.6506808131759028), 'P4': np.False_}
+{'k': 0.05, 'P1': np.False_, 'P2_grid_maxima': '', 'P3': np.False_, 'P4_ratio_relative_to_reference': np.float64(0.8974707709281138), 'high_low_half_ratio': np.float64(0.33671802593430755), 'TG_eda_nM': np.float64(1.625789917452946), 'P4': np.False_}
+{'k': 0.1, 'P1': np.False_, 'P2_grid_maxima': '2.0', 'P3': np.False_, 'P4_ratio_relative_to_reference': np.float64(0.7833313286469752), 'high_low_half_ratio': np.float64(0.2938945614482132), 'TG_eda_nM': np.float64(1.5941969875331075), 'P4': np.False_}
+{'k': 0.25, 'P1': np.False_, 'P2_grid_maxima': '1.25', 'P3': np.False_, 'P4_ratio_relative_to_reference': np.float64(nan), 'high_low_half_ratio': np.float64(nan), 'TG_eda_nM': nan, 'P4': 'undefined'}
+{'k': 0.5, 'P1': np.True_, 'P2_grid_maxima': '1.0', 'P3': np.False_, 'P4_ratio_relative_to_reference': np.float64(nan), 'high_low_half_ratio': np.float64(nan), 'TG_eda_nM': np.float64(2.5643687439141263e-73), 'P4': 'undefined'}
+{'k': 1.0, 'P1': np.False_, 'P2_grid_maxima': '', 'P3': np.False_, 'P4_ratio_relative_to_reference': np.float64(nan), 'high_low_half_ratio': np.float64(nan), 'TG_eda_nM': np.float64(-1.1997767485567454e-85), 'P4': 'undefined'}
+{'k': 2.0, 'P1': np.False_, 'P2_grid_maxima': '', 'P3': np.False_, 'P4_ratio_relative_to_reference': np.float64(nan), 'high_low_half_ratio': nan, 'TG_eda_nM': np.float64(5.201176729900301e-86), 'P4': 'undefined'}
+{'k': 4.0, 'P1': np.False_, 'P2_grid_maxima': '', 'P3': np.False_, 'P4_ratio_relative_to_reference': np.float64(nan), 'high_low_half_ratio': nan, 'TG_eda_nM': np.float64(5.79103739422528e-86), 'P4': 'undefined'}
