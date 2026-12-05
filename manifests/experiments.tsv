@@ -1,0 +1,7 @@
+id	classification	command	criteria_or_observable
+reference	verification and reproduction	python -m neurogenesis.reproduce --out NEW_DIR	Publication comparisons with historical definitions; retain all discrepancies
+fig7	discrepancy investigation	python -m neurogenesis.phase01 discrepancy NEW_DIR	300 ms original caption and 150 ms scenario for B/C, absolute and above-baseline peaks, WT/KO volume scenarios
+sensitivity	scenario analysis	python -m neurogenesis.phase01 sensitivity NEW_DIR	39 input local elasticities, 12 selected interactions, 96 joint draws, eight outcomes
+west2024	exploratory independent comparison	python -m neurogenesis.phase01 validation NEW_DIR	Frozen DAT capacity versus animal-level West summary; no fit or observation-scale selection
+sbml	alternative implementation audit	python tools/audit_sbml.py --out NEW_DIR	Native archived CVODE trajectory and matched-number equation probes
+tests	verification	python -m unittest discover -s tests -v	Record all tests and exit status

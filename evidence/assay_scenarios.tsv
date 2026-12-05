@@ -1,0 +1,5 @@
+parameter	low	high	unit	evidence_class	source	use_limit
+th_kt	45	47	uM	primary_assay_reported_plus_minus	Royo et al. DOI 10.1002/prot.20293 Table I, recombinant human WT TH	46 ± 1 as reported, not terminal variation or a confidence interval
+th_k4	11	15	uM	primary_assay_reported_plus_minus	Royo et al. DOI 10.1002/prot.20293 Table I, recombinant human WT TH	13 ± 2 as reported, alternative assay-centered values distinct from model's 60
+dat_k	0.2	2	uM	published_cross_preparation_range	Best 2009 Table 2, refs 75 and 76	Heterogeneous protocol range, not a single-population probability distribution
+blood	39	180	uM	published_cross_preparation_range	Best 2009 Methods tyrosine, refs 49 and 50	Human serum span summarized by authors, not terminal-level variation
