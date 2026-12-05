@@ -1,0 +1,9 @@
+metric,max_difference_between_elasticities
+eda_uM,0.0006160439114388794
+cda_uM,0.0004306553308114358
+vda_uM,0.0006125119780664434
+th_uM_per_h,0.000424386563242507
+dat_uM_per_h,0.000612476047607835
+bolus_half_excess_s,6.07924402284965e-05
+pulse_peak_excess_uM,0.000672790936064871
+vesicle_recovery_half_h,0.002468254300441064

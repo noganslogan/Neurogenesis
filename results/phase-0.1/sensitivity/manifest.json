@@ -1,0 +1,113 @@
+{
+  "started_from_reference": "05b742bf1a5469d0fc60adbc29703a3d2f436369",
+  "recorded_at_utc": "2026-12-05T14:56:53.331711+00:00",
+  "git_head_at_execution": "2b82110afb195e8248d5a2d567bbac59e2c7125a",
+  "tracked_and_untracked_status_at_execution": "?? results/phase-0.1/discrepancy/\n?? results/phase-0.1/reproduction/\n?? results/phase-0.1/sbml/\n?? results/phase-0.1/sensitivity/\n?? results/phase-0.1/validation/\n?? results/phase-0.1/verification/tests.txt",
+  "command": [
+    "python",
+    "-m",
+    "neurogenesis.phase01",
+    "sensitivity",
+    "results/phase-0.1/sensitivity"
+  ],
+  "python": "3.12.16 (main, Oct 26 2026, 14:08:45) [Clang 23.1.3 ]",
+  "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+  "packages": {
+    "numpy": "2.3.5",
+    "scipy": "1.17.0",
+    "matplotlib": "3.10.8"
+  },
+  "protocol": {
+    "local_log_steps": [
+      0.05,
+      0.1
+    ],
+    "pair_log_step": 0.1,
+    "pairs": [
+      [
+        "dat_v",
+        "dat_k"
+      ],
+      [
+        "dat_v",
+        "remove"
+      ],
+      [
+        "fire",
+        "dat_v"
+      ],
+      [
+        "mat_v",
+        "leak"
+      ],
+      [
+        "th_v",
+        "sub_gain"
+      ],
+      [
+        "th_kt",
+        "th_k4"
+      ],
+      [
+        "nadph",
+        "drr_kred"
+      ],
+      [
+        "nadp",
+        "drr_kox"
+      ],
+      [
+        "nadph",
+        "nadp"
+      ],
+      [
+        "auto_ref",
+        "auto_weight"
+      ],
+      [
+        "auto_amp",
+        "auto_floor"
+      ],
+      [
+        "blood",
+        "tyrin_k"
+      ]
+    ],
+    "joint_latin_hypercube_seed": 1739,
+    "joint_count": 96,
+    "joint_log_half_width": 0.1,
+    "ranges": "Hypothetical deterministic design; assay endpoints evaluated separately",
+    "pulse": "300 ms absolute 900/h, recovery 2 s, maximum excess above own equilibrium",
+    "clearance": "Fig 6 tenfold EDA bolus, half of excess above own equilibrium",
+    "recovery": "3x own tonic firing for 1 h, then restore; first half-recovery of vesicular deficit within 24 h",
+    "settings": "Reference BDF rtol=1e-9, atol=1e-12 uM throughout"
+  },
+  "input_sha256": {
+    "evidence/assay_scenarios.tsv": "e7e4e90e3faa836ef367e5d659613fd5fc2efd304291afa3f66a9530bed69556",
+    "manifests/experiments.tsv": "789d7f34f8c7976afdbeef83df5fc08c9dc3b4086de7ea35db54d8b75a32a500",
+    "neurogenesis/data/parameters.tsv": "6a8e61cf2339e35017ed681b61c305eef0c02a3677c2065b6a63e620fe9b5b9a",
+    "neurogenesis/data/states.tsv": "79fb1e84f5d860e78a5bdd654814830ba30d4237f3871db0b188bc0e04a87dde",
+    "neurogenesis/model.py": "573b95d33214384430dd074742dad867737f9138a1c75dfb9844107c8e68cb74",
+    "neurogenesis/phase01.py": "70a87caed221862ab0adb95fbe9e8b9729bd481e8dd8d713401d9c20795d7824",
+    "neurogenesis/protocols.py": "4afe42e62087f1a12c7c1b6e3c7486dfb1ef6b81b34f0f09197a7751ec65090f",
+    "neurogenesis/reproduce.py": "6360b6a96b42860f635a65f86bae6b63ac260c9fe29c29653ef7273e0f3382ce",
+    "neurogenesis/sensitivity.py": "ce6bad14093e56acc21ab82175684095733f8fa0509c6dee27c6606d07deaaa3",
+    "requirements-phase01-lock.txt": "8053c250d85dca3be2c66e0d5e303a301ec3796aaf419aa6ce623195ee0368f8",
+    "requirements-validation.txt": "99c5c7aaa6b7133f81068532f9709d464469fb36c3f954cad3454cce6e21e4ee",
+    "requirements.txt": "815360a00e0e1d7a128cade3de11b66d3fe997cbd6e2c69f8081eb9bc8b88197"
+  },
+  "output_sha256": {
+    "assay_endpoints.csv": "f49f153a8817b393a4fc7910f36e8db7951d19f93abba9dd20a835e8d6ebeb27",
+    "baseline.csv": "831204118fb0ae759257111c7d6e1d99477922996d4dc5b573e77ffce3383299",
+    "interaction_corners.csv": "406303662e4f69e88ff3ecc46cc502fde269155cf4283ef9aa0f64ee686acb14",
+    "interactions.csv": "0e52be11273db240afb3de72fc1aab1afeebdc08ae221d40a746f715f495b399",
+    "joint_design.csv": "4b5ee64220d13ea735f8c6a045117ed376e0a19294006e0bb5482f038000cb8e",
+    "joint_summary.csv": "30776158a4a6580af6c1df76bbc6457a339cb2c57627e3467fc0e8b6fffcabe6",
+    "local.csv": "6a3d8de3b9ea80ac73a33205d0446bd19ea0c809a00716bbc01a5849c388ddf3",
+    "local_sensitivity.png": "0aa2ceaab024b2191effa5d51f5bb123e1d00c01ee7383dafe4d55358fc00e1b",
+    "singular_metric_vectors.csv": "b23a02659e77fad08436dfc533fa1cf0f598360388f037cc258ea750bf935f81",
+    "singular_parameter_vectors.csv": "1104d65e9856fa9914ff3f028f47aa36380810612a5615bcc0d9557535c49ed6",
+    "singular_values.csv": "d1f16b3d5f9186ce03b5f267ccae2e1ca4b40ce026b8e6c5123daa4988bc3aa8",
+    "step_check.csv": "d04db1abb1f218d6635ff281586ced15ff1f441784a4e024b644d1bbde4517bb"
+  }
+}

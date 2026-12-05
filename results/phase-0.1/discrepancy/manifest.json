@@ -1,0 +1,78 @@
+{
+  "started_from_reference": "05b742bf1a5469d0fc60adbc29703a3d2f436369",
+  "recorded_at_utc": "2026-12-05T14:55:56.017721+00:00",
+  "git_head_at_execution": "2b82110afb195e8248d5a2d567bbac59e2c7125a",
+  "tracked_and_untracked_status_at_execution": "?? results/phase-0.1/discrepancy/\n?? results/phase-0.1/reproduction/\n?? results/phase-0.1/sbml/\n?? results/phase-0.1/sensitivity/\n?? results/phase-0.1/validation/\n?? results/phase-0.1/verification/tests.txt",
+  "command": [
+    "python",
+    "-m",
+    "neurogenesis.phase01",
+    "discrepancy",
+    "results/phase-0.1/discrepancy"
+  ],
+  "python": "3.12.16 (main, Oct 26 2026, 14:08:45) [Clang 23.1.3 ]",
+  "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+  "packages": {
+    "numpy": "2.3.5",
+    "scipy": "1.17.0",
+    "matplotlib": "3.10.8"
+  },
+  "protocol": {
+    "fig7_pulse_width_ms": [
+      300,
+      150
+    ],
+    "fig7_drive_per_hour": {
+      "B": 900,
+      "C": 90
+    },
+    "fig7_recovery_seconds": 12,
+    "model_solver": "BDF rtol 1e-9 atol 1e-12 uM, reference protocol sampling",
+    "volume_ratios": [
+      [
+        1,
+        1
+      ],
+      [
+        0.5,
+        1
+      ],
+      [
+        2,
+        1
+      ],
+      [
+        1,
+        0.5
+      ],
+      [
+        1,
+        2
+      ]
+    ],
+    "volume_basis": "Vcytosol=1, vary Vvesicle,Vextracellular; observe own-compartment concentration"
+  },
+  "input_sha256": {
+    "evidence/Best2009.pdf": "90ba1221d2e5a7b1f98e5a7f4d941fb3eb63b127131b83dd98f22fb222f75f28",
+    "evidence/MODEL1502230000_url.xml": "ba0c03d504047bed845cc00516a89d7294b30846fc23a1bf117dd04918b1856f",
+    "evidence/figure_readings.csv": "4a89674ffcb518cd8fd55b036fcedb67d86107950e79c4b15075c1cd23789b9b",
+    "manifests/experiments.tsv": "789d7f34f8c7976afdbeef83df5fc08c9dc3b4086de7ea35db54d8b75a32a500",
+    "neurogenesis/data/parameters.tsv": "6a8e61cf2339e35017ed681b61c305eef0c02a3677c2065b6a63e620fe9b5b9a",
+    "neurogenesis/data/states.tsv": "79fb1e84f5d860e78a5bdd654814830ba30d4237f3871db0b188bc0e04a87dde",
+    "neurogenesis/discrepancy.py": "da52bd18a04f2a8bcee8ed3c886cd551f2f7ea7ab99a990e6046a977b7e44abc",
+    "neurogenesis/model.py": "573b95d33214384430dd074742dad867737f9138a1c75dfb9844107c8e68cb74",
+    "neurogenesis/phase01.py": "70a87caed221862ab0adb95fbe9e8b9729bd481e8dd8d713401d9c20795d7824",
+    "neurogenesis/protocols.py": "4afe42e62087f1a12c7c1b6e3c7486dfb1ef6b81b34f0f09197a7751ec65090f",
+    "neurogenesis/reproduce.py": "6360b6a96b42860f635a65f86bae6b63ac260c9fe29c29653ef7273e0f3382ce",
+    "requirements-phase01-lock.txt": "8053c250d85dca3be2c66e0d5e303a301ec3796aaf419aa6ce623195ee0368f8",
+    "requirements-validation.txt": "99c5c7aaa6b7133f81068532f9709d464469fb36c3f954cad3454cce6e21e4ee",
+    "requirements.txt": "815360a00e0e1d7a128cade3de11b66d3fe997cbd6e2c69f8081eb9bc8b88197"
+  },
+  "output_sha256": {
+    "fig7_peaks.csv": "0dbe8d4f611f8c36dab343a4af1f2f5c7e2c5472e1e0978dafdcd6ff0da4c83b",
+    "fig7_pulse_width.png": "aec62dcd85ae5a549c8f429052536ce63e8c2c45071081c216b4b56b04422577",
+    "fig7_traces.csv": "660c05870d97ada5df50d0fb52f0a589f8264051b3f6d7a952b43005600155a9",
+    "genotype_balance.csv": "7a6d6d4975f0009ee6c276234528e34da32d06bafbe81bc7cd9c77c28736ec86",
+    "volume_scenarios.csv": "ea99ac3688e4c989a18d80c1af0d6db946eec6b252cb81c04c6642fa1b10dfc2"
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "started_from_reference": "05b742bf1a5469d0fc60adbc29703a3d2f436369",
+  "recorded_at_utc": "2026-12-05T14:55:53.106470+00:00",
+  "git_head_at_execution": "2b82110afb195e8248d5a2d567bbac59e2c7125a",
+  "tracked_and_untracked_status_at_execution": "?? results/phase-0.1/reproduction/\n?? results/phase-0.1/sbml/\n?? results/phase-0.1/sensitivity/\n?? results/phase-0.1/validation/\n?? results/phase-0.1/verification/tests.txt",
+  "command": [
+    "python",
+    "-m",
+    "neurogenesis.phase01",
+    "validation",
+    "results/phase-0.1/validation"
+  ],
+  "python": "3.12.16 (main, Oct 26 2026, 14:08:45) [Clang 23.1.3 ]",
+  "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+  "packages": {
+    "numpy": "2.3.5",
+    "scipy": "1.17.0",
+    "matplotlib": "3.10.8",
+    "openpyxl": "3.1.5",
+    "et_xmlfile": "2.0.0"
+  },
+  "protocol": {
+    "dataset": "Dryad DOI 10.5061/dryad.sf7m0cgcn, Zenodo mirror 10630239, version 1",
+    "readout": "Baseline Vmax (nM/s), fitted by source with DAT Km held at 0.160 uM",
+    "sampling_unit": "Average valid slices within each animal and region; stratify by sex",
+    "primary_region": "dlCPu",
+    "other_regions": "descriptive only",
+    "model_parameter": "Frozen dat_v converted to uM/s; no calibration or scale fitting",
+    "endpoint": "Median observed-minus-reference and animal-level prediction MAE"
+  },
+  "input_sha256": {
+    "evidence/validation/West2024-Mouse_Data.xlsx": "738bd335fbb03e03ad33d753d4560353e23ec38bfdd6ae00439bb783127a6580",
+    "manifests/experiments.tsv": "789d7f34f8c7976afdbeef83df5fc08c9dc3b4086de7ea35db54d8b75a32a500",
+    "neurogenesis/data/parameters.tsv": "6a8e61cf2339e35017ed681b61c305eef0c02a3677c2065b6a63e620fe9b5b9a",
+    "neurogenesis/data/states.tsv": "79fb1e84f5d860e78a5bdd654814830ba30d4237f3871db0b188bc0e04a87dde",
+    "neurogenesis/model.py": "573b95d33214384430dd074742dad867737f9138a1c75dfb9844107c8e68cb74",
+    "neurogenesis/phase01.py": "70a87caed221862ab0adb95fbe9e8b9729bd481e8dd8d713401d9c20795d7824",
+    "neurogenesis/protocols.py": "4afe42e62087f1a12c7c1b6e3c7486dfb1ef6b81b34f0f09197a7751ec65090f",
+    "neurogenesis/reproduce.py": "6360b6a96b42860f635a65f86bae6b63ac260c9fe29c29653ef7273e0f3382ce",
+    "neurogenesis/validation.py": "5def39ebc04ac02e66ae04a9d659bde71e347d02bf7e96dbad8f379650f4c820",
+    "requirements-phase01-lock.txt": "8053c250d85dca3be2c66e0d5e303a301ec3796aaf419aa6ce623195ee0368f8",
+    "requirements-validation.txt": "99c5c7aaa6b7133f81068532f9709d464469fb36c3f954cad3454cce6e21e4ee",
+    "requirements.txt": "815360a00e0e1d7a128cade3de11b66d3fe997cbd6e2c69f8081eb9bc8b88197"
+  },
+  "output_sha256": {
+    "animal_predictions.csv": "7b0acdbe088e0d4eaa8c41be880ad7ec66865d40b086e20075c6e8b8bd221fb4",
+    "comparison.csv": "d336af505ebdae8f91653096871663f3f8fd22a8a1603591e76aa94085ff82fb",
+    "observed_slices.csv": "c9151ef7393dfc8dc053df44fea0f2af0fe5356b16c7a487a8cbcbb861e021fc",
+    "west2024_uptake.png": "61d66c017f8540b7372127a30f6c9739572ba4a103f8489dec5f48007ed7c690"
+  }
+}

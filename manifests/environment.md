@@ -15,3 +15,11 @@ The script preserves the archived native SBML numbers and runs a separate matche
 ## Test output
 
 `python -m unittest discover -s tests -v` writes the actual unittest output to stderr. The CI workflow preserves combined output and its environment in an artifact. The reports in [results/phase-0.1/verification](../results/phase-0.1/verification/) contain the local baseline and expanded suite logs. The old test log remains in the historical results.
+
+For the optional Figure 7 raster timing diagnostic:
+
+```sh
+python -m tools.fig7_time_probe /tmp/neurogenesis-fig7-ko-time.csv
+```
+
+This diagnostic reads the archived PDF through PyMuPDF. Its measured x-axis units are retained as printed. It uses the frozen Python reference for the comparison decay intervals.

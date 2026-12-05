@@ -1,4 +1,22 @@
-# Neurogenesis · Phase 0 checkpoint
+# Neurogenesis checkpoint
+
+## Phase 0.1 · December 5, 2026
+
+The Phase 0 reference is tagged as [phase-0-reference](https://github.com/noganslogan/Neurogenesis/releases/tag/phase-0-reference) at commit 05b742bf1a5469d0fc60adbc29703a3d2f436369. The tag is published as an archival pre-release through GitHub. The original model, parameters, tests, evidence and original run files remain byte-identical. The first checkpoint and file inventory are preserved at that tag and retained below.
+
+| Completed | Evidence |
+|---|---|
+| Scientific infrastructure | [README](README.md), [AGENTS](AGENTS.md), [scientific charter](SCIENTIFIC_CHARTER.md), [roadmap](ROADMAP.md), [equations](docs/MODEL.md), [rights and license recommendation](docs/REDISTRIBUTION.md) |
+| Executed tests | 12/12 baseline, 16/16 expanded local suite. GitHub Actions run 47533281488 executed 16/16 with a preserved artifact. [Actual logs](results/phase-0.1/verification/) |
+| Numerical reproduction | Fresh Figures 1–11 runs and archived CVODE SBML audit, with [new outputs](results/phase-0.1/) and [manifests](manifests/) |
+| Discrepancy investigation | 300/150 ms Figure 7 experiments, KO balance, time-axis raster diagnostic, SBML expression probe, and normalized volume scenarios |
+| Sensitivity and uncertainty | 39 inputs, eight outcomes, 12 interaction pairs, 96 reproducible joint samples and separate assay endpoints |
+| Independent validation preparation | [Dataset inventory](docs/VALIDATION.md) and unfitted West 2024 mouse dlCPu uptake comparison, six animals per sex |
+
+Figure 7B WT is 5.178 µM at 300 ms and 2.690 µM at 150 ms versus 2.736 µM digitized. Figure 7C still disagrees at both widths. The reconstructed DAT-null/WT ratio is 13.78 versus approximately 10 stated for the publication's model. The SBML VMAT operator and native units remain different from the printed reference. Original MATLAB, exact driving protocol and original cofactors remain unverified. Effective geometry and sensor scale require external information. The independent uptake pilot compares reported estimates and is insufficient for full-transient biological validation. The software license is recommended pending owner adoption. See the [full Phase 0.1 report](docs/PHASE_0_1.md).
+
+## Historical Phase 0 record
+
 
 This snapshot preserves the existing Best, Nijhout & Reed (2009) reconstruction. The project was recovered from the working directory before further scientific work. There were 40 substantive files and six generated Python bytecode files. The six cache files are included in the ZIP only. The directory had no Git history when recovered.
 

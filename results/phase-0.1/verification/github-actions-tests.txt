@@ -1,0 +1,21 @@
+2026-12-05T14:56:20.5174902Z test_balances_off_equilibrium (test_model.Verification.test_balances_off_equilibrium) ... ok
+2026-12-05T14:56:20.5565923Z test_block_ldopa_analytic_decay (test_model.Verification.test_block_ldopa_analytic_decay) ... ok
+2026-12-05T14:56:20.7076167Z test_bolus_event_uses_baseline_subtraction (test_model.Verification.test_bolus_event_uses_baseline_subtraction) ... ok
+2026-12-05T14:56:20.7788707Z test_equilibrium_and_independent_reduction (test_model.Verification.test_equilibrium_and_independent_reduction) ... ok
+2026-12-05T14:56:20.7791148Z test_inward_vector_field_on_zero_faces (test_model.Verification.test_inward_vector_field_on_zero_faces) ... ok
+2026-12-05T14:56:20.7792187Z test_metadata_complete (test_model.Verification.test_metadata_complete) ... ok
+2026-12-05T14:56:21.8023766Z test_nonnegativity_and_invariant_in_protocols (test_model.Verification.test_nonnegativity_and_invariant_in_protocols) ... ok
+2026-12-05T14:56:21.8026528Z test_publication_at_printed_precision (test_model.Verification.test_publication_at_printed_precision) ... ok
+2026-12-05T14:56:21.8342470Z test_spike_transfer_conserves_total_dopamine (test_model.Verification.test_spike_transfer_conserves_total_dopamine) ... ok
+2026-12-05T14:56:21.8343681Z test_substrate_factor_conflict_is_preserved (test_model.Verification.test_substrate_factor_conflict_is_preserved) ... ok
+2026-12-05T14:56:23.0452279Z test_tolerance_and_cross_integrator_agreement (test_model.Verification.test_tolerance_and_cross_integrator_agreement) ... ok
+2026-12-05T14:56:23.0455347Z test_units_every_rate_and_ode (test_model.Verification.test_units_every_rate_and_ode) ... ok
+2026-12-05T14:56:23.3561791Z test_nominal_sensitivity_protocol_and_product_equivalence (test_phase01.ScenarioTests.test_nominal_sensitivity_protocol_and_product_equivalence) ... ok
+2026-12-05T14:56:23.3563827Z test_unit_volumes_reduce_to_reference (test_phase01.ScenarioTests.test_unit_volumes_reduce_to_reference) ... ok
+2026-12-05T14:56:23.5791673Z test_validation_pairing_deduplicates_by_placement (test_phase01.ScenarioTests.test_validation_pairing_deduplicates_by_placement) ... ok
+2026-12-05T14:56:23.5792880Z test_weighted_internal_amount_balance (test_phase01.ScenarioTests.test_weighted_internal_amount_balance) ... ok
+2026-12-05T14:56:23.5793354Z 
+2026-12-05T14:56:23.5793808Z ----------------------------------------------------------------------
+2026-12-05T14:56:23.5794359Z Ran 16 tests in 3.095s
+2026-12-05T14:56:23.5794565Z 
+2026-12-05T14:56:23.5794690Z OK
