@@ -1,0 +1,10 @@
+id	name	context	figure1_uM	seed_rule
+bh2	dihydrobiopterin	cytosol	41	rounded model output
+bh4	tetrahydrobiopterin	cytosol	319	rounded model output
+tyr	free tyrosine	cytosol	126	rounded model output
+ldopa	L-DOPA	cytosol	0.36	rounded model output
+cda	dopamine	cytosol	2.65	rounded model output
+vda	dopamine	vesicles	81	rounded model output
+eda	dopamine	extracellular	0.002	rounded model output
+hva	homovanillic acid	lumped product of two degradation routes		(cda*loss_c+cat_v*eda/(cat_k+eda))/loss_h
+tyrpool	other tyrosine uses and sources	terminal lumped pool		pool_in*tyr/(pool_out+loss_p)

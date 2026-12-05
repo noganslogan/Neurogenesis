@@ -1,0 +1,13 @@
+quantity	status	reconstruction_choice	source
+Ki autoreceptors	blank value in Table 2	no extra numerical Ki: explicit response function on p6 is implemented	Best2009 Table 2 continuation and Methods
+NADPH and NADP in 2009	unknown	fixed to 330 and 26 uM for runnable reference	YaoKim2025 section 4.1
+initial concentrations of all nine states	unknown as an original vector	seed seven states with rounded outputs; infer two missing seeds by their own balance equations; equilibrate	states.tsv and Figure 1
+absolute compartment volumes	unknown	normalized concentration equations, no geometrical output	Methods storage
+Fig 2 competitive Ki and detailed comparison law	unknown	standard illustrative competitive term with uncompetitive Ki reused in labeled scenario	Fig 2 caption
+Fig 3 no-inhibition scale	ambiguous	compare literal removal with fixed baseline inhibition factor	Methods TH and Results A
+Fig 4 stimulus coefficient	unknown	show both coefficients from Fig 7 as illustrative alternatives	Result B
+Fig 5 residual TH activity after block	unknown	ideal complete inhibition, no drug PK	Result C and Fig 5
+Fig 7D Km equilibration timing	unspecified	compare chronic and acute Km changes	Fig 7 caption
+Fig 8 quantitative mapping from Hz to release and tissue fraction	specified only in part	separate reduced model, normalized analytical limits and explicit example C values	Results E pp14-15
+Fig 10 original pulse width and waveform	unknown	instantaneous pulses with integrated area fixed by tonic release	Result G Fig 10
+MATLAB files, version, solver tolerances and original raw numerical trajectories	not recovered	archive paper and unmodified later SBML; record Python environment and numerical controls	Methods MATLAB stiff solver

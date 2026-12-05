@@ -1,0 +1,24 @@
+test_balances_off_equilibrium (test_model.Verification.test_balances_off_equilibrium) ... ok
+test_bolus_event_uses_baseline_subtraction (test_model.Verification.test_bolus_event_uses_baseline_subtraction) ... ok
+test_equilibrium_and_independent_reduction (test_model.Verification.test_equilibrium_and_independent_reduction) ... ok
+test_inward_vector_field_on_zero_faces (test_model.Verification.test_inward_vector_field_on_zero_faces) ... ok
+test_metadata_complete (test_model.Verification.test_metadata_complete) ... ok
+test_nonnegativity_and_invariant_in_protocols (test_model.Verification.test_nonnegativity_and_invariant_in_protocols) ... FAIL
+test_publication_at_printed_precision (test_model.Verification.test_publication_at_printed_precision) ... ok
+test_spike_transfer_conserves_total_dopamine (test_model.Verification.test_spike_transfer_conserves_total_dopamine) ... ok
+test_substrate_factor_conflict_is_preserved (test_model.Verification.test_substrate_factor_conflict_is_preserved) ... ok
+test_tolerance_and_cross_integrator_agreement (test_model.Verification.test_tolerance_and_cross_integrator_agreement) ... ok
+test_units_every_rate_and_ode (test_model.Verification.test_units_every_rate_and_ode) ... ok
+
+======================================================================
+FAIL: test_nonnegativity_and_invariant_in_protocols (test_model.Verification.test_nonnegativity_and_invariant_in_protocols)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/scratch/c61d879cf0b7/Neurogenesis/tests/test_model.py", line 114, in test_nonnegativity_and_invariant_in_protocols
+    self.assertGreaterEqual(yy.min(),0)
+AssertionError: np.float64(-3.12030264018353e-14) not greater than or equal to 0
+
+----------------------------------------------------------------------
+Ran 11 tests in 1.377s
+
+FAILED (failures=1)

@@ -1,0 +1,287 @@
+{
+  "source": "MODEL1502230000_url.xml",
+  "sha256": "ba0c03d504047bed845cc00516a89d7294b30846fc23a1bf117dd04918b1856f",
+  "libsbml": "5.21.2",
+  "roadrunner": "2.9.0",
+  "level": 2,
+  "version": 4,
+  "initial": {
+    "btyr": 97.0,
+    "hva": 0.0,
+    "eda": 0.002,
+    "SAM": 0.0,
+    "SAH": 0.0,
+    "NADP": 0.0,
+    "NADPH": 0.0,
+    "bh4": 319.0,
+    "bh2": 41.0,
+    "tyr": 126.0,
+    "tyrpool": 1260.0,
+    "l_dopa": 0.36,
+    "cda": 2.65,
+    "vda": 81.0
+  },
+  "units": {
+    "volume": "litre (exponent = 1, multiplier = 1, scale = -3)",
+    "time": "second (exponent = 1, multiplier = 3600, scale = 0)",
+    "substance": "mole (exponent = 1, multiplier = 1, scale = -6)"
+  },
+  "rules": {
+    "hva": "kcatabcda * cda + VCATAB - Kcatabhva * hva",
+    "eda": "fire * vda - VDAT - VCATAB - Krem * eda",
+    "tyr": "(VTYRin * btyr - VTH - k1tyr * tyr) + k_1tyr * tyrpool - kcatabtyr * tyr",
+    "tyrpool": "k1tyr * tyr - k_1tyr * tyrpool - kcatabtyrpool * tyrpool",
+    "cda": "(VAADC - VMAT) + VDAT - kcatabcda * cda",
+    "vda": "VMAT - fire * vda"
+  },
+  "reactions": {
+    "VTH": "Cytosol * VTH_0(tyr, ki_tyr_VTH, eda, VmaxVTH, bh4, KtyrVTH, Kbh4VTH, cda, Ki_cda_VTH)",
+    "VDRR": "Cytosol * Two_substrates_two_products(VfmaxVDRR, bh2, NADPH, Kbh2VDRR, KnadphVDRR, VbmaxVDRR, bh4, NADP, Kbh4VDRR, KnadpVDRR)",
+    "VAADC": "Cytosol * Henri_Michaelis_Menten__irreversible(l_dopa, KmVAADC, VmaxVAADC)",
+    "VMAT": "Two_substrates(VmaxVMAT, cda, vda, KmVMAT, koutVMAT)",
+    "VDAT": "Henri_Michaelis_Menten__irreversible(eda, KmVDAT, VmaxVDAT)",
+    "VCATAB": "Extrecellular * Henri_Michaelis_Menten__irreversible(eda, Kcatab_eda_m, Vcatab_eda_max)"
+  },
+  "functions": {
+    "Henri_Michaelis_Menten__irreversible": "lambda(substrate, Km, V, V * substrate / (Km + substrate))",
+    "Two_substrates": "lambda(Vmax, S1, S2, KS1, KS2, Vmax * S1 * S2 / ((KS1 + S1) * (KS2 + S2)))",
+    "Two_substrates_two_products": "lambda(Vfmax, S1, S2, KS1, KS2, Vbmax, P1, P2, KP1, KP2, Vfmax * S1 * S2 / ((KS1 + S1) * (KS2 + S2)) - Vbmax * P1 * P2 / ((KP1 + P1) * (KP2 + P2)))",
+    "VTH_0": "lambda(S1, KiS1, I1, Vmax, S2, KS1, KS2, I2, KiI2, (0.56 / (1 + S1 / KiS1)) * (4.5 / (8 * (I1 / 0.002024)^4 + 1) + 0.5) * (Vmax * S1 * S2 / (S1 * S2 + KS1 * S2 + KS1 * KS2 * (1 + I2 / KiI2))))"
+  },
+  "diagnostics": [
+    {
+      "id": 99505,
+      "severity": "Warning",
+      "message": "In situations where a mathematical expression contains literal numbers or parameters whose units have not been declared, it is not possible to verify accurately the consistency of the units in the expression. \n The units of the <rateRule> <math> expression 'kcatabcda * cda + VCATAB - Kcatabhva * hva' cannot be fully checked. Unit consistency reported as either no errors or further unit errors related to this object may not be accurate.\n"
+    },
+    {
+      "id": 99505,
+      "severity": "Warning",
+      "message": "In situations where a mathematical expression contains literal numbers or parameters whose units have not been declared, it is not possible to verify accurately the consistency of the units in the expression. \n The units of the <rateRule> <math> expression 'fire * vda - VDAT - VCATAB - Krem * eda' cannot be fully checked. Unit consistency reported as either no errors or further unit errors related to this object may not be accurate.\n"
+    },
+    {
+      "id": 99505,
+      "severity": "Warning",
+      "message": "In situations where a mathematical expression contains literal numbers or parameters whose units have not been declared, it is not possible to verify accurately the consistency of the units in the expression. \n The units of the <rateRule> <math> expression 'VTYRin * btyr - VTH - k1tyr * tyr + k_1tyr * tyrpool - kcatabtyr * tyr' cannot be fully checked. Unit consistency reported as either no errors or further unit errors related to this object may not be accurate.\n"
+    },
+    {
+      "id": 99505,
+      "severity": "Warning",
+      "message": "In situations where a mathematical expression contains literal numbers or parameters whose units have not been declared, it is not possible to verify accurately the consistency of the units in the expression. \n The units of the <rateRule> <math> expression 'k1tyr * tyr - k_1tyr * tyrpool - kcatabtyrpool * tyrpool' cannot be fully checked. Unit consistency reported as either no errors or further unit errors related to this object may not be accurate.\n"
+    },
+    {
+      "id": 99505,
+      "severity": "Warning",
+      "message": "In situations where a mathematical expression contains literal numbers or parameters whose units have not been declared, it is not possible to verify accurately the consistency of the units in the expression. \n The units of the <rateRule> <math> expression 'VAADC - VMAT + VDAT - kcatabcda * cda' cannot be fully checked. Unit consistency reported as either no errors or further unit errors related to this object may not be accurate.\n"
+    },
+    {
+      "id": 10532,
+      "severity": "Warning",
+      "message": "When the 'variable' in a <rateRule> definition refers to a <species>, the units of the rule's right-hand side are expected to be of the form _x per time_, where _x_ is the units of that species' quantity, and _time_ refers to the units of time for the model.\nReference: L2V4 Section 4.11.4\n  Expected units are mole (exponent = 1, multiplier = 1, scale = -6), litre (exponent = -1, multiplier = 1, scale = -3), second (exponent = -1, multiplier = 3600, scale = 0) but the units returned by the <math> expression of the <rateRule> with variable 'cda' are indeterminable.\n"
+    },
+    {
+      "id": 99505,
+      "severity": "Warning",
+      "message": "In situations where a mathematical expression contains literal numbers or parameters whose units have not been declared, it is not possible to verify accurately the consistency of the units in the expression. \n The units of the <rateRule> <math> expression 'VMAT - fire * vda' cannot be fully checked. Unit consistency reported as either no errors or further unit errors related to this object may not be accurate.\n"
+    },
+    {
+      "id": 10532,
+      "severity": "Warning",
+      "message": "When the 'variable' in a <rateRule> definition refers to a <species>, the units of the rule's right-hand side are expected to be of the form _x per time_, where _x_ is the units of that species' quantity, and _time_ refers to the units of time for the model.\nReference: L2V4 Section 4.11.4\n  Expected units are mole (exponent = 1, multiplier = 1, scale = -6), litre (exponent = -1, multiplier = 1, scale = -3), second (exponent = -1, multiplier = 3600, scale = 0) but the units returned by the <math> expression of the <rateRule> with variable 'vda' are indeterminable.\n"
+    },
+    {
+      "id": 99505,
+      "severity": "Warning",
+      "message": "In situations where a mathematical expression contains literal numbers or parameters whose units have not been declared, it is not possible to verify accurately the consistency of the units in the expression. \n The units of the <kineticLaw> <math> expression 'Cytosol * VTH_0(tyr, ki_tyr_VTH, eda, VmaxVTH, bh4, KtyrVTH, Kbh4VTH, cda, Ki_cda_VTH)' cannot be fully checked. Unit consistency reported as either no errors or further unit errors related to this object may not be accurate.\n"
+    },
+    {
+      "id": 99505,
+      "severity": "Warning",
+      "message": "In situations where a mathematical expression contains literal numbers or parameters whose units have not been declared, it is not possible to verify accurately the consistency of the units in the expression. \n The units of the <kineticLaw> <math> expression 'Cytosol * Two_substrates_two_products(VfmaxVDRR, bh2, NADPH, Kbh2VDRR, KnadphVDRR, VbmaxVDRR, bh4, NADP, Kbh4VDRR, KnadpVDRR)' cannot be fully checked. Unit consistency reported as either no errors or further unit errors related to this object may not be accurate.\n"
+    },
+    {
+      "id": 99505,
+      "severity": "Warning",
+      "message": "In situations where a mathematical expression contains literal numbers or parameters whose units have not been declared, it is not possible to verify accurately the consistency of the units in the expression. \n The units of the <kineticLaw> <math> expression 'Cytosol * Henri_Michaelis_Menten__irreversible(l_dopa, KmVAADC, VmaxVAADC)' cannot be fully checked. Unit consistency reported as either no errors or further unit errors related to this object may not be accurate.\n"
+    },
+    {
+      "id": 99505,
+      "severity": "Warning",
+      "message": "In situations where a mathematical expression contains literal numbers or parameters whose units have not been declared, it is not possible to verify accurately the consistency of the units in the expression. \n The units of the <kineticLaw> <math> expression 'Two_substrates(VmaxVMAT, cda, vda, KmVMAT, koutVMAT)' cannot be fully checked. Unit consistency reported as either no errors or further unit errors related to this object may not be accurate.\n"
+    },
+    {
+      "id": 99505,
+      "severity": "Warning",
+      "message": "In situations where a mathematical expression contains literal numbers or parameters whose units have not been declared, it is not possible to verify accurately the consistency of the units in the expression. \n The units of the <kineticLaw> <math> expression 'Henri_Michaelis_Menten__irreversible(eda, KmVDAT, VmaxVDAT)' cannot be fully checked. Unit consistency reported as either no errors or further unit errors related to this object may not be accurate.\n"
+    },
+    {
+      "id": 99505,
+      "severity": "Warning",
+      "message": "In situations where a mathematical expression contains literal numbers or parameters whose units have not been declared, it is not possible to verify accurately the consistency of the units in the expression. \n The units of the <kineticLaw> <math> expression 'Extrecellular * Henri_Michaelis_Menten__irreversible(eda, Kcatab_eda_m, Vcatab_eda_max)' cannot be fully checked. Unit consistency reported as either no errors or further unit errors related to this object may not be accurate.\n"
+    },
+    {
+      "id": 80701,
+      "severity": "Warning",
+      "message": "As a principle of best modeling practice, the units of a <parameter> should be declared rather than be left undefined. Doing so improves the ability of software to check the consistency of units and helps make it easier to detect potential errors in models.\n The <parameter> with the id 'KmVAADC' does not have a 'units' attribute.\n"
+    },
+    {
+      "id": 80701,
+      "severity": "Warning",
+      "message": "As a principle of best modeling practice, the units of a <parameter> should be declared rather than be left undefined. Doing so improves the ability of software to check the consistency of units and helps make it easier to detect potential errors in models.\n The <parameter> with the id 'VmaxVAADC' does not have a 'units' attribute.\n"
+    },
+    {
+      "id": 80701,
+      "severity": "Warning",
+      "message": "As a principle of best modeling practice, the units of a <parameter> should be declared rather than be left undefined. Doing so improves the ability of software to check the consistency of units and helps make it easier to detect potential errors in models.\n The <parameter> with the id 'KmVDAT' does not have a 'units' attribute.\n"
+    },
+    {
+      "id": 80701,
+      "severity": "Warning",
+      "message": "As a principle of best modeling practice, the units of a <parameter> should be declared rather than be left undefined. Doing so improves the ability of software to check the consistency of units and helps make it easier to detect potential errors in models.\n The <parameter> with the id 'VmaxVDAT' does not have a 'units' attribute.\n"
+    },
+    {
+      "id": 80701,
+      "severity": "Warning",
+      "message": "As a principle of best modeling practice, the units of a <parameter> should be declared rather than be left undefined. Doing so improves the ability of software to check the consistency of units and helps make it easier to detect potential errors in models.\n The <parameter> with the id 'Kbh2VDRR' does not have a 'units' attribute.\n"
+    },
+    {
+      "id": 80701,
+      "severity": "Warning",
+      "message": "As a principle of best modeling practice, the units of a <parameter> should be declared rather than be left undefined. Doing so improves the ability of software to check the consistency of units and helps make it easier to detect potential errors in models.\n The <parameter> with the id 'KnadphVDRR' does not have a 'units' attribute.\n"
+    },
+    {
+      "id": 80701,
+      "severity": "Warning",
+      "message": "As a principle of best modeling practice, the units of a <parameter> should be declared rather than be left undefined. Doing so improves the ability of software to check the consistency of units and helps make it easier to detect potential errors in models.\n The <parameter> with the id 'VfmaxVDRR' does not have a 'units' attribute.\n"
+    },
+    {
+      "id": 80701,
+      "severity": "Warning",
+      "message": "As a principle of best modeling practice, the units of a <parameter> should be declared rather than be left undefined. Doing so improves the ability of software to check the consistency of units and helps make it easier to detect potential errors in models.\n The <parameter> with the id 'Kbh4VDRR' does not have a 'units' attribute.\n"
+    },
+    {
+      "id": 80701,
+      "severity": "Warning",
+      "message": "As a principle of best modeling practice, the units of a <parameter> should be declared rather than be left undefined. Doing so improves the ability of software to check the consistency of units and helps make it easier to detect potential errors in models.\n The <parameter> with the id 'KnadpVDRR' does not have a 'units' attribute.\n"
+    },
+    {
+      "id": 80701,
+      "severity": "Warning",
+      "message": "As a principle of best modeling practice, the units of a <parameter> should be declared rather than be left undefined. Doing so improves the ability of software to check the consistency of units and helps make it easier to detect potential errors in models.\n The <parameter> with the id 'VbmaxVDRR' does not have a 'units' attribute.\n"
+    },
+    {
+      "id": 80701,
+      "severity": "Warning",
+      "message": "As a principle of best modeling practice, the units of a <parameter> should be declared rather than be left undefined. Doing so improves the ability of software to check the consistency of units and helps make it easier to detect potential errors in models.\n The <parameter> with the id 'KmVMAT' does not have a 'units' attribute.\n"
+    },
+    {
+      "id": 80701,
+      "severity": "Warning",
+      "message": "As a principle of best modeling practice, the units of a <parameter> should be declared rather than be left undefined. Doing so improves the ability of software to check the consistency of units and helps make it easier to detect potential errors in models.\n The <parameter> with the id 'VmaxVMAT' does not have a 'units' attribute.\n"
+    },
+    {
+      "id": 80701,
+      "severity": "Warning",
+      "message": "As a principle of best modeling practice, the units of a <parameter> should be declared rather than be left undefined. Doing so improves the ability of software to check the consistency of units and helps make it easier to detect potential errors in models.\n The <parameter> with the id 'koutVMAT' does not have a 'units' attribute.\n"
+    },
+    {
+      "id": 80701,
+      "severity": "Warning",
+      "message": "As a principle of best modeling practice, the units of a <parameter> should be declared rather than be left undefined. Doing so improves the ability of software to check the consistency of units and helps make it easier to detect potential errors in models.\n The <parameter> with the id 'KtyrVTH' does not have a 'units' attribute.\n"
+    },
+    {
+      "id": 80701,
+      "severity": "Warning",
+      "message": "As a principle of best modeling practice, the units of a <parameter> should be declared rather than be left undefined. Doing so improves the ability of software to check the consistency of units and helps make it easier to detect potential errors in models.\n The <parameter> with the id 'Kbh4VTH' does not have a 'units' attribute.\n"
+    },
+    {
+      "id": 80701,
+      "severity": "Warning",
+      "message": "As a principle of best modeling practice, the units of a <parameter> should be declared rather than be left undefined. Doing so improves the ability of software to check the consistency of units and helps make it easier to detect potential errors in models.\n The <parameter> with the id 'VmaxVTH' does not have a 'units' attribute.\n"
+    },
+    {
+      "id": 80701,
+      "severity": "Warning",
+      "message": "As a principle of best modeling practice, the units of a <parameter> should be declared rather than be left undefined. Doing so improves the ability of software to check the consistency of units and helps make it easier to detect potential errors in models.\n The <parameter> with the id 'Ki_cda_VTH' does not have a 'units' attribute.\n"
+    },
+    {
+      "id": 80701,
+      "severity": "Warning",
+      "message": "As a principle of best modeling practice, the units of a <parameter> should be declared rather than be left undefined. Doing so improves the ability of software to check the consistency of units and helps make it easier to detect potential errors in models.\n The <parameter> with the id 'ki_tyr_VTH' does not have a 'units' attribute.\n"
+    },
+    {
+      "id": 80701,
+      "severity": "Warning",
+      "message": "As a principle of best modeling practice, the units of a <parameter> should be declared rather than be left undefined. Doing so improves the ability of software to check the consistency of units and helps make it easier to detect potential errors in models.\n The <parameter> with the id 'ki_autoreceptor_VTH' does not have a 'units' attribute.\n"
+    },
+    {
+      "id": 80701,
+      "severity": "Warning",
+      "message": "As a principle of best modeling practice, the units of a <parameter> should be declared rather than be left undefined. Doing so improves the ability of software to check the consistency of units and helps make it easier to detect potential errors in models.\n The <parameter> with the id 'KmVTYRin' does not have a 'units' attribute.\n"
+    },
+    {
+      "id": 80701,
+      "severity": "Warning",
+      "message": "As a principle of best modeling practice, the units of a <parameter> should be declared rather than be left undefined. Doing so improves the ability of software to check the consistency of units and helps make it easier to detect potential errors in models.\n The <parameter> with the id 'VmaxVTYRin' does not have a 'units' attribute.\n"
+    },
+    {
+      "id": 80701,
+      "severity": "Warning",
+      "message": "As a principle of best modeling practice, the units of a <parameter> should be declared rather than be left undefined. Doing so improves the ability of software to check the consistency of units and helps make it easier to detect potential errors in models.\n The <parameter> with the id 'k1tyr' does not have a 'units' attribute.\n"
+    },
+    {
+      "id": 80701,
+      "severity": "Warning",
+      "message": "As a principle of best modeling practice, the units of a <parameter> should be declared rather than be left undefined. Doing so improves the ability of software to check the consistency of units and helps make it easier to detect potential errors in models.\n The <parameter> with the id 'k_1tyr' does not have a 'units' attribute.\n"
+    },
+    {
+      "id": 80701,
+      "severity": "Warning",
+      "message": "As a principle of best modeling practice, the units of a <parameter> should be declared rather than be left undefined. Doing so improves the ability of software to check the consistency of units and helps make it easier to detect potential errors in models.\n The <parameter> with the id 'kcatabtyr' does not have a 'units' attribute.\n"
+    },
+    {
+      "id": 80701,
+      "severity": "Warning",
+      "message": "As a principle of best modeling practice, the units of a <parameter> should be declared rather than be left undefined. Doing so improves the ability of software to check the consistency of units and helps make it easier to detect potential errors in models.\n The <parameter> with the id 'kcatabcda' does not have a 'units' attribute.\n"
+    },
+    {
+      "id": 80701,
+      "severity": "Warning",
+      "message": "As a principle of best modeling practice, the units of a <parameter> should be declared rather than be left undefined. Doing so improves the ability of software to check the consistency of units and helps make it easier to detect potential errors in models.\n The <parameter> with the id 'Vcatab_eda_max' does not have a 'units' attribute.\n"
+    },
+    {
+      "id": 80701,
+      "severity": "Warning",
+      "message": "As a principle of best modeling practice, the units of a <parameter> should be declared rather than be left undefined. Doing so improves the ability of software to check the consistency of units and helps make it easier to detect potential errors in models.\n The <parameter> with the id 'Kcatab_eda_m' does not have a 'units' attribute.\n"
+    },
+    {
+      "id": 80701,
+      "severity": "Warning",
+      "message": "As a principle of best modeling practice, the units of a <parameter> should be declared rather than be left undefined. Doing so improves the ability of software to check the consistency of units and helps make it easier to detect potential errors in models.\n The <parameter> with the id 'Kcatabhva' does not have a 'units' attribute.\n"
+    },
+    {
+      "id": 80701,
+      "severity": "Warning",
+      "message": "As a principle of best modeling practice, the units of a <parameter> should be declared rather than be left undefined. Doing so improves the ability of software to check the consistency of units and helps make it easier to detect potential errors in models.\n The <parameter> with the id 'kcatabtyrpool' does not have a 'units' attribute.\n"
+    },
+    {
+      "id": 80701,
+      "severity": "Warning",
+      "message": "As a principle of best modeling practice, the units of a <parameter> should be declared rather than be left undefined. Doing so improves the ability of software to check the consistency of units and helps make it easier to detect potential errors in models.\n The <parameter> with the id 'Krem' does not have a 'units' attribute.\n"
+    },
+    {
+      "id": 80701,
+      "severity": "Warning",
+      "message": "As a principle of best modeling practice, the units of a <parameter> should be declared rather than be left undefined. Doing so improves the ability of software to check the consistency of units and helps make it easier to detect potential errors in models.\n The <parameter> with the id 'VTYRin' does not have a 'units' attribute.\n"
+    },
+    {
+      "id": 80701,
+      "severity": "Warning",
+      "message": "As a principle of best modeling practice, the units of a <parameter> should be declared rather than be left undefined. Doing so improves the ability of software to check the consistency of units and helps make it easier to detect potential errors in models.\n The <parameter> with the id 'fire' does not have a 'units' attribute.\n"
+    }
+  ],
+  "integrator": "CVODE",
+  "rtol": 1e-09,
+  "atol": 1e-12,
+  "duration_native_hours": 1
+}

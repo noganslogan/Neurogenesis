@@ -1,0 +1,27 @@
+case,metric,unit,value
+equilibrium,max difference vs independent balance reduction,uM,3.76860498363385e-08
+equilibrium,max absolute derivative,uM/h,7.496083753721905e-09
+BDF rtol=1e-06,max trajectory difference vs Radau,uM,7.893799181601935e-05
+BDF rtol=1e-06,max extracellular difference vs Radau,uM,2.869076699309192e-10
+BDF rtol=1e-08,max trajectory difference vs Radau,uM,1.4071659961700789e-06
+BDF rtol=1e-08,max extracellular difference vs Radau,uM,1.861577298561956e-12
+BDF rtol=1e-09,max trajectory difference vs Radau,uM,2.658341600181302e-07
+BDF rtol=1e-09,max extracellular difference vs Radau,uM,2.9309627641582736e-13
+BDF rtol=1e-10,max trajectory difference vs Radau,uM,3.3981905289692804e-08
+BDF rtol=1e-10,max extracellular difference vs Radau,uM,4.8060947582806435e-14
+Fig 7B WT,max pulse difference vs tight Radau,uM,7.003360757984467e-08
+Fig 7B WT,peak difference vs tight Radau,uM,3.7809236630437226e-08
+Fig 7B WT,max pterin drift,uM,1.1368683772161603e-12
+Fig 7B WT,minimum sampled concentration,uM,0.0019123518330007151
+"linear L-DOPA, block TG",minimum L-DOPA,uM,-3.12030264018353e-14
+"linear L-DOPA, block WT",minimum L-DOPA,uM,-5.74036245672907e-14
+"linear L-DOPA, block HET",minimum L-DOPA,uM,-7.747868741957519e-14
+"linear L-DOPA, block KO",minimum L-DOPA,uM,-5.2215985384762704e-14
+nadph x0.8,bh2,uM,43.55614901597016
+nadph x0.8,eda,uM,0.0020234480779409633
+nadph x1.2,bh2,uM,39.10926839289062
+nadph x1.2,eda,uM,0.002023834920771747
+nadp x0.8,bh2,uM,37.16466559677223
+nadp x0.8,eda,uM,0.0020240008549871832
+nadp x1.2,bh2,uM,44.35517520555715
+nadp x1.2,eda,uM,0.0020233774556589097

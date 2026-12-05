@@ -1,0 +1,29 @@
+source_id	model_quantity	species_or_material	region_or_preparation	observed_or_reported	verification
+23	K_i for substrate inhibition	human TH type 1	recombinant wild type and N-terminal deletions expressed in E. coli	Best estimated 160 uM from Fig 2	Primary abstract confirms preparation. Numerical inference by Best not independently refitted.
+60	TH substrate constants	human TH isoform 1	recombinant wild type purified in vitro	WT Ktyr 46 ±1, Ki(tyr) 46 ±1, KBH4 13 ±2 uM	Primary Table I checked. Tyrosine series at 30°C pH 7 with 300 uM BH4. Mutant Ki estimates 37 to 73 uM. Cross-genotype span is not a WT uncertainty interval.
+94	AADC Km	human	placental enzyme and recombinant expression	L-DOPA 0.13 mM at 37°C and pH 8	Primary study identity and tissue checked. BRENDA entry 653356 independently indexes the numerical value and conditions.
+68	COMT Km	human	brain membrane-bound COMT	3.3 uM dopamine	Primary abstract checked. Model uses 3 uM for aggregate extracellular catabolism.
+69	HVA loss	rat	multiple brain regions after pargyline or probenecid	approximately 13 min HVA decline after pargyline	Primary abstract checked. Model uses approximately 12 min to infer 3.45/h.
+70	HVA loss	rat	striatum, free and conjugated acids, inhibitor experiments	See Best's approximate 0.2 h across refs 69 and 70	Primary identity checked. Separate numerical estimate unknown here.
+75	DAT Km	rat	intact brain and slices, caudate-putamen, accumbens and basolateral amygdala	fast-scan cyclic voltammetry across sites	Primary abstract checked. Range 0.2 to 2 uM is reported by Best across refs 75 and 76. Per-site endpoint attribution unresolved.
+76	DAT kinetics	mixed evidence	review of presynaptic DA regulation	not a single assay	Review identity checked.
+95	DRR Kbh2	multiple enzyme/substrate preparations	pteridine analogues and reductase	Best cites broad range together with 96	Primary abstract checked. Exact endpoint and substrate transfer unknown.
+96	DRR Kbh2	purified enzyme and synthetic pterin	6,6-dimethylpterins, biochemical assay	Best cites together with 95	Primary abstract checked. Native nerve terminal value unknown.
+97	cofactor affinities	human	purification method for dihydropteridine reductase	Best cites with 98 and 99	Primary bibliographic record checked. Individual endpoint unknown.
+98	DRR constant ranges	human	postmortem liver, purified enzyme	Best cites reaction product and pyridine nucleotide ranges	Primary abstract checked. Exact treatment of oxidized vs reduced nucleotide unverified.
+99	DRR ranges	multiple enzyme preparations	enzyme handbook	secondary source	Handbook as cited, original endpoint(s) unresolved.
+100	DRR Kbh4	sheep	liver reductase, purified	Best cites with 98	Primary bibliographic record checked. Exact terminal transfer unknown.
+101	MAT Km	bovine	chromaffin granule membranes	ligand binding and displacement	Primary abstract checked. Binding Kd does not equal dopamine transport Km.
+102	MAT Km	bovine	striatal synaptic vesicles	inhibitor binding with tritiated dihydrotetrabenazine	Primary abstract checked. No conversion from inhibitor-binding Kd to DA transport Km.
+103	MAT Km	rat	age-stratified vesicular monoamine transporter function	dopamine uptake differs with developmental stage	Primary abstract checked. Individual range endpoint unresolved.
+104	TH end-product inhibition	unknown in this extraction	TH kinetics following cessation of impulse flow	Best lists Ki 110 uM	Primary citation checked. Original numerical table not verified.
+51	tyrosine import	mammalian transport literature	BBB lumped with terminal uptake	Best quotes 64 uM and about 4 uM/min	Book is immediate source. Original numerical assay unresolved.
+49,50	baseline blood tyrosine	human	neonatal plasma and biochemical handbook	39 to 180 uM in Best's summary	Source chain from Best. Specific subject, fasting state and assay for 97 unknown.
+53-55	pool allocation	cultured neurons, tracer preparations and rat brain	mixed	Best summarizes most imported tyrosine entering other uses	Published model rationale. Flux fraction is an aggregate modeling target.
+65,66	vesicular leakage	rat vesicles and a model	in vitro storage and permeability	model support for reverse transport	Mechanism per Best. Neither establishes 40/h as a universal leak.
+67	cytosolic degradation	human	seven brain regions, MAO forms	MAO Km 210 to 230 uM per Best	Evidence for local linearization. Fitted linear slope is a separate model choice.
+27-31,63	autoreceptor curve	mixed, including PC12 cells and striatal preparations	protocols use agonists, reduced impulse flow or depolarization	about 40 percent vs fourfold or fivefold synthesis increases per Best	Biological observations differ by protocol. Hill 4 is a shape choice linked to ref 30 Fig 2. Direct receptor-to-rate calibration unavailable.
+24,25,74	genotype and inhibition	mouse	striatum, lifelong DAT deletions or overexpression, acute synthesis inhibition	5-fold KO extracellular DA and ~1/20 tissue DA summarized by Best	Primary identities checked. Tissue content is different from vesicular concentration. Raw animals and voltammetry traces not part of the article.
+33-36	prolonged drive	rat	ascending SN projections, medial forebrain bundle stimulation, striatal extracellular DA	10-second stimulation	Author comparison targets informed removal or capacity. No holdout data here.
+46	denervation	rat	6-OHDA lesions, stimulation at 20 or 60 Hz, striatal voltammetry	2-second trains, clearance capacity near 4 uM/s in reduced illustration	Primary study identity verified. Exact terminal model stimulus mapping unresolved.
+YaoKim2025	cofactors	hypothetical terminal	full-model restatement section 4.1	NADPH 330 and NADP 26	Checked against later paper. Evidence of values used by the later authors. Biological measurement and original 2009 settings remain unknown.

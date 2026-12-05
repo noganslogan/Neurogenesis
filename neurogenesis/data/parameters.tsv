@@ -1,0 +1,40 @@
+id	value	unit	kind	source_locator	upstream	evidence_and_conflicts
+aadc_k	130	uM	reported_assay_value	Table 2 AADC	94	Human placental recombinant decarboxylase. Model cites 130. BRENDA 653356 indexes 0.13 mM at pH 8 and 37°C. Transfer to terminal assumed.
+aadc_v	10000	uM/h	model_choice	Table 2 AADC	unknown	Starred capacity. Specific estimation procedure and assay abundance unknown.
+dat_k	0.2	uM	selected_from_range	Table 2 DAT and Results D	75,76	Rat regional uptake and review. Chosen low end of 0.2 to 2. Figure 7D separately uses 1.6.
+dat_v	8000	uM/h	model_choice	Table 2 DAT and Results B	33,34,35,36	Starred capacity compared to stimulation clearance. No measured per-terminal capacity or fit uncertainty given.
+drr_k2	100	uM	selected_from_range	Table 2 DRR	95,96	Reported range 4 to 754 across substrates and preparations including synthetic pterins.
+drr_kred	75	uM	selected_from_range	Table 2 DRR	70-80,97-99	Reported 29 to 770. Printed 70-80 includes unrelated studies. Support of individual endpoints unresolved.
+drr_f	200	uM/h	model_choice	Table 2 DRR	unknown	Starred forward capacity. Experimental origin unknown.
+drr_k4	10	uM	selected_from_range	Table 2 DRR	100,98	Reported range 1.1 to 17. Sheep and human liver studies. Transfer to terminal untested.
+drr_kox	75	uM	selected_from_range	Table 2 DRR	70-80,97-99	Same printed range 29 to 770 and anomalous references as for NADPH.
+drr_b	80	uM/h	model_choice	Table 2 DRR	unknown	Starred reverse capacity. Experimental origin unknown.
+mat_k	3	uM	selected_from_range	Table 2 MAT	101-103	Reported 0.2 to 10. Granule binding and dopamine uptake are different observables.
+mat_v	7082	uM/h	target_calibrated	Methods storage and Table 2	unknown	Chosen to obtain cytosolic dopamine 2 to 3 uM.
+leak	40	1/h	target_calibrated	Methods storage and Table 2	65,66	Linear backflux chosen for approximately 97 percent vesicular storage. References support leakage mechanism.
+th_kt	46	uM	reported_assay_value	Table 2 TH	60	Primary ref 60 Table I: wild-type recombinant human TH, 46 ±1 uM. See studies.tsv for assay conditions.
+th_k4	60	uM	model_choice	Table 2 TH	60	Literature column prints 13 followed by a comma. Ref 60 Table I gives 13 ±2 uM for WT. No numerical justification for 60 located.
+th_v	125	uM/h	model_choice	Table 2 TH	unknown	Starred capacity. Mechanism of estimation unknown.
+th_ki_c	110	uM	reported_assay_value	Table 2 TH	104	Model cites 110. Primary numerical assay conditions unconfirmed.
+th_ki_t	160	uM	author_inference	Methods TH and Table 2	23,60	Authors infer 160 from ref 23 Fig 2. Table also lists 46 and text gives 37 to 74 from ref 60. No pooling.
+tyrin_k	64	uM	secondary_report_of_measurement	Methods tyrosine and Table 2	51	BBB transporter affinity. Reference is a book. Original measurement unresolved.
+tyrin_v	400	uM/h	target_calibrated	Methods tyrosine and Table 2	51	Model choice anchored to brain import near 4 uM/min. Blood to brain to terminal represented in one step.
+pool_in	6	1/h	target_calibrated	Table 2 and Methods tyrosine	53-55	Chosen pool exchange. Equation requires inverse hours despite concentration rate in prose.
+pool_out	0.6	1/h	target_calibrated	Table 2 and Methods tyrosine	53-55	Pool-to-tyrosine return. Net equilibrium ratio also depends on pool degradation.
+loss_t	0.2	1/h	model_choice	Table 2 catabolism	unknown	Starred first-order tyrosine loss. Original estimate unknown.
+loss_c	10	1/h	target_calibrated	Methods metabolism and Table 2	67	Selected for cda catabolism just below synthesis. MAO Km 210 to 230 uM motivates linear form only.
+cat_v	30	uM/h	model_choice	Table 2 catabolism	unknown	Starred effective extracellular capacity. Experimental origin unknown.
+cat_k	3	uM	rounded_assay_proxy	Table 2 catabolism	68	Human brain membrane-bound COMT dopamine Km 3.3 uM in primary abstract. Model rounds to 3 and lumps enzymes.
+loss_h	3.45	1/h	author_inference	Methods metabolism and Table 2	69,70	Based on approximately 0.2 h HVA half-life. Ref 69 gives approximately 13 min in rat after pargyline. ln(2)/0.2 is 3.466.
+loss_p	0.2	1/h	model_choice	Table 2 catabolism	unknown	Starred effective loss from pooled tyrosine. Original estimate unknown.
+remove	400	1/h	target_calibrated	Methods removal and Table 2	33,24,25	Selected through trial fits. Glial uptake, loss to blood and diffusion lumped. These targets are calibration data.
+blood	97	uM	model_choice	Methods tyrosine	49,50	Human serum range reported as 39 to 180 with mean near 100. 97 is a model input.
+fire	1	1/h	model_assumption	Methods storage	24,25	Baseline fractional release of the store per hour. Comparison with turnover. Printed prose unit is inconsistent.
+sub_gain	0.56	1	author_normalization	Methods TH equation	23	As printed. At tyr 126 this factor divided by (1+126/160) does not equal 1.
+auto_amp	4.5	1	phenomenological_fit	Methods TH equation	27-31,63	Amplitude of feedback allowing upper limit 5 and lower limit 0.5. Ref 63 reports much smaller disinhibition.
+auto_weight	8	1	author_normalization	Methods TH equation	unknown	Denominator coefficient gives unit feedback at reference eda with published amplitude and floor.
+auto_ref	0.002024	uM	model_reference	Methods TH equation	unknown	Reference concentration in transfer function. Figure 1 reports rounded eda 0.002.
+auto_power	4	1	phenomenological_fit	Methods TH equation	30	Exponent selected to approximate Fig 2 of ref 30. No receptor cooperativity measurement implied.
+auto_floor	0.5	1	phenomenological_fit	Methods TH equation	28,29	High-eda limiting activity chosen from synthesis inhibition evidence.
+nadph	330	uM	later_model_input	Yao and Kim 2025 section 4.1 after Eq 14	unknown	Not specified in 2009. Fixed chemostat from 2025 reconstruction. Original value unknown.
+nadp	26	uM	later_model_input	Yao and Kim 2025 section 4.1 after Eq 14	unknown	Not specified in 2009. Fixed oxidized cofactor from 2025 reconstruction. Original value unknown.

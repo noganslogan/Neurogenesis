@@ -1,0 +1,11 @@
+id	inputs	unit	origin	status
+Fig2	Km=46, normalize at tyr=125 to velocity=100	uM; uM/h	Fig2 caption	one-substrate illustrative kinetics
+Fig3	blood multipliers=0.25,1.75,1.75,3.25; meal windows 7-10,12-15,18-21 repeated over 48 h	dimensionless; h	Results A; times read from Fig3A	assumed square waves; 24-hour weighted mean multiplier 1
+Fig4	10-second drive from second 10 to 20	s	Fig4	amplitude unknown; 90/h and 900/h scenarios imported from Fig7
+Fig5	TH capacity=0 at time zero	uM/h	Fig5 and physiology of blocker	ideal complete block assumption; genotype-specific prior equilibrium
+Fig6	extracellular bolus=10 times genotype baseline	fold	Fig6	half of excess above steady baseline; absolute-half alternative reported
+Fig7	density scales KO=0 HET=0.5 WT=1 TG=1.5; fire 900,90,900 for B,C,D; pulse width 300 ms; Km 0.2,0.2,1.6	fold; 1/h; ms; uM	Fig7 caption	parameter changes described explicitly; D pretreatment ambiguous
+Fig8	E0=0; t0=2; Vmax approximately 4; Km=0.2; f surviving scales release and uptake	uM; s; uM/s; uM; dimensionless	Results E, equations 1 and 2	separate reduced equation; C unknown at each experimental frequency; normalized limits compared
+Fig9	scale TH capacity or release coefficient 50 to 200 percent, steady states	percent	Fig9 axes	autoreceptor ablation replaces feedback with unity
+Fig10	5 and 15 Hz; tonic peaks at 100,300,500 ms; 6 burst events starting at 100 ms	Hz; ms	Results G, Fig10 waveform	impulse approximation and dose derived from integrated normal release
+Fig11	fire changes 1 to 3 at hour 1 through hour 10	1/h; h	Fig11 and firing change 5 to 15 Hz	continuous averaged drive
