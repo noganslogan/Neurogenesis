@@ -207,6 +207,36 @@
     "confidence_and_limitations": "Conditional on reference equations and specified protocols; independent biological mechanism unresolved.",
     "falsification_conditions": "Difference below 1% at late pulse after matching initial flux",
     "independent_validation_requirements": "Independent vesicular uptake/leak estimates, matched stores, paired-pulse and train responses",
+    "status": "Reproduced computational finding",
+    "followups": [
+      {
+        "date": "2026-12-06",
+        "phase": "0.2C-1",
+        "protocol_commit": "c967a7ff1ac5983e6e77fe3c33353b34e981043a",
+        "results_commit": "5f3992c214481c6afc8e1eb4ba78758cc8bf35e2",
+        "report": "docs/PHASE_0_2C_1.md",
+        "evidence": "results/phase-0.2C-1/control.csv",
+        "outcome": "Independent first/tenth reproduction passed; long trains have a transient advantage and schedule-dependent reversal."
+      }
+    ]
+  },
+  {
+    "id": "NG-007",
+    "date_registered": "2026-12-06",
+    "originating_commit": "5f3992c214481c6afc8e1eb4ba78758cc8bf35e2",
+    "model_version": "Best model unchanged at f8f90a7",
+    "claim": "Higher compensated turnover changes from greater to smaller pulse release during the 0.5 s interval train.",
+    "protocol": "1,000 prescribed 300 ms pulses at 900/h, 0.2 s tonic gaps; low/high begin at WT.",
+    "equations_and_parameters": "Forward MAT scales by 0.6 or 1.4 with (leak + tonic fire) scaled identically. Release = fire × VDA.",
+    "numerical_evidence": "Maximum +96.47% at pulse 89; first reversed pulse 904; −4.05% at 1000. Independent DOP853 confirms pulse amounts.",
+    "evidence_file": "results/phase-0.2C-1/cumulative_contrasts.csv",
+    "reproduction_command": "python -m experiments.phase02c1.trains && python -m experiments.phase02c1.balances && python -m experiments.phase02c1.score",
+    "literature_comparison": "Lohr et al. PMID 24979780; SV2C uptake and retention DOI 10.1111/ejn.16311. Independent support for the specific reversal is unknown.",
+    "alternative_explanations": "Loss through extracellular removal, partitioning, depletion and schedule govern this model outcome. Recruitment, measurement, diffusion and exocytosis could yield similar recordings.",
+    "evidence_classification": "newly reproduced computational behavior",
+    "confidence_and_limitations": "Verified for this finite numerical protocol. Unknown mapping to firing, absolute volume and tissue turnover.",
+    "falsification_conditions": "Failure of independent converged implementations to reproduce the crossover on this protocol. Test biological transfer only after independently fixing the measurement and stimulation mapping.",
+    "independent_validation_requirements": "Matched resting stores and first-pulse release, independent vesicular uptake/leak measurements, calibrated train responses with independent clearance and recovery observations.",
     "status": "Reproduced computational finding"
   }
 ]

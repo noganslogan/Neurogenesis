@@ -12,3 +12,5 @@ Advance model scope only after the spatial and measurement assumptions of this t
 Phase 0.2A supplements the Phase 0.2 independent dynamic milestone. The next biological discriminator is an independently calibrated, terminal-density-normalized measurement of evoked release, uptake and vesicular loading in matched WT and DAT-tg preparations. Independent time-resolved recovery and perturbations separating acute transport from chronic expression are needed. Keep the reference and experimental variants separately addressable.
 
 Following Phase 0.2B, prioritize calibrated independent paired measurements of release and clearance under single pulses and repeated trains. Carry the separated SUR reconstruction as an external comparator until current-to-drive, compartment amount and sensor mappings are independently constrained.
+
+Phase 0.2C-1 reproduced hidden turnover and found a schedule-dependent reversal. The next independent test needs separately measured loading, retention, stores, release and clearance under matched baseline conditions. The drive-to-stimulus mapping and held-out dynamic biological validation remain open.

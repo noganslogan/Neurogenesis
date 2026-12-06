@@ -31,3 +31,5 @@ python -m neurogenesis.phase01 validation /tmp/neurogenesis-validation
 Choose fresh destinations for reruns. Historical results are directly under [results/](results/). Phase 0.1 experiments, execution manifests and actual test logs are under [results/phase-0.1/](results/phase-0.1/). Optional SBML execution instructions are in the [environment manifest](manifests/environment.md).
 
 Best JA, Nijhout HF, Reed MC. *Homeostatic mechanisms in dopamine synthesis and release: a mathematical model*. Theoretical Biology and Medical Modelling 6, 21 (2009). [DOI 10.1186/1742-4682-6-21](https://doi.org/10.1186/1742-4682-6-21)
+
+[Phase 0.2C-1 scientific report](docs/PHASE_0_2C_1.md) · [Pulse records and verification outputs](results/phase-0.2C-1) · [Reproduction commands](experiments/phase02c1/README.md)

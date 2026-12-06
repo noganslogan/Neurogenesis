@@ -1,5 +1,10 @@
 # Neurogenesis checkpoint
 
+## Phase 0.2C-1 • 6 December 2026
+
+Started at f8f90a7. Preregistration and 25 baseline tests at c967a7f; 8,000 pulses and held-over control at 5f3992c; independent budgets, scores and interventions at 6b0e201; long rest, flux clamps and regression tests at 338e4a3. All 28 final tests passed locally. See the [scientific report](docs/PHASE_0_2C_1.md) and [reproduction guide](experiments/phase02c1/README.md). Short-interval release ordering reverses at pulse 904. Two forced-flux experiments reached the domain boundary; late effects remain unknown. A calibrated mapping and independent biological validation remain outstanding.
+
+
 ## Phase 0.2A • protocol freeze
 Recovery controls executed. A fixed 5 µM deficit retains large one-at-a-time effects. Matching resting storage through compensated leak largely removes them. The separately named instantaneous H1 equation is now executable; its parameter remains unfitted.
 Figure 7 reconstruction executed. Independent WT drive factors are 0.558939 (B) and 0.555080 (C). Cross-panel and four-genotype scores, raster diagnostics, log sensitivities and both Km interpretations for D are in results/phase-0.2A. Physical origin remains unidentified.
