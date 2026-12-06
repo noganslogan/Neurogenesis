@@ -1,0 +1,7 @@
+parameters,initial_state,gross
+low,low,3.0575742650378275
+low,high,3.3696759688995903
+low,reset_WT,5.850923986394726
+high,low,3.0683343795461147
+high,high,3.379215137166077
+high,reset_WT,5.851378287024853
