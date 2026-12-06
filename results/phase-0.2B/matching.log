@@ -1,0 +1,5 @@
+Matched all nine states, factor 0.6 maximum difference µM 3.1745571504870895e-08
+Matched all nine states, factor 1.4 maximum difference µM 3.268655746069271e-08
+F_uniform 60 s stimulation integral excluding 60 s tonic follow-up 0.1666666664726076
+F_burst 60 s stimulation integral excluding 60 s tonic follow-up 0.1666666666747775
+F_intermittent 60 s stimulation integral excluding 60 s tonic follow-up 0.16666666653208329

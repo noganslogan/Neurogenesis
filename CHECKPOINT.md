@@ -108,3 +108,5 @@ The [phase report](docs/PHASE_0_2A.md) records the completed experiments and neg
 ## Phase 0.2B release dynamics
 
 Starting SHA 66d188a verified. Protocol freeze b62ea55 precedes the A–F calculations at 8d8167c. Baseline suite passed 21/21. The standalone DARELA SUR example and sensitivity analyses are separate from biological validation.
+
+Phase 0.2B completed its controlled reference experiments, four H2 registry entries, detector and sensitivity analyses, source-clamp controls, standalone SUR implementation comparison and external timing pilot. Expanded tests passed 25/25 locally. The [scientific report](docs/PHASE_0_2B.md), [evidence review](docs/PHASE_0_2B_EVIDENCE.md), [commands](experiments/phase02b/README.md) and [numerical archive](results/phase-0.2B/) preserve results. Absolute optical calibration, electrical-to-release mapping, spatial geometry, raw matched FSCV traces and direct fusion measurements remain open.

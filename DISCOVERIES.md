@@ -11,5 +11,9 @@ The [machine-readable register](evidence/discoveries.json) contains protocols, c
 | NG-005 | Eight summaries cannot locally identify 39 inputs | Reproduced computational finding |
 | NG-006 | One fitted drive predicts B and C WT peak amplitudes | Reproduced computational finding |
 | NG-H1 | Flux-linked loading cost may yield lower TG stores while preserving WT dynamics | Falsified hypothesis |
+| NG-H2A | Equal resting EDA can conceal different gross onset fluxes | Reproduced computational finding |
+| NG-H2B | A single extracellular peak leaves release and clearance ambiguous | Reproduced computational finding |
+| NG-H2C | Largest local sensitivities change with response phase and metric | Reproduced computational finding |
+| NG-H2D | Matched resting state and initial flux can conceal divergence during a train | Reproduced computational finding |
 
 Status vocabulary includes Established prior knowledge, Reproduced computational finding, Numerical or methodological discrepancy, Experimental contradiction, Unvalidated mechanistic hypothesis, Candidate novel prediction, Independently supported prediction, Falsified hypothesis and Inconclusive.

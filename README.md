@@ -8,6 +8,7 @@ Neurogenesis reproduces the nine-state dopaminergic nerve terminal model of Best
 | [Mathematical reference](docs/MODEL.md) | Equations, units, initial conditions and balances |
 | [Phase 0.1 report](docs/PHASE_0_1.md) | Discrepancies, sensitivity and independent evidence |
 | [Phase 0.2A report](docs/PHASE_0_2A.md) | Figure 7, controlled recovery, external comparison and NG-H1 falsification |
+| [Phase 0.2B report](docs/PHASE_0_2B.md) | Matched resting states, release flux, clearance and measurement timing |
 | [Scientific charter](SCIENTIFIC_CHARTER.md) | Evidence and acceptance standards |
 | [Redistribution](docs/REDISTRIBUTION.md) | Rights, attribution and recommended license |
 | [Roadmap](ROADMAP.md) | Scientific milestone sequence |
