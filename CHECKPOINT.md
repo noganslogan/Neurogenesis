@@ -104,3 +104,7 @@ The first expanded run exposed a false assumption that a controlled vesicular de
 ### Phase 0.2A final record
 
 The [phase report](docs/PHASE_0_2A.md) records the completed experiments and negative NG-H1 decision. The reference equations, parameters and historical outputs are preserved. See [the registry](DISCOVERIES.md), [reproduction commands](experiments/phase02a/README.md), [outputs](results/phase-0.2A/) and [source/output manifest](manifests/phase02a-sha256.txt). No biological fit or independent transient validation was established.
+
+## Phase 0.2B release dynamics
+
+Starting SHA 66d188a verified. Protocol freeze b62ea55 precedes the A–F calculations at 8d8167c. Baseline suite passed 21/21. The standalone DARELA SUR example and sensitivity analyses are separate from biological validation.

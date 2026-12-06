@@ -1,0 +1,29 @@
+test_balances_off_equilibrium (test_model.Verification.test_balances_off_equilibrium) ... ok
+test_block_ldopa_analytic_decay (test_model.Verification.test_block_ldopa_analytic_decay) ... ok
+test_bolus_event_uses_baseline_subtraction (test_model.Verification.test_bolus_event_uses_baseline_subtraction) ... ok
+test_equilibrium_and_independent_reduction (test_model.Verification.test_equilibrium_and_independent_reduction) ... ok
+test_inward_vector_field_on_zero_faces (test_model.Verification.test_inward_vector_field_on_zero_faces) ... ok
+test_metadata_complete (test_model.Verification.test_metadata_complete) ... ok
+test_nonnegativity_and_invariant_in_protocols (test_model.Verification.test_nonnegativity_and_invariant_in_protocols) ... ok
+test_publication_at_printed_precision (test_model.Verification.test_publication_at_printed_precision) ... ok
+test_spike_transfer_conserves_total_dopamine (test_model.Verification.test_spike_transfer_conserves_total_dopamine) ... ok
+test_substrate_factor_conflict_is_preserved (test_model.Verification.test_substrate_factor_conflict_is_preserved) ... ok
+test_tolerance_and_cross_integrator_agreement (test_model.Verification.test_tolerance_and_cross_integrator_agreement) ... ok
+test_units_every_rate_and_ode (test_model.Verification.test_units_every_rate_and_ode) ... ok
+test_nominal_sensitivity_protocol_and_product_equivalence (test_phase01.ScenarioTests.test_nominal_sensitivity_protocol_and_product_equivalence) ... ok
+test_unit_volumes_reduce_to_reference (test_phase01.ScenarioTests.test_unit_volumes_reduce_to_reference) ... ok
+test_validation_pairing_deduplicates_by_placement (test_phase01.ScenarioTests.test_validation_pairing_deduplicates_by_placement) ... ok
+test_weighted_internal_amount_balance (test_phase01.ScenarioTests.test_weighted_internal_amount_balance) ... ok
+test_caption_and_cross_panel_prediction (test_phase02a.ExperimentalModelTests.test_caption_and_cross_panel_prediction) ... ok
+test_floor_low_flux_enhancement_mass_and_units (test_phase02a.ExperimentalModelTests.test_floor_low_flux_enhancement_mass_and_units) ... ok
+test_independent_scalar_equilibrium_and_convergence (test_phase02a.ExperimentalModelTests.test_independent_scalar_equilibrium_and_convergence) ... ok
+test_matched_storage_and_recovery_crossings (test_phase02a.ExperimentalModelTests.test_matched_storage_and_recovery_crossings) ... ok
+test_zero_cost_is_reference_and_wt_anchor_is_fixed (test_phase02a.ExperimentalModelTests.test_zero_cost_is_reference_and_wt_anchor_is_fixed) ... ok
+test_integrated_flux_and_convergence (test_phase02b.ReleaseDynamics.test_integrated_flux_and_convergence) ... ok
+test_reference_balances_and_initial_slope (test_phase02b.ReleaseDynamics.test_reference_balances_and_initial_slope) ... ok
+test_source_example_and_declining_release_pool (test_phase02b.ReleaseDynamics.test_source_example_and_declining_release_pool) ... ok
+
+----------------------------------------------------------------------
+Ran 24 tests in 4.588s
+
+OK
