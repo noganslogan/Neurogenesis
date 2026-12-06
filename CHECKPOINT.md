@@ -1,5 +1,10 @@
 # Neurogenesis checkpoint
 
+## Phase 0.2C-2 • 6 December 2026
+
+Protocol frozen at 2700d7d before any run. Sixteen 1,000-pulse trains applied an acute reuptake reduction to the 0.2C-1 turnover pair; the unblocked runs recover the archived control to 8.0e-11 uM-equivalent. Three of four frozen predictions were met and P4 was not, which makes the gap compression a floor effect rather than a differential correction. Over a train the terminal recaptures about 95% of what it releases and synthesises under 1%, so sustained output is set by recycling on this timescale. Reduced reuptake raises early extracellular peaks, lowers late output past a crossover, and reverses the sign of the turnover contrast. Capacity scaling and competitive Km raising are not interchangeable. All 38 tests passed locally. See the [scientific report](docs/PHASE_0_2C_2.md) and [reproduction guide](experiments/phase02c2/README.md). Independent biological validation remains open and the reference model's own DAT-overexpression and timing failures are unresolved.
+
+
 ## Phase 0.2C-1 • 6 December 2026
 
 Started at f8f90a7. Preregistration and 25 baseline tests at c967a7f; 8,000 pulses and held-over control at 5f3992c; independent budgets, scores and interventions at 6b0e201; long rest, flux clamps and regression tests at 338e4a3. All 28 final tests passed locally. See the [scientific report](docs/PHASE_0_2C_1.md) and [reproduction guide](experiments/phase02c1/README.md). Short-interval release ordering reverses at pulse 904. Two forced-flux experiments reached the domain boundary; late effects remain unknown. A calibrated mapping and independent biological validation remain outstanding.

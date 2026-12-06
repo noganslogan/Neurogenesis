@@ -1,0 +1,5 @@
+prediction,criterion,observed,met
+P1_gap_compression,largest gap falls >=10% and monotonically in b,"90.84% to 6.67%, reduction 92.66%, monotone=True",True
+P2_depletion_cost,pulse 1000 release >=10% below b=0 in both systems,s=0.6: -84.45%; s=1.4: -84.57%,True
+P3_divergent_observables,some b raises peak excess >=10% while gross falls >=10%,"s=0.6, b=0.5: peak +53.70%, gross -11.30%; s=0.6, b=0.75: peak +18.37%, gross -54.24%",True
+P4_asymmetry,systems' pulse-1000 changes differ >=10% of low change,"low -84.45%, high -84.57%, spread 0.12 points",False

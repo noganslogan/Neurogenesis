@@ -9,6 +9,7 @@ Neurogenesis reproduces the nine-state dopaminergic nerve terminal model of Best
 | [Phase 0.1 report](docs/PHASE_0_1.md) | Discrepancies, sensitivity and independent evidence |
 | [Phase 0.2A report](docs/PHASE_0_2A.md) | Figure 7, controlled recovery, external comparison and NG-H1 falsification |
 | [Phase 0.2B report](docs/PHASE_0_2B.md) | Matched resting states, release flux, clearance and measurement timing |
+| [Phase 0.2C-2 report](docs/PHASE_0_2C_2.md) | Acute reuptake reduction, the recycling budget and the turnover-contrast reversal |
 | [Scientific charter](SCIENTIFIC_CHARTER.md) | Evidence and acceptance standards |
 | [Redistribution](docs/REDISTRIBUTION.md) | Rights, attribution and recommended license |
 | [Roadmap](ROADMAP.md) | Scientific milestone sequence |
@@ -33,3 +34,5 @@ Choose fresh destinations for reruns. Historical results are directly under [res
 Best JA, Nijhout HF, Reed MC. *Homeostatic mechanisms in dopamine synthesis and release: a mathematical model*. Theoretical Biology and Medical Modelling 6, 21 (2009). [DOI 10.1186/1742-4682-6-21](https://doi.org/10.1186/1742-4682-6-21)
 
 [Phase 0.2C-1 scientific report](docs/PHASE_0_2C_1.md) · [Pulse records and verification outputs](results/phase-0.2C-1) · [Reproduction commands](experiments/phase02c1/README.md)
+
+[Phase 0.2C-2 scientific report](docs/PHASE_0_2C_2.md) · [Reuptake-reduction outputs](results/phase-0.2C-2) · [Reproduction commands](experiments/phase02c2/README.md)
