@@ -1,0 +1,6 @@
+('loading', 1000, False)
+('leak', 1000, False)
+('DAT', 188, True)
+('TH', 1000, False)
+('cda_loss', 727, True)
+('removal', 1000, False)
