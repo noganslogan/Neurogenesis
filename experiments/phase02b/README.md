@@ -7,6 +7,7 @@ export NG02B_OUT="$(mktemp -d)"
 python -m unittest discover -s tests -v
 python -m experiments.phase02b.run
 python -m experiments.phase02b.audit
+python -m experiments.phase02b.shape
 python -m experiments.phase02b.analysis
 python -m experiments.phase02b.checks
 git clone https://github.com/DSulzerLab/DARELA /tmp/darela-02b

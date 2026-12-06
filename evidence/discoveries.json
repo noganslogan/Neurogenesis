@@ -149,7 +149,8 @@
     "confidence_and_limitations": "Conditional on reference equations and specified protocols; independent biological mechanism unresolved.",
     "falsification_conditions": "Change across matched states smaller than 10%",
     "independent_validation_requirements": "Matched EDA with independent stores and single-pulse secretion measurement",
-    "status": "Reproduced computational finding"
+    "status": "Reproduced computational finding",
+    "pulse_shape_check": "Time to half of each pulse integral: 147.204 vs 147.202 ms. The initial fractional slope is exactly fire_rest minus fire_on per hour at a matched drive switch from equilibrium."
   },
   {
     "id": "NG-H2B",
