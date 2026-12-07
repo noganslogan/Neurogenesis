@@ -1,5 +1,10 @@
 # Neurogenesis checkpoint
 
+## Phase 0.4 • 7 December 2026
+
+Protocol frozen at af8caa6 with a derivation before any run. The store is pinned to cytosolic dopamine by the vesicular balance, and total dopamine is set by synthesis, so no concentration-dependent loss term can invert the store's direction. Confirmed: P1 met, no exponent up to 4 inverts it; P2 met, switching autoreceptor feedback off removes 97.54% of the excess, with synthesis rising 3.2-fold from 1x to 3x capacity when the feedback is on and staying flat when it is off; P3 not met, none of 30 configurations flips the sign; P5 met, recycling holds at 70x to 176x across the grid. NG-011 is retracted: the comparison used whole-tissue dopamine, which in the DAT-tg line is dominated by 30-36% neuron loss, while the model describes one terminal; corrected per terminal the direction agrees and about a 20% magnitude gap remains, with the reported VMAT2 reduction unmodelled. NG-013 records the scope limit. All 38 tests pass; extension defaults reproduce the reference. See the [report](docs/PHASE_0_4.md).
+
+
 ## Phase 0.3 • 7 December 2026
 
 The reconstruction reproduces all four vesicular store values Best states for the Figure 7 genotypes, worst relative deviation 0.489%, bounded by the paper's printed precision. This needs no digitization or drive calibration and is the strongest reproduction test available, so the reconstruction is faithful. Separately, the reference model's store rises monotonically with transporter capacity, while measurement shows tissue dopamine falls above wild type in DAT-overexpressing mice; the same pairing of faster uptake with smaller stores is reported in the spontaneously hypertensive rat. That is an open model limitation above wild-type capacity (NG-011). Every transport perturbation run in this project lowered DAT capacity, the direction where the model agrees, so the Phase 0.2C-2 recycling results stand. The Phase 0.2C-2 peak-ratio failure claim is retracted and replaced. See the [report](docs/PHASE_0_3.md).

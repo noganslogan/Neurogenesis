@@ -1,0 +1,4 @@
+n=1.0, auto=True: released   855.9, recaptured   814.7 (95.18%), synthesised   4.63 ( 0.54%), ratio   176.0x
+n=2.0, auto=True: released   634.0, recaptured   600.3 (94.67%), synthesised   6.91 ( 1.09%), ratio    86.8x
+n=2.0, auto=False: released   639.3, recaptured   605.4 (94.69%), synthesised   7.57 ( 1.18%), ratio    79.9x
+n=4.0, auto=False: released   562.0, recaptured   531.1 (94.49%), synthesised   7.58 ( 1.35%), ratio    70.1x

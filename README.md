@@ -10,6 +10,7 @@ Neurogenesis reproduces the nine-state dopaminergic nerve terminal model of Best
 | [Phase 0.2A report](docs/PHASE_0_2A.md) | Figure 7, controlled recovery, external comparison and NG-H1 falsification |
 | [Phase 0.2B report](docs/PHASE_0_2B.md) | Matched resting states, release flux, clearance and measurement timing |
 | [Phase 0.2C-2 report](docs/PHASE_0_2C_2.md) | Acute reuptake reduction, the recycling budget and the turnover-contrast reversal |
+| [Phase 0.4 report](docs/PHASE_0_4.md) | Attribution of the store's capacity response, and why tissue ratios cannot test a single-terminal model |
 | [Scientific charter](SCIENTIFIC_CHARTER.md) | Evidence and acceptance standards |
 | [Redistribution](docs/REDISTRIBUTION.md) | Rights, attribution and recommended license |
 | [Roadmap](ROADMAP.md) | Scientific milestone sequence |

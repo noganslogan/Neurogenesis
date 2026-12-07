@@ -1,5 +1,12 @@
 # Is the reconstruction trustworthy, and where does it break?
 
+> **Correction, 7 December 2026.** Sections 3 and 4 are withdrawn. They scored whole-tissue
+> dopamine against a single-terminal model quantity; in the DAT-tg line that tissue fall is
+> attributed to a 30-36% loss of midbrain dopamine neurons, and the same source infers buildup
+> within each remaining cell, which is the model's direction. See [Phase 0.4](PHASE_0_4.md)
+> sections 4 and 5. Section 1, the reproduction check, stands unchanged.
+
+
 7 December 2026. Two questions, answered separately. First, does this reconstruction reproduce Best et al. 2009, independently of any digitized figure? Yes, to within the precision the paper prints. Second, does the reference model agree with independent measurements of altered transporter expression? Not in one direction, and that direction is the one most relevant to ADHD.
 
 This phase also retracts an overstated claim from [Phase 0.2C-2](PHASE_0_2C_2.md). See section 5.

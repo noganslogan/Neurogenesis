@@ -1,0 +1,23 @@
+Wild-type drift across the loss family: 6.548e-08 uM (preserved by construction)
+
+Store at 1.5x capacity, relative to that configuration's own wild type
+   n   auto    ki_c=110     ki_c=11    ki_c=2.6
+ 1.0   True      1.2216      1.2203      1.2163
+ 1.0  False      1.0055      1.0055      1.0054
+ 1.5   True      1.1768      1.1759      1.1733
+ 1.5  False      1.0037      1.0037      1.0037
+ 2.0   True      1.1473      1.1466      1.1446
+ 2.0  False      1.0027      1.0028      1.0028
+ 3.0   True      1.1106      1.1101      1.1087
+ 3.0  False      1.0018      1.0018      1.0019
+ 4.0   True      1.0885      1.0882      1.0871
+ 4.0  False      1.0014      1.0014      1.0014
+
+P1_loss_term_insufficient: MET
+   n=1.0: 1.2216; n=1.5: 1.1768; n=2.0: 1.1473; n=3.0: 1.1106; n=4.0: 1.0885
+P2_autoreceptor_carries_most: MET
+   on 1.2216, off 1.0055, excess removed 97.54%
+P3_some_configuration_flips: NOT MET
+   none
+P4_knockout_direction_survives: NOT MET
+   no flips

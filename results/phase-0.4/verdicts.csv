@@ -1,0 +1,5 @@
+prediction,criterion,observed,met
+P1_loss_term_insufficient,no exponent <= 4 brings the 1.5x store below wild type,n=1.0: 1.2216; n=1.5: 1.1768; n=2.0: 1.1473; n=3.0: 1.1106; n=4.0: 1.0885,True
+P2_autoreceptor_carries_most,switching autoreceptors off removes >=50% of the excess over wild type,"on 1.2216, off 1.0055, excess removed 97.54%",True
+P3_some_configuration_flips,at least one configuration gives a 1.5x store below wild type,none,False
+P4_knockout_direction_survives,every flipping configuration keeps the zero-capacity store below 0.3x wild type,no flips,False

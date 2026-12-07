@@ -313,6 +313,45 @@
   "confidence_and_limitations": "Direction comparison only, deliberately not a magnitude comparison; the extracellular peak is drive-dependent and uncalibrated and is not scored",
   "falsification_conditions": "Calibrated tissue dopamine in a DAT-overexpressing line is found at or above wild type",
   "independent_validation_requirements": "Paired tissue dopamine and uptake capacity in the same animals across a range of transporter expression",
-  "status": "Open model limitation"
+  "status": "RETRACTED 2026-12-07",
+  "retraction": "Withdrawn in Phase 0.4. The comparison used whole-tissue dopamine, which in the DAT-tg line is dominated by a 30-36% loss of midbrain dopamine neurons, while the model describes one terminal at fixed number. The source attributes the tissue fall to cell loss and infers per-cell accumulation, which is the model direction. Corrected per terminal the sign agrees; about a 20% magnitude gap remains, with the reported VMAT2 reduction unmodelled."
+ },
+ {
+  "id": "NG-012",
+  "date_registered": "2026-12-07",
+  "originating_commit": "af8caa6",
+  "model_version": "Best 2009 reconstructed reference plus WT-preserving loss-curvature extension",
+  "claim": "Autoreceptor feedback on synthesis, not cytosolic loss, drives the store's rise with transporter capacity",
+  "protocol": "Equilibria over loss exponent {1,1.5,2,3,4} x autoreceptors {on,off} x th_ki_c {110,11,2.6} at DAT capacity 0 to 3x; score the 1.5x store against that configuration's own wild type",
+  "equations_and_parameters": "cda_loss replaced by loss_c*r*(cda/r)^n with r fixed at the WT cytosolic concentration, so the WT equilibrium is preserved for any n; verified drift 6.5e-8 uM",
+  "numerical_evidence": "Store at 1.5x is 1.2216x WT at reference; autoreceptors off gives 1.0055x, removing 97.54% of the excess; no exponent up to 4 inverts it (n=4 gives 1.0885x with feedback on, 1.0027x with it off); synthesis rises 27.299 to 86.323 uM/h from 1x to 3x capacity with feedback on and stays near 27.29 with it off",
+  "evidence_file": "results/phase-0.4/attribution.csv",
+  "reproduction_command": "python -m experiments.phase04.attribution",
+  "literature_comparison": "None scored. Per-terminal normalization of the DAT-tg observables is reported descriptively in the Phase 0.4 report.",
+  "alternative_explanations": "The store is pinned to cytosolic dopamine by the vesicular balance and total dopamine is set by synthesis, so no concentration-dependent loss term can invert the direction; only a transport-flux-coupled loss channel or a change in terminal number could, and the latter is outside a single-terminal model",
+  "evidence_classification": "mechanism attribution within the model",
+  "confidence_and_limitations": "Exact within these equations; says nothing about whether the autoreceptor gain is correct in tissue",
+  "falsification_conditions": "A concentration-dependent cytosolic loss term is found that inverts the store direction while preserving the wild-type equilibrium",
+  "independent_validation_requirements": "Measurement of synthesis rate against transporter expression at matched terminal number",
+  "status": "Reproduced computational finding"
+ },
+ {
+  "id": "NG-013",
+  "date_registered": "2026-12-07",
+  "originating_commit": "af8caa6",
+  "model_version": "Best 2009 reconstructed reference",
+  "claim": "Whole-tissue dopamine ratios cannot test this model in either direction without terminal-density normalization",
+  "protocol": "Divide published DAT-tg whole-tissue ratios by the surviving neuron fraction and compare to the model's per-terminal quantities",
+  "equations_and_parameters": "Unchanged reference",
+  "numerical_evidence": "Tissue dopamine 0.67x whole tissue becomes 0.96-1.05x per terminal at 30-36% cell loss, against a model store of 1.222x; release under DAT blockade 0.54x becomes 0.77-0.84x per terminal",
+  "evidence_file": "docs/PHASE_0_4.md",
+  "reproduction_command": "see docs/PHASE_0_4.md section 4",
+  "literature_comparison": "Masoud 2015 attributes the 33% tissue reduction to 30-36% loss of midbrain dopamine neurons and describes buildup within each remaining cell; Salahpour 2008 for uptake and extracellular ratios; diminished striatal VMAT2 reported in the same line",
+  "alternative_explanations": "Residual per-terminal release disagreement near a factor of 1.5 may reflect the unmodelled VMAT2 reduction, release probability, or slice measurement conditions",
+  "evidence_classification": "scope limit on comparison, supersedes NG-011",
+  "confidence_and_limitations": "The correction assumes tissue content is proportional to surviving terminal number, which is itself an approximation; it changes a sign disagreement into a magnitude gap but does not validate the model",
+  "falsification_conditions": "Per-neuron-normalized tissue dopamine in a DAT-overexpressing line is found clearly below wild type",
+  "independent_validation_requirements": "Per-terminal or per-neuron dopamine content and evoked release across transporter expression in the same animals, with terminal density counted",
+  "status": "Open; replaces NG-011"
  }
 ]
