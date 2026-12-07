@@ -1,5 +1,10 @@
 # Neurogenesis checkpoint
 
+## Phase 0.3 • 7 December 2026
+
+The reconstruction reproduces all four vesicular store values Best states for the Figure 7 genotypes, worst relative deviation 0.489%, bounded by the paper's printed precision. This needs no digitization or drive calibration and is the strongest reproduction test available, so the reconstruction is faithful. Separately, the reference model's store rises monotonically with transporter capacity, while measurement shows tissue dopamine falls above wild type in DAT-overexpressing mice; the same pairing of faster uptake with smaller stores is reported in the spontaneously hypertensive rat. That is an open model limitation above wild-type capacity (NG-011). Every transport perturbation run in this project lowered DAT capacity, the direction where the model agrees, so the Phase 0.2C-2 recycling results stand. The Phase 0.2C-2 peak-ratio failure claim is retracted and replaced. See the [report](docs/PHASE_0_3.md).
+
+
 ## Phase 0.2C-2 • 6 December 2026
 
 Protocol frozen at 2700d7d before any run. Sixteen 1,000-pulse trains applied an acute reuptake reduction to the 0.2C-1 turnover pair; the unblocked runs recover the archived control to 8.0e-11 uM-equivalent. Three of four frozen predictions were met and P4 was not, which makes the gap compression a floor effect rather than a differential correction. Over a train the terminal recaptures about 95% of what it releases and synthesises under 1%, so sustained output is set by recycling on this timescale. Reduced reuptake raises early extracellular peaks, lowers late output past a crossover, and reverses the sign of the turnover contrast. Capacity scaling and competitive Km raising are not interchangeable. All 38 tests passed locally. See the [scientific report](docs/PHASE_0_2C_2.md) and [reproduction guide](experiments/phase02c2/README.md). Independent biological validation remains open and the reference model's own DAT-overexpression and timing failures are unresolved.

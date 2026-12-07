@@ -276,5 +276,43 @@
   "falsification_conditions": "Independent integration removes the sign change, or the contrast reversal fails to appear under both implementation forms",
   "independent_validation_requirements": "Calibrated repeated-train release and clearance under an independently quantified reuptake manipulation, with matched baseline stores",
   "status": "Reproduced computational finding"
+ },
+ {
+  "id": "NG-010",
+  "date_registered": "2026-12-07",
+  "originating_commit": "afcdc06",
+  "model_version": "Best 2009 reconstructed reference",
+  "claim": "The reconstruction reproduces all four store values Best states for the Figure 7 genotypes",
+  "protocol": "Equilibrium solve at DAT capacity 1.5x, 1.0x, 0.5x, 0.0x; compare vesicular store to the paper's printed values",
+  "equations_and_parameters": "Unchanged reference; only dat_v scaled",
+  "numerical_evidence": "98.9069 vs 98.9; 80.9662 vs 81; 59.2887 vs 59; 11.4339 vs 11.4; worst relative deviation 0.489%",
+  "evidence_file": "results/phase-0.3/reconstruction_check.csv",
+  "reproduction_command": "python -m experiments.phase03.reconstruction_check",
+  "literature_comparison": "Best 2009 p11 stated model values; needs no digitization or drive calibration",
+  "alternative_explanations": "Agreement limited by the paper's 2-3 significant figures; a compensating pair of errors is not excluded but would have to preserve all four values",
+  "evidence_classification": "reproduction of published model values",
+  "confidence_and_limitations": "Strongest available reproduction test; says nothing about biological validity",
+  "falsification_conditions": "An independent implementation of the stated equations gives different store values at these capacities",
+  "independent_validation_requirements": "None; this is a reproduction check, not a biological claim",
+  "status": "Reproduced"
+ },
+ {
+  "id": "NG-011",
+  "date_registered": "2026-12-07",
+  "originating_commit": "afcdc06",
+  "model_version": "Best 2009 reconstructed reference",
+  "claim": "The reference model's store rises with transporter capacity, but measurement shows it falls above wild type",
+  "protocol": "Compare model store direction against published striatal tissue dopamine for DAT-/- and DAT-tg",
+  "equations_and_parameters": "Unchanged reference; dat_v scaled above and below WT",
+  "numerical_evidence": "Store 0.141x WT at zero capacity (measured tissue DA about 0.05x, agrees); 1.222x WT at 1.5x capacity (measured tissue DA reduced, disagrees on sign)",
+  "evidence_file": "results/phase-0.3/reconstruction_check.csv",
+  "reproduction_command": "python -m experiments.phase03.reconstruction_check",
+  "literature_comparison": "Jones 1998 and Sotnikova 2005 for DAT-/-; Salahpour 2008 and Masoud 2015 for DAT-tg; spontaneously hypertensive rat reports of faster uptake with reduced evoked release point the same way",
+  "alternative_explanations": "Missing oxidative loss of surplus cytosolic dopamine; vesicular transporter adjustment; cell loss in the transgenic line; none present in the nine-state reference",
+  "evidence_classification": "model limitation against independent measurement",
+  "confidence_and_limitations": "Direction comparison only, deliberately not a magnitude comparison; the extracellular peak is drive-dependent and uncalibrated and is not scored",
+  "falsification_conditions": "Calibrated tissue dopamine in a DAT-overexpressing line is found at or above wild type",
+  "independent_validation_requirements": "Paired tissue dopamine and uptake capacity in the same animals across a range of transporter expression",
+  "status": "Open model limitation"
  }
 ]

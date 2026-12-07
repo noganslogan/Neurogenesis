@@ -18,7 +18,9 @@ The [machine-readable register](evidence/discoveries.json) contains protocols, c
 | NG-007 | Compensated turnover reverses pulse release ordering at pulse 904 at a 0.5 s interval | Reproduced computational finding |
 | NG-008 | Sustained output is set by reuptake recycling, not synthesis, on train timescales | Reproduced computational finding |
 | NG-009 | Acute reuptake reduction raises early extracellular peaks, lowers late output, and reverses the turnover contrast | Reproduced computational finding |
+| NG-010 | The reconstruction reproduces all four store values Best states for the Figure 7 genotypes | Reproduced |
+| NG-011 | The model's store rises with transporter capacity, but measurement shows it falls above wild type | Open model limitation |
 
-[Phase 0.2C-1 follow-up on NG-H2D and NG-007](docs/PHASE_0_2C_1.md) · [Phase 0.2C-2 reuptake reduction, NG-008 and NG-009](docs/PHASE_0_2C_2.md)
+[Phase 0.2C-1 follow-up on NG-H2D and NG-007](docs/PHASE_0_2C_1.md) · [Phase 0.2C-2 reuptake reduction, NG-008 and NG-009](docs/PHASE_0_2C_2.md) · [Phase 0.3 reconstruction check and store-sign limitation, NG-010 and NG-011](docs/PHASE_0_3.md)
 
 Status vocabulary includes Established prior knowledge, Reproduced computational finding, Numerical or methodological discrepancy, Experimental contradiction, Unvalidated mechanistic hypothesis, Candidate novel prediction, Independently supported prediction, Falsified hypothesis and Inconclusive.
