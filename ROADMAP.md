@@ -16,3 +16,9 @@ Following Phase 0.2B, prioritize calibrated independent paired measurements of r
 Phase 0.2C-1 reproduced hidden turnover and found a schedule-dependent reversal. The next independent test needs separately measured loading, retention, stores, release and clearance under matched baseline conditions. The drive-to-stimulus mapping and held-out dynamic biological validation remain open.
 
 Phase 0.2C-2 perturbed reuptake on the turnover pair and found a recycling-dominated amount budget, a crossover in extracellular availability and a reversal of the between-system contrast. The next independent test needs a calibrated, independently quantified reuptake manipulation with matched baseline stores, paired release and clearance measurement over repeated trains, and a separate estimate of newly synthesised versus recycled dopamine. The reference model's unresolved DAT-overexpression and peak-timing failures bear directly on that term and should be addressed before any transfer to tissue.
+
+## Parallel research tracks
+
+**Track A, validation and attempted falsification.** Map the turnover-dependent reversal boundary, replicate the findings in structurally different dopamine models, introduce separately testable readily releasable, recycling and reserve vesicle pools, and pursue independent biological falsification. Design deliberate attempts to invalidate each candidate discovery. These objectives remain open.
+
+**Track B, Systematic Dopaminergic Dysfunction Atlas.** Begin with the isolated L-DOPA investigation in [the frozen protocol](experiments/phase05b1/PROTOCOL.md). Preserve biochemical and clinical levels of inference separately. Complete or explicitly checkpoint this investigation before moving to another target.
