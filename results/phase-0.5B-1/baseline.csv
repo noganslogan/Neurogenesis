@@ -1,0 +1,17 @@
+check,observed,expected,tolerance,unit,passed
+nine-state algebra,3.76860498363385e-08,0.0,2e-07,uM,True
+rest residual,7.496083753721905e-09,0.0,1e-08,uM/h,True
+Figure 1 bh2,40.85518598130076,41.0,0.5,uM,True
+Figure 1 bh4,319.1448140186986,319.0,0.5,uM,True
+Figure 1 tyr,125.70270342752806,126.0,0.5,uM,True
+Figure 1 ldopa,0.3558609807523169,0.36,0.005,uM,True
+Figure 1 cda,2.6469496086676427,2.65,0.005,uM,True
+Figure 1 vda,80.96621304812626,81.0,0.5,uM,True
+Figure 1 eda,0.0020236842793727263,0.002,0.0005,uM,True
+WT 300ms peak,5.17750583687302,5.177505,1e-05,uM,True
+1000 active releases f=0.6,1.1586553938514044e-08,0.0,1e-05,uM-equiv,True
+1000 active releases f=1.4,2.462958370585966e-08,0.0,1e-05,uM-equiv,True
+Figure 5 DAT 1,159.56533888672365,160.0,1.0,min,True
+Figure 5 DAT 0,36.9463872093946,37.0,1.0,min,True
+Figure 9A archived on,1.4210854715202004e-14,0.0,1e-05,uM/h,True
+Figure 9A archived off,5.968558980384842e-13,0.0,1e-05,uM/h,True

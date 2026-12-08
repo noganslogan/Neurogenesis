@@ -1,0 +1,30 @@
+Raster columns: ['series', 'x_axis_value', 'read_value', 'y_units_per_pixel', 'colored_pixels_in_column']
+Figure 9A on recomputed 19.72194792925977 40.68802294865681
+Raster columns: ['series', 'x_axis_value', 'read_value', 'y_units_per_pixel', 'colored_pixels_in_column']
+Figure 9A off recomputed 13.554169771161146 54.82280491967628
+                     check     observed   expected    tolerance     unit  passed
+        nine-state algebra 3.768605e-08   0.000000 2.000000e-07       uM    True
+             rest residual 7.496084e-09   0.000000 1.000000e-08     uM/h    True
+              Figure 1 bh2 4.085519e+01  41.000000 5.000000e-01       uM    True
+              Figure 1 bh4 3.191448e+02 319.000000 5.000000e-01       uM    True
+              Figure 1 tyr 1.257027e+02 126.000000 5.000000e-01       uM    True
+            Figure 1 ldopa 3.558610e-01   0.360000 5.000000e-03       uM    True
+              Figure 1 cda 2.646950e+00   2.650000 5.000000e-03       uM    True
+              Figure 1 vda 8.096621e+01  81.000000 5.000000e-01       uM    True
+              Figure 1 eda 2.023684e-03   0.002000 5.000000e-04       uM    True
+             WT 300ms peak 5.177507e+00   5.177505 1.000000e-05       uM    True
+1000 active releases f=0.6 1.312081e-04   0.000000 1.000000e-05 uM-equiv   False
+1000 active releases f=1.4 1.757087e-04   0.000000 1.000000e-05 uM-equiv   False
+            Figure 5 DAT 1 1.595653e+02 160.000000 1.000000e+00      min    True
+            Figure 5 DAT 0 3.694639e+01  37.000000 1.000000e+00      min    True
+     Figure 9A archived on 1.421085e-14   0.000000 1.000000e-05     uM/h    True
+    Figure 9A archived off 5.968559e-13   0.000000 1.000000e-05     uM/h    True
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "/workspace/scratch/b60f1c1caaf5/Neurogenesis/experiments/phase05b1/baseline.py", line 48, in <module>
+    main()
+  File "/workspace/scratch/b60f1c1caaf5/Neurogenesis/experiments/phase05b1/baseline.py", line 45, in main
+    assert all(r["passed"] for r in rows)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError
