@@ -1,5 +1,11 @@
 # Neurogenesis checkpoint
 
+## Phase 0.5B-1 · L-DOPA dysfunction atlas
+
+Experiments A–G completed on branch `phase-0.5b-1`, from 714fec4. Protocol freeze a9d168a precedes the baseline gate at 234af2c and isolated, factorial and scored evidence at 913ca57, a3d436c and db0d8dc. Primary verdicts supported P1, P2, P5, P6 and P7. P3, P4 and P8 were unsupported. At 50% equilibrated TH the 1-s schedule gave 82.82% of WT first release, 88.60% of late release and 60.55% of the 15-minute recovering store. None of the six near-reference isolated TH arm/schedules met the 20% recovery deficit. A reduced TH/DAT pair matched basal extracellular dopamine within 0.2% while late release differed tenfold. Rest-target rescue in equilibrated WT also raised late release, identifying the imposed target as a major source of overshoot. All 45 regression/verification tests passed. Both earlier reference and historical results are preserved. Independent biological validation and all Track A objectives remain open.
+
+[Scientific report](docs/PHASE_0_5B_1.md) · [Reproduction](experiments/phase05b1/README.md) · [Phase results](results/phase-0.5B-1/) · [Registered discoveries](DISCOVERIES.md)
+
 ## Phase 0.4 • 7 December 2026
 
 Protocol frozen at af8caa6 with a derivation before any run. The store is pinned to cytosolic dopamine by the vesicular balance, and total dopamine is set by synthesis, so no concentration-dependent loss term can invert the store's direction. Confirmed: P1 met, no exponent up to 4 inverts it; P2 met, switching autoreceptor feedback off removes 97.54% of the excess, with synthesis rising 3.2-fold from 1x to 3x capacity when the feedback is on and staying flat when it is off; P3 not met, none of 30 configurations flips the sign; P5 met, recycling holds at 70x to 176x across the grid. NG-011 is retracted: the comparison used whole-tissue dopamine, which in the DAT-tg line is dominated by 30-36% neuron loss, while the model describes one terminal; corrected per terminal the direction agrees and about a 20% magnitude gap remains, with the reported VMAT2 reduction unmodelled. NG-013 records the scope limit. All 38 tests pass; extension defaults reproduce the reference. See the [report](docs/PHASE_0_4.md).

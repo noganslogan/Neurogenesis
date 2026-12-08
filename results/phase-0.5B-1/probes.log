@@ -1,0 +1,14 @@
+record_class
+primary                   858
+repeated_cycle            234
+elapsed_sham               78
+cutoff_refinement          42
+pair_robustness            16
+feedback_control           13
+acute_AADC_control         12
+probe_control               9
+matched_time                9
+controller_gain             8
+settled_target              3
+drive_sensitivity           2
+paired_DAT_sensitivity      1

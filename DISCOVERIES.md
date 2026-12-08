@@ -22,6 +22,11 @@ The [machine-readable register](evidence/discoveries.json) contains protocols, c
 | NG-011 | The model's store rises with transporter capacity, but measurement shows it falls above wild type | **RETRACTED** in Phase 0.4; see NG-013 |
 | NG-012 | Autoreceptor feedback on synthesis, not cytosolic loss, drives the store's rise with transporter capacity | Reproduced computational finding |
 | NG-013 | Whole-tissue dopamine ratios cannot test this model without terminal-density normalization | Open; replaces NG-011 |
+| NG-014 | Equilibrated isolated TH reduction did not meet the frozen joint resting, first-release and recovery criterion | Unsupported in the tested grid |
+| NG-015 | Two reduced TH/DAT combinations match basal extracellular dopamine yet differ tenfold in late gross release | Reproduced computational finding |
+| NG-016 | Holding resting L-DOPA can restore basal stores after equilibration and raise late release even in WT | Reproduced computational finding |
+
+[Phase 0.5B-1 L-DOPA atlas, controls and negative results](docs/PHASE_0_5B_1.md)
 
 [Phase 0.2C-1 follow-up on NG-H2D and NG-007](docs/PHASE_0_2C_1.md) · [Phase 0.2C-2 reuptake reduction, NG-008 and NG-009](docs/PHASE_0_2C_2.md) · [Phase 0.3 reconstruction check and store-sign limitation, NG-010 and NG-011](docs/PHASE_0_3.md) · [Phase 0.4 attribution, retraction of NG-011, NG-012 and NG-013](docs/PHASE_0_4.md)
 

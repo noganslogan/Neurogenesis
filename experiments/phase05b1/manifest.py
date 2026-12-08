@@ -10,7 +10,7 @@ from .engine import OUT
 def digest(path):return hashlib.sha256(path.read_bytes()).hexdigest()
 def main():
     root=Path("experiments/phase05b1")
-    sources=[*root.glob("*.py"),root/"step.c",root/"run_all.sh",root/"PROTOCOL.md",
+    sources=[*root.glob("*.py"),root/"step.c",root/"run_all.sh",root/"PROTOCOL.md",root/"inputs.tsv",root/"requirements.txt",
              *Path("neurogenesis").glob("*.py"),*Path("neurogenesis/data").glob("*.tsv"),
              Path("tests/test_phase05b1.py"),Path("evidence/figure_readings.csv"),
              Path("results/phase-0.1/reproduction/traces.csv"),

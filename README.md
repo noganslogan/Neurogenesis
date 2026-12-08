@@ -2,6 +2,8 @@
 
 Neurogenesis reproduces the nine-state dopaminergic nerve terminal model of Best, Nijhout & Reed (2009). It models one effective terminal and a well-mixed local extracellular compartment using published kinetics and documented reconstruction assumptions. The reference results are preserved on GitHub at `05b742bf1a5469d0fc60adbc29703a3d2f436369`.
 
+The [Phase 0.5B-1 L-DOPA report](docs/PHASE_0_5B_1.md) opens the dysfunction atlas with isolated TH, TH/DAT, alternative precursor mechanisms and rescue experiments. It includes the [frozen protocol](experiments/phase05b1/PROTOCOL.md), [machine-readable atlas](results/phase-0.5B-1/phenotype_atlas.csv), [hypothesis scores](results/phase-0.5B-1/hypothesis_verdicts.csv) and [reproduction commands](experiments/phase05b1/README.md).
+
 | Read | Purpose |
 |---|---|
 | [CHECKPOINT.md](CHECKPOINT.md) | Version, experiments run and unresolved work |

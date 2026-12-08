@@ -141,7 +141,7 @@ def scores():
 
 def plots(a):
     fig,axes=plt.subplots(1,3,figsize=(13,4),layout="constrained")
-    z=a.query("variant=='native' and dat==1 and initial=='equilibrated' and n==1000")
+    z=a.query("variant=='native' and dat==1 and initial=='equilibrated' and n==1000 and th in @CAP")
     for key,lab in [("rest_eda_ratio","Rest E"),("initial_release_ratio","First release"),("late_release_ratio","Pulse 1,000"),("vda_after_15min_ratio","Store after 15 min")]:
         g=z.query("interval_s==1").sort_values("th")
         axes[0].plot(g.th*100,g[key],marker=".",label=lab)

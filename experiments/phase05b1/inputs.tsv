@@ -1,0 +1,23 @@
+input	values	units	source_locator	evidence_class	applicability
+base_parameters	all 39 printed/reconstructed inputs	see original ledger	neurogenesis/data/parameters.tsv	reference reconstruction	Preserve each original source and its uncertainty
+TH_fraction	0 0.1 0.25 0.5 0.75 0.9 0.95 1 1.05 1.1 1.25 1.5 2	1	PROTOCOL.md A–C; Best Figure 9A varies expression	exploratory capacity sweep	Multiply th_v; clinical ranges unknown
+DAT_fraction	0.25 0.5 0.75 1 1.25 1.5	1	PROTOCOL.md E; Best Figure 7 genotype scenarios	exploratory capacity sweep	Multiply dat_v; Km fixed
+tonic_drive	1	1/h	neurogenesis/data/parameters.tsv fire; Best release term	published structural assumption	Tonic release persists during gaps and rest
+pulse_drive	900; 450 sensitivity	1/h	experiments/phase02c1/trains.py SCHEDULE	project numerical challenge	No current or frequency calibration
+pulse_width	0.3	s	evidence/protocols.tsv Fig7	published figure convention	Effective drive, original timing uncertainty retained
+onset_spacing	0.5 1 3	s	experiments/phase02c1/trains.py SCHEDULE	project numerical challenge	Count and elapsed time differ
+train_prefix	1 5 10 25 50 100 250 500 1000	pulses	PROTOCOL.md A–C; phase02c1 engine.PREFIX	design input	Prefixes share one trajectory
+recovery_times	1 5 15 30 60 120 360	min	PROTOCOL.md C	design input	Also millisecond and second samples; six-hour censoring
+cycle_design	3 trains of 100; rests 1 15 60	trains; pulses; min	PROTOCOL.md C	design input	Time-matched tonic sham
+blood_half	0.5	1	PROTOCOL.md F; Best Results A	design input	Halve fixed blood tyrosine; free cytosolic tyrosine responds
+pterin_pool	180 instead of 360	uM	PROTOCOL.md F; neurogenesis/model.py pterin invariant	design input	Initial conserved total; individual BH4 free to change
+auto_weight	16 instead of 8	1	PROTOCOL.md F; neurogenesis/data/parameters.tsv auto_weight	design input	Strengthen phenomenological inhibitory weight
+fixed_feedback	WT autoreceptor factor	1	PROTOCOL.md D; WT equilibrium	derived counterfactual	auto_amp=0; auto_floor=WT factor; substrate and product terms active
+AADC_Vmax	5000 instead of 10000	uM/h	PROTOCOL.md F; original parameter ledger	design input	Isolated kinetic capacity scenario
+AADC_Km	260 instead of 130	uM	PROTOCOL.md F; original parameter ledger	design input	Isolated lower-affinity scenario
+precursor_input	(1−TH fraction) times WT TH	uM/h	PROTOCOL.md G; reference flux and dL/dt	derived source	Direct cytosolic L-DOPA input without pharmacokinetics
+transient_duration	15	min	PROTOCOL.md G	design input	45 min washout before primary challenge
+target_bolus	L_ref minus L_initial	uM	PROTOCOL.md G	derived source	Event increases L only; retained in pretreatment history
+target_feedback_gain	3600; sensitivity 0 360 36000	1/h	engine.py TARGET_GAIN; PROTOCOL.md G defines the target	engineering assumption	One-sided source, no biological controller assumed
+target_challenge_delay	60	min	PROTOCOL.md G	design input	Additional targeted-equilibrium control
+screen_thresholds	near 0.02 0.05 0.10; impairment 0.10 0.20 0.30	1	PROTOCOL.md frozen scores	operational definitions	Primary threshold pair 0.05 and 0.20

@@ -1,0 +1,3 @@
+-r ../../requirements-validation.txt
+pandas==2.2.3
+sympy==1.14.0

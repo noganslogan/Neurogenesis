@@ -1,0 +1,17 @@
+                        count  max
+figure     series                 
+Fig 11     cda × 1       1101  0.0
+           eda × 1000    1101  0.0
+           vda × 0.1     1101  0.0
+Fig 3 TH   literal off   1729  0.0
+           matched       1729  0.0
+           on            1729  0.0
+Fig 3 vda  literal off   1729  0.0
+           matched       1729  0.0
+           on            1729  0.0
+Fig 5      KO             401  0.0
+           WT             401  0.0
+Fig 9 TH   off             31  0.0
+           on              31  0.0
+Fig 9 fire off             31  0.0
+           on              31  0.0
