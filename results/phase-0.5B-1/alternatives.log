@@ -1,0 +1,15 @@
+alternative blood_half_T1_D1_equilibrated_1s
+alternative pterin_half_T1_D1_equilibrated_1s
+alternative auto_double_weight_T1_D1_equilibrated_1s
+alternative AADC_half_T1_D1_equilibrated_1s
+alternative AADC_double_Km_T1_D1_equilibrated_1s
+rescue untreated_T0.25_D1_rescue_1s
+rescue constant_T0.25_D1_rescue_1s
+rescue transient_T0.25_D1_rescue_1s
+rescue target_T0.25_D1_rescue_1s
+rescue restore_TH_T0.25_D1_rescue_1s
+rescue untreated_T0.5_D1_rescue_1s
+rescue constant_T0.5_D1_rescue_1s
+rescue transient_T0.5_D1_rescue_1s
+rescue target_T0.5_D1_rescue_1s
+rescue restore_TH_T0.5_D1_rescue_1s

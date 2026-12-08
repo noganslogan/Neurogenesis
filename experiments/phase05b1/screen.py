@@ -91,7 +91,7 @@ def setup(a):
             y=path(end-start)
         if a.variant in ("constant","target"):
             # Continued source. Find its equilibrium by long integration on the same surface.
-            own=rest(y,p,144*3600,u,target)(144*3600)
+            own=rest(y,p,144*3600,u,target,method="Radau")(144*3600)
             if max(abs(rates(own,p,u,target)[:9]))>=1e-8: raise ValueError("rescue rest residual")
         elif a.variant=="restore_TH": own=WT
     return y,p,own,u,target,treatment

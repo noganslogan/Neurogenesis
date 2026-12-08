@@ -20,6 +20,8 @@ TARGET = WT[3]
 TEMP = tempfile.TemporaryDirectory()
 FB = Feedback()
 DT = .005
+# A one-sided source can relax excess precursor but cannot withdraw it.
+TARGET_GAIN = 3600.  # 1/h, one-second tracking time
 
 
 def auto(y, p):
@@ -28,7 +30,7 @@ def auto(y, p):
 
 def rates(y, p, u=0., target=False):
     j = fluxes(y, p)
-    source = max(0., j["AADC"]-j["TH"]) if target else u
+    source = max(0., j["AADC"]-j["TH"]+TARGET_GAIN*(TARGET-y[3])) if target else u
     dy = np.asarray(derivative(0, y, p))
     dy[3] += source
     load = p.mat_v*y[4]/(p.mat_k+y[4])
@@ -82,7 +84,7 @@ def compiled():
     common, reduced = sp.cse(expr)
     body = "\n".join(f"const double {s} = {sp.ccode(v)};" for s,v in common)
     body += "\n"+"\n".join(f"d[{i}] = ({sp.ccode(v)})/3600.;" for i,v in enumerate(reduced))
-    source_expr = sp.ccode((j["AADC"]-j["TH"]).xreplace(subst))
+    source_expr = sp.ccode((j["AADC"]-j["TH"]+TARGET_GAIN*(TARGET-y[3])).xreplace(subst))
     template = Path(__file__).with_name("step.c").read_text()
     path = Path(TEMP.name)
     (path/"model.c").write_text(template.replace("SOURCE_EXPR",source_expr).replace("RHS_BODY",body))
@@ -124,7 +126,7 @@ def rest(y,p,seconds,u=0.,target=False,method="LSODA",dense=True):
         if log_l:
             dy[3]=-p.aadc_v/(p.aadc_k+x[3])
         elif target:
-            dy[3]+=max(0.,-dy[3])
+            dy[3]+=max(0.,-dy[3]+TARGET_GAIN*(TARGET-x[3]))
         else:
             dy[3]+=u
         return dy/3600
