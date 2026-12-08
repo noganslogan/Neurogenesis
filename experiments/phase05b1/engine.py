@@ -1,5 +1,6 @@
 """A phase-local quadrature of the printed equations. Units: µM, hours, seconds."""
 import ctypes
+import os
 from functools import lru_cache
 from pathlib import Path
 import subprocess
@@ -11,7 +12,8 @@ from scipy.integrate import solve_ivp
 from scipy.optimize import brentq
 from neurogenesis.model import BASE, STATES, Feedback, derivative, equilibrium, fluxes, seed
 
-OUT = Path("results/phase-0.5B-1")
+OUT = Path(os.environ.get("NG05B1_OUT", "results/phase-0.5B-1"))
+OUT.mkdir(parents=True, exist_ok=True)
 PREFIX = (1, 5, 10, 25, 50, 100, 250, 500, 1000)
 CAP = (0, .1, .25, .5, .75, .9, .95, 1, 1.05, 1.1, 1.25, 1.5, 2)
 BUDGET = ("gross", "TH", "AADC", "DAT", "loading", "leakage", "cda_loss", "CATAB", "removal", "external")
@@ -88,7 +90,7 @@ def compiled():
     template = Path(__file__).with_name("step.c").read_text()
     path = Path(TEMP.name)
     (path/"model.c").write_text(template.replace("SOURCE_EXPR",source_expr).replace("RHS_BODY",body))
-    so = path/"model.so"
+    so = path/f"model_{TARGET_GAIN:g}.so"
     subprocess.run(["cc","-O3","-std=c99","-shared","-fPIC",str(path/"model.c"),"-lm","-o",str(so)],check=True)
     fn = ctypes.CDLL(str(so)).segment
     ptr = np.ctypeslib.ndpointer(dtype=np.float64, ndim=1, flags="C_CONTIGUOUS")

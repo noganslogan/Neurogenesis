@@ -1,0 +1,12 @@
+test,arm,error,tolerance,unit,passed
+independent full train,native_T0.9_D0.75_equilibrated_1s,1.20042762397e-08,1e-05,uM-equiv,True
+independent full train,native_T1.5_D1_equilibrated_1s,2.2911268438e-08,1e-05,uM-equiv,True
+independent full train,native_T0.9_D1_equilibrated_1s,1.73668235348e-08,1e-05,uM-equiv,True
+independent full train,target_T0.25_D1_rescue_1s,1.14635581028e-08,1e-05,uM-equiv,True
+Radau vs LSODA full recovery,native_T0.9_D1_equilibrated_1s,2.06741582076e-07,1e-05,uM,True
+Radau vs LSODA full recovery,native_T0.5_D1_equilibrated_1s,9.93310322883e-08,1e-05,uM,True
+Radau vs LSODA full recovery,native_T0.25_D1_equilibrated_1s,1.45254489325e-07,1e-05,uM,True
+Radau vs LSODA full recovery,target_T0.25_D1_rescue_1s,2.24642917601e-07,1e-05,uM,True
+half step and Radau cycle 1,native_T0.1_D1_equilibrated_1s,2.06869565922e-09,1e-05,uM-equiv,True
+half step and Radau cycle 2,native_T0.1_D1_equilibrated_1s,4.17441414768e-09,1e-05,uM-equiv,True
+half step and Radau cycle 3,native_T0.1_D1_equilibrated_1s,5.43571454514e-09,1e-05,uM-equiv,True

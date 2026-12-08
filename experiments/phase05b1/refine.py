@@ -26,6 +26,7 @@ def main():
         rows.append(contrast(grid,t,d))
     csvout("interaction_analysis.csv",rows)
     rows=[]
+    probes=[]
     iso=pd.read_csv(OUT/"isolated_atlas.csv.gz").query("n==1000")
     for ic in ["acute","equilibrated"]:
         for iv in [.5,1,3]:
@@ -40,10 +41,12 @@ def main():
                         q=params(Arm(mid)); y=WT if ic=="acute" else steady(q)
                         v=y[6] if key=="rest_eda" else train(y,q,1000,iv)[2][-1]
                         vm=v/wt-cut
+                        probes.append(dict(th=mid,initial=ic,interval_s=iv,metric=key,value=v,ratio=v/wt,criterion=cut))
                         if vm*va<0: hi=mid;vb=vm
                         else: lo=mid;va=vm
                     rows.append(dict(initial=ic,interval_s=iv,metric=key,criterion=cut,
                                      lower_th=lo,upper_th=hi,lower_ratio=va+cut,upper_ratio=vb+cut))
     csvout("threshold_brackets.csv",rows)
+    csvout("threshold_probes.csv",probes)
 
 if __name__=="__main__": main()

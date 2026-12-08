@@ -1,0 +1,16 @@
+{'arm': 'native_T0.9_D0.75_equilibrated_1s', 'drive_h': 900, 'n': 1000, 'method': 'reference DOP853 and half-step RK4', 'max_release_error': np.float64(1.2004276239707679e-08), 'max_state_error': np.float64(4.891490297254109e-07), 'half_step_release_error': np.float64(1.1223314277941654e-08), 'max_balance_error': np.float64(1.0231815394945443e-12), 'min_state': np.float64(0.0012284899487467469), 'passed': True}
+{'arm': 'native_T1.5_D1_equilibrated_1s', 'drive_h': 900, 'n': 1000, 'method': 'reference DOP853 and half-step RK4', 'max_release_error': np.float64(2.2911268438008392e-08), 'max_state_error': np.float64(1.4688969871556878e-06), 'half_step_release_error': np.float64(2.1372176917111574e-08), 'max_balance_error': np.float64(9.663381206337363e-13), 'min_state': np.float64(0.0006907318464077121), 'passed': True}
+{'arm': 'native_T0.9_D1_equilibrated_1s', 'drive_h': 900, 'n': 1000, 'method': 'reference DOP853 and half-step RK4', 'max_release_error': np.float64(1.7366823534814557e-08), 'max_state_error': np.float64(9.497307740247152e-07), 'half_step_release_error': np.float64(1.6207755137997992e-08), 'max_balance_error': np.float64(1.1368683772161603e-12), 'min_state': np.float64(0.0005306840868067075), 'passed': True}
+{'arm': 'target_T0.25_D1_rescue_1s', 'drive_h': 900, 'n': 1000, 'method': 'reference DOP853 and half-step RK4', 'max_release_error': np.float64(1.146355810277555e-08), 'max_state_error': np.float64(5.413737707016253e-07), 'half_step_release_error': np.float64(1.072378408295549e-08), 'max_balance_error': np.float64(9.094947017729282e-13), 'min_state': np.float64(0.0006629251833384674), 'passed': True}
+                        test                               arm        error  tolerance     unit  passed
+      independent full train native_T0.9_D0.75_equilibrated_1s 1.200428e-08    0.00001 uM-equiv    True
+      independent full train    native_T1.5_D1_equilibrated_1s 2.291127e-08    0.00001 uM-equiv    True
+      independent full train    native_T0.9_D1_equilibrated_1s 1.736682e-08    0.00001 uM-equiv    True
+      independent full train         target_T0.25_D1_rescue_1s 1.146356e-08    0.00001 uM-equiv    True
+Radau vs LSODA full recovery    native_T0.9_D1_equilibrated_1s 2.067416e-07    0.00001       uM    True
+Radau vs LSODA full recovery    native_T0.5_D1_equilibrated_1s 9.933103e-08    0.00001       uM    True
+Radau vs LSODA full recovery   native_T0.25_D1_equilibrated_1s 1.452545e-07    0.00001       uM    True
+Radau vs LSODA full recovery         target_T0.25_D1_rescue_1s 2.246429e-07    0.00001       uM    True
+ half step and Radau cycle 1    native_T0.1_D1_equilibrated_1s 2.068696e-09    0.00001 uM-equiv    True
+ half step and Radau cycle 2    native_T0.1_D1_equilibrated_1s 4.174414e-09    0.00001 uM-equiv    True
+ half step and Radau cycle 3    native_T0.1_D1_equilibrated_1s 5.435715e-09    0.00001 uM-equiv    True

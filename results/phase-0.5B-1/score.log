@@ -1,0 +1,9 @@
+hypothesis     verdict                                                          evidence
+        P1   supported           chord departure 0.32676496; fraction removed 0.56077306
+        P2   supported                  largest acute additional late deficit 0.75584910
+        P3 unsupported minimum eligible 15-min V / WT 0.92846936 across 6 schedules/arms
+        P4 unsupported        0 of 12 reduced/reduced cells meet both interaction scales
+        P5   supported                 largest pairwise fractional difference 0.64004378
+        P6   supported largest downstream deviation 0.54982019 across 2 eligible targets
+        P7   supported                            largest increase in deficit 0.35147123
+        P8 unsupported      0 of 1 eligible grid cells; extra DAT deficit max 0.00800484

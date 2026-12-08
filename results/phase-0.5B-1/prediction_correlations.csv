@@ -1,0 +1,13 @@
+initial,interval_s,predictor,n,relative_span,pearson
+acute,0.5,rest_eda,13,0,
+acute,0.5,initial_release,13,3.74285279668e-10,
+acute,1,rest_eda,13,0,
+acute,1,initial_release,13,3.74285279668e-10,
+acute,3,rest_eda,13,0,
+acute,3,initial_release,13,3.74285279668e-10,
+equilibrated,0.5,rest_eda,13,1,0.943956281693
+equilibrated,0.5,initial_release,13,1,0.945071895331
+equilibrated,1,rest_eda,13,1,0.978899883322
+equilibrated,1,initial_release,13,1,0.979550371256
+equilibrated,3,rest_eda,13,1,0.982154201622
+equilibrated,3,initial_release,13,1,0.981469429267
