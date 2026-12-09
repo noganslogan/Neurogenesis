@@ -83,3 +83,7 @@ Equilibria at absolute rate residual below 1e-8 µM/h. Integrator LSODA at rtol 
 ## Outputs and records
 
 Everything goes to `results/phase-0.5/`, a fresh path; no archived output is touched. The run records commands, package versions, source and output SHA-256, solver settings and stdout. The model is deterministic and uses no random numbers. Failed predictions, numerical failures and exclusions stay in the record.
+
+## Erratum after freeze (9 December 2026, recorded in the implementation commit)
+
+The verification gate "every resting E1 state has `a = 0`" was worded too literally. For the reference system (φ = 1, d = 1), ρ − 1 is zero at equilibrium, and solver drift of about 1e-10 µM in the integrated store lifts ρ fractionally above 1 over a 60 s rest, so the filter reaches 3.1e-15. For the other seven chronic systems ρ < 1 and `a` is exactly 0. The first test written to the frozen wording failed on this and the failure is preserved in the commit history of `tests/test_phase05.py`. The gate is restated as `a < 1e-12`, floating-point zero; the resulting change to the TH multiplier is about 6e-14. No equation, parameter, threshold, schedule or prediction is changed by this erratum.
