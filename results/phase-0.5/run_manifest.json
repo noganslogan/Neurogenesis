@@ -1,0 +1,58 @@
+{
+ "command": "/tmp/claude-0/s/276044616672/scratchpad/venv/bin/python -m experiments.phase05.run --out results/phase-0.5",
+ "git_head": "24384fbd7edc7d73066cee7315a86e7c6261aa53",
+ "uncommitted_in_run_paths": "none",
+ "python": "3.13.18",
+ "numpy": "2.3.5",
+ "scipy": "1.17.0",
+ "platform": "Linux-6.18.44-fc-v1422-x86_64-with-glibc2.39",
+ "solver": "LSODA",
+ "rtol": 2e-09,
+ "atol": 1e-12,
+ "radau_cross_check": "tests/test_phase05.py",
+ "random_seeds": "none; deterministic",
+ "systems": [
+  "chronic_phi1_d1",
+  "chronic_phi0.75_d1",
+  "chronic_phi0.5_d1",
+  "chronic_phi0.25_d1",
+  "chronic_phi0.1_d1",
+  "chronic_phi1_d0.75",
+  "chronic_phi0.5_d0.75",
+  "chronic_phi0.1_d0.75",
+  "acute_phi0.5_d1",
+  "acute_phi0.1_d1",
+  "acute_phi0_d1"
+ ],
+ "arms": [
+  "REF",
+  "E1_A2_tau60_rho1",
+  "E1_A5_tau60_rho1",
+  "E1_A20_tau60_rho1",
+  "E1_A5_tau10_rho1",
+  "E1_A5_tau600_rho1",
+  "E1_A5_tau60_rho10"
+ ],
+ "k_list": [
+  3,
+  10,
+  30
+ ],
+ "s2_pulses": 3600,
+ "reference_store_uM": 80.96621304812626,
+ "reference_release_flux_uM_per_h": 80.96621304812626,
+ "th_v": 125.0,
+ "dat_v": 8000.0,
+ "jobs": 77,
+ "failures": 0,
+ "elapsed_s": 517.3,
+ "source_sha256": {
+  "neurogenesis/model.py": "8ba9f0afaeb5562bbff61780eb6a95cd93af2e4879e27788f1fe1b94eedd171d",
+  "neurogenesis/data/parameters.tsv": "6a8e61cf2339e35017ed681b61c305eef0c02a3677c2065b6a63e620fe9b5b9a",
+  "experiments/phase05/engine.py": "9bb128eb568de40eac7c8a0b3d4b24273964d1d4ef7aadbb25da0204c34fb0f6",
+  "experiments/phase05/run.py": "9a46e8fdfb2636ffd572c6df21788e2d11aa4cddd22f614de49af04ac02d0d51",
+  "experiments/phase05/score.py": "ea1a51e57ce579c99eacfa8d04c1a4d1d7f053f639c694c2523e15cd216ad054",
+  "experiments/phase05/PROTOCOL.md": "b44039a62b0add5b4be28dc930270d5355920044132e93b327e4e89aca773b83",
+  "experiments/phase05/HYPOTHESIS.md": "75f9e4f868b421abea32fd29eee471d079c0f65d7e58bed2cd3be5333eb8b021"
+ }
+}

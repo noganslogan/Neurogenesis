@@ -1,0 +1,65 @@
+POST-HOC retention by readout (reference arm, chronic TH-only, not scored)
+  S1_k3  chronic_phi0.75_d1   T=  900  R_eda_excess=0.9966 R_store=0.9978
+  S1_k3  chronic_phi0.75_d1   T= 1800  R_eda_excess=0.9915 R_store=0.9946
+  S1_k3  chronic_phi0.75_d1   T= 3600  R_eda_excess=0.9787 R_store=0.9871
+  S1_k3  chronic_phi0.5_d1    T=  900  R_eda_excess=0.9929 R_store=0.9953
+  S1_k3  chronic_phi0.5_d1    T= 1800  R_eda_excess=0.9821 R_store=0.9885
+  S1_k3  chronic_phi0.5_d1    T= 3600  R_eda_excess=0.9550 R_store=0.9725
+  S1_k3  chronic_phi0.25_d1   T=  900  R_eda_excess=0.9897 R_store=0.9931
+  S1_k3  chronic_phi0.25_d1   T= 1800  R_eda_excess=0.9735 R_store=0.9828
+  S1_k3  chronic_phi0.25_d1   T= 3600  R_eda_excess=0.9317 R_store=0.9581
+  S1_k3  chronic_phi0.1_d1    T=  900  R_eda_excess=0.9917 R_store=0.9942
+  S1_k3  chronic_phi0.1_d1    T= 1800  R_eda_excess=0.9763 R_store=0.9842
+  S1_k3  chronic_phi0.1_d1    T= 3600  R_eda_excess=0.9334 R_store=0.9585
+  S1_k10 chronic_phi0.75_d1   T=  900  R_eda_excess=1.0021 R_store=1.0010
+  S1_k10 chronic_phi0.75_d1   T= 1800  R_eda_excess=0.9996 R_store=0.9985
+  S1_k10 chronic_phi0.75_d1   T= 3600  R_eda_excess=0.9901 R_store=0.9901
+  S1_k10 chronic_phi0.5_d1    T=  900  R_eda_excess=1.0041 R_store=1.0019
+  S1_k10 chronic_phi0.5_d1    T= 1800  R_eda_excess=0.9992 R_store=0.9967
+  S1_k10 chronic_phi0.5_d1    T= 3600  R_eda_excess=0.9792 R_store=0.9788
+  S1_k10 chronic_phi0.25_d1   T=  900  R_eda_excess=1.0076 R_store=1.0036
+  S1_k10 chronic_phi0.25_d1   T= 1800  R_eda_excess=1.0010 R_store=0.9960
+  S1_k10 chronic_phi0.25_d1   T= 3600  R_eda_excess=0.9708 R_store=0.9683
+  S1_k10 chronic_phi0.1_d1    T=  900  R_eda_excess=1.0141 R_store=1.0077
+  S1_k10 chronic_phi0.1_d1    T= 1800  R_eda_excess=1.0102 R_store=1.0010
+  S1_k10 chronic_phi0.1_d1    T= 3600  R_eda_excess=0.9784 R_store=0.9699
+  S1_k30 chronic_phi0.75_d1   T=  900  R_eda_excess=1.0281 R_store=1.0148
+  S1_k30 chronic_phi0.75_d1   T= 1800  R_eda_excess=1.0284 R_store=1.0122
+  S1_k30 chronic_phi0.75_d1   T= 3600  R_eda_excess=1.0139 R_store=0.9972
+  S1_k30 chronic_phi0.5_d1    T=  900  R_eda_excess=1.0598 R_store=1.0312
+  S1_k30 chronic_phi0.5_d1    T= 1800  R_eda_excess=1.0629 R_store=1.0270
+  S1_k30 chronic_phi0.5_d1    T= 3600  R_eda_excess=1.0342 R_store=0.9961
+  S1_k30 chronic_phi0.25_d1   T=  900  R_eda_excess=1.1012 R_store=1.0525
+  S1_k30 chronic_phi0.25_d1   T= 1800  R_eda_excess=1.1136 R_store=1.0492
+  S1_k30 chronic_phi0.25_d1   T= 3600  R_eda_excess=1.0746 R_store=1.0029
+  S1_k30 chronic_phi0.1_d1    T=  900  R_eda_excess=1.1452 R_store=1.0754
+  S1_k30 chronic_phi0.1_d1    T= 1800  R_eda_excess=1.1774 R_store=1.0793
+  S1_k30 chronic_phi0.1_d1    T= 3600  R_eda_excess=1.1465 R_store=1.0293
+  S2     chronic_phi0.75_d1   T=  900  R_peak_excess=1.0224 R_gross_release=1.0322 R_store_offset=1.0321
+  S2     chronic_phi0.75_d1   T= 1800  R_peak_excess=0.9361 R_gross_release=0.9658 R_store_offset=0.9658
+  S2     chronic_phi0.75_d1   T= 3600  R_peak_excess=0.9122 R_gross_release=0.9472 R_store_offset=0.9471
+  S2     chronic_phi0.5_d1    T=  900  R_peak_excess=1.0655 R_gross_release=1.0860 R_store_offset=1.0859
+  S2     chronic_phi0.5_d1    T= 1800  R_peak_excess=0.8541 R_gross_release=0.9173 R_store_offset=0.9172
+  S2     chronic_phi0.5_d1    T= 3600  R_peak_excess=0.7837 R_gross_release=0.8585 R_store_offset=0.8584
+  S2     chronic_phi0.25_d1   T=  900  R_peak_excess=1.1738 R_gross_release=1.2056 R_store_offset=1.2054
+  S2     chronic_phi0.25_d1   T= 1800  R_peak_excess=0.7603 R_gross_release=0.8583 R_store_offset=0.8581
+  S2     chronic_phi0.25_d1   T= 3600  R_peak_excess=0.5847 R_gross_release=0.6949 R_store_offset=0.6948
+  S2     chronic_phi0.1_d1    T=  900  R_peak_excess=1.4167 R_gross_release=1.4485 R_store_offset=1.4479
+  S2     chronic_phi0.1_d1    T= 1800  R_peak_excess=0.7630 R_gross_release=0.8762 R_store_offset=0.8759
+  S2     chronic_phi0.1_d1    T= 3600  R_peak_excess=0.4168 R_gross_release=0.5246 R_store_offset=0.5245
+  S2     chronic_phi1_d0.75   T=  900  R_peak_excess=0.7626 R_gross_release=0.7355 R_store_offset=0.7354
+  S2     chronic_phi1_d0.75   T= 1800  R_peak_excess=0.7483 R_gross_release=0.7056 R_store_offset=0.7055
+  S2     chronic_phi1_d0.75   T= 3600  R_peak_excess=0.7573 R_gross_release=0.7111 R_store_offset=0.7110
+
+POST-HOC S0: half-excess time against pulse amplitude (reference arm, chronic)
+  chronic_phi1_d1        peak ratio=1.0000  C ratio=1.0000  peak excess uM=5.1755
+  chronic_phi0.75_d1     peak ratio=0.9169  C ratio=0.9331  peak excess uM=4.7454
+  chronic_phi0.5_d1      peak ratio=0.8114  C ratio=0.8456  peak excess uM=4.1994
+  chronic_phi0.25_d1     peak ratio=0.6517  C ratio=0.7075  peak excess uM=3.3729
+  chronic_phi0.1_d1      peak ratio=0.4530  C ratio=0.5253  peak excess uM=2.3444
+  chronic_phi1_d0.75     peak ratio=0.8839  C ratio=1.1513  peak excess uM=4.5746
+  chronic_phi0.5_d0.75   peak ratio=0.6995  C ratio=0.9602  peak excess uM=3.6203
+  chronic_phi0.1_d0.75   peak ratio=0.4022  C ratio=0.6195  peak excess uM=2.0814
+
+  TH-only systems: C/C_ref ~ (peak ratio)^0.813  (amplitude dependence of the measure)
+  DAT flux at fixed EDA scales with d exactly; TH capacity does not enter the DAT flux.

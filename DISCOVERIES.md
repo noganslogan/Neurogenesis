@@ -22,8 +22,10 @@ The [machine-readable register](evidence/discoveries.json) contains protocols, c
 | NG-011 | The model's store rises with transporter capacity, but measurement shows it falls above wild type | **RETRACTED** in Phase 0.4; see NG-013 |
 | NG-012 | Autoreceptor feedback on synthesis, not cytosolic loss, drives the store's rise with transporter capacity | Reproduced computational finding |
 | NG-013 | Whole-tissue dopamine ratios cannot test this model without terminal-density normalization | Open; replaces NG-011 |
-| NG-H3 | A chronic TH-capacity cap gives intact onset then accelerated waning over 15 to 60 min in one dopamine terminal (P3 of the owner's iron hypothesis); registered before any run | Unvalidated mechanistic hypothesis |
+| NG-H3 | A chronic TH-capacity cap gives intact onset then accelerated waning over 15 to 60 min in one dopamine terminal (P3 of the owner's iron hypothesis); registered before any run | Falsified hypothesis (tested variant: uncompensated chronic TH cap); compensated variant untested |
+| NG-014 | In the reference structure a chronic TH cap lowers onset together with the store, so intact onset and failed sustained output do not dissociate through TH capacity alone | Reproduced computational finding |
+| NG-015 | Half-excess clearance time and peak-excess retention depend on pulse amplitude through saturable DAT clearance (elementary kinetics, reproduced in this model) | Reproduced computational finding |
 
-[Phase 0.2C-1 follow-up on NG-H2D and NG-007](docs/PHASE_0_2C_1.md) · [Phase 0.2C-2 reuptake reduction, NG-008 and NG-009](docs/PHASE_0_2C_2.md) · [Phase 0.3 reconstruction check and store-sign limitation, NG-010 and NG-011](docs/PHASE_0_3.md) · [Phase 0.4 attribution, retraction of NG-011, NG-012 and NG-013](docs/PHASE_0_4.md)
+[Phase 0.2C-1 follow-up on NG-H2D and NG-007](docs/PHASE_0_2C_1.md) · [Phase 0.2C-2 reuptake reduction, NG-008 and NG-009](docs/PHASE_0_2C_2.md) · [Phase 0.3 reconstruction check and store-sign limitation, NG-010 and NG-011](docs/PHASE_0_3.md) · [Phase 0.4 attribution, retraction of NG-011, NG-012 and NG-013](docs/PHASE_0_4.md) · [Phase 0.5 Stage A, NG-H3, NG-014 and NG-015](docs/PHASE_0_5.md)
 
 Status vocabulary includes Established prior knowledge, Reproduced computational finding, Numerical or methodological discrepancy, Experimental contradiction, Unvalidated mechanistic hypothesis, Candidate novel prediction, Independently supported prediction, Falsified hypothesis and Inconclusive.
