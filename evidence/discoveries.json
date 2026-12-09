@@ -353,5 +353,24 @@
   "falsification_conditions": "Per-neuron-normalized tissue dopamine in a DAT-overexpressing line is found clearly below wild type",
   "independent_validation_requirements": "Per-terminal or per-neuron dopamine content and evoked release across transporter expression in the same animals, with terminal density counted",
   "status": "Open; replaces NG-011"
+ },
+ {
+  "id": "NG-H3",
+  "date_registered": "2026-12-09",
+  "originating_commit": "PENDING: the commit that introduces experiments/phase05/PROTOCOL.md; replaced by its hash in the next commit",
+  "model_version": "Best 2009 reconstructed reference plus phi (TH capacity) and d (DAT capacity) scalings and a separately named activity-dependent TH activation extension E1",
+  "claim": "A chronic cap on TH capacity makes one dopamine terminal show an intact onset and then accelerated waning of sustained output over 15 to 60 minutes (prediction P3 of the owner's draft Developmental Iron Lockdown hypothesis)",
+  "protocol": "experiments/phase05/PROTOCOL.md: 8 chronic systems (phi x d) plus 3 acute bounds, 7 arms (reference and 6 E1 settings), schedules S0 single pulse, S1 sustained 3x/10x/30x for 3600 s, S2 3600-pulse train; observables onset ratio O and retention R_T at 900/1800/3600 s",
+  "equations_and_parameters": "th_v -> phi*A(a)*th_v with a' = (s(rho)-a)/tau_a, s = max(0,rho-1)/(max(0,rho-1)+rho50), A = 1+(A_max-1)a, rho = release flux / reference resting release flux; E1 parameters are unknown, grid bounds only; at rest a=0 so resting equilibria equal the reference",
+  "numerical_evidence": "Not yet run. Registered before any Stage A run.",
+  "evidence_file": "results/phase-0.5/ (planned)",
+  "reproduction_command": "python -m experiments.phase05.run && python -m experiments.phase05.score",
+  "literature_comparison": "None scored. Search snippets only, unaudited: serum ferritin and ADHD case-control and one small supplementation trial, a contrary chart review, persistent striatal dopamine-system changes after early iron deficiency in rats with reduced DAT, mixed evidence on activity-dependent TH Ser40 activation",
+  "alternative_explanations": "Reduced DAT capacity alone is reported with iron deficiency and the model gives lower late output with raised early peak for reduced reuptake (NG-009), so the signature may not identify a TH route; sustained decay with TH intact already occurs under intense drive in the reference (NG-008); drive has no mapping to physiology",
+  "evidence_classification": "hypothesis operationalized in a model; analyst-chosen thresholds",
+  "confidence_and_limitations": "A model-internal test of one prediction in a single adult terminal. Cannot address iron status, development, the window, the noradrenergic half, treatment response or any person. E1 parameters are unsourced. SIG thresholds are conventions",
+  "falsification_conditions": "Within the reference structure and within the E1 grid, no chronic TH-only system satisfies SIG on any schedule (P1 and P2 both not met), or clearance time fails to separate a TH lesion from a DAT lesion (P4 not met)",
+  "independent_validation_requirements": "Time-resolved sustained release and clearance in iron-restricted animals before and after repletion with terminal density normalization; synthesis rate under sustained stimulation; none of this is in the repository",
+  "status": "Unvalidated mechanistic hypothesis"
  }
 ]
