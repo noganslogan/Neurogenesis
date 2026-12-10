@@ -40,6 +40,12 @@ Best JA, Nijhout HF, Reed MC. *Homeostatic mechanisms in dopamine synthesis and 
 [Phase 0.2C-2 scientific report](docs/PHASE_0_2C_2.md) · [Reuptake-reduction outputs](results/phase-0.2C-2) · [Reproduction commands](experiments/phase02c2/README.md)
 
 
+## Archived scientific software release
+
+[Neurogenesis v0.3.0 — Zenodo DOI 10.5281/zenodo.25034987](https://doi.org/10.5281/zenodo.25034987) · [GitHub release](https://github.com/noganslogan/Neurogenesis/releases/tag/v0.3.0)
+
+Published December 10, 2026; Noah Logan (ORCID: [0009-0000-4737-2555](https://orcid.org/0009-0000-4737-2555)). This DOI identifies the archived v0.3.0 numerical verification release, not the evolving main branch or later experimental research. Cite the original Best et al. model separately.
+
 ## License
 
 Original Neurogenesis software is available under the [BSD 3-Clause License](LICENSE), to the extent the project owner holds licensing rights. Third-party materials remain subject to their respective terms; see [redistribution and attribution](docs/REDISTRIBUTION.md). Cite the software using [CITATION.cff](CITATION.cff) and separately credit the original model and external research.
