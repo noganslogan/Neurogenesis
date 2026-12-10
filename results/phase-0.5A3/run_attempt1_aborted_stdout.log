@@ -1,0 +1,16 @@
+gate  8 PASS  scorer tests on synthetic arrays passed: 0
+gate 1a PASS  V0 WT equals the reference equilibrium (max abs, uM): 0.0
+gate 1b PASS  A3 train loop equals Stage A train() over 50 pulses (max rel): 0.0
+gate  2 PASS  feedback arms by parameters equal Feedback switches (max abs derivative): 0.0
+gate  3 PASS  autoreceptor variants keep auto(auto_ref) = 1 and resting TH flux: {'auto': 0.0, 'th_rel': 9.486238710909589e-05}
+gate  4 PASS  first ten pulses of the archived low-turnover b = 0.5 trains (max abs, uM-eq): 2.0401191846985967e-10
+roots: {"phi_star": {"0.75": {"phi": 1.0, "target_ratio": 1.0, "got_ratio": 1.0, "abs_diff": 0.0}, "0.6": {"phi": 1.0, "target_ratio": 1.0, "got_ratio": 1.0, "abs_diff": 0.0}, "0.5": {"phi": 1.0, "target_ratio": 1.0, "got_ratio": 1.0, "abs_diff": 0.0}}, "c_star": {"c": 1.4816957576947334, "th_ratio_got": 0.9999999999998118, "abs_diff": 1.8818280267396403e-13}, "m_star": {"V0/d0.75": {"m": 1.1265014289717015, "target": 5.175481109194123, "got": 5.175481109194121, "rel_mismatch": 3.4322545130047787e-16}, "V0/d0.5": {"m": 1.3122554977572796, "target": 5.175481109194123, "got": 5.175481109194125, "rel_mismatch": 5.148381769507168e-16}, "V0/phi0.5": {"m": 1.2172566342119089, "target": 5.175481109194123, "got": 5.1754811091941235, "rel_mismatch": 1.7161272565023893e-16}, "V0/phi0.9": {"m": 1.0305218257042825, "target": 5.175481109194123, "got": 5.175481109194131, "rel_mismatch": 1.5445145308521503e-15}, "V0/phi0.6": {"m": 1.1559321026023912, "target": 5.175481109194123, "got": 5.175481109194122, "rel_mismatch": 1.7161272565023893e-16}}, "g1_wt": 5.8511523177603095, "th_rest_wt": 27.299192999451186, "peak_target_wt": 5.175481109194123}
+120 jobs on 4 workers; 0 dropped for a missing root
+V0/d1.5                               38.2s ok
+V0/d1.25                              35.2s ok
+V0/d1                                 32.6s ok
+V0/d0.9                               29.2s ok
+V0/d0.75                              29.1s ok
+V0/d0.6                               25.6s ok
+V0/d0.5                               22.3s ok
+V0/d0.25                              15.9s ok

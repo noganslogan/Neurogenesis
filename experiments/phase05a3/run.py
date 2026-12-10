@@ -150,8 +150,9 @@ def main():
     if not args.smoke:
         lsoda = {j: g for j, g in gross.items() if not j.startswith('R6/')}
         radau = {j: g for j, g in gross.items() if j.startswith('R6/')}
-        for gate in (G.gate1_archive(lsoda), G.gate5_atlas(lsoda), G.gate6_radau(lsoda, radau),
-                     G.gate7_roots(roots)):
+        meta = {r['jid']: r['meta'] for r in results if r['ok']}
+        for gate in (G.gate1_archive(lsoda), G.gate1_systems(meta, lsoda, roots), G.gate5_atlas(lsoda),
+                     G.gate6_radau(lsoda, radau), G.gate7_roots(roots)):
             gates.append(gate)
             say(gate)
         s0 = E.s0_rows(roots)

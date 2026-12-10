@@ -347,7 +347,7 @@ def compute_roots():
     roots['g1_wt'], roots['th_rest_wt'] = g1_wt, th_wt
     for d in MATCHED_D:
         try:
-            target = first_release(Spec(v0_dat(d))) / g1_wt
+            target = first_release(Spec(v0_dat(d), d=d)) / g1_wt
             phi = match_phi(target, g1_wt)
             got = first_release(Spec('root', phi=phi)) / g1_wt
             roots['phi_star'][d] = dict(phi=phi, target_ratio=target, got_ratio=got,

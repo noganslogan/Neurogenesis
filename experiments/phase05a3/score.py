@@ -26,7 +26,7 @@ WINDOW = slice(E.FLOOR_FIRST - 1, E.FLOOR_LAST)         # pulses 3301..3600
 STEADY_TOL = 5e-3
 SHARE_GAP = .005
 SURPRISE_PRIOR = .75
-GATES_REQUIRED = ('1a', '1b', '1c', '2', '3', '4', '6', '7', '8')    # gate 5 reports only
+GATES_REQUIRED = ('1a', '1b', '1c', '1d', '2', '3', '4', '6', '7', '8')    # gate 5 reports only
 BUDGET_WINDOWS = ((1, 10), (11, 100), (101, 300), (301, 1000), (1001, 3300), (3301, 3600))
 
 PRIORS = {'C1': .75, 'C2': .85, 'C3': .60, 'C4': .85, 'C5': .65, 'C6': .60, 'C6n': .90,

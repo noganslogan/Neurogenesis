@@ -10,10 +10,10 @@
 | `audit_archive.py` | Read-only audit of the Stage A archive and the `phase-0.5b-1` tables. No model is integrated. |
 | `../../tests/test_phase05a3_audit.py` | 12 tests that pin every number the audit note quotes. Verification only. |
 | `engine.py` | Systems, the 22 variants, feedback arms, compensation, blocks, the train loop with a state snapshot, recovery probes and the root finds. Parameter replacement only; the Stage A integrator and balance check are imported unchanged. |
-| `gates.py` | Verification gates 1 to 7 of the protocol. |
+| `gates.py` | Verification gates 1 to 7 of the protocol and gate 1d (system construction, added by erratum). |
 | `run.py` | Runs gate 8, the pre-flight gates, the roots, the 118 train jobs, the Radau replays and the post-grid gates into a fresh directory, with a manifest of hashes, versions and settings. |
 | `score.py` | Scores the 22 frozen claims and the decision table exactly as written; refuses to score when a gate failed and refuses to overwrite an earlier scoring. |
-| `../../tests/test_phase05a3.py` | 60 tests: algebra, engine checks on seen cells only, and the scorer on analytic synthetic arrays (gate 8). Verification only. |
+| `../../tests/test_phase05a3.py` | 67 tests: algebra, a literal job table, engine checks on seen cells only, root and gate regressions, and the scorer on analytic synthetic arrays (gate 8). Verification only. |
 | `../../results/phase-0.5A3/` | Audit log, audit test log, literature search log, and two full-suite logs (before the freeze and at the registry commit, 66 of 66 passing in each). |
 
 ```sh

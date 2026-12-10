@@ -195,6 +195,166 @@ class EngineOnSeenCells(unittest.TestCase):
         self.assertGreater(r['measured']['frozen_4dp'], 1e-4)
 
 
+class SystemConstruction(unittest.TestCase):
+    """Regression tests for the defect of the aborted first launch: a matched TH system built from a
+    wild-type partner. The job table below is written out literally from PROTOCOL.md and does not
+    call grid_specs() to build its expectations."""
+
+    VARIANT_NAMES = ['dat_v_x0.5', 'dat_v_x2', 'dat_k_1.6', 'dat_k_2', 'auto_amp_3', 'auto_amp_1.5',
+                     'auto_power_2', 'auto_power_8', 'auto_floor_0.25', 'auto_floor_0.75',
+                     'th_ki_c_55', 'th_ki_c_220', 'mat_v_x0.5', 'mat_v_x2', 'leak_x0.5', 'leak_x2',
+                     'remove_x0.5', 'remove_x2', 'cat_v_x0.5', 'cat_v_x2', 'loss_c_x0.5', 'loss_c_x2']
+
+    @classmethod
+    def literal_grid(cls, phi_star, c_star):
+        X = {}
+
+        def add(jid, variant='V0', d=1., phi=1., c=1., block=None, interval=1., pulses=3600, recovery=False):
+            assert jid not in X, jid
+            X[jid] = (variant, d, phi, c, block, interval, pulses, recovery)
+        for jid, d in (('V0/d1.5', 1.5), ('V0/d1.25', 1.25), ('V0/d1', 1.), ('V0/d0.9', .9), ('V0/d0.75', .75),
+                       ('V0/d0.6', .6), ('V0/d0.5', .5), ('V0/d0.25', .25)):
+            add(jid, d=d, recovery=jid in ('V0/d1', 'V0/d0.75', 'V0/d0.5'))
+        for jid, phi in (('V0/phi0.9', .9), ('V0/phi0.75', .75), ('V0/phi0.6', .6), ('V0/phi0.5', .5),
+                         ('V0/phi0.25', .25)):
+            add(jid, phi=phi)
+        for jid, d in (('V0/thstar_d0.75', .75), ('V0/thstar_d0.6', .6), ('V0/thstar_d0.5', .5)):
+            add(jid, phi=phi_star[d], recovery=d in (.75, .5))
+        for arm in ('F1', 'F2', 'F3'):
+            add(f'{arm}/wt', variant=arm)
+            add(f'{arm}/d0.75', variant=arm, d=.75)
+            add(f'{arm}/d0.5', variant=arm, d=.5)
+            add(f'{arm}/phi0.75', variant=arm, phi=.75)
+        for jid, c in (('C/c1.25', 1.25), ('C/c1.5', 1.5), ('C/c2', 2.), ('C/cstar', c_star)):
+            add(jid, d=.75, c=c)
+        for form in ('capacity', 'competitive'):
+            for b in (.25, .5, .75):
+                add(f'B/{form}_b{b:g}/wt', d=1., block=(form, b))
+                add(f'B/{form}_b{b:g}/d0.75', d=.75, block=(form, b))
+        for tag, iv in (('0.5', .5), ('3', 3.)):
+            add(f'I{tag}/wt', interval=iv, pulses=1000)
+            add(f'I{tag}/d0.75', d=.75, interval=iv, pulses=1000)
+            add(f'I{tag}/d0.5', d=.5, interval=iv, pulses=1000)
+            add(f'I{tag}/thstar0.75', phi=phi_star[.75], interval=iv, pulses=1000)
+        for v in cls.VARIANT_NAMES:
+            add(f'S/{v}/wt', variant=v)
+            add(f'S/{v}/d0.75', variant=v, d=.75)
+            add(f'S/{v}/phi0.75', variant=v, phi=.75)
+        return X
+
+    def test_every_job_has_exactly_the_parameters_the_protocol_names(self):
+        phi_star = {.75: .41, .6: .33, .5: .27}
+        expected = self.literal_grid(phi_star, 1.31)
+        got = {s.jid: (s.variant, s.d, s.phi, s.c, s.block, s.interval, s.pulses, s.recovery)
+               for s in E.grid_specs(phi_star, 1.31)}
+        self.assertEqual(set(got), set(expected))
+        for jid in expected:
+            self.assertEqual(got[jid], expected[jid], jid)
+        self.assertEqual({s.method for s in E.grid_specs(phi_star, 1.31)}, {'LSODA'})
+        self.assertEqual(self.VARIANT_NAMES, list(E.VARIANT_NAMES))
+
+    def test_roots_are_built_from_the_dat_lesion_and_are_not_degenerate(self):
+        roots = E.compute_roots()
+        self.assertEqual(roots['errors'], {})
+        z = np.load(G.ARCHIVE_STAGE_A)
+        gi = [str(c) for c in z['columns']].index('gross')
+        archived = z['chronic_phi1_d0.75__REF'][0, gi] / z['chronic_phi1_d1__REF'][0, gi]
+        r = roots['phi_star']
+        self.assertAlmostEqual(r[.75]['target_ratio'], archived, places=9)      # the seen first-release ratio
+        for d in E.MATCHED_D:
+            self.assertLess(r[d]['target_ratio'], 1 - 1e-3, d)
+            self.assertTrue(.05 + 1e-6 < r[d]['phi'] < 1 - 1e-6, d)
+            self.assertLess(r[d]['abs_diff'], E.MATCH_TOL_FIRST_RELEASE, d)
+        self.assertLess(r[.5]['target_ratio'], r[.6]['target_ratio'])
+        self.assertLess(r[.6]['target_ratio'], r[.75]['target_ratio'])
+        self.assertLess(r[.5]['phi'], r[.6]['phi'])
+        self.assertLess(r[.6]['phi'], r[.75]['phi'])
+        self.assertTrue(G.gate7_roots(roots)['passed'])
+
+    def test_the_degenerate_roots_of_the_aborted_launch_fail_gate_7(self):
+        roots = E.compute_roots()
+        bad = copy.deepcopy(roots)
+        for d in E.MATCHED_D:
+            bad['phi_star'][d] = dict(phi=1.0, target_ratio=1.0, got_ratio=1.0, abs_diff=0.0)
+        report = G.gate7_roots(bad)
+        self.assertFalse(report['passed'])
+        self.assertIn('bracket end', report['detail'])
+        self.assertIn('does not lower first release', report['detail'])
+        for key, value in (('c_star', 1.0), ('c_star', 5.0)):
+            worse = copy.deepcopy(roots)
+            worse[key]['c'] = value
+            self.assertFalse(G.gate7_roots(worse)['passed'])
+        worse = copy.deepcopy(roots)
+        first = next(iter(worse['m_star']))
+        worse['m_star'][first]['m'] = 3.0
+        self.assertFalse(G.gate7_roots(worse)['passed'])
+
+    def test_dat_only_resting_stores_equal_the_atlas_equilibria(self):
+        for d, v in G.ATLAS_REST_VDA.items():
+            p, q, y, _ = E.build(E.Spec('x', d=d))
+            self.assertLess(abs(y[5] / v - 1.), G.ATLAS_REST_TOL, d)
+
+    def synthetic_inputs(self):
+        meta, gross = {}, {}
+        wt = np.full(10, 6.)
+        for d, v in G.ATLAS_REST_VDA.items():
+            meta[E.v0_dat(d)] = dict(rest_vda=v, phi=1., c=1., rest_th_flux=27.)
+            gross[E.v0_dat(d)] = wt * (.8 if d < 1 else 1.)
+        gross[E.WT] = wt
+        for d, phi in ((.75, .41), (.6, .33), (.5, .27)):
+            meta[E.v0_matched(d)] = dict(rest_vda=70., phi=phi, c=1., rest_th_flux=20.)
+            gross[E.v0_matched(d)] = wt * .8
+            gross[E.v0_dat(d)] = wt * .8
+        meta[E.comp_jid('star')] = dict(rest_vda=80., phi=1., c=1.31, rest_th_flux=27.)
+        return meta, gross
+
+    def test_gate_1d_passes_on_consistent_systems_and_fails_on_each_defect(self):
+        meta, gross = self.synthetic_inputs()
+        self.assertTrue(G.gate1_systems(meta, gross, {})['passed'])
+        a = copy.deepcopy(meta)
+        a[E.v0_dat(.75)]['rest_vda'] *= 1 + 1e-6
+        self.assertFalse(G.gate1_systems(a, gross, {})['passed'])                    # DAT not as in the atlas
+        b = copy.deepcopy(meta)
+        b[E.v0_matched(.6)]['phi'] = 1.0
+        self.assertFalse(G.gate1_systems(b, gross, {})['passed'])                    # the aborted launch's phi
+        g = {k: v.copy() for k, v in gross.items()}
+        g[E.v0_matched(.5)] = g[E.v0_matched(.5)] * 1.001
+        self.assertFalse(G.gate1_systems(meta, g, {})['passed'])                     # first release not matched
+        g = {k: v.copy() for k, v in gross.items()}
+        g[E.v0_dat(.75)] = g[E.WT].copy()
+        g[E.v0_matched(.75)] = g[E.WT].copy()
+        self.assertFalse(G.gate1_systems(meta, g, {})['passed'])                     # partner is not a lesion
+        c = copy.deepcopy(meta)
+        c[E.comp_jid('star')]['rest_th_flux'] = 26.
+        self.assertFalse(G.gate1_systems(c, gross, {})['passed'])                    # TH flux not restored
+        c = copy.deepcopy(meta)
+        c[E.comp_jid('star')]['c'] = 1.0
+        self.assertFalse(G.gate1_systems(c, gross, {})['passed'])
+        d = copy.deepcopy(meta)
+        del d[E.v0_matched(.5)]
+        self.assertFalse(G.gate1_systems(d, gross, {})['passed'])
+
+    def test_gate_1c_reads_the_archive_keys_and_catches_a_wrong_system(self):
+        z = np.load(G.ARCHIVE_STAGE_A)
+        gi = [str(c) for c in z['columns']].index('gross')
+        gross = {jid: z[key][:, gi].copy() for jid, key in G.ARCHIVE_STAGE_A_KEYS.items()}
+        self.assertEqual(len(gross), 5)
+        self.assertTrue(G.gate1_archive(gross)['passed'])
+        wrong = dict(gross)
+        wrong[E.v0_dat(.75)] = gross[E.WT]                                          # a WT mislabelled as d = 0.75
+        self.assertFalse(G.gate1_archive(wrong)['passed'])
+        self.assertFalse(G.gate1_archive({E.WT: gross[E.WT]})['passed'])           # missing systems fail
+
+    def test_gate_6_plumbing(self):
+        base = np.linspace(1., 2., 3600)
+        lsoda = {'V0/d1': base, 'V0/d0.75': base * .9}
+        radau = {'R6/wt': base * (1 + 1e-7), 'R6/d0.75': base * .9}
+        self.assertTrue(G.gate6_radau(lsoda, radau)['passed'])
+        radau['R6/d0.75'] = base * .9 * (1 + 1e-4)
+        self.assertFalse(G.gate6_radau(lsoda, radau)['passed'])
+        self.assertFalse(G.gate6_radau(lsoda, {})['passed'])
+
+
 # --------------------------------------------------------------------------- synthetic runs
 
 N_LONG, N_SHORT = E.PULSES_LONG, E.PULSES_SHORT
@@ -272,7 +432,8 @@ def ideal_table():
 
 
 def ideal_gates():
-    return {g: dict(gate=g, passed=True, measured=0.) for g in ('1a', '1b', '1c', '2', '3', '4', '5', '6', '7', '8')}
+    return {g: dict(gate=g, passed=True, measured=0.)
+            for g in ('1a', '1b', '1c', '1d', '2', '3', '4', '5', '6', '7', '8')}
 
 
 def ideal_s0_rows():
