@@ -1,7 +1,7 @@
 # Neurogenesis: computational reconstruction of Best, Nijhout and Reed (2009)
 
 **Release candidate summary for owner review; not a manuscript submission or a peer-reviewed result.**
-Project creator: Noah Logan. Scientific baseline: `714fec41d8c0d9eb00d9f6f91340873038437112` (Phase 0.4, including the correction to Phase 0.3). This branch deliberately excludes later exploratory research.
+Project originator and research lead: Noah Logan. Scientific baseline: `714fec41d8c0d9eb00d9f6f91340873038437112` (Phase 0.4, including the correction to Phase 0.3). This branch deliberately excludes later exploratory research.
 
 ## Objective and method
 
@@ -47,12 +47,12 @@ Reference: Best, J. A., Nijhout, H. F., & Reed, M. C. (2009). Homeostatic mechan
 
 Sources: [Phase 0.1](PHASE_0_1.md), [Phase 0.3](PHASE_0_3.md), [Phase 0.4](PHASE_0_4.md), [original reconstruction command](../experiments/phase03/README.md), [checkpoint](../CHECKPOINT.md), [rights register](REDISTRIBUTION.md). Cite the original authors and Neurogenesis separately.
 
-AI assistance (ChatGPT and Claude) was substantial in implementation, experimental design, analysis, literature work and drafting. The project owner must review and take responsibility for final scientific claims and disclose the tools' roles according to venue policies. This is a draft, not an assertion of completed human review.
+Noah Logan conceived Neurogenesis, originated the project's research questions and hypotheses, set its scientific objectives, directed the research, and made decisions about the investigation and its release. The work was human-directed and substantially AI-assisted. ChatGPT and Claude assisted with software implementation (including most coding), detailed experimental design, numerical methods and analysis, literature work, debugging, and documentation. Muse (Merlin) performed a separate AI-assisted software audit and reproduction check. AI tools are not credited as human authors or as the project's research director. Logan is responsible for the scientific claims and their limitations. This attribution does not imply that Logan personally wrote most of the code. The original model remains attributable to Best, Nijhout and Reed (2009). See the historical [audit report](release/AUDIT_REPORT.md) for the detailed tool-role disclosure.
 
 ## Before tagging or archiving
 
 1. **Completed:** Owner approved BSD-3-Clause for original software within his licensing rights; copyright notice 2026, Noah Logan. Root LICENSE and redistribution scope are recorded.
 2. **Completed (auditor, 2026-12-10):** file-level redistribution audit of the exact release-branch contents is appended to the [audit report](release/AUDIT_REPORT.md); uncleared third-party material (Fig 7A underlying panels) is identified and must be excluded rather than covered by the project license.
 3. **ORCID recorded:** 0009-0000-4737-2555 in CITATION.cff. **Version metadata added:** version 0.3.0, date-released 2026-12-10. No version number was documented anywhere in the repository before the audit, so 0.3.0 was initially the auditor's assumption; **the owner (Noah Logan) approved version 0.3.0 on 2026-12-10**, so it is now the owner-approved release version. The Zenodo DOI is still to be added to CITATION.cff after it is minted at deposit.
-4. **Completed (auditor, 2026-12-10):** fresh checkout in the pinned environment, full suite (38/38) and reproduction run, logs and hashes preserved under `docs/release/` without overwriting historical results; the Phase 0.3 script's retracted NG-011 verdict was corrected so archived corrections are no longer contradicted by executable code.
-5. Owner reviews summary and approves release. Configure Zenodo before publishing a new GitHub release; record the resulting version DOI. No release or DOI has been created by this preparation. A `.zenodo.json` metadata file has been prepared at the repository root for owner review.
+4. **Completed (auditor, 2026-12-10):** fresh checkout in the pinned environment, full suite (38/38 in the initial audit; 42/42 in the final clean-clone check) and reproduction run, logs and hashes preserved under `docs/release/` without overwriting historical results; the Phase 0.3 script's retracted NG-011 verdict was corrected so archived corrections are no longer contradicted by executable code.
+5. Owner communicated approval of the release candidate on 2026-12-10 and clarified his role as originator and research lead; the attribution above reflects that clarification. Zenodo integration was enabled by the owner. No release or DOI has been created by this preparation. The final version DOI is to be recorded after deposit.
