@@ -1,0 +1,36 @@
+# Release archive exclusions — Neurogenesis audit finalization, 2026-12-10.
+#
+# Purpose: uncleared third-party materials must NOT be distributed in a
+# release archive (git archive / GitHub source tarball & zip respect
+# export-ignore), while remaining in the repository and its history for
+# provenance. Nothing below deletes or alters any tracked file.
+#
+# Uncleared material (docs/REDISTRIBUTION.md; docs/release/AUDIT_REPORT.md
+# section 3 / Appendix, unresolved item 6): the underlying third-party
+# panels combined in Figure 7A of Best, Nijhout & Reed (2009). Fig 7A
+# combines other publications' data; individual permissions for those
+# underlying panels have NOT been established. Do not distribute separate
+# third-party panel images based only on the enclosing article's licence.
+#
+# Precise scope verified 2026-12-10: no separate Fig 7A panel image file
+# exists in this repository today. evidence/figure_readings.csv contains
+# only the 7B / 7C / 7D model-panel series, and the digitization code
+# (experiments/phase02a/figure7.py) extracts only those Best et al. model
+# panels. The Fig 7A panels exist only embedded in evidence/Best2009.pdf,
+# which is distributed intact under that article's CC BY 2.0 licence and
+# is therefore NOT excluded — it remains in release archives, as do the
+# other cleared third-party materials (evidence/MODEL1502230000_url.xml,
+# BioModels SBML CC0; evidence/validation/West2024-Mouse_Data.xlsx,
+# West 2024 CC0).
+#
+# The patterns below cover every separable path by which Fig 7A panel
+# material could be distributed, so any such file added later is excluded
+# from release archives automatically until its permissions are cleared
+# and this file is updated by the owner.
+evidence/fig7a-panels/** export-ignore
+evidence/figure7a-panels/** export-ignore
+evidence/fig-7a/** export-ignore
+**/*fig7a* export-ignore
+**/*figure7a* export-ignore
+**/*fig-7a* export-ignore
+**/*figure-7a* export-ignore

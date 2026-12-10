@@ -31,6 +31,10 @@ python experiments/phase03/independent_equilibrium.py
 ```
 The [actual algebraic check log](../results/phase-0.3/independent_equilibrium.log) is preserved.
 
+> **Auxiliary solver limitation (do not omit when citing the algebraic check):** the in-package `neurogenesis/checks.py::reduced_equilibrium()` is an auxiliary, nominal-point cross-check only. It **fails at DAT fraction 0.0** (`ValueError: f(a) and f(b) must have different signs`, redox `brentq` bracket), hard-codes the pterin total (360 µM), uses a nominal-model-only cytosolic-DA bracket, and has an unguarded singularity at `q = aadc_v`. The four-genotype algebraic coverage comes from the separately transcribed `experiments/phase03/independent_equilibrium.py`, not from `reduced_equilibrium()`.
+
+**Finalization (2026-12-10):** the Phase 0.3 reconstruction script no longer overwrites the historical archived CSV by default — it writes `results/phase-0.3/reproduction-rerun.csv`, accepts `--output`, and requires `--force` to touch the historical file. Uncleared Fig 7A underlying panel material is excluded from release archives via `.gitattributes` `export-ignore` (no separate panel file exists in the repository; the panels are embedded only in the CC BY 2.0 `Best2009.pdf`, which remains — see the audit report finalization addendum).
+
 ## Unresolved discrepancies and corrections
 
 - Figure 7B amplitude and peak timing remain unresolved. In Phase 0.1, the WT 300 ms simulation peak was 5.177505 µM versus approximately 2.736111 µM digitized; a 150 ms pulse reduced this mismatch, but the exact stimulation protocol and sensor/geometry mapping remain unverified. Figure 7C and the distinct archived SBML kinetics also require qualification. These results do not license condition-specific fitting.
@@ -49,6 +53,6 @@ AI assistance (ChatGPT and Claude) was substantial in implementation, experiment
 
 1. **Completed:** Owner approved BSD-3-Clause for original software within his licensing rights; copyright notice 2026, Noah Logan. Root LICENSE and redistribution scope are recorded.
 2. **Completed (auditor, 2026-12-10):** file-level redistribution audit of the exact release-branch contents is appended to the [audit report](release/AUDIT_REPORT.md); uncleared third-party material (Fig 7A underlying panels) is identified and must be excluded rather than covered by the project license.
-3. **ORCID recorded:** 0009-0000-4737-2555 in CITATION.cff. **Version metadata added:** version 0.3.0, date-released 2026-12-10. NOTE: no version number was documented anywhere in the repository; **0.3.0 is the auditor's assumption** for the Phase 0.3 verification release and the owner must confirm or change it before tagging.
+3. **ORCID recorded:** 0009-0000-4737-2555 in CITATION.cff. **Version metadata added:** version 0.3.0, date-released 2026-12-10. No version number was documented anywhere in the repository before the audit, so 0.3.0 was initially the auditor's assumption; **the owner (Noah Logan) approved version 0.3.0 on 2026-12-10**, so it is now the owner-approved release version. The Zenodo DOI is still to be added to CITATION.cff after it is minted at deposit.
 4. **Completed (auditor, 2026-12-10):** fresh checkout in the pinned environment, full suite (38/38) and reproduction run, logs and hashes preserved under `docs/release/` without overwriting historical results; the Phase 0.3 script's retracted NG-011 verdict was corrected so archived corrections are no longer contradicted by executable code.
 5. Owner reviews summary and approves release. Configure Zenodo before publishing a new GitHub release; record the resulting version DOI. No release or DOI has been created by this preparation. A `.zenodo.json` metadata file has been prepared at the repository root for owner review.
