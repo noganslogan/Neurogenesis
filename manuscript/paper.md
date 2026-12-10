@@ -26,14 +26,19 @@ not been recovered. We independently reconstructed the full printed model
 in Python (Neurogenesis; archived software v0.3.0 [@loganneurogenesis2026])
 and scored it against an inventory of 52 printed numerical or qualitative
 targets under tolerances fixed before scoring. The reconstruction is
-conditional on two inputs absent from the 2009 paper—fixed NADPH/NADP
-concentrations from Yao and Kim (2025) [@yaokim2025]—and on a conserved
-pterin total inferred from the original Figure 1. Of 27 targets classified
+conditional on three reconstructed inputs absent from or not fully
+specified in the 2009 paper—fixed NADPH and NADP concentrations from Yao
+and Kim (2025) [@yaokim2025], and a conserved pterin total inferred from
+Best et al. Figure 1—and on an inferred DRR rate-law form. Of 27 targets classified
 as neither calibration targets nor algebraic consequences of other printed
-numbers, 25 passed their specified tolerances. This is a target-level
-result, not an overall accuracy percentage or a count of independent
-validations: most targets had been examined before the scoring protocol was
-frozen, some are duplicates or share protocols, one is qualitative, and two
+numbers, 25 passed their specified tolerances; a stricter deduplicated
+count (criteria in Results) is 18 of 20. Neither count is an overall
+accuracy percentage, a count of independent validations, or a blind
+prediction score: of the 27, 21 had been examined before the scoring
+protocol was frozen (20 passed), four meal targets were archived but unseen
+by the analyst (all passed), and only two Figure 11 targets were genuinely
+unexposed (one passed, one failed). Some targets are duplicates or share
+protocols, tolerances are heterogeneous, one target is qualitative, and two
 passing pterin values may overlap unknown cofactor calibration. The two
 failures in this set were a printed approximation for the fraction of
 tyrosine input used for dopamine synthesis (11.33% reconstructed against
@@ -60,9 +65,13 @@ tyrosine supply jointly stabilize dopamine in one nerve terminal
 [@best2009]. The article supplies equations, parameters and many numerical
 outputs, but we did not recover the authors' MATLAB code, solver settings,
 initial vector or raw traces. A later non-curated SBML encoding
-[@biomodels1502230000] omits some initial concentrations, including the
-redox cofactors, and its vesicular-transport reaction does not match the
-printed algebra; it therefore cannot serve as the reference implementation.
+[@biomodels1502230000] sets some initial concentrations to zero or
+implausible values (NADPH/NADP and HVA to zero, tyrosine pool to 1260 µM),
+and its vesicular-transport reaction does not match the printed algebra;
+it therefore cannot serve as the reference implementation. Its DRR
+reaction, however, uses exactly the product-of-saturations form inferred
+here — evidence about a later encoder's reading, not proof of the original
+computation.
 Yao and Kim (2025) subsequently published a reduced four-state model derived
 from the same system, with MATLAB code for that reduced model
 [@yaokim2025], but not a public implementation of the full nine-state model.
@@ -101,7 +110,7 @@ $(B_2,B_4,T,L,C,V,E,H,P)$: dihydrobiopterin, tetrahydrobiopterin,
 cytosolic tyrosine, L-DOPA, cytosolic dopamine, vesicular dopamine,
 extracellular dopamine, homovanillic acid (HVA) and a lumped tyrosine pool.
 Concentrations are in µM, time in hours and fluxes in µM h$^{-1}$
-(Figure 1). The equations use a common normalized-volume convention.
+(Best et al. Figure 1; schematic here is Figure 1 of this article). The equations use a common normalized-volume convention.
 Best et al. assume equal vesicular and non-vesicular cytosolic volume and
 do not supply an absolute terminal-associated extracellular volume, so
 opposite concentration terms across compartments imply unit volume ratios.
@@ -110,7 +119,7 @@ observation-volume calibration that the paper does not provide.
 
 ![Nine-state model schematic. Blood tyrosine and fixed NADPH/NADP are inputs, not states. TH is tyrosine hydroxylase, AADC aromatic L-amino-acid decarboxylase, MAT vesicular monoamine transport minus leak, DAT dopamine transporter, and DRR dihydropteridine reductase. Extracellular dopamine inhibits TH through the autoreceptor factor.](figures/fig0_model_schematic.png){#fig:schematic}
 
-The seven Figure 1 labels $B_2=41$, $B_4=319$, $T=126$, $L=0.36$,
+The seven Best et al. Figure 1 labels $B_2=41$, $B_4=319$, $T=126$, $L=0.36$,
 $C=2.65$, $V=81$ and $E=0.002$ µM seed the reconstruction. $H$ and $P$ are
 initialized from their balance equations at those values. This seed is not
 presented as the authors' initial vector. In a prior sensitivity experiment,
@@ -118,8 +127,22 @@ presented as the authors' initial vector. In a prior sensitivity experiment,
 equilibrium vesicular store to nine decimal places at four DAT capacities.
 That result is limited to the tested store, seeds and conservation surface;
 it does not remove dependence on the conserved total $B_2+B_4=360$ µM,
-which is inferred by adding the two rounded Figure 1 labels, or on the fixed
+which is inferred by adding the two rounded Best et al. Figure 1 labels, or on the fixed
 cofactors.
+
+Both pterin concentrations are therefore conditioned, not freely
+predicted. The dynamics conserve $B_2+B_4$ exactly, so the equilibrium
+pair $(B_2,B_4)$ lies on the one-dimensional surface fixed by the inferred
+360 µM total: given that total, the split between the two forms is
+determined by the TH/DRR balance, which itself depends on the borrowed
+fixed NADPH (330 µM) and NADP (26 µM) inputs and on the inferred DRR rate
+law below. Scoring $B_2=41$ µM and $B_4=319$ µM as two passing targets
+thus double-counts one conserved quantity: at most the split is tested, and
+even the split is conditional on cofactor values and a DRR form that Best
+et al. did not fully specify, so unknown calibration overlap through those
+inputs cannot be excluded. This is why the deduplicated counts in Results
+remove one member of the pterin pair, and why the two pterin passes carry
+an explicit caveat in the headline count.
 
 ## Rate laws
 
@@ -149,8 +172,18 @@ with NADPH $=330$ µM and NADP $=26$ µM fixed at values reported by
 Yao and Kim (2025), because Best et al. do not specify them. The explicit
 bisubstrate product-of-saturations, forward-minus-reverse DRR form is an
 inferred reconstruction assumption: the original gives generic
-two-substrate Michaelis--Menten forms and Table 2 capacities/constants, not
-this complete equation. Alternative DRR forms were not tested.
+two-substrate Michaelis--Menten forms and their Table 2 capacities/constants, not
+this complete equation. Alternative DRR kinetics — for example sequential
+(ordered or random) bisubstrate mechanisms, ping-pong forms, or a
+thermodynamically constrained reversible rate law with a different
+denominator structure — are an **untested structural assumption** of this
+reconstruction: none was implemented or scored, so their effect on the
+pterin split, TH flux and every downstream target is unknown. Agreement
+reported here is agreement conditional on this DRR form; it does not show
+that the original computation used it, and a different admissible DRR form
+could in principle move the pterin targets and any target sensitive to
+$B_4$. This uncertainty is structural, not parametric, and is not captured
+by the ±10% parameter perturbations reported later.
 
 The remaining fluxes are
 
@@ -291,15 +324,29 @@ scored separately. Each target was classified before scoring as:
 - **calibrated**: used by the original authors or this project to choose an
   input;
 - **structural**: algebraically forced by other printed equations/values;
-- **held out**: not fitted, subdivided by whether the outcome had been seen
-  before the protocol freeze, was archived but unseen by the analyst, or was
-  unexposed.
+- **held out, previously exposed**: not fitted in the expanded analysis,
+  but the reconstructed outcome (or a close predecessor of it) had already
+  been computed and seen in earlier project phases before the protocol
+  freeze (21 targets);
+- **held out, archived but unseen**: printed values and archived material
+  existed in the repository, but the analyst had not computed or inspected
+  the reconstructed outcomes before the freeze (four meal targets,
+  A31–A34);
+- **held out, genuinely unexposed**: neither computed nor inspected in any
+  form before the freeze (two Figure 11 targets, A48–A49). Figure 7 panel-D
+  peaks are analogous for the figure analysis: readings were frozen before
+  any panel-D simulation.
 
 The protocol and inventory were committed before the expanded experiments
 ran. Nevertheless, this was not a blind prediction exercise. Most steady
 states, fluxes, half-lives, seed sensitivity and Figure 7 panels B/C had
 been examined in earlier work, and the Figure 7 image had been viewed.
 Panel D model outputs and two Figure 11 targets had not been computed.
+Only the genuinely unexposed class (2 of 52 targets; 2 of the 27 in the
+headline count) supports a prediction-like reading, and it split one pass,
+one fail. The archived-but-unseen meal targets are stronger evidence than
+the previously exposed set but share one protocol and forcing assumptions,
+so their four passes are not four independent confirmations.
 Three amendments were committed before the affected results: two corrected
 the Figure 7 digitizer after preserved validation failures, and one replaced
 an Octave solver that failed at the initial time. Amendments to measurement
@@ -315,8 +362,8 @@ not be converted into an accuracy percentage.
 
 ## Protocol mappings
 
-Several printed outputs require operational choices. Meal simulations used
-blood-tyrosine windows and multipliers preserved in the repository;
+Several printed outputs require operational choices. Table 2 lists the
+complete Figure 7 stimulation and meal-window parameters as implemented;
 "without substrate inhibition" fixed the substrate factor at its wild-type
 steady-state value. Alpha-methyltyrosine was represented by setting TH
 capacity to zero. A bolus was a tenfold extracellular-dopamine jump, with
@@ -325,6 +372,27 @@ from 1 to 3 h$^{-1}$; the "immediately triples" target was scored 60 s
 after the step, and "decline over nine hours" was prespecified as the time
 to complete 90% of the vesicular-store decline. These mappings are
 reconstruction assumptions and are part of what is being tested.
+
+| Protocol | Parameter | Value as implemented |
+|---|---|---|
+| Figure 7, all panels | Genotypes (DAT capacity $d$) | TG 1.5 (12000 µM/h), WT 1.0 (8000), HET 0.5 (4000), KO 0 (0) |
+| Figure 7 panel D | $K_m$ convention | Primary: $K_m$=1.6 µM throughout, including pre-pulse equilibrium; secondary (switch at pulse onset) reported only in repository |
+| Figure 7, all panels | Baseline `fire` before/after pulse | 1 h$^{-1}$; equilibrium recomputed per panel/genotype |
+| Figure 7 panel B | Pulse `fire` | 900 h$^{-1}$ for 0.3 s |
+| Figure 7 panel C | Pulse `fire` | 90 h$^{-1}$ for 0.3 s |
+| Figure 7 panel D | Pulse `fire`; DAT $K_m$ | 900 h$^{-1}$ for 0.3 s; $K_m$ = 1.6 µM (8× the 0.2 µM of panels B/C), `dat_v` unchanged in the prespecified protocol |
+| Figure 7, all panels | Pulse integration | Pulse as separate Radau segment (rtol $10^{-10}$, atol $10^{-13}$ µM); recovery 40 s (250 s for KO) |
+| Figure 7, all panels | Observable / tolerance | Absolute extracellular-DA apex (excess over baseline secondary); pass = within 5% of digitized apex + 0.5 pixel |
+| Figure 7 fitted factor | Release amplitude $s$ | Multiplies pulse `fire` (effective 503.0 h$^{-1}$ in B/D, 50.3 h$^{-1}$ in C, width unchanged); fitted exactly to WT panel-B apex, $s=0.558939$; other 11 peaks unfitted |
+| Meal (Figure 3 targets A31–A34) | Blood-tyrosine windows, repeated for 2 days | 00–07 h at 0.25× (24.25 µM), 07–10 h at 1.75× (169.75 µM), 10–12 h at 0.25×, 12–15 h at 1.75×, 15–18 h at 0.25×, 18–21 h at 3.25× (315.25 µM), 21–24 h at 0.25× (multipliers on `blood` = 97 µM; 24 h cycle, weighted mean multiplier exactly 1) |
+| Meal | Scoring window / variants | Day 2 only ($t\ge24$ h), grid extrema (100 s spacing); TH-flux minimum–maximum; A31/A32 with substrate factor fixed at WT value 0.313613, A33/A34 with substrate inhibition active; autoreceptors on in both |
+| Figure 11 (A48/A49) | Forcing step | `fire` 1 → 3 h$^{-1}$ applied at WT equilibrium (scoring starts at the step, no baseline segment); A48 scored 60 s after step; A49 = time to 90% of vesicular-store decline |
+
+: Complete Figure 7 stimulation and meal-window protocol parameters
+(`experiments/phase12/common.py`, `experiments/phase12/fig7.py`,
+`neurogenesis/protocols.py`). `fire` is a fractional release rate
+(h$^{-1}$), not a spike frequency; no spike-to-release mapping is supplied
+by the original paper. {#tbl:protocols}
 
 ## Figure 7 digitization and hypothesis tests
 
@@ -368,7 +436,7 @@ proof of global structural identifiability.
 
 ## Printed-target replication
 
-Overall, 45 of 52 targets passed and seven failed (Table 2, Figure 2).
+Overall, 45 of 52 targets passed and seven failed (Table 3, Figure 2).
 All six calibrated targets passed, as expected. Fourteen of 19 structural
 targets were consistent; five exposed inconsistencies or approximations in
 the printed record. Among targets that were neither calibrated nor
@@ -394,11 +462,25 @@ overlap through the borrowed cofactors and inferred pterin total is unknown;
 store appears at two rounding levels, bolus targets share a protocol and
 include their ratio, and meal endpoints share forcing assumptions. As a
 secondary sensitivity count—not a replacement for the frozen score—removing
-the qualitative target, one duplicate knockout store, the derived bolus
-ratio and one member of the conserved pterin pair gives 21 passes among 23
-quantitative targets. A stricter count that also removes one member of the
-tyrosine-percentage partition and counts each meal range as one unit gives
-18 of 20. Neither count is an accuracy estimate.
+the qualitative target (A52), one duplicate knockout store (A47, keeping
+A36), the derived bolus ratio (A43) and one member of the conserved pterin
+pair (A02, keeping A01) gives 21 passes among 23 quantitative targets.
+These deduplicated counts are prose sensitivity counts, not outputs of the
+frozen scoring code. A stricter count that also removes one member of the
+tyrosine-percentage partition (A21, keeping A19/A20; A19+A20+A21 = 100% in
+both printed and reconstructed values) and counts each meal range as one
+unit (A31+A32 and A33+A34) gives
+18 of 20. The 25/27 headline and both deduplicated counts (21/23 and
+18/20) inherit every qualification above: they are conditional on the
+borrowed NADPH/NADP inputs, the inferred 360 µM pterin total and the
+inferred DRR form; they mix previously exposed (20/21), archived-but-unseen
+(4/4) and genuinely unexposed (1/2) targets; their tolerances are
+heterogeneous rounding/approximation/phrase rules, not a common error
+model; and deduplication removes named duplicates but cannot remove shared
+protocols, shared forcing assumptions or other correlations. Neither count
+is an accuracy estimate, a probability that the model is correct, or a
+count of independent validations, and none should be quoted without these
+qualifications.
 
 ![Deviation from each printed quantitative target. Colour denotes evidentiary classification; crosses are failures under heterogeneous prespecified tolerances. The qualitative target A52 is omitted, so 51 targets are plotted. Structural failures primarily test consistency of the printed record. Targets are correlated and must not be read as 51 independent validations.](figures/fig1_printed_targets.png){#fig:targets}
 
@@ -449,7 +531,7 @@ ordering was wrong. Overall only six of 11 unfitted peaks passed. The
 prespecified claim that one global factor reproduces Figure 7 therefore
 failed (Figure 3).
 
-![Figure 7 peak amplitudes. Grey bars are digitized printed peaks, orange bars use the printed protocol, and blue bars apply one release-amplitude factor fitted only to wild-type panel B. Panel D was unexposed before its readings were frozen. Green diamonds in panel D are a post hoc exploratory variant, not a prespecified test.](figures/fig2_fig7_crossvalidation.png){#fig:fig7}
+![Figure 7 peak amplitudes. Grey bars are digitized printed peaks, orange bars use the printed protocol, and blue bars apply one release-amplitude factor fitted only to wild-type panel B; the hatched wild-type B bar is the fitted point and is not evidence for the factor. All other blue bars are unfitted. Panel D (shaded) was unexposed before its readings were frozen, and the prespecified fitted-factor prediction fails there. The large black-edged diamonds in panel D are a post hoc exploratory variant (DAT Vmax multiplied by eight at Km 1.6 µM, printed amplitude), selected after seeing the panel-D discrepancy; they are hypothesis-generating only, are not a prespecified test, and must not be read as a successful replication of panel D.](figures/fig2_fig7_crossvalidation.png){#fig:fig7}
 
 Leave-one-in fits reinforce the split. Non-knockout B/C fits clustered at
 $s\approx0.554$--0.559, panel-C knockout required 0.244, and panel D
@@ -496,7 +578,7 @@ replication.
 ## Specification inconsistencies
 
 Several disagreements are forced by printed arithmetic and should not be
-counted as reconstruction failures (Table 3). They range from exact
+counted as reconstruction failures (Table 4). They range from exact
 contradictions to approximations, likely unit misprints and unexplained
 choices. We do not infer misconduct, and not every item is necessarily an
 error in the original computation.
@@ -529,11 +611,15 @@ independent biological validation and does not test the pterin, tyrosine,
 pool or HVA dynamics.
 
 Yao and Kim state that their reduced wild-type vesicular store is 99.9% of
-their full-model value. Their reduced value divided by our full-model value
-was 99.991%, outside the prespecified 99.9% ±0.05 percentage-point band, so
-that criterion failed. Their unpublished full-model value may differ
-slightly; the cause is unresolved. Their reduced genotype stores were
-98.79, 80.96, 59.42 and 11.51 µM. Using the original printed precision,
+their full-model value. Recomputed from the unrounded committed outputs
+(`results/phase-1.2/ed/d2_reduced_vs_full.csv`), their reduced value
+80.9585650780887 µM divided by our full-model value 80.96621304812626 µM is
+99.99055412159016%, outside the prespecified 99.9% ±0.05 percentage-point
+band (99.85–99.95%) by 0.041 percentage points, so that criterion failed;
+this is not an artefact of rounding the ratio. Their unpublished full-model
+value may differ slightly; the cause is unresolved. Their reduced genotype
+stores (unrounded) were 98.7938247819064, 80.9585650780887,
+59.4204687365699 and 11.5134952195629 µM. Using the original printed precision,
 two fall outside rounding intervals, whereas the full reconstruction rounds
 to all four. Under these assumptions, the printed stores therefore carry
 information about retained tyrosine/pterin dynamics and favour the full
@@ -565,8 +651,25 @@ outcome is inferred from it.
 At ±10% perturbations, five parameters caused no loss of a previously
 passing target: product-inhibition constant $K_{i,C}$, DRR
 $K_{\mathrm{DRR,BH4}}$, extracellular catabolism capacity and affinity, and
-HVA loss. This precise statement does not mean those parameters move no
-output, are globally irrelevant, or are structurally non-identifiable.
+HVA loss ($k_{\mathrm{HVA}}$ = `loss_h` = 3.45 h$^{-1}$). This precise
+statement does not mean those parameters move no output, are globally
+irrelevant, or are structurally non-identifiable. For HVA loss in
+particular the correct interpretation is narrow: HVA is a terminal sink in
+this system — no other state's equation depends on $H$ — and no scored
+target is an HVA concentration or half-life target that a ±10% change in
+$k_{\mathrm{HVA}}$ could move across its tolerance (the printed HVA
+half-life statement is a structural target that already fails by orders of
+magnitude; see Table 4). The equilibrium HVA concentration itself scales
+inversely with $k_{\mathrm{HVA}}$, so the parameter is strongly determined
+by any HVA measurement and completely undetermined by this target
+inventory. "No target lost at ±10%" therefore reports an absence of
+constraining evidence in the printed outputs, not evidence that the HVA
+parameter value is correct, irrelevant, or non-identifiable in principle.
+The same caution applies differently to the other four: extracellular
+catabolism capacity/affinity move their flux target with elasticity near
+one but that target's rounding tolerance is coarse (±25% relative), while
+$K_{\mathrm{DRR,BH4}}$ and $K_{i,C}$ are genuinely weak locally because the
+relevant concentrations sit far from those constants.
 Product inhibition is nevertheless weakly constrained by the printed
 inventory. Cofactor perturbations of ±10% lost only the two pterin targets,
 while the much larger 50/50 µM ablation disrupted many outputs; dependence
@@ -653,7 +756,7 @@ distinct; that judgement cannot be settled by the authors.
 
 Finally, matching printed outputs does not identify the underlying biology.
 Several parameters are calibrated, phenomenological or undocumented; five
-are locally unconstrained by the target inventory at ±10%; and the Jacobian
+cause no loss of a passing target at ±10% (for differing reasons; see Results); and the Jacobian
 analysis leaves many local null directions. The model remains a
 single-terminal, normalized-volume system. Whole-tissue measurements cannot
 test it without measured terminal density and an aggregation model. No
@@ -664,9 +767,11 @@ disease, treatment or clinical implication follows from this replication.
 1. **Partial and conditional replication.** Figure 7 and one Figure 11
    operationalization failed; NADPH/NADP and pterin total are reconstructed
    inputs; original code and initial conditions are unavailable.
-2. **Prior exposure and correlation.** Most targets were seen before the
-   expanded protocol was frozen. Duplicates, shared protocols and conserved
-   quantities mean pass counts are not independent validations.
+2. **Prior exposure and correlation.** Of the 27 headline targets, 21 were
+   previously exposed, four were archived but unseen (one shared meal
+   protocol), and only two were genuinely unexposed (one pass, one fail).
+   Duplicates, shared protocols and conserved quantities mean the 25/27
+   and 18/20 counts are not independent validations or blind predictions.
 3. **Heterogeneous tolerances.** Rounding, approximate-prose and phrase
    tolerances encode editorial judgements about printed precision, not a
    unified statistical error model.
@@ -676,8 +781,12 @@ disease, treatment or clinical implication follows from this replication.
 5. **Protocol mappings.** Meal windows, TH block, bolus definition,
    fire-to-frequency mapping and Figure 11 timing are assumptions.
 6. **Inferred equations and parameters.** The DRR form is inferred;
-   alternative forms were not tested. Many parameters are calibrated,
-   selected, phenomenological or undocumented.
+   alternative DRR kinetics are an untested structural assumption whose
+   effect is unknown and is not captured by parameter perturbations. Both
+   pterin concentrations are conditioned on the inferred conserved total
+   and borrowed cofactors. Many parameters are calibrated, selected,
+   phenomenological or undocumented; HVA loss is unconstrained by this
+   target inventory (no HVA target), which is not evidence about its value.
 7. **Local identifiability only.** Ablations and Jacobian ranks depend on
    target selection, perturbation size, scaling and threshold.
 8. **Cross-implementation scope.** Yao and Kim comparison clamps two states
@@ -796,13 +905,13 @@ Printed and reconstructed values are transcribed from `results/phase-1.2/ea/targ
 
 | ID | Printed | Reconstructed | Rule | Result | Classification |
 |---|---:|---:|---|---|---|
-| A01 | 41 | 40.8552 | T1 | PASS | HELD-OUT (exposed) |
-| A02 | 319 | 319.145 | T1 | PASS | HELD-OUT (exposed) |
+| A01 | 41 | 40.8552 | T1 | PASS | HELD-OUT (exposed); CALIBRATION-OVERLAP (unknown, via cofactors/pterin total) |
+| A02 | 319 | 319.145 | T1 | PASS | HELD-OUT (exposed); CALIBRATION-OVERLAP (unknown, via cofactors/pterin total) |
 | A03 | 126 | 125.703 | T1 | PASS | HELD-OUT (exposed) |
 | A04 | 0.36 | 0.355861 | T1 | PASS | HELD-OUT (exposed) |
-| A05 | 2.65 | 2.64695 | T1 | PASS | CALIBRATED (Best chose MAT Vmax for cda 2-3 uM) |
-| A06 | 81 | 80.9662 | T1 | PASS | CALIBRATED (k_out for 97% storage |
-| A07 | 0.002 | 0.00202368 | T1 | PASS | CALIBRATED (autoreceptor reference normalised to WT eda) |
+| A05 | 2.65 | 2.64695 | T1 | PASS | CALIBRATED (Best chose MAT Vmax for cytosolic DA 2–3 µM) |
+| A06 | 81 | 80.9662 | T1 | PASS | CALIBRATED (leak chosen for 97% storage) |
+| A07 | 0.002 | 0.00202368 | T1 | PASS | CALIBRATED (autoreceptor reference normalised to WT extracellular DA) |
 | A08 | 27.3 | 27.2992 | T1 | PASS | HELD-OUT (exposed) |
 | A09 | 27.3 | 27.2992 | T1 | PASS | STRUCTURAL (= TH at steady state) |
 | A10 | 27.3 | 27.2992 | T1 | PASS | STRUCTURAL (= TH at steady state) |

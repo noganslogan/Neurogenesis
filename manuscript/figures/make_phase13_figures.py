@@ -102,16 +102,22 @@ def fig7():
         gs=("TG","WT","HET","KO"); x=np.arange(4); w=.22
         ax.bar(x-w,[float(get("H0",p,g)["reading_uM"]) for g in gs],w*.92,color=INK2,label="digitized printed peak")
         ax.bar(x,[float(get("H0",p,g)["model_abs_peak_uM"]) for g in gs],w*.92,color=ORANGE,label="printed protocol")
-        ax.bar(x+w,[float(get("H1",p,g)["model_abs_peak_uM"]) for g in gs],w*.92,color=BLUE,label="fitted amplitude s")
+        bars=ax.bar(x+w,[float(get("H1",p,g)["model_abs_peak_uM"]) for g in gs],w*.92,color=BLUE,label="fitted amplitude s (unfitted peaks)")
+        if p=="B":
+            bars[1].set_hatch("///"); bars[1].set_edgecolor("white")
+            ax.annotate("fitted\n(not evidence)",(1+w,float(get("H1",p,"WT")["model_abs_peak_uM"])),fontsize=6,ha="center",va="bottom")
         if p=="D":
+            ax.set_facecolor("#fdf3e3"); ax.set_ylim(0,4.1)
             xv=[float(r["model_abs_peak_uM"]) for r in x1 if r["vmax_multiplier"]=="8.0" and r["s"]=="1.0"]
-            ax.plot(x,xv,"D",color=AQUA,ms=6,mec="white",label="exploratory Vmax×8 (post hoc)")
+            ax.plot(x,xv,"D",color=AQUA,ms=9,mec="black",mew=1.1,label="POST HOC exploratory Vmax×8 (not prespecified)")
+            ax.text(.5,.96,"exploratory diamonds:\npost hoc, hypothesis-generating only",transform=ax.transAxes,fontsize=6.5,ha="center",va="top",
+                    bbox=dict(boxstyle="round,pad=0.3",fc="white",ec=AQUA,alpha=.9))
         ax.set_xticks(x); ax.set_xticklabels(gs)
         ax.set_title({"B":"B: fire 900/h, Km 0.2 µM","C":"C: fire 90/h, Km 0.2 µM",
                       "D":"D: fire 900/h, Km 1.6 µM\n(unexposed)"}[p],fontsize=8.5,loc="left")
         if p=="B": ax.set_ylabel("Peak extracellular DA (µM)")
     handles,labels=axes[2].get_legend_handles_labels()
-    fig.legend(handles,labels,fontsize=6.8,frameon=False,loc="lower center",ncol=4,bbox_to_anchor=(.5,-.03))
+    fig.legend(handles,labels,fontsize=6.8,frameon=False,loc="lower center",ncol=2,bbox_to_anchor=(.5,-.06))
     fig.suptitle("One fitted release amplitude is consistent with B/C except C-KO, but fails D",x=.01,ha="left",fontsize=10)
     fig.tight_layout(rect=(0,.08,1,.94)); save(fig,"fig2_fig7_crossvalidation")
 
