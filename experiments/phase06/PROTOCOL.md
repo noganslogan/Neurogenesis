@@ -226,4 +226,40 @@ A held-out test needs a preparation outside this benchmark with a measured trans
 
 ## Erratum after freeze
 
-*None at the time of freezing.* Any later entry is dated, states which model evaluations preceded it, and cannot change a claim, band, prior, rule or decision row.
+*None at the time of freezing (03d8008).* Every later entry is dated, states which model evaluations preceded it, and cannot change a claim, band, prior, rule or decision row.
+
+### Erratum 1 • 10 December 2026 • written after the engine, gates and scorer were coded and before the frozen grid was run
+
+**Model evaluations that preceded this entry (all of them; none was scored against a claim).**
+
+1. *Identity checks while writing `engine.py`.* The reduction identity, the closed-form subsystem against its ODE, the exact frozen-refill identity (S1), equal-product trajectories (S4) and the first window against the Stage A `advance` integrator. Only residuals between two computations of the same quantity were printed.
+2. *The arm catalog was built for the three bath variants* to test the R1 solves. The solved multipliers and the arms whose target lies outside its bounds were printed. These are calibration outputs, not claim values, but they have been seen: in bath ×10 and ×100 several store-setter arms are unreachable.
+3. *A smoke run of `run.py --smoke`* (arms `control`, `datx0.5`, `xd_s1800_p3600`; bath ×1; 120 s) wrote to a scratch directory outside the repository. The gate lines and the replay residuals it printed were read; they compare two computations. The scorer was run on that scratch output with its output redirected to a file that was not read, only the exit status was checked. No claim value, store ratio, fraction or ratio of the model was read, and none was written to the repository.
+4. *The unit tests of `tests/test_phase06_engine.py`* run the control and one DAT lesion for two drive values to test file shapes and identities. No benchmark value is asserted in any Phase 0.6 test.
+
+**Gate tolerances that the identity checks showed to be below the integrator's noise.** Both failures were found in step 1 before any grid existed, and both stay in `gates.json` (`passed_frozen`).
+
+* *Gate 2, second statement (Stage A `advance` on the control, frozen 1e-9 relative).* Measured 1.4e-9 at m = 640 (about 6e-12 at m = 20 and 9e-12 at m = 160). The two runs integrate different accumulator sets (11 and 14 state variables) at rtol 2e-9, so LSODA's step sequences differ and agreement is at the level of the tolerance. Adopted: 1e-8 relative, about 5 × rtol.
+* *Gate 3, second statement (equal (N, h, f₀) products, frozen 1e-12 on trajectories).* Measured 9e-12. The two hazard-times-fraction products differ by rounding at 1e-16, which the adaptive stepper amplifies to about 1e-11. Adopted: the nine right-hand sides agree to 1e-14 relative (the algebraic identity) and the trajectories to 1e-8.
+
+Every other gate keeps its frozen tolerance. A gate that fails in the run stops scoring (`score.py` refuses a run directory whose `gates.json` holds a failed gate).
+
+**Readings made explicit while writing the scorer (none changes a claim, band, prior, rule or decision row).**
+
+* *Bands are closed intervals.* A value on a band end is MET.
+* *The counted claims.* T, P and H use the claims "that apply to the arm": K1 and K11 for mapping-P arms, K1A and K11A for A-target arms (rule R1 at the A target), K12 for extension arms only. The other member of each pair is evaluated and reported in `claims.csv` with `counted = False`. H is taken over the HELD claims among the counted ones that are MET or NOT MET.
+* *Condition R of a claim.* K3, K7R, K9, K10, K11 (K11A), K12 and K13 use the condition R at the arm's r*. r* is chosen from K9, K10 and K11 (K11A) only (rule R3), so K3 and K7R stay held out of the choice.
+* *Values of K12 and K13.* MET iff the quantity lies inside its band in each of C, I and R(r*); the value written is the largest E₄/E₁ (K12) and the F₄/F₁ farthest from 1 (K13).
+* *Missing data.* A needed condition that failed a numerical gate gives NOT EVALUABLE. A needed condition whose calibration (pore rate or onset fraction) did not converge inside its bounds gives NOT MET, the reading of the parenthesis in the claims paragraph. An arm whose R1 target lies outside its bounds in a bath variant is UNREACHABLE there: listed with the stated range, not integrated, given no T and left out of that variant's rankings.
+* *Experiment B.* The unchanged reference is run as an extra arm `control` in each bath variant, not one of the 67 arms. Q1 reads its K4 and K6 at m_cal; its E2 to E4 are NOT EVALUABLE.
+* *Q2 to Q4.* The ranked set is every arm that is not a grid arm plus, for each grid family (dat, th, auto, vmat, km, leak), the severity of highest T at λ = 0, ties to the lowest P and then to the first in catalog order. The class leading at a λ is the set of classes of all arms within 0.5 claims of the top T_λ; one class leading at all four λ is "robustly best". Q3 reads every C1 grid arm literally and also lists the subset with a DAT multiplier below 1. Necessity of DAT in a combination compares it with the arm of the same components without DAT (`without_dat` in `systems.csv`, for example `dat0.5+xd` against `xd_s1800_p3600`).
+* *NG-H5 row.* Uses the DAT arms with a multiplier below 1. The gain arms ×1.25 and ×1.5 are sensitivities of the grid, and an over-expressed transporter is not a DAT insufficiency, so a success of a gain arm cannot support the hypothesis. A DAT-only arm that meets E1 to E4 counts as one in which DAT is necessary.
+* *Rescue E.* "Fully rescues" and the degeneracy statement are evaluated at r = 1 (the component restored completely); every r is written to `rescue.csv`. The observables are F₄/F₁, V₄⁻/V₁⁻ and, for extension arms, E₄/E₁.
+* *Scenarios.* D and E run at the arm's m_cal of the primary cell. In every condition R of a scenario the onset fraction x₀ is solved to the printed iron-replete first-stimulation fraction 0.54, rescue of the exocytotic component interpolates that target between the iron-deficient and control values, and the other rescues keep 0.61. A draft of `cells.py` used the control's 0.56 for D6; it was changed to 0.54 before any scenario was run so that every condition R is calibrated alike.
+* *Robustness* counts every grid multiplier, not only m_cal, with r* chosen by rule R3 at each; the primary verdicts use m_cal only.
+* *Surprises.* Every counted claim of every arm that has a frozen prior; calibration targets (a dash in the priors table) and K1, K1A where they are FIT are skipped; K13 is evaluated for reference arms.
+* *Reference-only multiplier.* The multiplier at which the control releases 56% of its pool in the first window is found by `brentq` on the log multiplier with first-window integrations and written to `reference_drive.csv` for each bath variant. It is not used for scoring.
+* *Equilibria.* `neurogenesis.model.equilibrium` returns only when the absolute rate residual is below 1e-8 µM/h and raises otherwise; a condition that cannot be equilibrated is a numerical failure of that run.
+* *Replays.* Radau and BDF for every arm that has a drive multiplier; DOP853 for `control`, `datx0.5`, `thx0.5`, `vmatx0.5`, `xb_s1800`, `xd_s1800_p3600`, `dat0.5+xd`; the rtol 2e-11 replay for `control`, `datx0.5`, `thx0.5`, `autox2`, `vmatx0.5`, `kmx2`, `leakx2`, `xd_s1800_p3600`. Each compares V_n⁻, G_n and F_n of the conditions C, I, R0.25, R0.5 and R0.75 at the primary cell's m_cal.
+
+**Additions.** `RESCUE_DEGENERATE = 0.2` in `protocol_constants.py` (the value printed in the scenarios paragraph). Raw files besides those listed in the outputs paragraph: `scenario_schedules.csv`, `reference_drive.csv`, `drive_selection.json`, `gate8_scorer_tests.log`. Files written by the scorer besides those listed: `severity_table.csv`, `surprises.csv`, `score_manifest.json`; `observables.csv`, `scenarios.csv` and `rescue.csv` are derived from the raw files by the scorer. Applicability variants are 3 bath variants × 2 schedule readings.

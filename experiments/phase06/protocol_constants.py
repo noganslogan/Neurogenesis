@@ -58,6 +58,7 @@ TAU_PARAM_H = (2., 6., 12., 24., 48., 96.)           # D6b: first-order recovery
 OBSERVE_H = 24.                                      # repletion duration in the paper
 RESCUE_FULL = 0.8                                    # rescue fraction at which an observable counts as restored
 RESCUE_MIN_DEV = 0.02                                # smaller deviations are not rescuable
+RESCUE_DEGENERATE = 0.2                              # rescue vectors closer than this in every observable are degenerate
 
 # ---------------------------------------------------------------- claim bands, point +/- 2 SE of the SEM reading
 BANDS = {
