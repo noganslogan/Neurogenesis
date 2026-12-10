@@ -118,13 +118,15 @@ balance equations); autoreceptor Ki is blank in Best Table 2; compartment
 volumes, Fig 7D Km timing, and the original MATLAB code/solver/raw traces
 were never recovered.
 
-### 3.6 MEDIUM — release metadata was incomplete (FIXED, with one assumption)
+### 3.6 MEDIUM — release metadata was incomplete (FIXED; version now owner-approved)
 CITATION.cff had no version/date/DOI; no `.zenodo.json` or release notes
 existed; REDISTRIBUTION.md self-describes as "not a completed release-content
 audit". This audit added version/date to CITATION.cff, a `.zenodo.json`, and
-release notes. **Version 0.3.0 is an auditor assumption** — no version was
-documented anywhere in the repo — and no DOI exists until Zenodo mints one
-at deposit.
+release notes. Version 0.3.0 was initially an auditor assumption — no
+version was documented anywhere in the repo — but **the owner approved
+version 0.3.0 on 2026-12-10** (finalization round), so it is now the
+owner-approved release version. No DOI exists until Zenodo mints one at
+deposit; the DOI must still be added to CITATION.cff after minting.
 
 ### 3.7 MEDIUM — environment/pin inconsistency
 Lock states Python 3.12.16; archived runs used 3.12.x, 3.13.5 and 3.13.18 in
@@ -132,12 +134,20 @@ different places; this audit used 3.12.3. Package pins held in every case
 checked, but "pinned environment" claims must be scoped to package versions,
 not interpreter patch level.
 
-### 3.8 LOW — documented instructions have reproducibility friction
+### 3.8 LOW — documented instructions had reproducibility friction (overwrite FIXED in finalization)
 README reproduction writes outputs to `/tmp/...`; the Phase 0.3 command
-overwrites `results/phase-0.3/reconstruction_check.csv` in place, against the
+overwrote `results/phase-0.3/reconstruction_check.csv` in place, against the
 repo's own AGENTS.md fresh-destination rule (this audit preserved the
 archived file and restored it after each run). An external researcher
-following the docs literally will dirty a historical result file.
+following the docs literally would dirty a historical result file.
+**Finalization fix (2026-12-10, owner-ordered):** the script now defaults
+to the fresh destination `results/phase-0.3/reproduction-rerun.csv`, takes
+`--output` for an explicit fresh path, and refuses (exit code 2) to write
+the historical CSV unless `--force` is also given; a guard test was added
+(`tests/test_phase03_output_guard.py`). Verification: the archived CSV
+sha256 was unchanged after the finalization run and the new output
+reproduced the verified values (see the finalization addendum, section 7).
+The `/tmp/...` paths elsewhere in the README were not changed.
 
 ### 3.9 LOW — failed/premature runs preserved
 An auditor test run started before the venv finished installing (missing
@@ -172,8 +182,9 @@ CSV overwrite in §3.8.
 
 ## 6. Unresolved issues list (owner decision required before any tag/release)
 
-1. Confirm or change the assumed version **0.3.0**; mint the Zenodo DOI at
-   deposit and add it to CITATION.cff.
+1. ~~Confirm or change the assumed version **0.3.0**~~ — RESOLVED
+   2026-12-10: the owner approved version **0.3.0**. Remaining: mint the
+   Zenodo DOI at deposit and add it to CITATION.cff.
 2. Figure 7 amplitude/peak-timing discrepancy (§3.3) — unresolved.
 3. No held-out biological validation; NG-005 identifiability (§3.4).
 4. Conditional inputs: Yao & Kim cofactors, inferred seed/pterin total,
@@ -182,6 +193,10 @@ CSV overwrite in §3.8.
    report-only; fixing the reference code was out of audit scope.
 6. Fig 7A underlying third-party panel permissions not established —
    exclude separate panel images from any distribution (Appendix).
+   Finalization (2026-12-10): the separable files that could carry such
+   panels are excluded from release archives via `.gitattributes`
+   export-ignore; see section 7. No separate Fig 7A panel image file
+   exists in the repository (see section 7 for the precise scope).
 7. West 2024 workbook is present in this branch
    (`evidence/validation/West2024-Mouse_Data.xlsx`, CC0) — attribution in
    Appendix; its pilot status (§3.4) stands.
@@ -572,3 +587,94 @@ must **not** be treated as covered by the project BSD-3-Clause licence.
 | `tools/audit_sbml.py` | Original project material | BSD-3-Clause, © 2026 Noah Logan, to the extent the owner holds rights (docs/REDISTRIBUTION.md) |
 | `tools/digitize.py` | Original project material | BSD-3-Clause, © 2026 Noah Logan, to the extent the owner holds rights (docs/REDISTRIBUTION.md) |
 | `tools/fig7_time_probe.py` | Original project material | BSD-3-Clause, © 2026 Noah Logan, to the extent the owner holds rights (docs/REDISTRIBUTION.md) |
+## 7. Finalization addendum (2026-12-10, owner-ordered)
+
+Owner decisions and orders executed in this round: version **0.3.0
+approved by the owner on 2026-12-10** (no longer an auditor assumption;
+the Zenodo DOI is still to be added to CITATION.cff after minting); fix
+the historical-output overwrite; document the auxiliary solver's DAT-zero
+limitation prominently; exclude uncleared third-party materials from the
+release archive; confirm the second clean-clone reproduction; preserve
+every finding, failure, correction and log; commit and push to
+`release/phase-0.3-verification` only; no release, no tag.
+
+### 7.1 Historical-output overwrite — FIXED and verified
+`experiments/phase03/reconstruction_check.py` previously wrote
+`results/phase-0.3/reconstruction_check.csv` unconditionally. It now:
+defaults to the fresh destination `results/phase-0.3/reproduction-rerun.csv`;
+accepts `--output <path>`; and refuses (exit code 2, message on stderr) to
+write the historical archived CSV unless `--force` is also given.
+`experiments/phase03/README.md` documents the new behaviour. A guard test
+was added (`tests/test_phase03_output_guard.py`, 4 tests), bringing the
+suite from 38 to **42 tests, all passing** in the finalization run
+(`verification-logs/finalization-tests.log`, exit 0).
+Verification: archived CSV sha256 before the finalization run
+`9af3052ac01bc6c8b206ecd5efedd5f4643f22ea0fd1118ffa1109038c6b94b5` and
+**identical after** both the default run and the refused historical-path
+run (`verification-logs/finalization-historical-csv-sha256.txt`,
+`finalization-reconstruction-default.log`,
+`finalization-reconstruction-refusal.log` / `.exit` = 2). The default run's
+fresh output (`reproduction-rerun.csv`, sha256
+`1013338f23f33279cec14c7efe8250db59b7544ada6a96ca09f7465e8531699f`)
+reproduced all four values with maximum relative deviation
+**0.489365%** (DAT+/−), matching the verified result in section 1, and the
+output still carries the NG-011 retraction / NG-013 notice.
+
+### 7.2 Auxiliary algebraic solver limitation — documented prominently
+Section 3.2 above stands unsoftened. In this round the limitation was
+additionally documented: (a) in this report (section 3.2 and this
+addendum); (b) as a dedicated "Known limitation — auxiliary algebraic
+solver" section in `docs/release/RELEASE_NOTES.md`; (c) as a highlighted
+note in `docs/REPRODUCTION_SUMMARY.md`; and (d) as documentation-only
+docstrings in `neurogenesis/checks.py` (module docstring and the
+`reduced_equilibrium()` docstring). No logic, equations or parameters in
+`checks.py` were changed. Summary of the limitation: auxiliary
+nominal-point cross-check only; **fails at DAT 0.0** with
+`ValueError: f(a) and f(b) must have different signs` (redox brentq
+bracket); hard-coded pterin total 360; nominal-only cytosolic-DA bracket;
+unguarded singularity at q = aadc_v.
+
+### 7.3 Uncleared third-party materials — archive exclusion
+Mechanism: `.gitattributes` `export-ignore` (respected by `git archive`
+and by GitHub source tarballs/zips), which excludes files from release
+archives **without deleting them from the repository or its history**.
+Precise finding, verified by file inventory on 2026-12-10: **no separate
+Figure 7A panel image file exists in this repository.**
+`evidence/figure_readings.csv` contains only the 7B / 7C / 7D series, and
+`experiments/phase02a/figure7.py` extracts only the Best et al. model
+panels (B/C/D) from the archived PDF. The uncleared Fig 7A underlying
+third-party panels exist **only embedded in `evidence/Best2009.pdf`**,
+which is distributed intact under that article's CC BY 2.0 licence and
+therefore remains in the archive — the archive exclusion covers what is
+separable, and no separable panel file was fabricated for the sake of an
+exclusion listing. `.gitattributes` therefore export-ignores every
+separable path by which Fig 7A panel material could be distributed
+(`evidence/fig7a-panels/**`, `evidence/figure7a-panels/**`,
+`evidence/fig-7a/**`, `**/*fig7a*`, `**/*figure7a*`, `**/*fig-7a*`,
+`**/*figure-7a*`); `git check-attr` confirms `export-ignore: set` for a
+representative panel path and `unspecified` (i.e. included) for the
+cleared materials. Archive verification (after the finalization commit)
+is recorded in `verification-logs/finalization-git-archive-listing.txt`:
+the archive contains `evidence/Best2009.pdf` (CC BY 2.0),
+`evidence/MODEL1502230000_url.xml` (CC0) and
+`evidence/validation/West2024-Mouse_Data.xlsx` (CC0), and contains no
+file matching the Fig 7A panel patterns. The exclusion list is also
+stated in `docs/release/RELEASE_NOTES.md`.
+
+### 7.4 Second clean-clone reproduction — confirmed in this round
+A fresh clone of the finalized local branch, with a fresh venv and
+documented commands only, was run after the finalization commit; its
+outcome (install, 42/42 tests, reproduction with the historical CSV
+untouched, retraction notice, archive exclusion) is appended to
+`docs/release/SECOND_CLONE.md` in a follow-up commit, preserving the
+earlier round's record unedited. That earlier record's conclusion also
+stands confirmed: the original second-clone pass reproduced 38/38 tests
+and the 0.489365% maximum deviation from commit `01b2642`.
+
+### 7.5 Preservation
+No audit finding, failure record, correction or execution log from any
+round was deleted or softened in finalization. The premature
+incomplete-venv test failure, the solver cross-check failed attempts and
+the DAT-0 crash log, and the previous round's push-failure record (in the
+audit handoff) all remain. New finalization logs are under
+`docs/release/verification-logs/finalization-*`.
