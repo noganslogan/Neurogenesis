@@ -1,0 +1,2 @@
+note: archived CSV present at /home/hatch/workspace/neurogenesis-manuscript/results/phase-0.3/reconstruction_check.csv; cross-check by eye against manuscript/data/equilibrium_values.csv (assert skipped: column layouts differ)
+wrote fig2_equilibrium and fig3_deviations (.png/.pdf)

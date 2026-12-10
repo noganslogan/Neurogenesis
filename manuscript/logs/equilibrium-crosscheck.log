@@ -1,0 +1,6 @@
+DAT-tg recomputed dev= 0.006963 archived dev= 0.006962596616479149
+WT recomputed dev= -0.041712 archived dev= -0.041712286263872064
+DAT+/- recomputed dev= 0.489364 archived dev= 0.48936492559172384
+DAT-/- recomputed dev= 0.297623 archived dev= 0.2976242800296235
+max abs deviation % (archived full precision) = 0.489365
+CROSSCHECK PASS: manuscript data matches archived CSV; max deviation 0.489365%

@@ -1,0 +1,6 @@
+DAT-tg dev= 0.006963
+WT dev= -0.041712
+DAT+/- dev= 0.489364
+Traceback (most recent call last):
+  File "<stdin>", line 10, in <module>
+AssertionError: {'condition': 'DAT-/-', 'dat_fraction': '0.0', 'published_vda_uM': '11.4', 'reconstructed_vda_uM': '11.433929', 'relative_deviation_percent': '0.297624'}
