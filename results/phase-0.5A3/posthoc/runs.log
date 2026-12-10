@@ -1,0 +1,4 @@
+git HEAD: a031c160982f223cd474775a343644b822c983c7
+command: /tmp/claude-0/s/276044616672/scratchpad/venv/bin/python -m experiments.phase05a3.posthoc_runs
+python 3.13.18 numpy 2.3.5 scipy 1.17.0
+
