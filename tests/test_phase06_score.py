@@ -424,7 +424,16 @@ class ScorerFiles(unittest.TestCase):
         R.write_csv(tmp / 'calibrations.csv', R.calibration_rows(cells))
         R.write_csv(tmp / 'failures.csv', [dict(arm='', bath='', period='', m='', cond='', error='none')],
                     ['arm', 'bath', 'period', 'm', 'cond', 'error'])
+        (tmp / 'gates.json').write_text(json.dumps(self.gates()))
         return cells
+
+    @staticmethod
+    def gates(failed=(), failed_frozen=('2b',)):
+        """A gate record: `failed` did not pass at the recorded tolerance, `failed_frozen` only at the frozen one."""
+        names = ('8', '1a', '2a', '2b', '3a', '3b', '1b', '4', '5', '6-Radau', '7')
+        return [dict(gate=g, name='synthetic', passed=g not in failed, measured=0., tolerance=1.,
+                     frozen_tolerance=1., passed_frozen=g not in failed and g not in failed_frozen, detail='')
+                for g in names]
 
     def test_round_trip_is_lossless(self):
         with tempfile.TemporaryDirectory() as tmp:
@@ -437,6 +446,33 @@ class ScorerFiles(unittest.TestCase):
                 self.assertEqual(a[k], b[k], k)
             self.assertIsNone(back[('datx0.5', 1., 120.)]['obs']['80']['C']['Ebar'])
             self.assertEqual(back[('xd', 1., 120.)]['calib']['80']['I']['status'], 'ok')
+
+    def test_a_failed_gate_stops_scoring(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            self.make_run(tmp)
+            (Path(tmp) / 'gates.json').write_text(json.dumps(self.gates(failed=('3a',))))
+            with self.assertRaises(SystemExit) as cm:
+                S.write_all(tmp)
+            self.assertIn('3a', str(cm.exception))
+            self.assertFalse((Path(tmp) / 'verdict.json').exists())
+
+    def test_a_run_without_its_gate_record_is_not_scored(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            self.make_run(tmp)
+            (Path(tmp) / 'gates.json').unlink()
+            with self.assertRaises(SystemExit):
+                S.write_all(tmp)
+            self.assertFalse((Path(tmp) / 'claims.csv').exists())
+
+    def test_a_gate_that_passed_only_at_an_adopted_tolerance_is_scored_and_listed(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            self.make_run(tmp)
+            (Path(tmp) / 'gates.json').write_text(json.dumps(self.gates(failed_frozen=('2b', '3b'))))
+            self.assertEqual(S.write_all(tmp), 0)
+            man = json.loads((Path(tmp) / 'score_manifest.json').read_text())
+            self.assertEqual(man['gates_failed'], [])
+            self.assertEqual(man['gates_failed_at_frozen_tolerance'], ['2b', '3b'])
+            self.assertIn('gates.json', man['inputs'])
 
     def test_end_to_end_writer_on_synthetic_run(self):
         with tempfile.TemporaryDirectory() as tmp:

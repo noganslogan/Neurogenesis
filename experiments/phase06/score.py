@@ -646,6 +646,25 @@ def sha256(path):
     return hashlib.sha256(Path(path).read_bytes()).hexdigest()
 
 
+def read_gates(run):
+    """The gate records of a finished run; a run without `gates.json` is not scored."""
+    path = Path(run) / 'gates.json'
+    if not path.exists():
+        raise SystemExit(f'refusing to score {run}: gates.json is missing')
+    return json.loads(path.read_text())
+
+
+def failed_gates(gates):
+    """(names of the gates that did not pass at their recorded tolerance, names that failed the frozen one).
+
+    `passed` is the reading of Erratum 1 (gates 2b and 3b at the adopted tolerances); `passed_frozen` is the
+    outcome at the tolerances printed at the freeze. The first list stops scoring; both are written to
+    `score_manifest.json`, so a gate that passed only at an adopted tolerance stays visible.
+    """
+    return ([g['gate'] for g in gates if not g['passed']],
+            [g['gate'] for g in gates if not g.get('passed_frozen', g['passed'])])
+
+
 # ------------------------------------------------------------------------------------ scenarios, rescue, robustness
 
 def _parse_rescue(name):
@@ -797,6 +816,9 @@ def write_all(run, out=None):
     """Score a finished run directory once and write every scorer output next to the raw files."""
     run = Path(run)
     out = Path(out) if out else run
+    failed, failed_frozen = failed_gates(read_gates(run))
+    if failed:
+        raise SystemExit(f"refusing to score {run}: gate(s) failed: {', '.join(failed)}")
     cells, systems = read_cells(run)
     scen = read_scenario_runs(run)
     band = {reading: bands(reading) for reading in ('SEM', 'SD19')}
@@ -879,8 +901,10 @@ def write_all(run, out=None):
         bands_sd19={k: list(v) for k, v in band['SD19'].items()})
     (out / 'verdict.json').write_text(json.dumps(clean(verdict), indent=1) + '\n')
     manifest = dict(score_sha256=sha256(__file__), constants_sha256=sha256(Path(K.__file__)),
+                    gates_failed=failed, gates_failed_at_frozen_tolerance=failed_frozen,
                     inputs={n: sha256(run / n) for n in ('systems.csv', 'schedules.csv', 'calibrations.csv',
-                                                          'failures.csv', 'scenario_schedules.csv')
+                                                          'failures.csv', 'scenario_schedules.csv', 'gates.json',
+                                                          'run_manifest.json')
                             if (run / n).exists()})
     (out / 'score_manifest.json').write_text(json.dumps(manifest, indent=1) + '\n')
     print(f"scored {len(arms_rows)} arm cells, {len(claim_rows)} claim rows; surprises {len(surprise_rows)}")

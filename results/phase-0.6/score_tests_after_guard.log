@@ -1,0 +1,47 @@
+test_a_failed_gate_stops_scoring (tests.test_phase06_score.ScorerFiles.test_a_failed_gate_stops_scoring) ... ok
+test_a_gate_that_passed_only_at_an_adopted_tolerance_is_scored_and_listed (tests.test_phase06_score.ScorerFiles.test_a_gate_that_passed_only_at_an_adopted_tolerance_is_scored_and_listed) ... scored 18 arm cells, 306 claim rows; surprises 8
+Q1 Reproduced
+Q2 not distinguished within 0.5 claims at lambda 0.25
+NG-H5 i Unvalidated mechanistic hypothesis; mechanistic compatibility in this preparation (a DAT-containing arm meets E1 to E4 and DAT is necessary)
+ok
+test_a_run_without_its_gate_record_is_not_scored (tests.test_phase06_score.ScorerFiles.test_a_run_without_its_gate_record_is_not_scored) ... ok
+test_end_to_end_writer_on_synthetic_run (tests.test_phase06_score.ScorerFiles.test_end_to_end_writer_on_synthetic_run) ... scored 18 arm cells, 306 claim rows; surprises 8
+Q1 Reproduced
+Q2 not distinguished within 0.5 claims at lambda 0.25
+NG-H5 i Unvalidated mechanistic hypothesis; mechanistic compatibility in this preparation (a DAT-containing arm meets E1 to E4 and DAT is necessary)
+ok
+test_round_trip_is_lossless (tests.test_phase06_score.ScorerFiles.test_round_trip_is_lossless) ... ok
+test_a_target_arm_counts_the_aggregate_claims (tests.test_phase06_score.ScorerOnSyntheticArrays.test_a_target_arm_counts_the_aggregate_claims) ... ok
+test_bands_are_closed_intervals (tests.test_phase06_score.ScorerOnSyntheticArrays.test_bands_are_closed_intervals) ... ok
+test_best_severity_of_a_grid_family_ties_to_lowest_p_then_first (tests.test_phase06_score.ScorerOnSyntheticArrays.test_best_severity_of_a_grid_family_ties_to_lowest_p_then_first) ... ok
+test_claim_classes_follow_the_frozen_table (tests.test_phase06_score.ScorerOnSyntheticArrays.test_claim_classes_follow_the_frozen_table) ... ok
+test_drive_ignores_missing_controls (tests.test_phase06_score.ScorerOnSyntheticArrays.test_drive_ignores_missing_controls) ... ok
+test_drive_picks_the_closest_multiplier (tests.test_phase06_score.ScorerOnSyntheticArrays.test_drive_picks_the_closest_multiplier) ... ok
+test_drive_tie_goes_to_the_smaller_multiplier (tests.test_phase06_score.ScorerOnSyntheticArrays.test_drive_tie_goes_to_the_smaller_multiplier) ... ok
+test_every_claim_is_met_on_the_printed_targets (tests.test_phase06_score.ScorerOnSyntheticArrays.test_every_claim_is_met_on_the_printed_targets) ... ok
+test_extension_rescue_uses_event_counts (tests.test_phase06_score.ScorerOnSyntheticArrays.test_extension_rescue_uses_event_counts) ... ok
+test_k13_not_applicable_to_extension_arms (tests.test_phase06_score.ScorerOnSyntheticArrays.test_k13_not_applicable_to_extension_arms) ... ok
+test_ng_h5_decision_rows_and_never_falsified (tests.test_phase06_score.ScorerOnSyntheticArrays.test_ng_h5_decision_rows_and_never_falsified) ... ok
+test_no_control_run_means_no_drive (tests.test_phase06_score.ScorerOnSyntheticArrays.test_no_control_run_means_no_drive) ... ok
+test_one_claim_moved_outside_its_band_is_not_met (tests.test_phase06_score.ScorerOnSyntheticArrays.test_one_claim_moved_outside_its_band_is_not_met) ... ok
+test_penalized_totals_and_held_out_score (tests.test_phase06_score.ScorerOnSyntheticArrays.test_penalized_totals_and_held_out_score) ... ok
+test_prior_is_none_for_calibration_targets (tests.test_phase06_score.ScorerOnSyntheticArrays.test_prior_is_none_for_calibration_targets) ... ok
+test_priors_table_and_endpoint_definition_match_the_protocol (tests.test_phase06_score.ScorerOnSyntheticArrays.test_priors_table_and_endpoint_definition_match_the_protocol) ... ok
+test_q1_reproduced_only_if_k4_and_k6_are_met (tests.test_phase06_score.ScorerOnSyntheticArrays.test_q1_reproduced_only_if_k4_and_k6_are_met) ... ok
+test_q2_robustly_best_depends_on_penalty_and_ties (tests.test_phase06_score.ScorerOnSyntheticArrays.test_q2_robustly_best_depends_on_penalty_and_ties) ... ok
+test_q3_dat_sufficiency_and_necessity (tests.test_phase06_score.ScorerOnSyntheticArrays.test_q3_dat_sufficiency_and_necessity) ... ok
+test_r_star_prefers_most_claims_then_closest_to_half_then_smaller (tests.test_phase06_score.ScorerOnSyntheticArrays.test_r_star_prefers_most_claims_then_closest_to_half_then_smaller) ... ok
+test_reference_arm_has_thirteen_counted_claims_and_k12_not_representable (tests.test_phase06_score.ScorerOnSyntheticArrays.test_reference_arm_has_thirteen_counted_claims_and_k12_not_representable) ... ok
+test_rescue_fractions_degeneracy_and_undefined (tests.test_phase06_score.ScorerOnSyntheticArrays.test_rescue_fractions_degeneracy_and_undefined) ... ok
+test_restoration_pattern_needs_all_four_claims (tests.test_phase06_score.ScorerOnSyntheticArrays.test_restoration_pattern_needs_all_four_claims) ... ok
+test_sem_bands_follow_the_frozen_rule_from_the_data (tests.test_phase06_score.ScorerOnSyntheticArrays.test_sem_bands_follow_the_frozen_rule_from_the_data) ... ok
+test_strict_reading_bands_are_narrower_and_centred (tests.test_phase06_score.ScorerOnSyntheticArrays.test_strict_reading_bands_are_narrower_and_centred) ... ok
+test_surprise_rule_uses_the_frozen_priors (tests.test_phase06_score.ScorerOnSyntheticArrays.test_surprise_rule_uses_the_frozen_priors) ... ok
+test_unreachable_arm_has_no_score (tests.test_phase06_score.ScorerOnSyntheticArrays.test_unreachable_arm_has_no_score) ... ok
+test_unreachable_calibration_is_not_met_and_failure_is_not_evaluable (tests.test_phase06_score.ScorerOnSyntheticArrays.test_unreachable_calibration_is_not_met_and_failure_is_not_evaluable) ... ok
+
+----------------------------------------------------------------------
+Ran 33 tests in 0.156s
+
+OK
+exit status: 0
