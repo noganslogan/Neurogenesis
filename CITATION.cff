@@ -3,7 +3,6 @@ message: "If you use Neurogenesis, please cite this software and the original mo
 title: "Neurogenesis"
 type: software
 version: 0.3.0
-doi: 10.5281/zenodo.25034987
 date-released: "2026-12-10"
 license: BSD-3-Clause
 authors:
