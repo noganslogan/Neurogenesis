@@ -179,4 +179,17 @@ No biological data are scored here. A later test needs a held-out preparation ou
 
 ## Erratum after freeze
 
-None yet.
+### 10 December 2026, before any A3 model run
+
+At this date `engine.py`, `gates.py`, `run.py`, `score.py` and `tests/test_phase05a3.py` exist, the scorer's synthetic-array tests pass (log: `results/phase-0.5A3/a3_tests_pre_run.log`), and no A3 train, lesion, arm, block, variant, interval or recovery has been integrated. The only model evaluations made while writing the code were the reference equilibrium, the archived Stage A systems (WT, d = 0.75, TH phi = 0.5) for at most 50 pulses, the archived Phase 0.2C-2 block runs, the resting equilibria of the six autoreceptor-shape variants (gate 3), and one compensation root find on d = 0.75 inside a unit test whose value was not printed. None of them is a scored cell. Nothing below changes a claim, a threshold, a system, a schedule, an observable or a decision rule.
+
+1. **Gate 5 precision.** The frozen ratios 0.1476, 0.3464, 0.6335, 1.3608 and 1.6827 are the atlas values rounded to four decimals. The unrounded ratios, `dat_only / wt` in the `th = 1` rows of `results/phase-0.5B-1/interaction_analysis.csv` at e693cb0, are 0.147582, 0.346360, 0.633535, 1.360784 and 1.682689. The frozen values differ from them by +1.19e-4, +1.16e-4, -5.5e-5, +1.2e-5 and +6.8e-6 relative, so a perfect cross-code match would fail the frozen 1e-4 tolerance at d = 0.25 and 0.5 on rounding alone. The run therefore compares against the unrounded ratios at 1e-4 relative (the gate record's primary value) and also reports the comparison with the four-decimal values. Gate 5 stays a discrepancy report that does not block scoring.
+2. **Readings the frozen text leaves open, fixed here before output.**
+   * A claim is NOT EVALUABLE if any cell it needs is missing or failed numerical acceptance, even when another of its cells is NOT MET. Every cell is reported and the claim carries a note when a NOT MET cell is present. This is the literal reading of "NOT EVALUABLE (a cell it needs failed a numerical gate)".
+   * Every comparison uses the stated inequality exactly, with no tolerance.
+   * C8b: "the largest fixed multiplier below c\*" is the largest fixed multiplier at most c\*, and "the smallest fixed multiplier above c\*" is the smallest at least c\*. If c\* exceeds every fixed multiplier the upper bracket cell is vacuously met and says so.
+   * C12a to C12d count only variants whose WT, d = 0.75 and TH phi = 0.75 trains all completed within the acceptance (N_eval); a variant counts as failing a per-variant test only if it is evaluable.
+   * Gate 8 is realised by running the `ScorerOnSyntheticArrays` test classes at the start of the run; the run directory keeps their log and records the SHA-256 of `score.py` and of the test file.
+   * Gate 1 compares the V0 gross release of WT, d = 0.75 and TH phi = 0.5 with the archived Stage A record at all 3600 pulses.
+   * The S0 table also records m\* and the clearance for TH phi in {0.9, 0.6} (recorded, not scored).
+   * A matched TH system or the c\* system whose root cannot be found is not integrated; its job is listed in `failures.csv`, and every claim that needs it is NOT EVALUABLE.
