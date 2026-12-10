@@ -1,0 +1,1 @@
+Attempt 1 failed: pip OSError [Errno 28] No space left on device because /tmp is a 512M tmpfs; clone+venv+archive tar exceeded it. Environmental failure, not a package/lock failure. Retried with the clone under ~/workspace (disk-backed). Failed log preserved as finalization-second-clone-pip-install-attempt1-failed-tmp-full.log
