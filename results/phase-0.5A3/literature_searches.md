@@ -59,3 +59,27 @@ Query: `methylphenidate competitive dopamine transporter inhibitor increases app
 URLs: PMC4304485 (also /figure/fig1, fig2, fig3) · PMC3085557 · PMC2957786 · PMC4017736 · PMC3629741 · PMC3879549 · PMC2678903
 
 Relied on: apparent Km used as a potency measure in nucleus accumbens voltammetry; methylphenidate apparent Km "correlated with DAT function (Vmax)" in DAT-overexpressing mice and rats with self-administration history. "None of the results confirmed that methylphenidate acts as a purely competitive inhibitor." Intravenous DAT inhibitors block uptake "within about 5 seconds".
+
+## Q8 (10 Dec, after scoring) competitive DAT inhibitors and peak height
+
+Query: `competitive dopamine transporter inhibitor increases apparent Km not Vmax voltammetry evoked dopamine peak concentration Michaelis-Menten`
+
+URLs: PMC6793350 · PMC5741089 · PMC2562894/table/T5 · PMC3424350 · PMC10763521 · PMC3134290/figure/F4 · PMC6763153 · sigmaaldrich.com/PR/en/tech-docs/paper/381391 · scite.ai/authors/anna-c-everett-dO1Meb · a jneurosci.org link-resolver URL
+
+Relied on (search summary only, primary pages not opened, the mapping of each statement to one page not verified): in vivo voltammetry in which cocaine and nomifensine increased the Km of dopamine uptake while RTI-76's dominant effect was a decrease in Vmax; a later nomifensine study whose results "do not concur" with the description of nomifensine as an increase in effective Km, arguing for a restricted extracellular diffusion contribution; a review noting that fitted Vmax and Km "can vary greatly" with the fitting constraints; peak height "influenced by changes in clearance"; in slices, cocaine and PTT increased peak height and upward velocity "differentially across increasing concentrations". This neither confirms nor refutes a small peak effect of a Km shift at saturating dopamine, which is the model's prediction (post hoc item PB1).
+
+## Q9 (10 Dec, after scoring) DAT gain of function
+
+Query: `dopamine transporter overexpression transgenic mice evoked dopamine release stimulation train voltammetry uptake`
+
+URLs: PMC19957 · PMC4304485 · PMC6792915 (also /figure/F1) · PMC2393812 · PMC10763521/figure/F4 · core.ac.uk/download/210603587.pdf · PMC3980028/figure/F1 · PMC5824739/figure/F2
+
+Relied on (search summary only): DAT-overexpressing mice with total and membrane DAT about threefold higher but only about 30% higher in synaptic plasma membrane fractions, uptake rate +50%, extracellular dopamine about 40% lower; fast-scan voltammetry in nucleus accumbens core slices in which higher DAT markedly raised maximal uptake rate (Vmax), with release and uptake rates positively correlated. The direction matches the model's d > 1 (resting EDA 0.00165 against 0.00202 uM at d = 1.5). No stimulation-train or depression data for DAT gain appeared, so C2 (no fade for gain) has no literature comparison.
+
+## Q10 (10 Dec, after scoring) vesicular refilling during sustained release
+
+Query: `VMAT2 vesicular refilling cytosolic dopamine sustained release repetitive stimulation depression recovery striatum`
+
+URLs: PMC6541489 · PMC6696931 · PMC5013878 · PMC10441354 · PMC4103325 · PMC4358106 · PMC2634813 · escholarship.org/content/qt882831g7 · pubmed.ncbi.nlm.nih.gov/26900925 · etd.library.emory.edu/downloads/8623hz61d
+
+Relied on (search summary only): VMAT2-overexpressing mice with 84% higher stimulated release and 44% higher extracellular dopamine; imaging in which only a low fraction of striatal dopamine axonal sites with uptake-competent VMAT2 vesicles release; release rising steeply with stimulation frequency, linked to a low release probability that limits vesicle depletion. The summary found nothing that measures cytosolic refilling during repeated stimulation, so the model's refill-limited plateau (post hoc item PA3) has no literature comparison here.
