@@ -1,0 +1,31 @@
+claim  prior  status         cells (met/not met/not evaluable)
+C1      0.75  MET             15 (15/0/0)  
+C2      0.85  NOT MET          4 (3/1/0)  
+C3      0.60  MET              5 (5/0/0)  
+C4      0.85  MET              6 (6/0/0)  
+C5      0.65  MET              4 (4/0/0)  
+C6      0.60  NOT MET          2 (0/2/0)  
+C6n     0.90  MET              1 (1/0/0)  
+C7      0.70  MET              2 (2/0/0)  
+C8a     0.75  MET              2 (2/0/0)  
+C8b     0.55  MET              6 (6/0/0)  
+C9a     0.90  NOT MET          2 (1/1/0)  
+C9b     0.85  MET              2 (2/0/0)  
+C9c     0.65  MET              2 (2/0/0)  
+C10     0.85  MET              3 (3/0/0)  
+C11     0.55  MET              2 (2/0/0)  
+C12a    0.55  NOT MET          1 (0/1/0)  
+C12b    0.55  MET              1 (1/0/0)  
+C12c    0.65  MET              3 (3/0/0)  
+C12d    0.60  MET              1 (1/0/0)  
+C13a    0.55  MET              2 (2/0/0)  
+C13b    0.55  NOT MET          2 (1/1/0)  
+C13c    0.65  NOT MET          2 (0/2/0)  
+
+N_eval variants: 22 of 22
+outcome: rejected: Falsified hypothesis (tested variant: chronic DAT-capacity lesion)
+  - C6 not met: the supply shortfall has another source; the traces must be inspected
+  - C8b met: the late floor is compensation-sensitive
+  - C2 (prior 0.85) is NOT MET: the DISCOVERIES.md inspection is triggered
+  - C9a (prior 0.9) is NOT MET: the DISCOVERIES.md inspection is triggered
+pipeline exit status: 0
