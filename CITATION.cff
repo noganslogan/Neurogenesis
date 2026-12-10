@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: "If you use Neurogenesis, please cite this software and the original model by Best, Nijhout and Reed (2009), doi:10.1186/1742-4682-6-21."
+title: "Neurogenesis"
+type: software
+authors:
+  - family-names: Logan
+    given-names: Noah
+repository-code: "https://github.com/noganslogan/Neurogenesis"
+abstract: "AI-assisted computational reconstruction and numerical verification of the Best et al. (2009) dopamine homeostasis model, with separately documented exploratory experiments. Numerical verification does not establish independent biological or clinical validity."
+keywords:
+  - computational neuroscience
+  - dopamine homeostasis
+  - scientific software
+  - reproducibility
