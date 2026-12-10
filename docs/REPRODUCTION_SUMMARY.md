@@ -45,8 +45,8 @@ AI assistance (ChatGPT and Claude) was substantial in implementation, experiment
 
 ## Before tagging or archiving
 
-1. Owner explicitly confirms copyright holder, year, and BSD-3-Clause scope for licensable original software; preserve third-party terms.
+1. **Completed:** Owner approved BSD-3-Clause for original software within his licensing rights; copyright notice 2026, Noah Logan. Root LICENSE and redistribution scope are recorded.
 2. Audit exact release contents and attribution against REDISTRIBUTION.md; exclude uncleared third-party material rather than applying the project license to it.
-3. Owner supplies ORCID if desired; update CITATION.cff and version metadata when the version is agreed.
+3. **ORCID recorded:** 0009-0000-4737-2555 in CITATION.cff; add version metadata when the version is agreed.
 4. Fresh checkout in pinned environment, full suite and reproduction run, preserve logs and hashes without overwriting historical results; ensure archived corrections are prominent.
 5. Owner reviews summary and approves release. Configure Zenodo before publishing a new GitHub release; record the resulting version DOI. No release or DOI has been created by this preparation.
