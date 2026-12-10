@@ -1,4 +1,4 @@
-"""Frozen digitizer (PROTOCOL.md section 5, as amended by Amendment 1) for Best 2009 Figure 7 panels B, C, D.
+"""Frozen digitizer (PROTOCOL.md section 5, as amended by Amendments 1-2) for Best 2009 Figure 7 panels B, C, D.
 Model panels only (Figure 7A, third-party data, is not read). Run before any panel-D simulation.
 Run from repository root:  python -m experiments.phase12.digitize_fig7
 """
@@ -39,10 +39,19 @@ def read_all():
                 if len(yy):
                     cols.append((x, float(yy.min()), float(np.median(yy))))
             cols = np.array(cols)
-            h = float(np.median(cols[:8, 2] - cols[:8, 1]))
-            base_top = float(np.median(cols[:8, 1]))
+            span = np.array([0.0] * len(cols))
+            for i, (x, t, m) in enumerate(cols):
+                yy = np.flatnonzero(blue[z - 270:z + 3, int(x)])
+                span[i] = np.ptp(yy)
+            flat = span <= 6
+            h = float(np.median(cols[flat, 2] - cols[flat, 1]))      # Amendment 2
             top_min = cols[:, 1].min()
             ax = float(cols[cols[:, 1] == top_min, 0].mean())
+            pre = cols[(cols[:, 0] < ax) & flat]
+            if span[0] > 6 or len(pre) == 0:
+                base_top = z - h                                      # baseline hidden by axis
+            else:
+                base_top = float(np.median(pre[:8, 1]))
             ay = top_min + h
             base = base_top + h
             onset = next(x for x, t, _ in cols if t <= base_top - 2)
@@ -77,7 +86,7 @@ def main():
         key = f"7{p}_{g}"
         if key in archived:
             dpx = (v["apex_uM"] - archived[key]) / v["uM_per_px"]
-            ok &= abs(dpx) <= 1.5
+            ok &= abs(dpx) <= 1.5 + 1e-9  # exact-boundary float tolerance (values are multiples of 1/2 px)
             val.append((p, g, archived[key], v["apex_uM"], dpx))
     write_csv(out / "digitizer_validation.csv", ["panel", "genotype", "phase01_apex_uM", "phase12_apex_uM",
                                                  "difference_px"], val)
@@ -85,7 +94,7 @@ def main():
         print("%s %-3s apex %.4f uM  base %.4f  onset %.2f apex %.2f rise %.2f decay1/2 %.2f units (%.3f units/px)" %
               (row[0], row[1], row[2], row[3], row[5], row[6], row[7], row[8], row[9]))
     for v in val:
-        print("validation %s %s archived %.4f  new %.4f  diff %.2f px" % v)
+        print("validation %s %s archived %.4f  new %.4f  diff %.12f px" % v)
     print("DIGITIZER VALIDATION (|diff| <= 1.5 px for all B/C):", "PASS" if ok else "FAIL")
 
 

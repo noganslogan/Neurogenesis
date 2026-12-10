@@ -1,11 +1,11 @@
 {
  "experiment": "digitize_fig7",
- "utc": "2026-12-10T14:23:31+00:00",
+ "utc": "2026-12-10T14:24:14+00:00",
  "python": "3.13.18",
  "numpy": "2.3.5",
  "scipy": "1.17.0",
- "git_head": "99d8f6c7ff5555010dcef9301d2de79fb7dc775f",
- "protocol_commit": "99d8f6c7ff5555010dcef9301d2de79fb7dc775f",
+ "git_head": "ed8cb9cbbd67213357116bc72d44d5231e810b21",
+ "protocol_commit": "ed8cb9cbbd67213357116bc72d44d5231e810b21",
  "model_identical_to_v0_3_0": true,
  "command": "python /home/claude/neurogenesis/experiments/phase12/digitize_fig7.py",
  "pymupdf": "2.2"
