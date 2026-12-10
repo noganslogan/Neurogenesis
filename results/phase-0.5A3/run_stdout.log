@@ -111,3 +111,25 @@ S/remove_x0.5/d0.75                   25.7s ok
 S/remove_x0.5/phi0.75                 29.0s ok
 S/remove_x2/wt                        30.1s ok
 S/remove_x2/d0.75                     27.5s ok
+S/remove_x2/phi0.75                   29.9s ok
+S/cat_v_x0.5/wt                       31.2s ok
+S/cat_v_x0.5/d0.75                    24.7s ok
+S/cat_v_x0.5/phi0.75                  27.0s ok
+S/cat_v_x2/wt                         28.1s ok
+S/cat_v_x2/d0.75                      24.6s ok
+S/cat_v_x2/phi0.75                    26.7s ok
+S/loss_c_x0.5/wt                      26.7s ok
+S/loss_c_x0.5/d0.75                   23.8s ok
+S/loss_c_x0.5/phi0.75                 27.3s ok
+S/loss_c_x2/wt                        28.0s ok
+S/loss_c_x2/d0.75                     22.9s ok
+S/loss_c_x2/phi0.75                   27.7s ok
+R6/wt                                360.8s ok
+R6/d0.75                             303.8s ok
+gate 1c PASS  A3 V0 gross equals archived Stage A gross at every pulse (max rel): 0.0
+gate 1d PASS  integrated systems are the intended ones: {'atlas_rest_store_rel': 2.3778756741421603e-12, 'matched_d0.75': {'phi': 0.59835017793339, 'first_release_th': 0.8695089742164845, 'first_release_dat': 0.8695089742164797}, 'matched_d0.6': {'phi': 0.41480300699265843, 'first_release_th': 0.7870566732930451, 'first_release_dat': 0.7870566732928742}, 'matched_d0.5': {'phi': 0.31995891812537147, 'first_release_th': 0.7322645915096484, 'first_release_dat': 0.732264591509647}, 'c_star': {'c': 1.4816957576947334, 'th_ratio': 0.9999999999998118}}
+gate  5 PASS  atlas cross-code agreement of pulse-1000 gross ratios (max rel): {'full_precision': 5.861793517247804e-08, 'frozen_4dp': 0.00011862324497891041}
+gate  6 PASS  Radau replays equal LSODA gross at sampled pulses (max rel): 2.895907237054445e-07
+gate  7 PASS  root finds meet their tolerances: {'phi_star_d0.75': 4.884981308350689e-15, 'phi_star_d0.6': 1.708633234898116e-13, 'phi_star_d0.5': 1.4432899320127035e-15, 'c_star': 1.8818280267396403e-13, 'm_star_V0/d0.75': 3.4322545130047787e-16, 'm_star_V0/d0.5': 5.148381769507168e-16, 'm_star_V0/phi0.5': 1.7161272565023893e-16}
+done in 1062.8 s; jobs 120; failures 0; gates failed: none
+pipeline exit status: 0
