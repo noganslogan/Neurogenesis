@@ -1,0 +1,12 @@
+{
+ "experiment": "digitize_fig7",
+ "utc": "2026-12-10T14:23:01+00:00",
+ "python": "3.13.18",
+ "numpy": "2.3.5",
+ "scipy": "1.17.0",
+ "git_head": "2cc0219d9a8d073809414411d3233401a4ad621c",
+ "protocol_commit": "2cc0219d9a8d073809414411d3233401a4ad621c",
+ "model_identical_to_v0_3_0": true,
+ "command": "python /home/claude/neurogenesis/experiments/phase12/digitize_fig7.py",
+ "pymupdf": "2.2"
+}

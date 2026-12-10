@@ -1,0 +1,53 @@
+id,location,printed,quantity,rule,model,rel_dev_pct,result,status
+A01,Fig 1 label,41,bh2 at WT steady state (uM),T1,40.85518598130077,-0.35320492365665623,PASS,HELD-OUT (exposed); CALIBRATION-OVERLAP (unknown: cofactors from Yao & Kim; pterin total 360 is an input)
+A02,Fig 1 label,319,bh4 at WT steady state (uM),T1,319.144814018699,0.04539624410626344,PASS,HELD-OUT (exposed); CALIBRATION-OVERLAP (unknown)
+A03,Fig 1; p.6,126,tyr at WT steady state (uM),T1,125.70270342752804,-0.23594966069203516,PASS,HELD-OUT (exposed)
+A04,Fig 1; p.7,0.36,l-dopa at WT steady state (uM),T1,0.3558609807523169,-1.1497275688008508,PASS,HELD-OUT (exposed)
+A05,Fig 1; p.7,2.65,cda at WT steady state (uM),T1,2.6469496086676427,-0.11510910688140315,PASS,CALIBRATED (Best chose MAT Vmax for cda 2-3 uM)
+A06,Fig 1; p.7,81,vda at WT steady state (uM),T1,80.96621304812626,-0.041712286263872064,PASS,CALIBRATED (k_out for 97% storage; also seed)
+A07,Fig 1,0.002,eda at WT steady state (uM),T1,0.0020236842793727263,1.1842139686363142,PASS,CALIBRATED (autoreceptor reference normalised to WT eda)
+A08,Fig 1; p.7,27.3,TH flux (uM/h),T1,27.299192999451186,-0.0029560459663528554,PASS,HELD-OUT (exposed)
+A09,Fig 1,27.3,DRR net flux (uM/h),T1,27.299192999437253,-0.002956046017392207,PASS,STRUCTURAL (= TH at steady state)
+A10,Fig 1,27.3,AADC flux (uM/h),T1,27.29919299945106,-0.002956045966821345,PASS,STRUCTURAL (= TH at steady state)
+A11,Fig 1,241,V_TYRin at btyr 97 (uM/h),T1,240.9937888198758,-0.0025772531635730577,PASS,STRUCTURAL (400*97/(64+97))
+A12,p.6 text,244,V_TYRin at btyr 97 (uM/h),T1,240.9937888198758,-1.2320537623459882,FAIL,STRUCTURAL
+A13,Fig 1; p.7,81,MAT net flux (uM/h),T1,80.96621304814835,-0.041712286236608276,PASS,STRUCTURAL (= release = fire*vda at steady state)
+A14,Fig 1; p.7,81,release fire*vda (uM/h),T1,80.96621304812626,-0.041712286263872064,PASS,STRUCTURAL (given vda)
+A15,Fig 1; p.7,80.1,DAT flux (uM/h),T1,80.13651613537478,0.045588183988492216,PASS,HELD-OUT (exposed)
+A16,Fig 1; p.7,26.5,cytosolic catabolism k_cda*cda (uM/h),T1,26.46949608667643,-0.11510910688139978,PASS,STRUCTURAL (given cda)
+A17,Fig 1; p.7,0.81,removal k_rem*eda (uM/h),T1,0.8094737117490906,-0.06497385813697545,PASS,STRUCTURAL (given eda)
+A18,Fig 1; p.7,0.02,extracellular catabolism (uM/h),T1,0.02022320100241154,1.116005012057695,PASS,STRUCTURAL (given eda)
+A19,p.7 'only about 10%',10,% of tyrosine input to DA synthesis (TH/TYRin*100),T2,11.327757919875364,13.277579198753637,FAIL,HELD-OUT (exposed)
+A20,p.7 '(80%)',80,% of tyrosine input to net pool exchange,T2,78.24021360011047,-2.1997329998619186,PASS,HELD-OUT (exposed)
+A21,p.7 '(10%)',10,% of tyrosine input catabolized (k_tyr*tyr),T2,10.43202848032578,4.320284803257799,PASS,HELD-OUT (exposed)
+A22,p.6 'approximately 10 time larger',10,tyrpool/tyr ratio,T2,7.500000000074543,-24.99999999925457,FAIL,STRUCTURAL (k1/(k-1+k_pool))
+A23,p.6 '97%',97,% of cellular DA in vesicles vda/(vda+cda)*100,T2,96.83429076886787,-0.1708342588990994,PASS,CALIBRATED
+A24,p.6 'at the normal steady state it equals one',1,autoreceptor factor g_E at WT,T2,1.000277401742399,0.027740174239898607,PASS,CALIBRATED/STRUCTURAL (reference normalisation)
+A25,p.6 'overall value of this term is one',1,substrate factor g_T at WT,T2,0.31361271323331436,-68.63872867666856,FAIL,STRUCTURAL
+A26,p.6 'approaches 0.5',0.5,g_E as eda -> infinity,T1,0.5,0.0,PASS,STRUCTURAL
+A27,p.6 'approaches 5',5,g_E as eda -> 0,T1,5.0,0.0,PASS,STRUCTURAL
+A28,p.6 'corresponds almost exactly to the 4 uM/min',240,V_TYRin vs literature 4 uM/min (uM/h),T2,240.9937888198758,0.4140786749482454,PASS,STRUCTURAL
+A29,p.8 '.25 x 97 = 24.2',24.2,0.25*97 (uM),T1,24.25,0.20661157024793683,PASS,STRUCTURAL
+A30,p.8 'daily average of 97',97,24-h mean blood tyrosine (uM) under meal windows,T1,97.0,0.0,PASS,STRUCTURAL
+A31,p.8 'varies from 23.5',23.5,"min TH (uM/h), substrate factor fixed at WT value, meals, day 2",T1,23.456825731381212,-0.1837202919948432,PASS,"HELD-OUT (archived, not seen by reviewer)"
+A32,p.8 'to 28',28,"max TH (uM/h), substrate factor fixed, meals, day 2",T1,28.019891663694363,0.07104165605129609,PASS,"HELD-OUT (archived, not seen by reviewer)"
+A33,p.8 'ranges only from 27',27,"min TH (uM/h), substrate inhibition on, meals, day 2",T1,26.719825595535085,-1.037682979499687,PASS,"HELD-OUT (archived, not seen by reviewer)"
+A34,p.8 'to 28 uM/hr',28,"max TH (uM/h), substrate inhibition on, meals, day 2",T1,28.03073273504186,0.10975976800663897,PASS,"HELD-OUT (archived, not seen by reviewer)"
+A35,p.9 'rises by a factor of 10',10,eda(DAT 0)/eda(WT) steady state,T3,13.783721055526179,37.83721055526179,FAIL,STRUCTURAL given printed vda 11.4 (see I2)
+A36,p.9 'declines from 81 uM to 11 uM',11,vda at DAT 0 (uM),T1,11.433929167923377,3.9448106174852495,PASS,HELD-OUT (exposed)
+A37,p.9 'eda increases by 50%',50,% increase of eda at DAT 0.5,T2,45.616398408227596,-8.767203183544808,PASS,HELD-OUT (exposed)
+A38,p.9 'vda declines by 27%',27,% decline of vda at DAT 0.5,T1,26.773498384001314,-0.8388948740692062,PASS,HELD-OUT (exposed)
+A39,p.9; Fig 5 '2 hours and 40 minutes',160,"eda half-life after alpha-MT, WT (min)",T1,159.5653388867233,-0.27166319579793097,PASS,HELD-OUT (exposed)
+A40,p.9; Fig 5 '37 minutes',37,"eda half-life after alpha-MT, DAT-/- (min)",T1,36.94638720939448,-0.1448994340689728,PASS,HELD-OUT (exposed)
+A41,p.10; Fig 6 '.067 seconds',0.067,"half-life of eda excess after 10x bolus, WT (s)",T1,0.0670447114941135,0.06673357330371502,PASS,HELD-OUT (exposed)
+A42,p.10 'approximately 6 seconds',6,"half-life of eda excess after 10x bolus, DAT-/- (s)",T2,6.097118843738173,1.6186473956362117,PASS,HELD-OUT (exposed)
+A43,p.10 'about 90',90,ratio of bolus half-lives DAT-/- : WT,T3,90.94108555114744,1.0456506123860423,PASS,HELD-OUT (exposed)
+A44,p.11,98.9,vda DAT x1.5 (uM),T1,98.9068860080537,0.0069625966164791496,PASS,HELD-OUT (exposed)
+A45,p.11,81,vda WT (uM),T1,80.96621304812626,-0.041712286263872064,PASS,CALIBRATED
+A46,p.11,59,vda DAT x0.5 (uM),T1,59.28872530609912,0.48936492559172384,PASS,HELD-OUT (exposed)
+A47,p.11,11.4,vda DAT x0 (uM),T1,11.433929167923377,0.2976242800296235,PASS,HELD-OUT (exposed)
+A48,Fig 11 legend 'eda immediately triples',3,eda(t=step+60 s)/eda(WT) after fire 1->3 /h,T3,3.0468338853066577,1.5611295102219223,PASS,HELD-OUT (unexposed)
+A49,Fig 11 legend 'over a nine hour period',9,t90 of vda decline after fire 1->3 /h (h),T3,4.7612000000000005,-47.09777777777777,FAIL,HELD-OUT (unexposed)
+A50,p.14 '2 Vmax/Km ~ 40',40,2*4/0.2,T2,40.0,0.0,PASS,STRUCTURAL
+A51,p.7 HVA 'approximately 15 hr' half-life with k_hva=3.45/hr,15,ln2/k_hva (h),T2,0.2009122262492595,-98.66058515833826,FAIL,STRUCTURAL
+A52,p.7 'somewhat less than the synthesis rate',Q,cda catabolism < TH flux,Q,True,,PASS,HELD-OUT (exposed)

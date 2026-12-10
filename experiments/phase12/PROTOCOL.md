@@ -209,3 +209,20 @@ Rise times are reported but are not decisive (only 3–8 px).
 
 ---
 *Amendments (dated, appended below this line only):*
+
+### Amendment 1 — 2026-12-10, digitizer line-centre rule (committed before any panel D simulation)
+
+**What happened.** The frozen §5 digitizer was run (`results/phase-1.2/digitize/`, log `results/phase-1.2/logs/digitize_fig7.log`) and **failed** its own validation. For the TG, WT and HET subplots of B and C, it disagreed with the archived Phase 0.1 apexes by 7.5–220 px. It agreed for DAT−/− (0.2–1.0 px).
+
+**Cause.** The rule "skip columns whose blue span exceeds 14 px" removes every column near a steep, narrow apex, so the "apex" fell on residual baseline columns. This is a defect in the frozen rule itself, not a calibration choice. The failed output is preserved as `fig7_digitized_FAILED_rule_v1.csv`.
+
+**Amended rule.**
+- For each column, record the **top edge** (smallest blue row). Do not skip steep columns.
+- Line half-thickness h = median over the first 8 columns of (median row − top edge).
+- Apex row = min(top edge) + h. Apex column = mean of the columns attaining min(top edge).
+- Baseline row = median top edge of the first 8 columns + h.
+- Timing uses top edges throughout (h cancels):
+  - onset = first column where top edge ≤ baseline top − 2 px;
+  - half-decay = first column after the apex column where top edge ≥ (apex top + baseline top)/2.
+
+**Unchanged.** The validation criterion (≤ 1.5 px against archived B/C readings) and the consequence of failure (D reported UNRESOLVED) are unchanged. This amendment changes measurement only. No panel D model output had been computed when it was written.
