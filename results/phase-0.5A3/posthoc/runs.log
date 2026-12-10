@@ -2,3 +2,40 @@ git HEAD: a031c160982f223cd474775a343644b822c983c7
 command: /tmp/claude-0/s/276044616672/scratchpad/venv/bin/python -m experiments.phase05a3.posthoc_runs
 python 3.13.18 numpy 2.3.5 scipy 1.17.0
 
+POST HOC new integrations (registered before running in POSTHOC.md, commit 72f8df6).
+The frozen verdict is unchanged by anything below.
+
+RA  replays (1000 pulses): max relative difference from the archive at n in (1, 10, 30, 70, 100, 150, 300, 1000)
+    radau wt     gross 3.17e-09   R_n 0.00e+00   R_300 replay 1.000000 archive 1.000000   min[11,300] replay 1.00000@11
+    radau d1.25  gross 4.23e-08   R_n 3.91e-08   R_300 replay 0.993347 archive 0.993347   min[11,300] replay 0.92080@68
+    radau d1.5   gross 4.08e-08   R_n 3.77e-08   R_300 replay 0.949734 archive 0.949734   min[11,300] replay 0.85524@70
+    tight wt     gross 3.32e-09   R_n 0.00e+00   R_300 replay 1.000000 archive 1.000000   min[11,300] replay 1.00000@11
+    tight d1.25  gross 4.24e-08   R_n 3.91e-08   R_300 replay 0.993347 archive 0.993347   min[11,300] replay 0.92080@68
+    tight d1.5   gross 4.10e-08   R_n 3.77e-08   R_300 replay 0.949734 archive 0.949734   min[11,300] replay 0.85524@70
+RB  independent BDF loop, 150 pulses: max relative gross difference 6.99e-10; R_70 0.855241 (archive 0.855241), R_150 0.873375 (archive 0.873375)
+RC  Radau replay of the WT b = 0.5 blocks: dP capacity +0.42637085 (scored +0.42637085), competitive +0.01618031 (scored +0.01618031)
+
+PA1 matched TH gain: phi* = 2.039449; first-release ratio 1.221570 against target 1.221570
+    n              11     20     30     50     70    100    150    200    300    400
+    R_n phi*    0.965  0.917  0.874  0.838  0.832  0.832  0.837  0.843  0.859  0.877   min[11,300]=0.8313@79
+    R_n d=1.5   0.976  0.938  0.900  0.861  0.855  0.860  0.873  0.893  0.950  1.029   min[11,300]=0.8552@70
+
+PD1 d=1.1  R_n  0.995  0.986  0.978  0.968  0.967  0.969  0.976  0.984  1.008  1.034   min[11,300]=0.9672@65
+PD1 d=2.0  R_n  0.959  0.897  0.834  0.774  0.764  0.768  0.783  0.805  0.869  0.963   min[11,300]=0.7639@73
+
+PB2 WT, b = 0.5, pulse 10: dP against the unblocked WT at the same drive
+    m        drive/h   unblocked peak (uM)   dP competitive   dP capacity
+    0.03         27.0             0.06159          +0.5493       +0.6968
+    0.1          90.0             0.28852          +0.2850       +0.5728
+    0.3         270.0             1.16345          +0.2783       +2.7483
+    1           900.0            13.85925          +0.0162       +0.4264
+
+PREDICTIONS AND REPLAYS (new integrations; POSTHOC.md)
+  PA1  MET      TH gain matched to d=1.5 first release: min R(11..300) <= 0.90 at n in [40,120]: phi*=2.03945; min R=0.8313 at n=79; matched ratio 1.22157 vs 1.22157
+  PD1  MET      min R(d=1.1) in (0.9208, 1.0] and min R(d=2.0) < 0.8552: min R(1.1)=0.9672@65; min R(2.0)=0.7639@73
+  PB2  MET      dP_competitive non-increasing in m over (0.03, 0.1, 0.3, 1) and dP(0.03) >= 0.10: m=0.03:+0.5493; m=0.1:+0.2850; m=0.3:+0.2783; m=1:+0.0162
+  RA   MET      gross and R_n within 1e-05 of the archive at the sampled n: worst relative difference 4.24e-08
+  RB   MET      gross within 1e-05 at every n <= 150: worst relative difference 6.99e-10
+  RC   MET      dP within 1e-6 of the scored values: capacity diff 1.64e-10; competitive diff 5.30e-11
+elapsed 135.3 s
+pipeline exit status: 0

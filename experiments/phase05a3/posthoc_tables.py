@@ -105,6 +105,29 @@ def table_retention(a, out):
                    + f'   min over all n = {ratio[i]:.4f} at n = {i + 1}')
 
 
+def table_crossings(a, out):
+    """Width of the C2 failure and the times at which R_n crosses 1 (1-based n)."""
+    out.append('T8  where R_n sits below the C2 floor 0.98 (gain) and where it crosses 1 (n = 1-based pulse)')
+    wt = 'V0/d1'
+    for d in ('1.25', '1.5'):
+        r = retention(a, f'V0/d{d}', wt)
+        idx = np.flatnonzero(r[10:] < 0.98) + 11
+        contiguous = len(idx) == idx[-1] - idx[0] + 1
+        back = int(np.flatnonzero(r[idx[-1]:] >= 1.0)[0] + idx[-1] + 1)
+        out.append(f'    gain d={d:>5}: R_n < 0.98 for n = {idx[0]}..{idx[-1]} ({len(idx)} pulses, contiguous={contiguous}); '
+                   f'R_n >= 1 again from n = {back}; the scored cells are n = 300 (R = {r[299]:.4f}) and 3600 (R = {r[3599]:.4f})')
+    for kind, names in (('DAT loss', [f'V0/d{d}' for d in ('0.9', '0.75', '0.6', '0.5', '0.25')]),
+                        ('TH loss', [f'V0/phi{p}' for p in ('0.9', '0.75', '0.6', '0.5', '0.25')])):
+        for jid in names:
+            r = retention(a, jid, wt)
+            hi, n_hi = extremum(r, 'max')
+            below = np.flatnonzero(r[n_hi:] < 1.0)
+            n_below = int(below[0] + n_hi + 1) if len(below) else None
+            n09 = a.metrics[jid]['n09']
+            out.append(f'    {kind:8s} {jid:11s}: early maximum {hi:.4f} at n = {n_hi}; '
+                       f'R_n < 1 from n = {n_below}; first R_n < 0.9 (n09) = {n09}')
+
+
 def table_cycles(a, out):
     out.append('T3  per-cycle accounting (uM-equivalent per cycle of 1 s)')
     out.append('    n               ' + ' '.join(f'{n:8d}' for n in CYCLE_N))
@@ -217,6 +240,8 @@ def main():
     a = Arrays()
     out = ['POST HOC tables from the stored Stage A3 arrays (read-only). The frozen verdict is unchanged.', '']
     table_retention(a, out)
+    out.append('')
+    table_crossings(a, out)
     out.append('')
     table_cycles(a, out)
     out.append('')

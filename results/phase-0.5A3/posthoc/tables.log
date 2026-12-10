@@ -20,6 +20,20 @@ T2  absolute gross ratio g_n(S) / g_n(WT) of the gain systems
     d=  1.5   1.222  1.215  1.197  1.192  1.146  1.100  1.052  1.045  1.050  1.067  1.090  1.160  1.361  1.683  1.675  1.648   min over all n = 1.0447 at n = 70
     d= 1.25   1.118  1.115  1.106  1.103  1.081  1.057  1.033  1.030  1.033  1.045  1.062  1.110  1.226  1.361  1.359  1.348   min over all n = 1.0292 at n = 68
 
+T8  where R_n sits below the C2 floor 0.98 (gain) and where it crosses 1 (n = 1-based pulse)
+    gain d= 1.25: R_n < 0.98 for n = 15..272 (258 pulses, contiguous=True); R_n >= 1 again from n = 313; the scored cells are n = 300 (R = 0.9933) and 3600 (R = 1.2060)
+    gain d=  1.5: R_n < 0.98 for n = 11..340 (330 pulses, contiguous=True); R_n >= 1 again from n = 366; the scored cells are n = 300 (R = 0.9497) and 3600 (R = 1.3489)
+    DAT loss V0/d0.9    : early maximum 1.0320 at n = 60; R_n < 1 from n = 198; first R_n < 0.9 (n09) = 909.0
+    DAT loss V0/d0.75   : early maximum 1.0656 at n = 53; R_n < 1 from n = 131; first R_n < 0.9 (n09) = 220.0
+    DAT loss V0/d0.6    : early maximum 1.0541 at n = 36; R_n < 1 from n = 73; first R_n < 0.9 (n09) = 113.0
+    DAT loss V0/d0.5    : early maximum 1.0293 at n = 23; R_n < 1 from n = 42; first R_n < 0.9 (n09) = 71.0
+    DAT loss V0/d0.25   : early maximum 0.9769 at n = 11; R_n < 1 from n = 12; first R_n < 0.9 (n09) = 21.0
+    TH loss  V0/phi0.9  : early maximum 1.0269 at n = 76; R_n < 1 from n = 1283; first R_n < 0.9 (n09) = inf
+    TH loss  V0/phi0.75 : early maximum 1.0745 at n = 75; R_n < 1 from n = 1293; first R_n < 0.9 (n09) = inf
+    TH loss  V0/phi0.6  : early maximum 1.1351 at n = 75; R_n < 1 from n = 1308; first R_n < 0.9 (n09) = 3539.0
+    TH loss  V0/phi0.5  : early maximum 1.1868 at n = 74; R_n < 1 from n = 1323; first R_n < 0.9 (n09) = 1966.0
+    TH loss  V0/phi0.25 : early maximum 1.4083 at n = 71; R_n < 1 from n = 1405; first R_n < 0.9 (n09) = 1664.0
+
 T3  per-cycle accounting (uM-equivalent per cycle of 1 s)
     n                      1        2        5       10       30       70      150      300     1000     3600
     d=1.5  rest vda 98.907  rest cda 4.019
