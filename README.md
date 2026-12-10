@@ -14,6 +14,9 @@ Neurogenesis reproduces the nine-state dopaminergic nerve terminal model of Best
 | [Phase 0.5 report](docs/PHASE_0_5.md) | A chronic TH-capacity cap tested against the draft iron hypothesis, onset against sustained output, and amplitude-dependent readouts |
 | [Phase 0.5 Stage A3 audit](docs/PHASE_0_5_A3_AUDIT.md) | Read-only audit of the DAT-only fade in archived data, its sign conflict with knockout reports, and the frozen stress-test protocol |
 | [Phase 0.5 Stage A3 report](docs/PHASE_0_5_A3.md) | The frozen stress tests run and scored once: NG-H4 rejected through its DAT-gain claim, the early swing shown to be a store-size effect shared by DAT and TH, and the late fade robust across 22 parameter variants |
+| [Phase 0.6 evidence record](docs/PHASE_0_6_EVIDENCE.md) | The independent iron-deficiency benchmark (Wang, Gu and Ewing 2022) transcribed with provenance, its applicability to the model and what was not read |
+| [Phase 0.6 structural audit](docs/PHASE_0_6_AUDIT.md) | What the reference equations can and cannot represent in a repeated-stimulation benchmark, written before any benchmark schedule was integrated |
+| [Phase 0.6 report](docs/PHASE_0_6.md) | The frozen benchmark run and scored once: the unchanged model cannot show control facilitation, a fitted exocytotic extension can, DAT-capacity insufficiency is neither sufficient nor necessary, and the DDRI hypothesis stays unvalidated and not falsified |
 | [Scientific charter](SCIENTIFIC_CHARTER.md) | Evidence and acceptance standards |
 | [Redistribution](docs/REDISTRIBUTION.md) | Rights, attribution and recommended license |
 | [Roadmap](ROADMAP.md) | Scientific milestone sequence |

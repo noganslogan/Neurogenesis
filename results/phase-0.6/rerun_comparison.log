@@ -1,0 +1,204 @@
+Phase 0.6 reproducibility rerun of the frozen grid, compared with the committed run
+Written 2026-12-10. The rerun was executed at git HEAD 8bf22a0 (run-path code unchanged since 4fcb9c5 except score.py and its tests,
+which only the scorer and gate 8 read), into a scratch directory that is not committed (about 10 MB); hashes below identify its files.
+Rerun command : /tmp/claude-0/s/276044616672/scratchpad/venv/bin/python -m experiments.phase06.run --out /tmp/claude-0/s/276044616672/scratchpad/rerun_check/run --workers 4
+Rerun stdout : results/phase-0.6/rerun_run_stdout.log (committed copy of /tmp/claude-0/s/276044616672/scratchpad/rerun_check/run_stdout.log)
+Rerun scoring: /tmp/claude-0/s/276044616672/scratchpad/venv/bin/python -m experiments.phase06.score --run /tmp/claude-0/s/276044616672/scratchpad/rerun_check/run --out /tmp/claude-0/s/276044616672/scratchpad/rerun_check/scored
+Rerun score stdout: results/phase-0.6/rerun_score_stdout.log
+
+== 1. raw outputs of the grid run: committed run (left) against rerun (right) ==
+$ sha256sum results/phase-0.6/run/calibrations.csv /tmp/claude-0/s/276044616672/scratchpad/rerun_check/run/calibrations.csv
+357ae4aa6f65f3a113f76616e01b796fefb8b28482c704e1fd4787fa3049e56a  results/phase-0.6/run/calibrations.csv
+357ae4aa6f65f3a113f76616e01b796fefb8b28482c704e1fd4787fa3049e56a  /tmp/claude-0/s/276044616672/scratchpad/rerun_check/run/calibrations.csv
+[exit status 0]
+
+$ sha256sum results/phase-0.6/run/drive_selection.json /tmp/claude-0/s/276044616672/scratchpad/rerun_check/run/drive_selection.json
+fc93184cd1aefa75fae687f4fb0b3468ec140bfb5e9dffa1bdf972306e4badc2  results/phase-0.6/run/drive_selection.json
+fc93184cd1aefa75fae687f4fb0b3468ec140bfb5e9dffa1bdf972306e4badc2  /tmp/claude-0/s/276044616672/scratchpad/rerun_check/run/drive_selection.json
+[exit status 0]
+
+$ sha256sum results/phase-0.6/run/failures.csv /tmp/claude-0/s/276044616672/scratchpad/rerun_check/run/failures.csv
+e8887b6d26853f30d796dd9c161f44d09b33afafa54ddc8a81221e5a834c5707  results/phase-0.6/run/failures.csv
+e8887b6d26853f30d796dd9c161f44d09b33afafa54ddc8a81221e5a834c5707  /tmp/claude-0/s/276044616672/scratchpad/rerun_check/run/failures.csv
+[exit status 0]
+
+$ sha256sum results/phase-0.6/run/reference_drive.csv /tmp/claude-0/s/276044616672/scratchpad/rerun_check/run/reference_drive.csv
+4ed75d77db101c62473b56135ec9f541d8253de2af8708311e7bffa7c0f86239  results/phase-0.6/run/reference_drive.csv
+4ed75d77db101c62473b56135ec9f541d8253de2af8708311e7bffa7c0f86239  /tmp/claude-0/s/276044616672/scratchpad/rerun_check/run/reference_drive.csv
+[exit status 0]
+
+$ sha256sum results/phase-0.6/run/scenario_schedules.csv /tmp/claude-0/s/276044616672/scratchpad/rerun_check/run/scenario_schedules.csv
+f0b314be5bb161cb583689fb083620d55688f92d85fa7a39506964fa2393e73a  results/phase-0.6/run/scenario_schedules.csv
+f0b314be5bb161cb583689fb083620d55688f92d85fa7a39506964fa2393e73a  /tmp/claude-0/s/276044616672/scratchpad/rerun_check/run/scenario_schedules.csv
+[exit status 0]
+
+$ sha256sum results/phase-0.6/run/schedules.csv /tmp/claude-0/s/276044616672/scratchpad/rerun_check/run/schedules.csv
+baf20da552a169439f2f8dc9ee48e48a7e81a4f686e2cf83e119d3c156989500  results/phase-0.6/run/schedules.csv
+baf20da552a169439f2f8dc9ee48e48a7e81a4f686e2cf83e119d3c156989500  /tmp/claude-0/s/276044616672/scratchpad/rerun_check/run/schedules.csv
+[exit status 0]
+
+$ sha256sum results/phase-0.6/run/systems.csv /tmp/claude-0/s/276044616672/scratchpad/rerun_check/run/systems.csv
+838ad5b22957be43a0980b4d5abd324083d678c38637052e6c67fd9f4e903375  results/phase-0.6/run/systems.csv
+838ad5b22957be43a0980b4d5abd324083d678c38637052e6c67fd9f4e903375  /tmp/claude-0/s/276044616672/scratchpad/rerun_check/run/systems.csv
+[exit status 0]
+
+$ sha256sum results/phase-0.6/run/gates.json /tmp/claude-0/s/276044616672/scratchpad/rerun_check/run/gates.json
+23a35dfabc905ea582b779d9cdd2b177822ad36844517c3b4c1a704a3284f51f  results/phase-0.6/run/gates.json
+306a317bc1c75bcaa404badd954bbf7cfd0b0d38ba763b5beb8eb99fc81d2b47  /tmp/claude-0/s/276044616672/scratchpad/rerun_check/run/gates.json
+[exit status 0]
+
+$ sha256sum results/phase-0.6/run/gate8_scorer_tests.log /tmp/claude-0/s/276044616672/scratchpad/rerun_check/run/gate8_scorer_tests.log
+c6d4dcbb8599b68d005dc49d0557bec80cbb62564b5fcafe4f29e19f82c749f6  results/phase-0.6/run/gate8_scorer_tests.log
+c9ef2850f5841db91643b19c7f73776033317f4e0487d0350b04880ce96450ed  /tmp/claude-0/s/276044616672/scratchpad/rerun_check/run/gate8_scorer_tests.log
+[exit status 0]
+
+$ sha256sum results/phase-0.6/run/run_manifest.json /tmp/claude-0/s/276044616672/scratchpad/rerun_check/run/run_manifest.json
+36f5e35cb8260ecb49c5b6df4eb71ab1b0e55013400decdd9a45a2658437f7af  results/phase-0.6/run/run_manifest.json
+4653902741a4377ccc5a7ceb36f1275dc90975fc94c392684c46cd328d8b6ff4  /tmp/claude-0/s/276044616672/scratchpad/rerun_check/run/run_manifest.json
+[exit status 0]
+
+== 2. the three files that differ: what differs ==
+$ diff <(/tmp/claude-0/s/276044616672/scratchpad/venv/bin/python -m json.tool results/phase-0.6/run/gates.json) <(/tmp/claude-0/s/276044616672/scratchpad/venv/bin/python -m json.tool /tmp/claude-0/s/276044616672/scratchpad/rerun_check/run/gates.json)
+10c10
+<         "detail": "{\"score_sha256\": \"1b35fac04f19c7248d57068bcb8a7b4757c72460aba2c319c535498499010594\", \"tests_sha256\": \"e4c8a71f10ff1acd50d477489916549522530f26c95b8a94aa56ce76111cebb6\", \"log\": \"results/phase-0.6/run/gate8_scorer_tests.log\"}"
+---
+>         "detail": "{\"score_sha256\": \"ec6741214a0a0394d7ded1a4ae7d872b5ca91c6215fd316391b7e88895a99811\", \"tests_sha256\": \"a5c4ea0a9b0e225abcd78bd5d60a6fb5f5a32038f2abe4a1e72f023516730252\", \"log\": \"/tmp/claude-0/s/276044616672/scratchpad/rerun_check/run/gate8_scorer_tests.log\"}"
+[exit status 1]
+
+$ diff results/phase-0.6/run/gate8_scorer_tests.log /tmp/claude-0/s/276044616672/scratchpad/rerun_check/run/gate8_scorer_tests.log
+37c37
+< Ran 28 tests in 0.005s
+---
+> Ran 28 tests in 0.006s
+[exit status 1]
+
+$ diff <(/tmp/claude-0/s/276044616672/scratchpad/venv/bin/python -m json.tool results/phase-0.6/run/run_manifest.json) <(/tmp/claude-0/s/276044616672/scratchpad/venv/bin/python -m json.tool /tmp/claude-0/s/276044616672/scratchpad/rerun_check/run/run_manifest.json)
+2,4c2,4
+<     "command": "/tmp/claude-0/s/276044616672/scratchpad/venv/bin/python -m experiments.phase06.run --out results/phase-0.6/run --workers 4",
+<     "git_head": "4fcb9c5c3244ebafcb1eb281db87303d9df6cb71",
+<     "uncommitted_in_run_paths": "?? experiments/phase06/README.md\n?? experiments/phase06/posthoc.py\n?? tests/test_phase06_posthoc.py",
+---
+>     "command": "/tmp/claude-0/s/276044616672/scratchpad/venv/bin/python -m experiments.phase06.run --out /tmp/claude-0/s/276044616672/scratchpad/rerun_check/run --workers 4",
+>     "git_head": "8bf22a0a58b453f8de5ba8164dbc015cfc574b06",
+>     "uncommitted_in_run_paths": "M experiments/phase06/report_tables.py\n?? tests/test_phase06_report_tables.py",
+25c25
+<     "protocol_sha256_now": "ff017e117f6fa0ca007e962df6c93a2eaf46de64637e04420dd9ef8cc62d083b",
+---
+>     "protocol_sha256_now": "bf9f3e8f871ba58ad5a8b3f8a8e3da1d250ad376afb27715a3060299126bb653",
+59c59
+<     "elapsed_s": 406.6,
+---
+>     "elapsed_s": 377.4,
+72c72
+<         "experiments/phase06/score.py": "1b35fac04f19c7248d57068bcb8a7b4757c72460aba2c319c535498499010594",
+---
+>         "experiments/phase06/score.py": "ec6741214a0a0394d7ded1a4ae7d872b5ca91c6215fd316391b7e88895a99811",
+74c74
+<         "tests/test_phase06_score.py": "e4c8a71f10ff1acd50d477489916549522530f26c95b8a94aa56ce76111cebb6",
+---
+>         "tests/test_phase06_score.py": "a5c4ea0a9b0e225abcd78bd5d60a6fb5f5a32038f2abe4a1e72f023516730252",
+76c76
+<         "experiments/phase06/PROTOCOL.md": "ff017e117f6fa0ca007e962df6c93a2eaf46de64637e04420dd9ef8cc62d083b"
+---
+>         "experiments/phase06/PROTOCOL.md": "bf9f3e8f871ba58ad5a8b3f8a8e3da1d250ad376afb27715a3060299126bb653"
+[exit status 1]
+
+== 3. stdout of the two runs, wall-clock figures masked ==
+$ diff <(sed -E 's/[0-9.]+s/Ts/g' results/phase-0.6/run_stdout.log) <(sed -E 's/[0-9.]+s/Ts/g' /tmp/claude-0/s/276044616672/scratchpad/rerun_check/run_stdout.log)
+0a1,2
+> start 2026-12-10T06:16:13Z
+> 8bf22a0a58b453f8de5ba8164dbc015cfc574b06
+593c595
+< done in 406.6 s; cells 414; numerical failures 0; gates failed: none
+---
+> done in 377.4 s; cells 414; numerical failures 0; gates failed: none
+594a597
+> end 2026-12-10T06:22:30Z
+[exit status 1]
+
+== 4. scored outputs: committed (0e707cd) against the scorer run on the rerun ==
+$ sha256sum results/phase-0.6/run/arms.csv /tmp/claude-0/s/276044616672/scratchpad/rerun_check/scored/arms.csv
+d3b75574c76c7d54d1c77337567ec0b70473fdafb863614c7aab8587988a3a5b  results/phase-0.6/run/arms.csv
+d3b75574c76c7d54d1c77337567ec0b70473fdafb863614c7aab8587988a3a5b  /tmp/claude-0/s/276044616672/scratchpad/rerun_check/scored/arms.csv
+[exit status 0]
+
+$ sha256sum results/phase-0.6/run/claims.csv /tmp/claude-0/s/276044616672/scratchpad/rerun_check/scored/claims.csv
+3cfa6a5a4e317f983c81079d319c93b631656a7b432aa586b0c7474148f729bb  results/phase-0.6/run/claims.csv
+3cfa6a5a4e317f983c81079d319c93b631656a7b432aa586b0c7474148f729bb  /tmp/claude-0/s/276044616672/scratchpad/rerun_check/scored/claims.csv
+[exit status 0]
+
+$ sha256sum results/phase-0.6/run/observables.csv /tmp/claude-0/s/276044616672/scratchpad/rerun_check/scored/observables.csv
+595ed02e5c3cddaf1e9c0cb7b2c302d4f8097982c84559b8a2962d9e012cd538  results/phase-0.6/run/observables.csv
+595ed02e5c3cddaf1e9c0cb7b2c302d4f8097982c84559b8a2962d9e012cd538  /tmp/claude-0/s/276044616672/scratchpad/rerun_check/scored/observables.csv
+[exit status 0]
+
+$ sha256sum results/phase-0.6/run/rescue.csv /tmp/claude-0/s/276044616672/scratchpad/rerun_check/scored/rescue.csv
+264c76e387ee1c5301b3e6a68e3737b6ae4a682062001c3309990382743be88e  results/phase-0.6/run/rescue.csv
+264c76e387ee1c5301b3e6a68e3737b6ae4a682062001c3309990382743be88e  /tmp/claude-0/s/276044616672/scratchpad/rerun_check/scored/rescue.csv
+[exit status 0]
+
+$ sha256sum results/phase-0.6/run/robustness.csv /tmp/claude-0/s/276044616672/scratchpad/rerun_check/scored/robustness.csv
+aaf791108c9317810b7c6263e4e395563e0c8257dd8a76100e266e00723b19a8  results/phase-0.6/run/robustness.csv
+aaf791108c9317810b7c6263e4e395563e0c8257dd8a76100e266e00723b19a8  /tmp/claude-0/s/276044616672/scratchpad/rerun_check/scored/robustness.csv
+[exit status 0]
+
+$ sha256sum results/phase-0.6/run/scenarios.csv /tmp/claude-0/s/276044616672/scratchpad/rerun_check/scored/scenarios.csv
+4ecb7ec079fd6b6ed7c3f26fcdff4a7e04dbc1d2c7c04caf821eec5c23b7efd9  results/phase-0.6/run/scenarios.csv
+4ecb7ec079fd6b6ed7c3f26fcdff4a7e04dbc1d2c7c04caf821eec5c23b7efd9  /tmp/claude-0/s/276044616672/scratchpad/rerun_check/scored/scenarios.csv
+[exit status 0]
+
+$ sha256sum results/phase-0.6/run/severity_table.csv /tmp/claude-0/s/276044616672/scratchpad/rerun_check/scored/severity_table.csv
+015db45f25d8e22e1be2eeddd2a20cac9478181a7d6b551a56a3afe1d94d6583  results/phase-0.6/run/severity_table.csv
+015db45f25d8e22e1be2eeddd2a20cac9478181a7d6b551a56a3afe1d94d6583  /tmp/claude-0/s/276044616672/scratchpad/rerun_check/scored/severity_table.csv
+[exit status 0]
+
+$ sha256sum results/phase-0.6/run/surprises.csv /tmp/claude-0/s/276044616672/scratchpad/rerun_check/scored/surprises.csv
+fc2a8d05472e44f2fe29212fbe27a4725aa1542ae595a264c18b0b50d47a2d9f  results/phase-0.6/run/surprises.csv
+fc2a8d05472e44f2fe29212fbe27a4725aa1542ae595a264c18b0b50d47a2d9f  /tmp/claude-0/s/276044616672/scratchpad/rerun_check/scored/surprises.csv
+[exit status 0]
+
+$ sha256sum results/phase-0.6/run/verdict.json /tmp/claude-0/s/276044616672/scratchpad/rerun_check/scored/verdict.json
+b5aca46ca7d6955e88c15de51655839375c9914860dc269664fccb748fe27ac9  results/phase-0.6/run/verdict.json
+059f3c13aeaed69cf9788d4b3eb48713e6029da83ebe9263e6117fe66bb2bcc6  /tmp/claude-0/s/276044616672/scratchpad/rerun_check/scored/verdict.json
+[exit status 0]
+
+$ sha256sum results/phase-0.6/run/score_manifest.json /tmp/claude-0/s/276044616672/scratchpad/rerun_check/scored/score_manifest.json
+0a57bbd680a76afe0282b3efc3c8de5abb26ad0bab53518030ed7b138fc6320c  results/phase-0.6/run/score_manifest.json
+c2baf3640cf9c5f0fbe95779975d0991f9ceee105a0364ab72bba9807e83c145  /tmp/claude-0/s/276044616672/scratchpad/rerun_check/scored/score_manifest.json
+[exit status 0]
+
+$ diff <(/tmp/claude-0/s/276044616672/scratchpad/venv/bin/python -m json.tool results/phase-0.6/run/score_manifest.json) <(/tmp/claude-0/s/276044616672/scratchpad/venv/bin/python -m json.tool /tmp/claude-0/s/276044616672/scratchpad/rerun_check/scored/score_manifest.json)
+15,16c15,16
+<         "gates.json": "23a35dfabc905ea582b779d9cdd2b177822ad36844517c3b4c1a704a3284f51f",
+<         "run_manifest.json": "36f5e35cb8260ecb49c5b6df4eb71ab1b0e55013400decdd9a45a2658437f7af"
+---
+>         "gates.json": "306a317bc1c75bcaa404badd954bbf7cfd0b0d38ba763b5beb8eb99fc81d2b47",
+>         "run_manifest.json": "4653902741a4377ccc5a7ceb36f1275dc90975fc94c392684c46cd328d8b6ff4"
+[exit status 1]
+
+== 5. verdict.json: byte difference, parsed comparison, and where the key order differs ==
+$ /tmp/claude-0/s/276044616672/scratchpad/venv/bin/python -I /tmp/claude-0/s/276044616672/scratchpad/rerun_check/compare_verdict.py results/phase-0.6/run/verdict.json /tmp/claude-0/s/276044616672/scratchpad/rerun_check/scored/verdict.json
+parsed objects equal: True
+key order differs at /persistence_reproducing_sd19
+[exit status 0]
+
+$ grep -n 'persistence_reproducing_sd19' experiments/phase06/score.py
+896:        sd19_primary=dec_sd, persistence_reproducing=dict(persistence), persistence_reproducing_sd19={
+[exit status 0]
+
+Reading of sections 1 to 5:
+  * Seven raw data files of the grid run (calibrations, drive selection, failures, reference drive, scenario schedules, schedules,
+    systems) are byte-identical; so are eight of the ten scored files (arms, claims, observables, rescue, robustness, scenarios,
+    severity table, surprises).
+  * gates.json differs in the detail text of gate 8 only (hashes and path of the scorer and its tests; the rerun used the scorer
+    with the guard added after the first run, Erratum 2). gate8_scorer_tests.log differs in the timing line. run_manifest.json differs
+    in the command, git HEAD, uncommitted paths, protocol hash (Erratum 2 was added after the first run), elapsed time
+    (406.6 s against 377.4 s) and the hashes of score.py and its tests.
+  * score_manifest.json differs only in the hashes of the inputs gates.json and run_manifest.json.
+  * verdict.json differs in bytes only in the order of the keys of one dictionary, persistence_reproducing_sd19, which score.py
+    builds by iterating a Python set of arm names; set order depends on the per-process string hash seed. The parsed objects are
+    equal. score.py was not changed to fix this, because that would alter the code that produced the committed scoring; the
+    behaviour is recorded here and in docs/PHASE_0_6.md section 9.6.
+  * The verdict lines printed by the scorer on the rerun (results/phase-0.6/rerun_score_stdout.log) are the committed ones:
+    414 arm cells, 6154 claim rows, 80 surprise cells, Q1 Not reproduced (control facilitation, K4), Q2 not distinguished within
+    0.5 claims at lambda 1, NG-H5 row iii.

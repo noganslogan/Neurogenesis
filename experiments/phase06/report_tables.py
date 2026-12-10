@@ -14,6 +14,7 @@ from pathlib import Path
 
 from experiments.phase06 import provenance as PV
 from experiments.phase06 import score as S
+from neurogenesis.model import BASE
 
 PRIMARY = (1.0, 120.0)
 CLAIM_TEXT = {
@@ -24,6 +25,7 @@ CLAIM_TEXT = {
     'K11': 'resting store R/C (P)', 'K11A': 'resting store R/C (A)', 'K12': 'E4/E1 in C, I and R',
     'K13': 'F4/F1 of every condition (reference arms)'}
 CLAIM_ORDER = tuple(CLAIM_TEXT)
+STIM_H = 5. / 3600.
 GROUPS = ('C1', 'C2', 'C3', 'C4a', 'C4b', 'C4c', 'C4d', 'C5 no exo', 'C5 exo')
 
 
@@ -77,6 +79,53 @@ def t_reference(claims):
     rows.sort(key=lambda r: CLAIM_ORDER.index(r['claim']))
     return table(rows, ['claim', 'what', 'cls', 'band', 'value', 'status'],
                  ['Claim', 'Quantity', 'Class', 'Frozen band', 'Value', 'Status'])
+
+
+def window_fraction(m, v_minus, v_rest, leak, fire0, stim_h=STIM_H):
+    """Closed form of F = G/V- for one stimulation window of the reference structure, refill held constant.
+
+    Net refill R0 = (leak + fire0) V_rest is the resting balance of dV/dt = R - leak V - fire V. During a window
+    fire = m fire0, so dV/dt = R0 - k V with k = leak + m fire0, and the evoked gross release is
+    G = (m - 1) fire0 * integral of V dt. With rho = R0 / (k V-):
+        F = G / V- = (m - 1) fire0 [rho T + (1 - rho)(1 - exp(-k T)) / k].
+    Units: 1/h and h. The cytosolic pool is held fixed, so this is an approximation the model's own value checks.
+    """
+    k = leak + m * fire0
+    rho = (leak + fire0) * v_rest / (k * v_minus)
+    return (m - 1.) * fire0 * (rho * stim_h + (1. - rho) * (1. - math.exp(-k * stim_h)) / k)
+
+
+def t_window_algebra(obs):
+    rows = []
+    for r in obs:
+        if r['arm'] == 'control' and is_primary(r) and r['cond'] == 'C':
+            m, v0 = float(r['m']), float(r['V0'])
+            v41, f1, f41 = float(r['V41']), float(r['F1']), float(r['F41'])
+            c1 = window_fraction(m, v0, v0, BASE.leak, BASE.fire)
+            c4 = window_fraction(m, v0 * v41, v0, BASE.leak, BASE.fire)
+            rows.append(dict(m=num(m, 3), f1=num(f1, 5), c1=num(c1, 5), ratio=num(f1 / c1, 5), v41=num(v41, 4),
+                             f41=num(f41, 5), c41=num(c4 / c1, 5), dpp=num((c4 / c1 - f41) * 100., 2)))
+    rows.sort(key=lambda r: float(r['m']))
+    return table(rows, ['m', 'f1', 'c1', 'ratio', 'v41', 'f41', 'c41', 'dpp'],
+                 ['Drive m', 'F1 (model)', 'F1 (closed form)', 'Model / closed form', 'V4-/V1- (model)', 'F4/F1 (model)',
+                  'F4/F1 (closed form at the model V4-)', 'Closed form minus model (percentage points)'])
+
+
+TRACE_PICKS = (('control', 'C'), ('xd_s1800_p3600', 'C'), ('xd_s1800_p3600', 'I'), ('xd_s1800_p3600', 'R0.5'),
+               ('xb_s300', 'C'), ('xb_s300', 'I'), ('vmat@P+xd', 'C'), ('vmat@P+xd', 'I'))
+
+
+def t_traces(sched, drive, picks=TRACE_PICKS):
+    rows = []
+    for arm, cond in picks:
+        m = str(int(float(drive[arm])))
+        for r in sched:
+            if (r['arm'] == arm and r['cond'] == cond and is_primary(r) and str(int(float(r['m']))) == m):
+                rows.append(dict(arm=arm, cond=cond, m=m, n=r['n'], v=num(r['V_pre'], 5), g=num(r['G'], 5),
+                                 f=num(r['F'], 4), e=num(r['Ebar'], 4)))
+    return table(rows, ['arm', 'cond', 'm', 'n', 'v', 'g', 'f', 'e'],
+                 ['Arm', 'Condition', 'm', 'Stimulation', 'V- (uM, store at onset)', 'G (uM, evoked gross release)',
+                  'F (fraction per event; pool fraction G/V- for the reference arm)', 'Events per vesicle'])
 
 
 def t_gates(gates):
@@ -261,20 +310,14 @@ def t_rescue(verdict, arms):
 def t_applicability(verdict):
     rows = []
     for key in ('B1_P120', 'B1_P125', 'B10_P120', 'B10_P125', 'B100_P120', 'B100_P125'):
-        d = verdict['decisions'].get(key, {})
-        app = verdict['applicability_dependent'].get(key, {})
-        if key == 'B1_P120':
-            q2 = d['Q2']['per_lambda']
-            cls = {k: ', '.join(v['classes']) for k, v in q2.items()}
-            e3 = d['Q3']['sufficient_by_endpoint_insufficiency_arms']['E3']
-            rows.append(dict(cell=key, q2='; '.join(f'lambda {k}: {v}' for k, v in cls.items()), q3_e3='yes' if e3 else 'no'))
-        else:
-            q2 = app.get('Q2_classes')
-            e3 = app.get('Q3_sufficient_insufficiency_arms', {}).get('E3')
-            rows.append(dict(cell=key, q2='; '.join(f"lambda {k}: {', '.join(v)}" for k, v in q2.items()) if q2 else 'same as the primary cell',
-                             q3_e3='yes' if e3 else ('no' if e3 is not None else 'same')))
-    return table(rows, ['cell', 'q2', 'q3_e3'],
-                 ['Cell', 'Leading classes by lambda (Q2)', 'A DAT-insufficiency arm meets E3 (Q3)'])
+        d = verdict['decisions'][key]
+        cls = '; '.join(f"lambda {k}: {', '.join(v['classes'])}" for k, v in d['Q2']['per_lambda'].items())
+        e3 = d['Q3']['sufficient_by_endpoint_insufficiency_arms']['E3']
+        rows.append(dict(cell=key, q2=cls, q3_e3=', '.join(e3) or 'none',
+                         h5=', '.join(d['NG_H5']['meets_E1_to_E4']) or 'none'))
+    return table(rows, ['cell', 'q2', 'q3_e3', 'h5'],
+                 ['Cell', 'Leading classes by lambda (Q2)', 'DAT-insufficiency arms that meet E3 (Q3)',
+                  'DAT-containing arms that meet E1 to E4 (NG-H5)'])
 
 
 def t_identifiability(verdict):
@@ -368,6 +411,14 @@ def build(run, posthoc):
     parts.append(section('T01 Unchanged reference (Experiment B), primary cell', t_reference(claims),
                          'K4, K6 and K13 are the only claims the unchanged control can evaluate; the rest need an iron-deficient '
                          'or replete condition.'))
+    obs = S.read_csv(run / 'observables.csv')
+    parts.append(section('T01b First-window algebra of the reference structure against the model, unchanged control',
+                         t_window_algebra(obs),
+                         'Closed form: F = (m - 1) fire0 [rho T + (1 - rho)(1 - exp(-k T))/k], k = leak + m fire0, '
+                         'rho = (leak + fire0) V0 / (k V-), net refill held at its resting value (section 4 of the report).'))
+    drive = json.loads((run / 'drive_selection.json').read_text())
+    parts.append(section('T01c Per-stimulation traces at the calibrated drive, primary cell',
+                         t_traces(S.read_csv(run / 'schedules.csv'), drive)))
     parts.append(section('T02 Gates', t_gates(gates)))
     parts.append(section('T03 Groups of arms: best scores', t_families(arms)))
     parts.append(section('T04a Endpoints reached, SEM reading', t_endpoints(arms, claims, 'SEM')))

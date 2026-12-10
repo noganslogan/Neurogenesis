@@ -1,3 +1,1 @@
-$ python -m experiments.phase06.report_tables --run results/phase-0.6/run --posthoc results/phase-0.6/posthoc --out results/phase-0.6/report_tables.md
-report tables written to results/phase-0.6/report_tables.md (465 lines)
-exit status: 0
+report tables written to results/phase-0.6/report_tables.md (517 lines)
