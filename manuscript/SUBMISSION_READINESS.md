@@ -40,3 +40,25 @@ Not ready to submit.**
 
 No journal submission, preprint, correspondence, merge, tag or release was made.
 Archived v0.3.0/DOI untouched and does not contain Phase 1.2/1.3 analyses.
+
+
+## Phase 1.5 addendum (10 December 2026)
+
+Corrections in `CORRECTION_LOG_PHASE_1_5.md` applied: qualified 25/27 and
+18/20 counts, exposure taxonomy, pterin conditioning, complete Figure 7 /
+meal protocol table, HVA sensitivity interpretation, DRR structural
+assumption, Figure 7 exploratory presentation, Yao & Kim ratio verified
+from unrounded outputs (99.99055412159016%, criterion still fails),
+supplementary-archive manifest prepared (not deposited),
+`HUMAN_VERIFICATION_GUIDE.md` created, correspondence drafts updated
+(not sent). Revised PDF: 20 pages, rendered and inspected. Fresh tests
+42/42 (`manuscript/phase15-logs/`).
+
+**Caveat:** the referenced Final Adversarial Review (Phase 1.4) document
+was not located in uploads, repo branches, or tree; minor corrections are
+Phase 1.5 spot-check items, not a reconstructed reviewer list. Diff the
+Phase 1.4 review against the correction log if it surfaces.
+
+Verdict unchanged: **ready for human review; not ready to submit.**
+Human verification has not occurred. Funding/conflicts, editorial
+AI-eligibility, and author-contact decisions remain pending Noah/editor.
