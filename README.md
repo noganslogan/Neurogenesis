@@ -12,6 +12,7 @@ Neurogenesis reproduces the nine-state dopaminergic nerve terminal model of Best
 | [Phase 0.2C-2 report](docs/PHASE_0_2C_2.md) | Acute reuptake reduction, the recycling budget and the turnover-contrast reversal |
 | [Phase 0.4 report](docs/PHASE_0_4.md) | Attribution of the store's capacity response, and why tissue ratios cannot test a single-terminal model |
 | [Phase 0.5 report](docs/PHASE_0_5.md) | A chronic TH-capacity cap tested against the draft iron hypothesis, onset against sustained output, and amplitude-dependent readouts |
+| [Phase 0.5 Stage A3 audit](docs/PHASE_0_5_A3_AUDIT.md) | Read-only audit of the DAT-only fade in archived data, its sign conflict with knockout reports, and the frozen stress-test protocol (not yet run) |
 | [Scientific charter](SCIENTIFIC_CHARTER.md) | Evidence and acceptance standards |
 | [Redistribution](docs/REDISTRIBUTION.md) | Rights, attribution and recommended license |
 | [Roadmap](ROADMAP.md) | Scientific milestone sequence |
