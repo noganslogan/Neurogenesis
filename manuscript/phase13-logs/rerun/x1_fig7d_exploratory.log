@@ -1,0 +1,16 @@
+Vmax x1 s=1.0000 TG  read 3.037 model 2.922 (-3.8%)  decay ratio 2.57
+Vmax x1 s=1.0000 WT  read 3.151 model 2.847 (-9.7%)  decay ratio 2.09
+Vmax x1 s=1.0000 HET read 3.004 model 2.529 (-15.8%)  decay ratio 2.06
+Vmax x1 s=1.0000 KO  read 0.833 model 0.839 (+0.8%)  decay ratio 10.01
+Vmax x1 s=0.5589 TG  read 3.037 model 1.595 (-47.5%)  decay ratio 3.36
+Vmax x1 s=0.5589 WT  read 3.151 model 1.577 (-50.0%)  decay ratio 2.68
+Vmax x1 s=0.5589 HET read 3.004 model 1.422 (-52.6%)  decay ratio 2.52
+Vmax x1 s=0.5589 KO  read 0.833 model 0.488 (-41.3%)  decay ratio 10.01
+Vmax x8 s=1.0000 TG  read 3.037 model 3.052 (+0.5%)  decay ratio 18.12
+Vmax x8 s=1.0000 WT  read 3.151 model 3.163 (+0.4%)  decay ratio 13.64
+Vmax x8 s=1.0000 HET read 3.004 model 3.005 (+0.0%)  decay ratio 11.67
+Vmax x8 s=1.0000 KO  read 0.833 model 0.839 (+0.8%)  decay ratio 10.01
+Vmax x8 s=0.5589 TG  read 3.037 model 1.300 (-57.2%)  decay ratio 27.00
+Vmax x8 s=0.5589 WT  read 3.151 model 1.463 (-53.6%)  decay ratio 19.77
+Vmax x8 s=0.5589 HET read 3.004 model 1.534 (-48.9%)  decay ratio 16.01
+Vmax x8 s=0.5589 KO  read 0.833 model 0.488 (-41.3%)  decay ratio 10.01

@@ -1,0 +1,12 @@
+title: "[Re] Computational Reconstruction and Partial Replication of the Best, Nijhout and Reed (2009) Model of Dopamine Homeostasis"
+authors:
+  - name: Noah Logan
+    orcid: 0009-0000-4737-2555
+    corresponding: true
+    affiliation: 1
+affiliations:
+  - name: Independent Researcher, Ohio, United States
+    index: 1
+date: 10 December 2026
+bibliography: paper.bib
+tags: [Python, computational neuroscience, dopamine, replication]

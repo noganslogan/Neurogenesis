@@ -1,5 +1,5 @@
 ---
-title: "Computational Reconstruction and Partial Replication of the Best, Nijhout and Reed (2009) Model of Dopamine Homeostasis"
+title: "[Re] Computational Reconstruction and Partial Replication of the Best, Nijhout and Reed (2009) Model of Dopamine Homeostasis"
 tags:
   - Python
   - computational neuroscience
@@ -14,358 +14,841 @@ affiliations:
   - name: Independent Researcher, Ohio, United States
     index: 1
 date: 10 December 2026
-bibliography: references.bib
+bibliography: paper.bib
 ---
 
 # Abstract
 
-Best, Nijhout and Reed (2009) published a nine-state ordinary differential
-equation model of dopamine synthesis, storage, release and reuptake in a
-single dopaminergic nerve terminal [@best2009]. The original code was not
-recovered. Neurogenesis (v0.3.0) is an independent Python reconstruction of
-the printed equations and parameters. This article reports a **partial**
-replication. Four vesicular dopamine equilibrium values printed in the
-original paper (p. 11) — for dopamine transporter (DAT) capacities of
-1.5×, 1.0×, 0.5× and 0× wild type — were reproduced with a maximum absolute
-relative deviation of 0.489365% **across those four values only**; that
-figure is not a measure of overall model accuracy, and two of the four
-printed values carry only two to three significant figures, so the
-deviation is within the rounding of the printed values themselves. Other
-outputs did not replicate: the Figure 7 stimulated-release transients
-disagree in amplitude and peak timing and remain unresolved. The
-reconstruction is conditional on inputs not present in the original paper,
-including fixed NADPH/NADP concentrations taken from a later reconstruction
-[@yaokim2025] and an initial state seeded from rounded Figure 1 outputs.
-The software passes 42 tests; those tests establish implementation
-regression and internal consistency, not biological validity. No result in
-this article validates the model against new biological data, establishes
-any disease mechanism, or supports clinical application.
+Best, Nijhout and Reed (2009) [@best2009] published a nine-state ordinary
+differential equation model of dopamine synthesis, storage, release and
+reuptake in a single dopaminergic nerve terminal. Their original code has
+not been recovered. We independently reconstructed the full printed model
+in Python (Neurogenesis; archived software v0.3.0 [@loganneurogenesis2026])
+and scored it against an inventory of 52 printed numerical or qualitative
+targets under tolerances fixed before scoring. The reconstruction is
+conditional on two inputs absent from the 2009 paper—fixed NADPH/NADP
+concentrations from Yao and Kim (2025) [@yaokim2025]—and on a conserved
+pterin total inferred from the original Figure 1. Of 27 targets classified
+as neither calibration targets nor algebraic consequences of other printed
+numbers, 25 passed their specified tolerances. This is a target-level
+result, not an overall accuracy percentage or a count of independent
+validations: most targets had been examined before the scoring protocol was
+frozen, some are duplicates or share protocols, one is qualitative, and two
+passing pterin values may overlap unknown cofactor calibration. The two
+failures in this set were a printed approximation for the fraction of
+tyrosine input used for dopamine synthesis (11.33% reconstructed against
+"about 10%") and an operationalization of a nine-hour decline statement
+(90% decline at 4.76 h). Figure 7 was not reproduced as printed. A single
+release-amplitude factor fitted to one panel-B peak was consistent with six
+of seven unfitted panel-B/C peaks, but failed all four previously
+unsimulated panel-D peaks; five one-parameter explanations were all
+disfavoured under the frozen rules, and timing remained unresolved. Shared
+rate laws agreed with Yao and Kim's separately written reduced-model code
+to at most $1.1\times10^{-12}$ relative difference at clamped states, while
+their stated reduced/full store ratio was not matched. Structural
+ablations and a local sensitivity analysis show that several mechanisms and
+parameters are weakly constrained by the printed outputs. No biological
+validation, disease mechanism or clinical claim is made.
 
 # Introduction
 
-Computational models are frequently cited long after their code has become
-unavailable. Best, Nijhout and Reed (2009), "Homeostatic mechanisms in
-dopamine synthesis and release: a mathematical model" [@best2009],
-*Theoretical Biology and Medical Modelling* 6:21
-(doi:10.1186/1742-4682-6-21), proposed that interacting feedback mechanisms —
-substrate inhibition and product inhibition of tyrosine hydroxylase (TH),
-D2 autoreceptor feedback, vesicular storage and DAT-mediated reuptake —
-stabilise dopamine in a single nerve terminal. A curated SBML encoding
-exists in BioModels (MODEL1502230000), but it is non-curated, omits some
-initial concentrations, and its vesicular transporter (VMAT) reaction
-differs from the printed equation, so it cannot substitute for the original
-code, which the present project did not recover.
+Computational models can remain influential after their implementations
+become unavailable. Best, Nijhout and Reed (2009) proposed that substrate
+and product inhibition of tyrosine hydroxylase (TH), D2 autoreceptor
+feedback, vesicular storage, dopamine transporter (DAT) reuptake and
+tyrosine supply jointly stabilize dopamine in one nerve terminal
+[@best2009]. The article supplies equations, parameters and many numerical
+outputs, but we did not recover the authors' MATLAB code, solver settings,
+initial vector or raw traces. A later non-curated SBML encoding
+[@biomodels1502230000] omits some initial concentrations, including the
+redox cofactors, and its vesicular-transport reaction does not match the
+printed algebra; it therefore cannot serve as the reference implementation.
+Yao and Kim (2025) subsequently published a reduced four-state model derived
+from the same system, with MATLAB code for that reduced model
+[@yaokim2025], but not a public implementation of the full nine-state model.
 
-This article documents an independent reconstruction (Neurogenesis) built
-from the printed paper, and asks a narrow question: which printed results
-can be recovered from the printed specification alone, and which cannot?
-The answer is mixed, and the mixed answer is the result. Four printed
-equilibrium values are recovered closely (Results). The Figure 7 transient
-comparisons are not (Unresolved discrepancies). Earlier phases of the
-project also produced interpretations that were subsequently withdrawn;
-those corrections are part of the record and are reported in the
-Discussion.
+This article asks which results are determined by the printed specification
+when it is re-implemented independently, which are merely consequences of
+printed arithmetic, and which cannot be recovered without additional
+information. The distinction matters because agreement with a calibrated or
+algebraically forced number is weaker evidence than agreement with an
+unfitted dynamic output, while disagreement can indicate either a
+reconstruction error or an inconsistency or omission in the printed record.
 
-Terminology is used strictly throughout. **Numerical verification** means
-evidence that the reconstruction solves its own equations as intended
-(solver residuals, conservation checks, regression tests).
-**Computational replication** means recovering results printed in the
-original paper using independently written code. **Biological validation**
-means agreement with biological measurements not used in constructing the
-model; this project contains none that is adequate, and none is claimed.
-**Clinical applicability** is outside the scope of both the original model
-as reconstructed here and this article.
+We use four terms strictly. **Numerical verification** is evidence that this
+code solves its stated equations (residuals, conservation and regression
+tests). **Computational replication** is recovery of printed results with
+independently written code. **Biological validation** would require
+agreement with biological data not used to construct or calibrate the model;
+none is claimed here. **Clinical applicability** is outside the scope of
+the model and article.
 
-# Mathematical framework
+The archived v0.3.0 software contains the reference reconstruction and an
+initial four-value equilibrium check. The broader target inventory,
+Figure 7 cross-validation, specification audit, cross-implementation
+comparison, ablations and corrections reported here are subsequent analyses
+and are not contents of the v0.3.0 Zenodo archive. Their protocol,
+exposure history, amendments, outputs and failures are preserved in the
+repository so that readers can distinguish prespecified scoring from
+exploratory follow-up.
 
-The model describes nine concentrations (µM) in an effective single
-terminal, with time in hours, following the printed Methods of
-@best2009 as transcribed in the release documentation (`docs/MODEL.md`).
-The states are dihydrobiopterin ($B_2$, 41 µM seed), tetrahydrobiopterin
-($B_4$, 319), cytosolic tyrosine ($T$, 126), L-DOPA ($L$, 0.36), cytosolic
-dopamine ($C$, 2.65), vesicular dopamine ($V$, 81), extracellular dopamine
-($E$, 0.002), homovanillic acid ($H$, inferred), and a lumped tyrosine
-pool ($P$, inferred). With $s(x,K)=x/(K+x)$, TH flux is
+# Model and mathematical framework
 
-$$J_{\mathrm{TH}}=g_T\,g_E\,V_{\mathrm{TH}}\,
-\frac{T B_4}{T B_4+K_{\mathrm{TH},T}B_4+
-K_{\mathrm{TH},T}K_{\mathrm{TH},4}(1+C/K_{i,C})}$$
+## States, units and conventions
 
-where $g_T$ is substrate inhibition and $g_E$ is the autoreceptor factor.
-The remaining fluxes are tyrosine import, AADC decarboxylation, vesicular
-transport minus a linear leak, DAT uptake, fractional release
-($\mathrm{fire}\cdot V$), extracellular catabolism, first-order removal,
-and first-order losses, combined as
+The state vector is
+$(B_2,B_4,T,L,C,V,E,H,P)$: dihydrobiopterin, tetrahydrobiopterin,
+cytosolic tyrosine, L-DOPA, cytosolic dopamine, vesicular dopamine,
+extracellular dopamine, homovanillic acid (HVA) and a lumped tyrosine pool.
+Concentrations are in µM, time in hours and fluxes in µM h$^{-1}$
+(Figure 1). The equations use a common normalized-volume convention.
+Best et al. assume equal vesicular and non-vesicular cytosolic volume and
+do not supply an absolute terminal-associated extracellular volume, so
+opposite concentration terms across compartments imply unit volume ratios.
+An extensive physical interpretation would require geometry and an
+observation-volume calibration that the paper does not provide.
 
-$$\begin{aligned}
-\dot B_2 &= J_{\mathrm{TH}}-J_{\mathrm{DRR}}, &
-\dot B_4 &= J_{\mathrm{DRR}}-J_{\mathrm{TH}},\\
-\dot T &= J_{\mathrm{in}}-J_{\mathrm{TH}}-J_{\mathrm{exch}}-J_{T\mathrm{loss}}, &
-\dot L &= J_{\mathrm{TH}}-J_{\mathrm{AADC}},\\
-\dot C &= J_{\mathrm{AADC}}-J_{\mathrm{MAT}}+J_{\mathrm{DAT}}-J_{C\mathrm{loss}}, &
-\dot V &= J_{\mathrm{MAT}}-J_{\mathrm{rel}},\\
-\dot E &= J_{\mathrm{rel}}-J_{\mathrm{DAT}}-J_{\mathrm{cat}}-J_{\mathrm{rem}}, &
-\dot H &= J_{C\mathrm{loss}}+J_{\mathrm{cat}}-J_{H\mathrm{loss}},\\
-\dot P &= J_{\mathrm{exch}}-J_{P\mathrm{loss}}.
-\end{aligned}$$
+![Nine-state model schematic. Blood tyrosine and fixed NADPH/NADP are inputs, not states. TH is tyrosine hydroxylase, AADC aromatic L-amino-acid decarboxylase, MAT vesicular monoamine transport minus leak, DAT dopamine transporter, and DRR dihydropteridine reductase. Extracellular dopamine inhibits TH through the autoreceptor factor.](figures/fig0_model_schematic.png){#fig:schematic}
 
-$B_2+B_4$ is conserved; the reconstruction integrates on the conservation
-surface selected by its seed, with pterin total 360 µM *by construction*
-from the Figure 1 labels. Compartment volumes are not specified in the
-original; concentrations are therefore bookkeeping in a common normalised
-volume convention, and a physical, extensive interpretation would require
-geometry the paper does not supply (`docs/MODEL.md`).
+The seven Figure 1 labels $B_2=41$, $B_4=319$, $T=126$, $L=0.36$,
+$C=2.65$, $V=81$ and $E=0.002$ µM seed the reconstruction. $H$ and $P$ are
+initialized from their balance equations at those values. This seed is not
+presented as the authors' initial vector. In a prior sensitivity experiment,
+20 randomized seeds renormalized to the same pterin total gave the same
+equilibrium vesicular store to nine decimal places at four DAT capacities.
+That result is limited to the tested store, seeds and conservation surface;
+it does not remove dependence on the conserved total $B_2+B_4=360$ µM,
+which is inferred by adding the two rounded Figure 1 labels, or on the fixed
+cofactors.
+
+## Rate laws
+
+Let $s(x,K)=x/(K+x)$. The substrate-inhibition and autoreceptor factors are
+
+$$
+g_T=\frac{0.56}{1+T/160},\qquad
+g_E=\frac{4.5}{1+8(E/0.002024)^4}+0.5 .
+$$
+
+TH flux, including product inhibition by cytosolic dopamine, is
+
+$$
+J_{\mathrm{TH}}=g_Tg_E(125)
+\frac{TB_4}{TB_4+46B_4+46\cdot60(1+C/110)} .
+$$
+
+The dihydropteridine reductase flux used in the reconstruction is
+
+$$
+J_{\mathrm{DRR}}=
+200s(B_2,100)s(\mathrm{NADPH},75)
+-80s(B_4,10)s(\mathrm{NADP},75),
+$$
+
+with NADPH $=330$ µM and NADP $=26$ µM fixed at values reported by
+Yao and Kim (2025), because Best et al. do not specify them. The explicit
+bisubstrate product-of-saturations, forward-minus-reverse DRR form is an
+inferred reconstruction assumption: the original gives generic
+two-substrate Michaelis--Menten forms and Table 2 capacities/constants, not
+this complete equation. Alternative DRR forms were not tested.
+
+The remaining fluxes are
+
+$$
+\begin{aligned}
+J_{\mathrm{in}}&=400s(T_{\mathrm{blood}},64),&
+J_{\mathrm{AADC}}&=10000s(L,130),\\
+J_{\mathrm{MAT}}&=7082s(C,3)-40V,&
+J_{\mathrm{DAT}}&=8000\,d\,s(E,K_{\mathrm{DAT}}),\\
+J_{\mathrm{rel}}&=\mathrm{fire}\,V,&
+J_{\mathrm{cat}}&=30s(E,3),\\
+J_{\mathrm{rem}}&=400E,&
+J_{\mathrm{exch}}&=6T-0.6P,
+\end{aligned}
+$$
+
+where $d$ is DAT capacity relative to wild type and normally
+$K_{\mathrm{DAT}}=0.2$ µM. First-order losses are $10C$, $3.45H$, $0.2T$
+and $0.2P$ µM h$^{-1}$ for cytosolic dopamine, HVA, tyrosine and pool
+tyrosine. The coefficient `fire` has units h$^{-1}$ and is the fractional
+release rate of the modelled vesicular pool, not a firing frequency in Hz.
+Converting spikes to this forcing would require release probability,
+available-pool and terminal-recruitment mappings not supplied in the paper.
+
+## Differential equations
+
+$$
+\begin{aligned}
+\dot B_2&=J_{\mathrm{TH}}-J_{\mathrm{DRR}},&
+\dot B_4&=J_{\mathrm{DRR}}-J_{\mathrm{TH}},\\
+\dot T&=J_{\mathrm{in}}-J_{\mathrm{TH}}-J_{\mathrm{exch}}-0.2T,&
+\dot L&=J_{\mathrm{TH}}-J_{\mathrm{AADC}},\\
+\dot C&=J_{\mathrm{AADC}}-J_{\mathrm{MAT}}+J_{\mathrm{DAT}}-10C,&
+\dot V&=J_{\mathrm{MAT}}-J_{\mathrm{rel}},\\
+\dot E&=J_{\mathrm{rel}}-J_{\mathrm{DAT}}-J_{\mathrm{cat}}-J_{\mathrm{rem}},&
+\dot H&=10C+J_{\mathrm{cat}}-3.45H,\\
+\dot P&=J_{\mathrm{exch}}-0.2P.&&
+\end{aligned}
+$$
+
+Thus $B_2+B_4$ is conserved exactly. At equilibrium,
+$P=6T/(0.6+0.2)=7.5T$ and
+$V=7082s(C,3)/(40+\mathrm{fire})$ under reference parameters. These
+identities are useful checks, but agreement with quantities forced by them
+tests internal consistency rather than independent replication.
+
+## Parameters and provenance
+
+Table 1 lists all 39 register inputs. They are not a homogeneous set of
+measurements: three are reported assay values, six were selected from
+ranges, seven are target-calibrated, ten are model choices (including
+starred capacities whose estimation procedure is unknown), and the rest are
+author inferences or normalizations, phenomenological fits, proxies,
+assumptions, a model reference, or the two later cofactor inputs. Species
+and preparations are mixed, including human recombinant enzymes, rat uptake
+measurements and liver assays. Transfer to one effective terminal is an
+assumption inherited from the original model. Full source locators and
+conflicts are preserved in `neurogenesis/data/parameters.tsv` and
+`manuscript/PARAMETER_PROVENANCE.md`.
+
+| Parameter | Value | Unit | Evidence class | Source locator |
+|---|---:|---|---|---|
+| `aadc_k` | 130 | µM | reported assay value | Table 2 AADC |
+| `aadc_v` | 10000 | µM/h | model choice | Table 2 AADC |
+| `dat_k` | 0.2 | µM | selected from range | Table 2 DAT and Results D |
+| `dat_v` | 8000 | µM/h | model choice | Table 2 DAT and Results B |
+| `drr_k2` | 100 | µM | selected from range | Table 2 DRR |
+| `drr_kred` | 75 | µM | selected from range | Table 2 DRR |
+| `drr_f` | 200 | µM/h | model choice | Table 2 DRR |
+| `drr_k4` | 10 | µM | selected from range | Table 2 DRR |
+| `drr_kox` | 75 | µM | selected from range | Table 2 DRR |
+| `drr_b` | 80 | µM/h | model choice | Table 2 DRR |
+| `mat_k` | 3 | µM | selected from range | Table 2 MAT |
+| `mat_v` | 7082 | µM/h | target calibrated | Methods storage and Table 2 |
+| `leak` | 40 | 1/h | target calibrated | Methods storage and Table 2 |
+| `th_kt` | 46 | µM | reported assay value | Table 2 TH |
+| `th_k4` | 60 | µM | model choice | Table 2 TH |
+| `th_v` | 125 | µM/h | model choice | Table 2 TH |
+| `th_ki_c` | 110 | µM | reported assay value | Table 2 TH |
+| `th_ki_t` | 160 | µM | author inference | Methods TH and Table 2 |
+| `tyrin_k` | 64 | µM | secondary report of measurement | Methods tyrosine and Table 2 |
+| `tyrin_v` | 400 | µM/h | target calibrated | Methods tyrosine and Table 2 |
+| `pool_in` | 6 | 1/h | target calibrated | Table 2 and Methods tyrosine |
+| `pool_out` | 0.6 | 1/h | target calibrated | Table 2 and Methods tyrosine |
+| `loss_t` | 0.2 | 1/h | model choice | Table 2 catabolism |
+| `loss_c` | 10 | 1/h | target calibrated | Methods metabolism and Table 2 |
+| `cat_v` | 30 | µM/h | model choice | Table 2 catabolism |
+| `cat_k` | 3 | µM | rounded assay proxy | Table 2 catabolism |
+| `loss_h` | 3.45 | 1/h | author inference | Methods metabolism and Table 2 |
+| `loss_p` | 0.2 | 1/h | model choice | Table 2 catabolism |
+| `remove` | 400 | 1/h | target calibrated | Methods removal and Table 2 |
+| `blood` | 97 | µM | model choice | Methods tyrosine |
+| `fire` | 1 | 1/h | model assumption | Methods storage |
+| `sub_gain` | 0.56 | 1 | author normalization | Methods TH equation |
+| `auto_amp` | 4.5 | 1 | phenomenological fit | Methods TH equation |
+| `auto_weight` | 8 | 1 | author normalization | Methods TH equation |
+| `auto_ref` | 0.002024 | µM | model reference | Methods TH equation |
+| `auto_power` | 4 | 1 | phenomenological fit | Methods TH equation |
+| `auto_floor` | 0.5 | 1 | phenomenological fit | Methods TH equation |
+| `nadph` | 330 | µM | later model input | Yao and Kim 2025 section 4.1 after Eq 14 |
+| `nadp` | 26 | µM | later model input | Yao and Kim 2025 section 4.1 after Eq 14 |
+
+: All 39 model inputs. “Model choice” includes starred capacities with no located estimation procedure. `nadph` and `nadp` are later inputs from Yao and Kim (2025), not Best et al. (2009). {#tbl:parameters}
+
 
 # Computational methods
 
-Neurogenesis v0.3.0 [@loganneurogenesis2026] implements the equations in
-Python (`neurogenesis/model.py`) using SciPy's BDF integrator
-(rtol $10^{-9}$, atol $10^{-12}$ µM), integrating in 144 h blocks (at most
-five) until the maximum absolute derivative is below $10^{-8}$ µM/h.
-Genotype conditions scale DAT capacity: 1.5× (DAT-tg), 1.0× (WT), 0.5×
-(DAT+/−), 0× (DAT−/−), following the conditions attached to the printed
-values on p. 11 of @best2009.
+## Implementation and solvers
 
-**Parameters.** All 39 inputs are tabulated in the release
-(`neurogenesis/data/parameters.tsv`) with units, source locator, and an
-evidence class: reported assay values, values selected from published
-ranges, target-calibrated values, author inferences/normalisations, and
-undocumented model choices ("starred" capacities in the original whose
-estimation procedure is unknown). Mixed-species and mixed-preparation
-provenance (human recombinant TH, rat uptake, liver enzyme assays) is
-preserved per parameter in `manuscript/PARAMETER_PROVENANCE.md`.
+The archived reference implementation is Python/NumPy/SciPy
+(`neurogenesis/model.py`). Equilibria use SciPy BDF integration
+(rtol $10^{-9}$, atol $10^{-12}$ µM) in blocks of up to 144 h, stopping
+when the maximum absolute derivative is below $10^{-8}$ µM h$^{-1}$.
+Pulse transients use Radau integration (rtol $10^{-10}$, atol
+$10^{-13}$ µM), with each pulse integrated as a separate segment so a step
+cannot cross the forcing discontinuity. Genotype conditions scale DAT
+capacity by 1.5, 1.0, 0.5 or 0. The model directory in the analyses reported
+here is byte-identical to archived v0.3.0; variants are wrappers outside
+that directory.
 
-**Initial conditions.** The original initial vector is unknown. Seven
-states were seeded from the rounded Figure 1 equilibrium labels printed in
-the original; $H$ and $P$ were inferred from their own balance equations
-at those seeds (`neurogenesis/model.py::seed()`,
-`neurogenesis/data/states.tsv`).
+The archived suite contains 42 tests. They cover bookkeeping, protocols,
+solver behaviour and a guard against overwriting a historical result. They
+establish regression protection and internal consistency of this
+implementation, not agreement with unavailable original code or biological
+validity. A separately transcribed algebraic equilibrium calculation
+reproduced the four genotype stores, whereas an in-package reduced solver
+agrees at DAT fractions 1.5, 1.0 and 0.5 but fails at DAT 0 because its
+root bracket does not change sign. It also hard-codes the pterin total and
+is therefore only a nominal-point cross-check.
 
-**Cofactors.** Best et al. do not specify NADPH/NADP. The reconstruction
-uses fixed 330 µM / 26 µM from §4.1 of the later reconstruction by
-@yaokim2025. The equilibrium result is therefore a *conditional*
-replication: conditional on a 2025 source for two inputs of a 2009 model.
+## Target inventory, exposure and tolerances
 
-**Tests.** The release suite (42 tests at v0.3.0) was executed in a clean
-clone in the finalisation audit: 42/42 passed
-(`docs/release/verification-logs/`). The tests cover model bookkeeping,
-phase protocols, and — added in finalisation — a guard that the Phase 0.3
-script cannot overwrite its historical output by default. What they
-establish is regression protection and internal consistency of *this*
-implementation. What they cannot establish is agreement with the original
-authors' code (unavailable), correctness of the printed equations as a
-description of biology, or validity against biological data.
+We inventoried 52 printed model outputs or model-arithmetic statements from
+the text, Figure 1 labels and figure legends. Experimental literature
+values and unlabelled raster curves were excluded; Figure 7 peaks were
+scored separately. Each target was classified before scoring as:
 
-**Auxiliary algebraic solver.** A separately transcribed algebraic
-equilibrium solver (`experiments/phase03/independent_equilibrium.py`)
-reproduced all four equilibrium values with maximum reduced-equation
-residual $2.49\times10^{-13}$ µM/h; it shares the model's equations and
-parameters and is a numerical cross-check, not independent validation.
-The in-package reduction (`neurogenesis/checks.py::reduced_equilibrium()`)
-agreed with the ODE equilibrium to ≤$1.1\times10^{-10}$ µM in vesicular
-store at DAT fractions 1.5, 1.0 and 0.5, but **fails at DAT fraction 0.0**
-with a root-bracket error (`ValueError: f(a) and f(b) must have different
-signs`). It hard-codes the pterin total (360 µM), uses a bracket stated in
-its own comments to be valid only for the nominal model, and contains an
-unguarded singularity. It is an auxiliary nominal-point cross-check and is
-described as nothing more throughout.
+- **calibrated**: used by the original authors or this project to choose an
+  input;
+- **structural**: algebraically forced by other printed equations/values;
+- **held out**: not fitted, subdivided by whether the outcome had been seen
+  before the protocol freeze, was archived but unseen by the analyst, or was
+  unexposed.
+
+The protocol and inventory were committed before the expanded experiments
+ran. Nevertheless, this was not a blind prediction exercise. Most steady
+states, fluxes, half-lives, seed sensitivity and Figure 7 panels B/C had
+been examined in earlier work, and the Figure 7 image had been viewed.
+Panel D model outputs and two Figure 11 targets had not been computed.
+Three amendments were committed before the affected results: two corrected
+the Figure 7 digitizer after preserved validation failures, and one replaced
+an Octave solver that failed at the initial time. Amendments to measurement
+or solver do not erase the exposure history.
+
+Tolerances were fixed by printed precision and wording. Unqualified numbers
+had to round to the printed value (half a unit in the last digit).
+Approximate prose values allowed 10% relative deviation; multiplicative or
+temporal phrases allowed 25%; stated orderings had to match exactly.
+Figure 7 peaks allowed 5% plus half a pixel. These are heterogeneous
+decision rules, not a common measurement-error model, so pass counts must
+not be converted into an accuracy percentage.
+
+## Protocol mappings
+
+Several printed outputs require operational choices. Meal simulations used
+blood-tyrosine windows and multipliers preserved in the repository;
+"without substrate inhibition" fixed the substrate factor at its wild-type
+steady-state value. Alpha-methyltyrosine was represented by setting TH
+capacity to zero. A bolus was a tenfold extracellular-dopamine jump, with
+half-life measured on excess over baseline. For Figure 11, `fire` increased
+from 1 to 3 h$^{-1}$; the "immediately triples" target was scored 60 s
+after the step, and "decline over nine hours" was prespecified as the time
+to complete 90% of the vesicular-store decline. These mappings are
+reconstruction assumptions and are part of what is being tested.
+
+## Figure 7 digitization and hypothesis tests
+
+Panel B/C apexes used archived readings. Panel D readings were extracted
+before any panel-D simulation, after the digitizer was validated against
+B/C. Two frozen digitizer rules failed validation and are preserved; the
+amended rule agreed with archived B/C apexes within the prespecified
+1.5-pixel criterion, with one panel-B genotype exactly at that boundary.
+This validates two digitizations against each other, not against ground
+truth. Primary peaks are absolute apexes; excess over baseline is secondary.
+
+One release-amplitude factor $s$ was fitted exactly to the wild-type
+panel-B peak and scored on the other 11 peaks. Four alternative
+one-parameter explanations—pulse width, read-out gain, extracellular
+volume and DAT affinity—were each fitted to the same single peak. A
+hypothesis was disfavoured if it violated any stated genotype ordering or
+had root-mean-square log error more than twice the best; support additionally
+required at least nine of 11 peaks within tolerance. Timing ratios compared
+digitized rise and half-decay intervals with simulated seconds under a
+frozen decision rule.
+
+## Cross-implementation, ablations and sensitivity
+
+Yao and Kim's MATLAB rate functions [@yaokimcode2025] were extracted with recorded hashes and
+their BSD-3-Clause licence, then run in GNU Octave 8.4.0. Tyrosine and
+tetrahydrobiopterin were clamped at 126 and 319 µM in both implementations
+so that the four shared dopamine states could be compared at DAT capacities
+1.5, 1, 0.5 and 0, with autoreceptors on and off. This tests shared rate
+laws at selected equilibria, not the full nine-state dynamics.
+
+Structural variants removed or altered one mechanism at a time and were
+scored against the 51 quantitative targets (the qualitative target was
+excluded, explaining the denominator) and eight Figure 7 B/C peaks including
+the fitted wild-type B peak. Diagnostic power perturbed each of 39
+parameters by ±10% and counted losses of previously passing targets. A
+log--log Jacobian assessed local sensitivity at the reference point; rank
+depends on row selection, scaling and singular-value threshold and is not a
+proof of global structural identifiability.
 
 # Results
 
-## Equilibrium values (replicated)
+## Printed-target replication
 
-| Condition | DAT | Published $V$ (µM) | Reconstructed $V$ (µM) | Relative deviation |
-|---|---:|---:|---:|---:|
-| DAT-tg | 1.5× | 98.9 | 98.906886 | +0.006963% |
-| WT | 1.0× | 81 | 80.966213 | −0.041712% |
-| DAT+/− | 0.5× | 59 | 59.288725 | +0.489365% |
-| DAT−/− | 0.0× | 11.4 | 11.433929 | +0.297624% |
+Overall, 45 of 52 targets passed and seven failed (Table 2, Figure 2).
+All six calibrated targets passed, as expected. Fourteen of 19 structural
+targets were consistent; five exposed inconsistencies or approximations in
+the printed record. Among targets that were neither calibrated nor
+structural, 25 of 27 passed. Twenty of 21 previously exposed held-out
+targets passed, all four archived-but-unseen meal targets passed, and one
+of two unexposed Figure 11 targets passed.
 
-: Published versus reconstructed vesicular dopamine equilibrium values
-(Best et al. 2009, p. 11; archived output
-`results/phase-0.3/reconstruction_check.csv`; audit-recomputed in
-`docs/release/AUDIT_REPORT.md` §1). []{label="tab:equilibrium"}
+| Classification | Pass | Fail | Total |
+|---|---:|---:|---:|
+| Calibrated | 6 | 0 | 6 |
+| Structural | 14 | 5 | 19 |
+| Held out, previously exposed | 20 | 1 | 21 |
+| Held out, archived but not seen | 4 | 0 | 4 |
+| Held out, unexposed | 1 | 1 | 2 |
+| **All scored targets** | **45** | **7** | **52** |
 
-The maximum absolute relative deviation across these four values is
-0.489365% (DAT+/−). All four reconstructed values round to the printed
-values. Two qualifications are inseparable from this result. First, the
-printed DAT+/− value "59" has two significant figures: a deviation of
-0.489% is smaller than the rounding granularity of the printed number, so
-the agreement, while real, is weak evidence — it cannot distinguish the
-reconstruction from any implementation landing within the same rounding
-interval. Second, the result is conditional on the reconstructed initial
-conditions, the inferred pterin total, and the 2025 cofactor inputs
-described above.
+: Target outcomes by evidentiary classification. One autoreceptor target is
+both calibrated and structural and is counted once, as calibrated. {#tbl:targets}
 
-## Coverage
+The 25 passes include the two pterin concentrations, whose calibration
+overlap through the borrowed cofactors and inferred pterin total is unknown;
+23 passes lack that specific caveat. Targets are correlated. The knockout
+store appears at two rounding levels, bolus targets share a protocol and
+include their ratio, and meal endpoints share forcing assumptions. As a
+secondary sensitivity count—not a replacement for the frozen score—removing
+the qualitative target, one duplicate knockout store, the derived bolus
+ratio and one member of the conserved pterin pair gives 21 passes among 23
+quantitative targets. A stricter count that also removes one member of the
+tyrosine-percentage partition and counts each meal range as one unit gives
+18 of 20. Neither count is an accuracy estimate.
 
-Beyond the four equilibrium values, the project's phase reports
-(Phases 0.1–0.4, archived in the release) attempted the original's
-Figure 1–11 outputs. Equilibrium and qualitative kinetic behaviour were
-recovered in several cases; the Figure 7 stimulation transients were not
-(see below); and no output was validated against held-out biological data.
-`manuscript/REPLICATION_COVERAGE.md` tabulates coverage output by output,
-distinguishing "replicated", "qualitatively recovered", "unresolved" and
-"withdrawn" — including outputs whose initial apparent agreement did not
-survive the Phase 0.4 corrections.
+![Deviation from each printed quantitative target. Colour denotes evidentiary classification; crosses are failures under heterogeneous prespecified tolerances. The qualitative target A52 is omitted, so 51 targets are plotted. Structural failures primarily test consistency of the printed record. Targets are correlated and must not be read as 51 independent validations.](figures/fig1_printed_targets.png){#fig:targets}
 
-# Unresolved discrepancies
+Dynamic outputs were among the stronger agreements. Extracellular dopamine
+half-life after TH block was 159.565 min against 160 min for wild type and
+36.946 min against 37 min without DAT. Excess half-life after a tenfold
+bolus was 0.067045 s against 0.067 s for wild type and 6.09712 s against
+approximately 6 s without DAT. Meal-driven TH ranges were
+23.4568--28.0199 µM h$^{-1}$ with the substrate factor fixed (printed
+23.5--28) and 26.7198--28.0307 µM h$^{-1}$ with substrate inhibition active
+(printed 27--28). Sixty seconds after the Figure 11 forcing step,
+extracellular dopamine was 3.04683 times baseline, consistent with
+"immediately triples" under the stated operationalization.
 
-**Figure 7 (stimulation transients).** In Phase 0.1, the simulated WT peak
-extracellular dopamine for a 300 ms pulse was 5.178 µM against
-approximately 2.736 µM digitised from the printed figure — a +89.23%
-discrepancy; a 150 ms pulse reduced but did not resolve the mismatch, and
-Figure 7C disagreed at both pulse widths. The reconstructed DAT-null/WT
-extracellular peak ratio was 13.78 against approximately 10 stated in the
-original. The archived SBML encoding also uses different VMAT kinetics and
-units from the printed reference. Candidate causes — pulse-width and
-stimulation-protocol mapping, sensor/geometry (observation-volume)
-mapping, compartment-volume conventions — could not be discriminated with
-the recovered evidence, and the project's own reports do not license
-condition-specific fitting to close the gap. This discrepancy is
-**unresolved**, and it is the principal reason this article claims only
-partial replication.
+The four genotype vesicular stores were 98.907, 80.966, 59.289 and
+11.434 µM against printed 98.9, 81, 59 and 11.4 µM. The maximum absolute
+relative deviation across only these four values was 0.489365%. The wild-type
+value is classified as calibrated; 81 and 59 have two significant figures,
+whereas 98.9 and 11.4 have three. Thus all four round correctly, but the
+percentage is bounded by printed precision and is not overall model
+accuracy.
 
-**Stimulation amplitude and timing.** The release coefficient `fire`
-(h⁻¹) is a fractional loss rate of the vesicular pool, not a firing
-frequency; converting stimulation protocols in Hz to model forcing
-requires release probability, available-pool fraction and a
-terminal-recruitment mapping that the original paper does not provide
-(`docs/MODEL.md`). Sustained-activity and Figure 7 protocols are therefore
-not calibrated to neuronal firing frequencies in this reconstruction.
+Two non-structural targets failed. The reconstructed fraction of tyrosine
+input used for dopamine synthesis was 11.3278%, outside the 10% tolerance
+around "about 10%"; Best et al.'s own Figure 1 labels imply
+27.3/241 = 11.3278%, so this is best read as a printed approximation rather
+than a reconstruction discrepancy. The Figure 11 decline reached 90%
+completion at 4.7612 h, failing the prespecified interpretation of
+9 h ±25%. Secondary descriptors were 95% completion at 6.2437 h, 99% at
+9.776 h and 98.6% completion by 9 h. Those values make the prose compatible
+with "essentially complete within about nine hours", but they do not rescue
+the frozen primary criterion or establish replication of the full time
+course.
 
-**Autoreceptor normalisation.** The autoreceptor reference concentration
-(0.002024 µM) is normalised to the model's own rounded WT equilibrium, so
-agreement at that point partly recovers a calibration choice rather than
-an independently measured receptor threshold; at fixed exponent, the
-feedback curve is invariant under a joint rescaling of the reference and
-weight (`docs/MODEL.md`).
+
+## Figure 7 amplitudes and timing
+
+Under the printed protocol, panel B/C peaks were far above the digitized
+printed peaks. Fitting one release-amplitude factor to wild-type panel B
+gave $s=0.558939$. Six of seven unfitted B/C peaks then passed: panel B
+deviations were +0.7% (DAT-overexpressing), +0.1% (heterozygous) and
+−2.3% (knockout); panel C deviations were +0.9% (wild type), +1.3%
+(overexpressing), +0.4% (heterozygous) and +55.6% (knockout). The fitted
+wild-type B peak is not evidence for itself. In contrast, all four panel-D
+peaks, whose readings were frozen before simulation, failed under the same
+factor, at −47.5%, −50.0%, −52.6% and −41.3%, and the stated genotype
+ordering was wrong. Overall only six of 11 unfitted peaks passed. The
+prespecified claim that one global factor reproduces Figure 7 therefore
+failed (Figure 3).
+
+![Figure 7 peak amplitudes. Grey bars are digitized printed peaks, orange bars use the printed protocol, and blue bars apply one release-amplitude factor fitted only to wild-type panel B. Panel D was unexposed before its readings were frozen. Green diamonds in panel D are a post hoc exploratory variant, not a prespecified test.](figures/fig2_fig7_crossvalidation.png){#fig:fig7}
+
+Leave-one-in fits reinforce the split. Non-knockout B/C fits clustered at
+$s\approx0.554$--0.559, panel-C knockout required 0.244, and panel D
+required roughly 0.99--1.19. The coefficient of variation across nine
+non-knockout fits was 38% using the sample standard deviation, failing the
+prespecified <5% stability criterion. Under the printed amplitude, panel D
+absolute errors were 3.79%, 9.65%, 15.81% and 0.78%; two of four passed the
+peak tolerance, but the stated ordering still failed. Thus B/C and D are
+not jointly explained by the tested release convention.
+
+All five one-parameter hypotheses were disfavoured (Figure 4, top).
+Release amplitude passed 6/11 peaks with RMS log error 0.419 and correct
+B/C but wrong D ordering. Pulse width passed 2/11 (RMS 0.476), read-out
+gain 3/11 (0.447), extracellular volume 2/11 (0.640), and DAT affinity
+1/11 (0.616); each violated at least one ordering. Combinations of
+mechanisms and panel-specific conventions remain possible and were not
+excluded.
+
+Timing was also unresolved under its frozen rule (Figure 4, bottom). All
+12 rise-time ratios, 9.2--13.5 axis units per model second, and the three
+well-resolved knockout half-decay ratios, 9.90--10.01, are compatible with
+an axis increment of 0.1 s. Non-knockout decay ratios differed by panel.
+The geometric mean decay ratio was 8.88 and only four of 12 ratios lay
+within ±30% of that mean, so the 0.1 s hypothesis was not supported under
+the prespecified rule; the seconds hypothesis was rejected. Digitization
+resolution was coarse for several non-knockout decays, so the axis units are
+not definitively established.
+
+![Top: five one-parameter explanations fitted only on wild-type panel B and scored on 11 unfitted peaks; all were disfavoured because each violated a stated ordering. Bottom: digitized timing intervals divided by simulated seconds for the fitted-amplitude model. Compatibility of rise and knockout decay with 0.1 s units did not satisfy the frozen timing criterion.](figures/fig3_hypotheses_timing.png){#fig:hypotheses}
+
+### Exploratory panel-D observation
+
+After seeing the panel-D discrepancy, we tested whether DAT maximum velocity
+might have been multiplied by eight when $K_m$ increased eightfold to
+1.6 µM, holding $V_{\max}/K_m$ fixed. At the printed amplitude, absolute
+peak errors became 0.52%, 0.37%, 0.04% and 0.78%, and panel-D ordering was
+restored. This is explicitly post hoc and hypothesis-generating. It is
+incompatible with applying the B/C amplitude factor jointly, and non-knockout
+panel-D decay ratios remained about 11.7--18 rather than 10. It should be
+treated as a question for the original authors—whether $V_{\max}$ was
+rescaled with $K_m$—not as confirmation or successful prespecified
+replication.
+
+## Specification inconsistencies
+
+Several disagreements are forced by printed arithmetic and should not be
+counted as reconstruction failures (Table 3). They range from exact
+contradictions to approximations, likely unit misprints and unexplained
+choices. We do not infer misconduct, and not every item is necessarily an
+error in the original computation.
+
+| Issue | Printed statement | Derivation and interpretation |
+|---|---|---|
+| Substrate factor | Overall term equals one at equilibrium | $0.56/(1+T/160)\le0.56$ for $T\ge0$ and is about 0.313 at the nominal state. The printed formula, also used by Yao and Kim, reproduces printed outputs; the prose normalization is inconsistent. |
+| Basal extracellular DA | DAT-null value rises tenfold | Printed vesicular store 11.4 µM implies about 13.74×; direct reconstruction gives 13.78×. This is a basal steady-state ratio, not a Figure 7 peak ratio. |
+| Tyrosine influx | 244 µM h$^{-1}$ | $400\cdot97/(64+97)=240.9938$ µM h$^{-1}$; Figure 1 labels 241. |
+| Tyrosine pool | Approximately 10× cytosolic tyrosine | Equilibrium ratio is $6/(0.6+0.2)=7.5$; 10 omits pool loss. |
+| HVA half-life | Approximately 15 h gives $k=3.45$ h$^{-1}$ | $\ln2/3.45=0.2009$ h = 12.1 min. A unit misprint is likely, subject to source confirmation. |
+| First-order units | `fire` and pool exchange printed in µM h$^{-1}$ | Dimensional analysis requires h$^{-1}$. |
+| $K_{\mathrm{TH,BH4}}$ | Model value 60 µM; literature column 13 µM | 60 passes six Figure 1 rounding targets; 13 passes two. The printed choice is better supported by outputs and is not a proven error. |
+| Approximations | About 10%, +50%, 81 to 11 µM | Figure labels imply 11.33%; printed store implies about +44.9% extracellular DA; 11.4 rounds to 11. These are approximations/rounding, not all contradictions. |
+| Yao and Kim pool | Tyrosine 126 µM, pool 910.61 µM | Their stated relation gives $7.5\times126=945$ µM. Equation, condition and source require confirmation before calling this an inconsistency. |
+
+: Specification audit. Exact contradictions, approximations, unit
+misprints and unexplained choices are distinguished. {#tbl:inconsistencies}
+
+## Cross-implementation comparison
+
+With tyrosine and tetrahydrobiopterin clamped, the four shared dopamine
+states from Yao and Kim's extracted MATLAB rate functions in Octave and
+from Neurogenesis agreed to a maximum relative difference of
+$1.1\times10^{-12}$ across DAT capacities and autoreceptor settings
+(Figure 5). This is strong evidence that the two codebases implement the
+same shared TH, AADC, vesicular transport/leak, DAT, catabolism and feedback
+laws at those equilibria, including the printed substrate factor. It is not
+independent biological validation and does not test the pterin, tyrosine,
+pool or HVA dynamics.
+
+Yao and Kim state that their reduced wild-type vesicular store is 99.9% of
+their full-model value. Their reduced value divided by our full-model value
+was 99.991%, outside the prespecified 99.9% ±0.05 percentage-point band, so
+that criterion failed. Their unpublished full-model value may differ
+slightly; the cause is unresolved. Their reduced genotype stores were
+98.79, 80.96, 59.42 and 11.51 µM. Using the original printed precision,
+two fall outside rounding intervals, whereas the full reconstruction rounds
+to all four. Under these assumptions, the printed stores therefore carry
+information about retained tyrosine/pterin dynamics and favour the full
+structure as a description of what was computed, without proving the
+original authors' exact implementation.
+
+![Left: printed genotype stores with rounding intervals, full reconstruction and Yao and Kim's reduced model. Right: maximum relative differences for shared rate laws with tyrosine and tetrahydrobiopterin clamped. The right panel does not test all nine states.](figures/fig5_yaokim_crossimplementation.png){#fig:yaokim}
+
+## Ablations, diagnostic power and identifiability
+
+The reference passed 44 of 51 quantitative targets and seven of eight
+Figure 7 B/C peaks including the fitted peak. Removing autoreceptors
+reduced these counts to 36 and two. Setting the substrate factor to one, as
+the prose normalization would suggest, reduced them to 14 and zero; using
+$K_{\mathrm{TH,BH4}}=13$ gave 21 and seven; setting both cofactors to
+50 µM gave 23 and five; linear DAT gave 33 and one. Removing product
+inhibition lost only two reference passes (42/51, 7/8), and removing
+extracellular catabolism gave 41/51 and 7/8 (Figure 6). Gross losses and
+occasional gains must be distinguished: for example, substrate factor one
+gains the prose-normalization target while losing 31 other reference passes.
+
+The no-tyrosine-pool variant failed to compute because archived seed
+initialization divides by zero when pool rates are zero. That is a known
+software limitation preserved in the archive; no biological or structural
+outcome is inferred from it.
+
+![Structural ablation outcomes. Rows are one-mechanism variants; columns are 51 quantitative printed targets plus eight Figure 7 B/C peaks at the previously fitted amplitude, without refitting. The qualitative target is excluded. The no-pool variant failed to compute and is omitted from the matrix but disclosed in the text.](figures/fig4_ablation_matrix.png){#fig:ablation}
+
+At ±10% perturbations, five parameters caused no loss of a previously
+passing target: product-inhibition constant $K_{i,C}$, DRR
+$K_{\mathrm{DRR,BH4}}$, extracellular catabolism capacity and affinity, and
+HVA loss. This precise statement does not mean those parameters move no
+output, are globally irrelevant, or are structurally non-identifiable.
+Product inhibition is nevertheless weakly constrained by the printed
+inventory. Cofactor perturbations of ±10% lost only the two pterin targets,
+while the much larger 50/50 µM ablation disrupted many outputs; dependence
+is therefore weak for genotype stores over some ranges but strong for the
+pterin split and under large cofactor changes.
+
+The log--log Jacobian had numerical rank 25 of 39 at a relative singular-value
+threshold of $10^{-3}$. A conservative row selection excluding structural,
+duplicate and calibrated rows gave rank 22 of 39, corresponding to 17 local
+null directions under that criterion. Rank changed with threshold (17 at
+$10^{-2}$ and 23 at $10^{-4}$ for the conservative selection), and duplicate
+or conserved quantities remain in the rows. Matching printed outputs thus
+does not uniquely determine regulatory parameters, and reconstructed values
+must not be read as the original authors' internal values or measured
+biological constants.
+
+## Whole-tissue comparison and correction
+
+An earlier project interpretation compared the model's per-terminal store
+with whole-tissue dopamine in DAT-overexpressing mice and claimed a sign
+disagreement; a later version claimed the direction was not contradicted.
+Both readings are withdrawn. The DAT-overexpressing line was described by Salahpour et al. (2008)
+[@salahpour2008], but the relevant neuron-loss and tissue measurements are
+from Masoud et al. (2015) [@masoud2015], not the sources originally cited
+for those quantities. They reported
+striatal tissue dopamine at 0.67× wild type, evoked release at 0.28×, and
+release under DAT blockade at 0.54×, alongside four somatic cell-loss
+measures: TH-positive substantia nigra pars compacta −36%, TH-positive
+ventral tegmental area −28%, NeuN substantia nigra −32% and NeuN ventral
+tegmental area −30%.
+
+Dividing by each surviving fraction gives tissue dopamine per terminal of
+1.05×, 0.93×, 0.99× and 0.96× wild type, compared with a modelled store of
+1.222×. Because terminal density was not directly measured and somatic
+survival is only a proxy, the tissue comparison is directionally unresolved
+or untested. Release under DAT blockade becomes 0.75--0.84× under every
+normalization, opposite in direction to the modelled store, but evoked
+release also depends on release probability and available pool and is not a
+direct store measurement (Figure 7). Masoud et al. inferred per-cell
+accumulation; they did not directly measure per-terminal store. No claim of
+biological agreement is made.
+
+![Masoud et al. whole-tissue ratios divided by four reported surviving-cell fractions. This assumes terminal number tracks somatic survival, which was not measured. The dashed line is the modelled per-terminal store ratio; release is not a direct store observable.](figures/fig6_ng013_correction.png){#fig:ng013}
 
 # Discussion
 
-The equilibrium agreement shows that the printed equations and parameters
-of @best2009 are, for these four endpoints, sufficiently specified to be
-re-implemented by a third party — a non-trivial finding given that two
-inputs had to be sourced from a 2025 paper and the initial vector had to be
-reconstructed from rounded figure labels. The Figure 7 failure shows the
-converse for the transient results: the printed specification does not
-determine the stimulation protocol and observation mapping tightly enough
-to recover them. Both halves belong in the record; reporting only the
-first would misrepresent the replication.
+The central result is neither complete replication nor wholesale failure.
+A broad inventory of steady-state, flux, genotype and dynamic printed
+outputs is recoverable from the printed equations once two cofactor inputs
+and the pterin total are supplied. That recovery is meaningful because the
+inventory includes unfitted half-lives, meal responses and genotype stores,
+and because shared equations agree numerically with a separately written
+implementation. It is nevertheless conditional and non-blind. Calibration,
+structural forcing, target correlation and prior exposure limit how much
+independent evidence the pass count carries.
 
-**Corrections to earlier project interpretations.** Phase 0.3
-(§§3–4, discovery NG-011) compared modelled per-terminal vesicular stores
-against whole-tissue dopamine measurements in DAT-overexpressing mice and
-reported a sign disagreement. Phase 0.4 withdrew that comparison: whole
-tissue in DAT-tg animals is dominated by a reported 30–36% loss of
-dopamine neurons [@salahpour2008; @jones1998], so a per-terminal store and
-a whole-tissue concentration are different observables. The corrected
-statement (NG-013) is that the per-terminal direction is not contradicted,
-while a magnitude gap of roughly 20% and any independent biological
-validation remain unresolved. During the release audit, the executable
-Phase 0.3 script was found still printing the withdrawn verdict; it was
-corrected on the release branch, with numerical outputs unchanged, and the
-correction is documented in the audit report. A single-terminal model
-cannot, in general, be scored against whole-tissue measurements without an
-explicit aggregation model (terminal density, innervation loss, tissue
-volume), which neither the original paper nor this reconstruction
-supplies.
+Figure 7 draws the boundary. Panels B and C, apart from the knockout in C,
+are jointly consistent with one release-amplitude convention, but that
+convention fails the previously unsimulated panel D and its ordering.
+Pulse-width, read-out-gain, volume and DAT-affinity explanations each fail
+other constraints. The exploratory DAT-capacity rescaling is a precise
+question for the original authors, not a resolution. Timing evidence is
+similarly mixed: rise and knockout decay are compatible with 0.1 s axis
+units, but the frozen criterion fails because non-knockout decays are
+panel-dependent. A defensible replication article should preserve that
+negative result rather than fit panel-specific parameters until it disappears.
 
-**Identifiability.** The release's own analysis (NG-005) finds that eight
-summary observables cannot locally identify the model's 39 inputs. Several
-parameters are target-calibrated or undocumented model choices, and the
-autoreceptor curve is phenomenological. Consequently, even exact
-equilibrium agreement would not imply that the parameter set is the one
-the original authors used internally, nor that individual parameters are
-biologically measured quantities.
+The specification audit explains some apparent failures without attributing
+them to the reconstruction. In particular, the basal DAT-null extracellular
+ratio near 13.8 is forced by printed values, despite the printed tenfold
+statement. Conversely, the substrate-factor prose cannot be implemented
+literally without destroying most target agreement; the printed formula is
+the computationally supported reading. These findings are useful to future
+modellers because they identify which parts of the record should be followed,
+questioned or clarified.
+
+Related work changes the novelty claim. BioModels contains an earlier
+non-curated encoding, and Yao and Kim published a reduced model and code.
+The contribution here is the full nine-state reconstruction, a scored
+inventory with evidentiary classifications, discrepancy and hypothesis
+tests, cross-implementation comparison, and diagnostic-power analysis.
+Editors and reviewers may still judge that contribution insufficiently
+distinct; that judgement cannot be settled by the authors.
+
+Finally, matching printed outputs does not identify the underlying biology.
+Several parameters are calibrated, phenomenological or undocumented; five
+are locally unconstrained by the target inventory at ±10%; and the Jacobian
+analysis leaves many local null directions. The model remains a
+single-terminal, normalized-volume system. Whole-tissue measurements cannot
+test it without measured terminal density and an aggregation model. No
+disease, treatment or clinical implication follows from this replication.
 
 # Scientific limitations
 
-1. Partial scope: only four printed equilibrium values are quantitatively
-   replicated; Figure 7 transients are unresolved.
-2. Printed-value precision: two of four targets carry two–three
-   significant figures, capping the strength of the agreement claim.
-3. Conditional inputs: NADPH/NADP from @yaokim2025; initial vector
-   reconstructed; pterin total inferred from Figure 1.
-4. Original code, solver settings and raw traces were never recovered;
-   agreement with the authors' implementation cannot be tested directly.
-5. No held-out biological validation exists in this work; the West 2024
-   dataset pilot archived in the release is explicitly insufficient for
-   full-transient validation.
-6. Structural and practical identifiability are limited (NG-005);
-   parameters must not be interpreted as measured biological constants.
-7. The auxiliary algebraic solver fails at DAT 0.0 and is nominal-point
-   only (see Computational methods).
-8. Single-terminal, normalised-volume bookkeeping: results do not
-   transfer to tissue, systems or clinical scales without additional
-   models that are not provided here.
-9. Interpreter patch-level inconsistency in the project's history (lock
-   file header states Python 3.12.16; audited runs used 3.12.3, archived
-   runs 3.13.x), although package pins matched in every audited case.
+1. **Partial and conditional replication.** Figure 7 and one Figure 11
+   operationalization failed; NADPH/NADP and pterin total are reconstructed
+   inputs; original code and initial conditions are unavailable.
+2. **Prior exposure and correlation.** Most targets were seen before the
+   expanded protocol was frozen. Duplicates, shared protocols and conserved
+   quantities mean pass counts are not independent validations.
+3. **Heterogeneous tolerances.** Rounding, approximate-prose and phrase
+   tolerances encode editorial judgements about printed precision, not a
+   unified statistical error model.
+4. **Digitization uncertainty.** Figure 7 readings depend on raster
+   resolution and two measurement amendments. Validation was against a prior
+   digitization, not ground truth; panel-D apexes require human checking.
+5. **Protocol mappings.** Meal windows, TH block, bolus definition,
+   fire-to-frequency mapping and Figure 11 timing are assumptions.
+6. **Inferred equations and parameters.** The DRR form is inferred;
+   alternative forms were not tested. Many parameters are calibrated,
+   selected, phenomenological or undocumented.
+7. **Local identifiability only.** Ablations and Jacobian ranks depend on
+   target selection, perturbation size, scaling and threshold.
+8. **Cross-implementation scope.** Yao and Kim comparison clamps two states
+   and tests shared equilibria, not full dynamics or biology. Their
+   reduced/full ratio discrepancy remains unresolved.
+9. **No biological validation.** Tissue comparisons are confounded by cell
+   loss and unmeasured terminal density. No held-out biological dataset
+   validates the model.
+10. **Software limitations.** The auxiliary reduced solver fails at DAT 0;
+    seed initialization fails for zero pool rates. Archived tests do not
+    test every later analysis, and one ablation was not rerun in the earlier
+    clean-clone check.
+11. **AI-assisted conduct.** AI systems contributed substantially to code,
+    analysis and drafting, and also performed reviews. Those reviews are not
+    independent human peer review. Human verification items remain pending.
 
 # Reproducibility and software availability
 
-Neurogenesis v0.3.0 is archived at doi:10.5281/zenodo.25034987
-(frozen release commit `1c408d1ef1946eabc504dac14c61b57fe4ff955b`) and
-developed at https://github.com/noganslogan/Neurogenesis under the
-BSD-3-Clause licence. The code depends only on open-source software
-(NumPy, SciPy, matplotlib; `requirements-phase01-lock.txt`). Commands:
+Archived Neurogenesis v0.3.0 is available under BSD-3-Clause at
+doi:10.5281/zenodo.25034987, frozen commit
+`1c408d1ef1946eabc504dac14c61b57fe4ff955b` [@loganneurogenesis2026]. That DOI
+archives v0.3.0 only; it does not archive the later target inventory or
+analyses in this article. The repository is
+<https://github.com/noganslogan/Neurogenesis>. A separate archived
+supplementary analysis release should be considered only after owner and
+editorial review.
+
+From the repository root, the archived tests and equilibrium check are:
 
 ```sh
 python -m unittest discover -s tests -v
-python experiments/phase03/reconstruction_check.py
-python experiments/phase03/independent_equilibrium.py
+python -m experiments.phase03.reconstruction_check
+python -m experiments.phase03.independent_equilibrium
 ```
 
-The reconstruction script writes a fresh output file by default and
-refuses to overwrite the historical archived CSV without an explicit
-`--force` flag. Verification logs, hashes and the independent audit report
-are preserved in `docs/release/` of the archived release. Figure scripts
-and source data for this article are in `manuscript/figures/` and
-`manuscript/data/` of the publication branch. The original article
-[@best2009] is CC BY 2.0; no third-party figure is reproduced in this
-article, and material whose redistribution permission was not established
-(underlying Figure 7A panels) is excluded from the software release
-archive via `export-ignore` and is not used here.
+The expanded analyses use module invocation from the repository root:
+
+```sh
+python -m experiments.phase12.digitize_fig7
+python -m experiments.phase12.ea_targets
+python -m experiments.phase12.ea_summary
+python -m experiments.phase12.ea_inconsistencies
+python -m experiments.phase12.ea_a49_secondary
+python -m experiments.phase12.fig7
+python -m experiments.phase12.x1_fig7d_exploratory
+python -m experiments.phase12.ed_yaokim
+python -m experiments.phase12.ee_ablation
+python -m experiments.phase12.ee_rank_conservative
+python -m experiments.phase12.ng013_correction
+python -m experiments.phase12.make_figures
+python manuscript/figures/make_phase13_figures.py
+```
+
+These commands write to their documented result directories; reviewers
+should use a fresh clone or copy if they wish to preserve committed outputs.
+Dependencies are open source. The core pins are in
+`requirements-phase01-lock.txt`; digitization and analytic checks additionally
+use PyMuPDF and SymPy, and the Yao and Kim comparison uses GNU Octave.
+Exact environments, manifests, logs and hashes are preserved with the
+outputs. A reported clean-clone rerun reproduced several Phase 1.2 CSVs
+byte-identically, but it did not rerun the ablation and its logs were not
+committed; the present manuscript package therefore records fresh execution
+status separately rather than upgrading that assertion.
+
+No third-party figure is reproduced. Best et al. is CC BY 2.0; Yao and Kim's
+article is CC BY and their extracted rate functions retain BSD-3-Clause
+attribution. Figure 7A underlying panel material whose permission was not
+established is not used.
 
 # Author contributions
 
 Noah Logan originated Neurogenesis, developed its research questions and
 hypotheses, established its scientific objectives, directed its
-investigations, and made the decisions regarding research progression and
-publication. AI tools contributed substantially to the software
-implementation, including most coding, detailed experimental design,
-mathematical and numerical analysis, literature work, debugging and
-documentation (see AI assistance disclosure). Muse performed a separate
-AI-assisted computational audit of the v0.3.0 release. AI tools are not
-authors, and AI-assisted verification is not independent human peer
-review. Noah Logan is responsible for the scientific claims of this
-article and their stated limitations.
+investigations, and made decisions regarding research progression and
+publication. AI tools contributed substantially to implementation, including
+most coding, detailed experimental design, mathematical and numerical
+analysis, literature work, debugging and writing. Muse performed the
+separate computational release audit and manuscript preparation; Claude/Opus
+performed adversarial review and the expanded replication analyses. AI tools
+are not authors. This statement does not claim that Noah Logan personally
+executed or checked every result; pending owner-verification items are listed
+in the accompanying checklist.
 
 # AI assistance disclosure
 
-This project is human-directed and substantially AI-assisted, and the
-extent of that assistance is material to how the work should be read.
-ChatGPT and Claude contributed substantially to the original
-implementation: most coding, detailed experimental design, mathematical
-and numerical analysis, literature work, debugging and documentation.
-Muse (Merlin) performed a separate computational audit of the release
-(executing the test suite and reproduction, cross-checking the algebraic
-solver, and drafting release documentation) and assisted in preparing
-this manuscript, including its claim-to-evidence matrix. No AI output is
-presented as human work; no human peer review of this manuscript has yet
-taken place. Whether substantial AI assistance of this scope is eligible
-under this journal's authorship expectations was **not** determinable
-from the published author guidelines at the time of writing and is listed
-as a question for the editors in the submission-readiness documentation
-accompanying this manuscript (`manuscript/JOURNAL_REQUIREMENTS.md`). The
-author confirms that he directed the research, reviewed the AI-assisted
-outputs relied upon, and takes responsibility for the final claims.
+This is human-directed, substantially AI-assisted research. ChatGPT and
+Claude contributed to the original implementation, including most coding,
+detailed experimental design, mathematical and numerical analysis,
+literature work, debugging and documentation. Claude Opus 5.5 performed an
+adversarial review and expanded analyses. Muse (Merlin) performed a separate
+computational audit and assisted with manuscript reconstruction. Exact tool
+versions for every historical contribution are not all recoverable and are
+not invented here. AI-assisted review is not independent human peer review,
+and no qualified human peer review has yet taken place. Whether this scope
+of assistance is eligible at the target journal is not determinable from the
+published guidelines located for this draft and requires editorial
+clarification before submission.
 
 # Conflicts of interest and funding
 
-The author declares no conflicts of interest. No funding was received for
-this work. No institutional affiliation is claimed beyond that stated in
-the author metadata.
+**Pending author confirmation.** No conflict-of-interest or funding
+declaration is made in this human-review draft until Noah Logan confirms the
+correct statement. This section must be completed before submission.
+
+# Acknowledgements
+
+We thank Best, Nijhout and Reed for publishing the model equations and
+outputs that made this reconstruction possible, and Yao and Kim for making
+reduced-model code available. The original authors have not yet been
+contacted about the unresolved questions in this draft; no endorsement is
+implied.
+
+# Appendix: scored target inventory
+
+Printed and reconstructed values are transcribed from `results/phase-1.2/ea/targets_scored.csv`. Rules are T1 rounding, T2 approximate (10%), T3 phrase (25%) and Q qualitative ordering. Status records calibration, structural forcing and exposure; it is part of the result, not metadata to ignore.
+
+| ID | Printed | Reconstructed | Rule | Result | Classification |
+|---|---:|---:|---|---|---|
+| A01 | 41 | 40.8552 | T1 | PASS | HELD-OUT (exposed) |
+| A02 | 319 | 319.145 | T1 | PASS | HELD-OUT (exposed) |
+| A03 | 126 | 125.703 | T1 | PASS | HELD-OUT (exposed) |
+| A04 | 0.36 | 0.355861 | T1 | PASS | HELD-OUT (exposed) |
+| A05 | 2.65 | 2.64695 | T1 | PASS | CALIBRATED (Best chose MAT Vmax for cda 2-3 uM) |
+| A06 | 81 | 80.9662 | T1 | PASS | CALIBRATED (k_out for 97% storage |
+| A07 | 0.002 | 0.00202368 | T1 | PASS | CALIBRATED (autoreceptor reference normalised to WT eda) |
+| A08 | 27.3 | 27.2992 | T1 | PASS | HELD-OUT (exposed) |
+| A09 | 27.3 | 27.2992 | T1 | PASS | STRUCTURAL (= TH at steady state) |
+| A10 | 27.3 | 27.2992 | T1 | PASS | STRUCTURAL (= TH at steady state) |
+| A11 | 241 | 240.994 | T1 | PASS | STRUCTURAL (400*97/(64+97)) |
+| A12 | 244 | 240.994 | T1 | FAIL | STRUCTURAL |
+| A13 | 81 | 80.9662 | T1 | PASS | STRUCTURAL (= release = fire*vda at steady state) |
+| A14 | 81 | 80.9662 | T1 | PASS | STRUCTURAL (given vda) |
+| A15 | 80.1 | 80.1365 | T1 | PASS | HELD-OUT (exposed) |
+| A16 | 26.5 | 26.4695 | T1 | PASS | STRUCTURAL (given cda) |
+| A17 | 0.81 | 0.809474 | T1 | PASS | STRUCTURAL (given eda) |
+| A18 | 0.02 | 0.0202232 | T1 | PASS | STRUCTURAL (given eda) |
+| A19 | 10 | 11.3278 | T2 | FAIL | HELD-OUT (exposed) |
+| A20 | 80 | 78.2402 | T2 | PASS | HELD-OUT (exposed) |
+| A21 | 10 | 10.432 | T2 | PASS | HELD-OUT (exposed) |
+| A22 | 10 | 7.5 | T2 | FAIL | STRUCTURAL (k1/(k-1+k_pool)) |
+| A23 | 97 | 96.8343 | T2 | PASS | CALIBRATED |
+| A24 | 1 | 1.00028 | T2 | PASS | CALIBRATED/STRUCTURAL (reference normalisation) |
+| A25 | 1 | 0.313613 | T2 | FAIL | STRUCTURAL |
+| A26 | 0.5 | 0.5 | T1 | PASS | STRUCTURAL |
+| A27 | 5 | 5 | T1 | PASS | STRUCTURAL |
+| A28 | 240 | 240.994 | T2 | PASS | STRUCTURAL |
+| A29 | 24.2 | 24.25 | T1 | PASS | STRUCTURAL |
+| A30 | 97 | 97 | T1 | PASS | STRUCTURAL |
+| A31 | 23.5 | 23.4568 | T1 | PASS | HELD-OUT (archived, not seen by reviewer) |
+| A32 | 28 | 28.0199 | T1 | PASS | HELD-OUT (archived, not seen by reviewer) |
+| A33 | 27 | 26.7198 | T1 | PASS | HELD-OUT (archived, not seen by reviewer) |
+| A34 | 28 | 28.0307 | T1 | PASS | HELD-OUT (archived, not seen by reviewer) |
+| A35 | 10 | 13.7837 | T3 | FAIL | STRUCTURAL given printed vda 11.4 (see I2) |
+| A36 | 11 | 11.4339 | T1 | PASS | HELD-OUT (exposed) |
+| A37 | 50 | 45.6164 | T2 | PASS | HELD-OUT (exposed) |
+| A38 | 27 | 26.7735 | T1 | PASS | HELD-OUT (exposed) |
+| A39 | 160 | 159.565 | T1 | PASS | HELD-OUT (exposed) |
+| A40 | 37 | 36.9464 | T1 | PASS | HELD-OUT (exposed) |
+| A41 | 0.067 | 0.0670447 | T1 | PASS | HELD-OUT (exposed) |
+| A42 | 6 | 6.09712 | T2 | PASS | HELD-OUT (exposed) |
+| A43 | 90 | 90.9411 | T3 | PASS | HELD-OUT (exposed) |
+| A44 | 98.9 | 98.9069 | T1 | PASS | HELD-OUT (exposed) |
+| A45 | 81 | 80.9662 | T1 | PASS | CALIBRATED |
+| A46 | 59 | 59.2887 | T1 | PASS | HELD-OUT (exposed) |
+| A47 | 11.4 | 11.4339 | T1 | PASS | HELD-OUT (exposed) |
+| A48 | 3 | 3.04683 | T3 | PASS | HELD-OUT (unexposed) |
+| A49 | 9 | 4.7612 | T3 | FAIL | HELD-OUT (unexposed) |
+| A50 | 40 | 40 | T2 | PASS | STRUCTURAL |
+| A51 | 15 | 0.200912 | T2 | FAIL | STRUCTURAL |
+| A52 | Q | True | Q | PASS | HELD-OUT (exposed) |
+
+: All 52 scored targets. A52 is qualitative. A36 and A47 duplicate the knockout store at different rounding; A43 is the ratio of A42 to A41; A01 and A02 sum to the inferred pterin total. {#tbl:appendix-targets}
 
 # References

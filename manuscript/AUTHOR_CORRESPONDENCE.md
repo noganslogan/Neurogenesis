@@ -1,62 +1,26 @@
-# Draft correspondence to the original authors
+# Draft correspondence to original authors — DO NOT SEND
 
-**STATUS: DRAFT — NOT SENT. Sending requires Noah Logan's explicit
-approval. No email addresses are given here because current contact
-details were not verified in this session; do not invent them. Suggested
-routes (to verify at sending time): the corresponding-author address
-printed in Best, Nijhout & Reed (2009) itself, or the authors'
-institutional pages (Reed — Duke University mathematics; Nijhout — Duke
-University biology; Best — at publication, associated with the same
-project). Verify each address immediately before any approved send.**
+Status: draft only; sending requires Noah Logan's explicit approval. Contact details verified from primary/institutional sources on 2026-12-10 where available: Janet A. Best, Ohio State Mathematics, best.82@osu.edu; H. Frederik Nijhout, Duke Biology, hfn@duke.edu. Michael C. Reed's historical Duke address is reed@math.duke.edu, but current status/address must be re-verified through Duke before any send. Do not use an address without checking it immediately beforehand.
 
----
-
-Subject: Independent reconstruction of your 2009 dopamine homeostasis
-model — request for clarification on four points
+Subject: Independent reconstruction of your 2009 dopamine homeostasis model — clarification questions
 
 Dear Professors Best, Nijhout and Reed,
 
-I am an independent researcher in Ohio. Over the past year I directed a
-project (Neurogenesis) that re-implemented, from the printed article
-alone, the nine-state dopamine homeostasis model from your 2009 paper
-"Homeostatic mechanisms in dopamine synthesis and release: a mathematical
-model" (Theoretical Biology and Medical Modelling 6:21). The
-reconstruction and a forthcoming replication manuscript are fully
-crediting your work; the software is openly archived
-(doi:10.5281/zenodo.25034987).
+I am an independent researcher in Ohio. I directed Neurogenesis, an open Python reconstruction of your 2009 nine-state dopamine homeostasis model. The archived v0.3.0 software is at doi:10.5281/zenodo.25034987. Later analyses scored 52 printed targets: 25 of 27 targets classified as neither calibration targets nor structural consequences passed prespecified tolerances, conditional on NADPH/NADP values from Yao & Kim (2025) and a pterin total inferred from Figure 1. Figure 7 remains unresolved: panels B/C are largely consistent with one release-amplitude factor fitted to wild-type B, but that factor fails panel D.
 
-Writing in Python, we were able to reproduce the four vesicular dopamine
-equilibrium values printed on page 11 (DAT-tg, wild type, DAT+/− and
-DAT−/−) to within 0.49% of the printed values. We were not able to
-reproduce the Figure 7 stimulation transients, and several specification
-details could not be recovered from the article. I am writing to ask
-whether any of the following survive and could be shared, in any form:
+I am writing to ask, without any implication of error beyond the specific printed inconsistencies documented in the draft, whether you can clarify:
 
-1. **Original computational code** (we understand it was MATLAB) or any
-   surviving simulation scripts, even partial or unpolished.
-2. **Stimulation protocols for Figure 7**: pulse widths, amplitudes, and
-   how electrical stimulation was mapped onto the model's release term —
-   in particular whether the 300 ms or 150 ms interpretation is correct,
-   and what observation volume/geometry the extracellular trace assumes.
-3. **Parameter definitions**: the estimation procedure for the starred
-   capacity parameters in Table 2, and the intended value of the TH
-   BH4 constant (the table's model value is 60 µM while the literature
-   column suggests 13 µM).
-4. **Initial conditions**: the initial state vector used for the
-   equilibrium calculations, and the fixed NADPH/NADP concentrations
-   assumed (the article does not specify them; we provisionally adopted
-   values from Yao & Kim, 2025).
+1. Does any original computational code, solver configuration, initial state vector or raw simulation output survive and could it be shared?
+2. What fixed NADPH/NADP concentrations and pterin total/initial conditions were used?
+3. For Figure 7 panels B/C, what release amplitude/protocol convention maps the printed stimulation to the model's fractional release term?
+4. For panel D, when DAT Km was increased to 1.6 µM, was DAT Vmax also rescaled (for example by eight to preserve Vmax/Km)?
+5. What are the Figure 7 time-axis units and pulse timing conventions?
+6. How should the printed statement that basal extracellular dopamine rises tenfold at DAT zero be reconciled with the printed vesicular store, which implies about 13.7-fold under the printed balances?
+7. What estimation procedure produced the starred capacity parameters, and was K_TH,BH4 = 60 µM intentional despite the literature value 13 µM?
 
-Any clarification would be gratefully acknowledged in the manuscript,
-and I am happy to share our reconstruction, our discrepancy analyses and
-draft text. I also want to be transparent that the project was
-human-directed but substantially AI-assisted in implementation; that is
-disclosed in the software archive and will be disclosed in the
-manuscript.
-
-Thank you for the original work, and for any time you can give this.
+The project was human-directed and substantially AI-assisted in implementation, analysis and drafting; this is disclosed in the software and manuscript. I would gratefully acknowledge any clarification and can share the draft and discrepancy analyses.
 
 With appreciation,
 Noah Logan
 Independent Researcher, Ohio, United States
-ORCID: 0009-0000-4737-2555
+ORCID 0009-0000-4737-2555
