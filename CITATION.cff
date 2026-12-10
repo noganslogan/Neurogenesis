@@ -10,7 +10,7 @@ authors:
     given-names: Noah
     orcid: "https://orcid.org/0009-0000-4737-2555"
 repository-code: "https://github.com/noganslogan/Neurogenesis"
-abstract: "AI-assisted computational reconstruction and numerical verification of the Best et al. (2009) dopamine homeostasis model, with separately documented exploratory experiments. Numerical verification does not establish independent biological or clinical validity."
+abstract: "Human-directed, AI-assisted computational reconstruction and numerical verification of the Best et al. (2009) dopamine homeostasis model, with separately documented exploratory experiments. Noah Logan originated and directed the project; AI tools contributed substantially to implementation and analysis. Numerical verification does not establish independent biological or clinical validity."
 keywords:
   - computational neuroscience
   - dopamine homeostasis
