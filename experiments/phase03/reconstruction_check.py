@@ -4,8 +4,19 @@ Best 2009 p11 states four vesicular store values for the Figure 7 genotypes.
 That is the only place in the paper where the store, rather than a digitized
 curve, is given as a number. It is therefore the strongest available test of
 whether this reconstruction is the same model, independent of any raster reading.
+
+Output policy (finalization fix, 2026-12-10): the historical archived result
+``results/phase-0.3/reconstruction_check.csv`` is NEVER overwritten by
+default, per the repository AGENTS.md fresh-destination rule. By default this
+script writes ``results/phase-0.3/reproduction-rerun.csv``. Use ``--output``
+for an explicit fresh destination. Writing to the historical file requires
+both ``--output results/phase-0.3/reconstruction_check.csv`` and ``--force``;
+without ``--force`` the script refuses and exits with code 2.
 """
+import argparse
 import csv
+import sys
+from pathlib import Path
 
 import numpy as np
 
@@ -30,7 +41,27 @@ OBSERVED = {
 }
 
 
-def main():
+HISTORICAL_OUTPUT = Path('results/phase-0.3/reconstruction_check.csv')
+DEFAULT_OUTPUT = Path('results/phase-0.3/reproduction-rerun.csv')
+
+
+def resolve_output(output, force=False):
+    """Return the output path, refusing to overwrite the historical archive
+    unless ``force`` is explicitly given."""
+    out = Path(output) if output is not None else DEFAULT_OUTPUT
+    if out.resolve() == HISTORICAL_OUTPUT.resolve() and not force:
+        print(
+            'Refusing to overwrite the historical archived result '
+            f'{HISTORICAL_OUTPUT}. Re-run with --force only if you '
+            'intentionally want to replace it, or choose a fresh '
+            f'--output path (default: {DEFAULT_OUTPUT}).',
+            file=sys.stderr)
+        raise SystemExit(2)
+    return out
+
+
+def main(output=None, force=False):
+    out_path = resolve_output(output, force=force)
     rows = []
     wt = equilibrium(params(1.0))
     for name, (fraction, stated) in BEST_STATED.items():
@@ -46,10 +77,12 @@ def main():
             cytosol_over_wt=y[CDA] / wt[CDA],
             extracellular_over_wt=y[EDA] / wt[EDA]))
 
-    with open('results/phase-0.3/reconstruction_check.csv', 'w', newline='') as f:
+    out_path.parent.mkdir(parents=True, exist_ok=True)
+    with open(out_path, 'w', newline='') as f:
         w = csv.DictWriter(f, fieldnames=list(rows[0]))
         w.writeheader()
         w.writerows(rows)
+    print(f'Wrote {out_path}')
 
     print('Best 2009 p11 stated store values versus this reconstruction')
     print(f"{'genotype':10s} {'DAT':>5s} {'stated':>8s} {'rebuilt':>9s} "
@@ -85,4 +118,14 @@ def main():
 
 
 if __name__ == '__main__':
-    main()
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument(
+        '--output', default=None,
+        help=f'Output CSV path (default: {DEFAULT_OUTPUT}; the historical '
+             f'{HISTORICAL_OUTPUT} is never the default)')
+    parser.add_argument(
+        '--force', action='store_true',
+        help='Allow --output to overwrite the historical archived CSV. '
+             'Has no effect for other output paths.')
+    args = parser.parse_args()
+    main(output=args.output, force=args.force)

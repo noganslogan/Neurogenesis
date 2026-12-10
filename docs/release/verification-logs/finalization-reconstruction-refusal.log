@@ -1,0 +1,1 @@
+Refusing to overwrite the historical archived result results/phase-0.3/reconstruction_check.csv. Re-run with --force only if you intentionally want to replace it, or choose a fresh --output path (default: results/phase-0.3/reproduction-rerun.csv).

@@ -1,4 +1,20 @@
-"""Independent steady-state reduction and numerical benchmarks."""
+"""Independent steady-state reduction and numerical benchmarks.
+
+KNOWN LIMITATION (documentation only, 2026-12-10 audit; logic unchanged):
+``reduced_equilibrium()`` below is an AUXILIARY, nominal-point cross-check
+of the ODE equilibrium in ``model.py`` — it is NOT a general algebraic
+solver. In the auditor's executed cross-check (docs/release/AUDIT_REPORT.md
+section 3.2) it agreed with the ODE equilibrium at DAT fractions 1.5, 1.0
+and 0.5 but FAILED at DAT fraction 0.0 (DAT-/-), raising
+``ValueError: f(a) and f(b) must have different signs`` in the redox
+``brentq`` bracket. It also hard-codes the pterin total (``total=360.``),
+uses a cytosolic-DA bracket commented "valid for the nominal model checked
+here", assumes ``remove > 0`` for the extracellular bracket, and contains
+an unguarded singularity at ``q = aadc_v``. Do not cite it as covering
+DAT 0.0 or non-nominal parameters; the separately transcribed
+``experiments/phase03/independent_equilibrium.py`` covers all four
+genotypes.
+"""
 import csv
 from pathlib import Path
 
@@ -10,7 +26,11 @@ from .protocols import SEC, pulse
 
 
 def reduced_equilibrium(p=BASE, total=360.):
-    """Eliminate balances analytically. Only cDA and the cofactor partition need roots."""
+    """Eliminate balances analytically. Only cDA and the cofactor partition need roots.
+
+    Auxiliary nominal-point cross-check only — see the module docstring for
+    its known limitations, including failure at DAT fraction 0.0.
+    """
     v_in=p.tyrin_v*p.blood/(p.tyrin_k+p.blood)
     pool_ratio=p.pool_in/(p.pool_out+p.loss_p)
     def algebra(c):
