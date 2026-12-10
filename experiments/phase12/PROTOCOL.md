@@ -133,7 +133,7 @@ Each hypothesis has exactly one free parameter, fitted on WT-B only, then scored
 
 ### E-D — Cross-implementation with Yao & Kim (2025)
 
-- **D1.** Yao & Kim's rate functions (`VTH`, `VAADC`, `VCATAB`, `VDAT`, `VMAT`) are copied *byte-for-byte* from `Methods4.3/reducedDA_autoreceptors.m` (repo commit `2885611`, BSD-3, licence attached), extracted programmatically by line range, with the extraction hash recorded. Their ODE assembly (`msc`) is reproduced with `sdat` exposed as an argument; this is the only change. It runs in Octave (`ode15s`, RelTol 1e-10, AbsTol 1e-13, 5000 h) for sdat ∈ {1.5, 1, 0.5, 0}, autoreceptors on and off. The comparator is Neurogenesis with tyr and bh4 clamped at 126 and 319 (wrapper only). **Pass:** max relative difference of l-dopa, cda, vda and eda ≤ 1e-4 in every case.
+- **D1.** Yao & Kim's rate functions (`VTH`, `VAADC`, `VCATAB`, `VDAT`, `VMAT`) are copied *byte-for-byte* from `Methods4.3/reducedDA_autoreceptors.m` (repo commit `2885611`, BSD-3, licence attached), extracted programmatically by line range, with the extraction hash recorded. Their ODE assembly (`msc`) is reproduced with `sdat` exposed as an argument; this is the only change. It runs in Octave (`ode15s`, RelTol 1e-10, AbsTol 1e-13, 5000 h; superseded by Amendment 3) for sdat ∈ {1.5, 1, 0.5, 0}, autoreceptors on and off. The comparator is Neurogenesis with tyr and bh4 clamped at 126 and 319 (wrapper only). **Pass:** max relative difference of l-dopa, cda, vda and eda ≤ 1e-4 in every case.
 - **D2.** Yao & Kim state that the reduced vda is 99.9% of the full model's vda. Compute Octave-reduced WT vda / Neurogenesis-full WT vda. **Pass:** within 99.9% ± 0.05 percentage points.
 - **D3.** Yao & Kim's stated full steady state (PMC12494296 §4.1: tyrpool 910.61, hva 7.69) is compared against Neurogenesis and against the analytic relations tyrpool = k₁·tyr/(k₋₁ + k_pool) and hva = (k_cda·cda + V_cat(eda))/k_hva. This is STRUCTURAL.
 
@@ -239,3 +239,11 @@ Rise times are reported but are not decisive (only 3–8 px).
 - Everything else as in Amendment 1. The validation criterion and the consequence of failure are unchanged.
 
 **Disclosure.** Two measurement amendments were needed to meet a validation target that is itself a prior digitization. The agreement therefore validates the two digitizations against each other, not against an independent ground truth. Panel D model outputs had still not been computed.
+
+### Amendment 3 — 2026-12-10, E-D solver (before any E-D result was obtained)
+
+**What happened.** Octave 8.4 `ode15s` (SUNDIALS IDA) failed at t = 0 ("error test failed repeatedly") with RelTol 1e-10 and AbsTol 1e-13. No steady state was produced.
+
+**Change.** Use `ode23s`, the solver Yao & Kim used, with RelTol 1e-8 and AbsTol 1e-12 over 5000 h. Then polish with `fsolve` (TolFun and TolX 1e-14) as already specified. The final precision is set by `fsolve`; the residual is recorded.
+
+**Unchanged.** The acceptance criterion.
