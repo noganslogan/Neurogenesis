@@ -1,0 +1,114 @@
+test_model (unittest.loader._FailedTest.test_model) ... ERROR
+test_phase01 (unittest.loader._FailedTest.test_phase01) ... ERROR
+test_phase02a (unittest.loader._FailedTest.test_phase02a) ... ERROR
+test_phase02b (unittest.loader._FailedTest.test_phase02b) ... ERROR
+test_phase02c1 (unittest.loader._FailedTest.test_phase02c1) ... ERROR
+test_phase02c2 (unittest.loader._FailedTest.test_phase02c2) ... ERROR
+
+======================================================================
+ERROR: test_model (unittest.loader._FailedTest.test_model)
+----------------------------------------------------------------------
+ImportError: Failed to import test module: test_model
+Traceback (most recent call last):
+  File "/usr/lib/python3.12/unittest/loader.py", line 394, in _find_test_path
+    module = self._get_module_from_name(name)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/unittest/loader.py", line 337, in _get_module_from_name
+    __import__(name)
+  File "/home/hatch/workspace/neurogenesis-audit-release/tests/test_model.py", line 4, in <module>
+    from neurogenesis.model import (BASE, PARAMETERS, STATES, EDA, Feedback, derivative,
+  File "/home/hatch/workspace/neurogenesis-audit-release/neurogenesis/model.py", line 8, in <module>
+    from scipy.integrate import solve_ivp
+ModuleNotFoundError: No module named 'scipy'
+
+
+======================================================================
+ERROR: test_phase01 (unittest.loader._FailedTest.test_phase01)
+----------------------------------------------------------------------
+ImportError: Failed to import test module: test_phase01
+Traceback (most recent call last):
+  File "/usr/lib/python3.12/unittest/loader.py", line 394, in _find_test_path
+    module = self._get_module_from_name(name)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/unittest/loader.py", line 337, in _get_module_from_name
+    __import__(name)
+  File "/home/hatch/workspace/neurogenesis-audit-release/tests/test_phase01.py", line 6, in <module>
+    from neurogenesis.discrepancy import volume_derivative
+  File "/home/hatch/workspace/neurogenesis-audit-release/neurogenesis/discrepancy.py", line 4, in <module>
+    from matplotlib import pyplot as plt
+ModuleNotFoundError: No module named 'matplotlib'
+
+
+======================================================================
+ERROR: test_phase02a (unittest.loader._FailedTest.test_phase02a)
+----------------------------------------------------------------------
+ImportError: Failed to import test module: test_phase02a
+Traceback (most recent call last):
+  File "/usr/lib/python3.12/unittest/loader.py", line 394, in _find_test_path
+    module = self._get_module_from_name(name)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/unittest/loader.py", line 337, in _get_module_from_name
+    __import__(name)
+  File "/home/hatch/workspace/neurogenesis-audit-release/tests/test_phase02a.py", line 5, in <module>
+    from experiments.phase02a.h1 import bracket, effective, rhs, solve, spectral_abscissa, steady, wt_flux
+  File "/home/hatch/workspace/neurogenesis-audit-release/experiments/phase02a/h1.py", line 5, in <module>
+    from scipy.integrate import solve_ivp
+ModuleNotFoundError: No module named 'scipy'
+
+
+======================================================================
+ERROR: test_phase02b (unittest.loader._FailedTest.test_phase02b)
+----------------------------------------------------------------------
+ImportError: Failed to import test module: test_phase02b
+Traceback (most recent call last):
+  File "/usr/lib/python3.12/unittest/loader.py", line 394, in _find_test_path
+    module = self._get_module_from_name(name)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/unittest/loader.py", line 337, in _get_module_from_name
+    __import__(name)
+  File "/home/hatch/workspace/neurogenesis-audit-release/tests/test_phase02b.py", line 3, in <module>
+    from experiments.phase02b.run import BASE, WT, measures, pulse
+  File "/home/hatch/workspace/neurogenesis-audit-release/experiments/phase02b/run.py", line 8, in <module>
+    from scipy.integrate import solve_ivp
+ModuleNotFoundError: No module named 'scipy'
+
+
+======================================================================
+ERROR: test_phase02c1 (unittest.loader._FailedTest.test_phase02c1)
+----------------------------------------------------------------------
+ImportError: Failed to import test module: test_phase02c1
+Traceback (most recent call last):
+  File "/usr/lib/python3.12/unittest/loader.py", line 394, in _find_test_path
+    module = self._get_module_from_name(name)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/unittest/loader.py", line 337, in _get_module_from_name
+    __import__(name)
+  File "/home/hatch/workspace/neurogenesis-audit-release/tests/test_phase02c1.py", line 4, in <module>
+    from experiments.phase02c1.engine import WT, EDA, CDA, VDA, OUT, params, step, fluxes, derivative
+  File "/home/hatch/workspace/neurogenesis-audit-release/experiments/phase02c1/engine.py", line 7, in <module>
+    from scipy.integrate import solve_ivp
+ModuleNotFoundError: No module named 'scipy'
+
+
+======================================================================
+ERROR: test_phase02c2 (unittest.loader._FailedTest.test_phase02c2)
+----------------------------------------------------------------------
+ImportError: Failed to import test module: test_phase02c2
+Traceback (most recent call last):
+  File "/usr/lib/python3.12/unittest/loader.py", line 394, in _find_test_path
+    module = self._get_module_from_name(name)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/unittest/loader.py", line 337, in _get_module_from_name
+    __import__(name)
+  File "/home/hatch/workspace/neurogenesis-audit-release/tests/test_phase02c2.py", line 8, in <module>
+    from experiments.phase02c1.engine import params, step
+  File "/home/hatch/workspace/neurogenesis-audit-release/experiments/phase02c1/engine.py", line 7, in <module>
+    from scipy.integrate import solve_ivp
+ModuleNotFoundError: No module named 'scipy'
+
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.001s
+
+FAILED (errors=6)
+NOTE: this run started before pip install finished installing all packages (scipy/matplotlib not yet present); it is preserved for transparency and is NOT the audit test result. Superseded by tests-before-fix.log.

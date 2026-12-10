@@ -18,8 +18,9 @@ from neurogenesis.model import equilibrium
 BEST_STATED = {'DAT-tg': (1.5, 98.9), 'WT': (1.0, 81.0),
                'DAT+/-': (0.5, 59.0), 'DAT-/-': (0.0, 11.4)}
 
-# Independent measurements, all relative to wild type. Direction is what matters:
-# none of these needs a calibrated terminal density or electrode response.
+# Independent measurements, all relative to wild type. RETAINED FOR PROVENANCE
+# ONLY: since the Phase 0.4 retraction of NG-011 (see main()), these tissue
+# values are no longer scored against the model in this script.
 OBSERVED = {
     'DAT-/-': dict(tissue_da=0.05, evoked_release=0.25, extracellular=5.0,
                    source='Jones 1998; Sotnikova 2005 via Lohr 2017'),
@@ -64,20 +65,23 @@ def main():
     print('Stated values carry 3 significant figures, so agreement is limited '
           'by their printed precision, not by the reconstruction.')
 
-    print('\nDirection of the store response, model versus independent measurement')
+    # RETRACTION (Phase 0.4, docs/PHASE_0_4.md section 5; DISCOVERIES.md):
+    # NG-011 was retracted on 7 December 2026. The earlier version of this
+    # script printed a per-genotype AGREES / DISAGREES ON SIGN verdict scoring
+    # whole-tissue dopamine against this single-terminal model's store. That
+    # comparison is invalid: in the DAT-tg line the whole-tissue fall is
+    # dominated by a 30-36% loss of midbrain dopamine neurons, and the source
+    # itself infers per-cell accumulation, which is the model's direction.
+    # NG-013 replaces NG-011: whole-tissue ratios cannot test this model
+    # without terminal-density normalization. The model store ratios are
+    # printed below for the record, with NO tissue-direction verdict.
+    print('\nModel store ratios (no tissue-direction verdict; see retraction note)')
     for name in ('DAT-/-', 'DAT-tg'):
         r = next(x for x in rows if x['genotype'] == name)
-        obs = OBSERVED[name]
-        model_dir = 'higher' if r['store_over_wt'] > 1 else 'lower'
-        if obs['tissue_da'] is not None:
-            obs_dir = 'higher' if obs['tissue_da'] > 1 else 'lower'
-            detail = f"{obs['tissue_da']:.2f} of WT"
-        else:
-            obs_dir, detail = 'lower', 'reduced, direction reported'
-        verdict = 'AGREES' if model_dir == obs_dir else 'DISAGREES ON SIGN'
-        print(f'  {name:8s} model store {r["store_over_wt"]:.3f} of WT '
-              f'({model_dir}); tissue DA {detail} ({obs_dir}) -> {verdict}')
-        print(f'           {obs["source"]}')
+        print(f'  {name:8s} model store {r["store_over_wt"]:.3f} of WT')
+    print('  NG-011 RETRACTED in Phase 0.4 (docs/PHASE_0_4.md section 5); '
+          'NG-013: whole-tissue dopamine ratios cannot test this '
+          'single-terminal model without terminal-density normalization.')
 
 
 if __name__ == '__main__':

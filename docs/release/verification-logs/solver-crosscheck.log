@@ -1,0 +1,8 @@
+Python 3.12.3, NumPy 2.3.5, SciPy 1.17.0
+DAT fraction          ODE vda    algebraic vda  abs diff (uM)  max state diff (uM)
+         1.5     98.906886008     98.906886008      9.420e-11            4.238e-08
+         1.0     80.966213048     80.966213048      1.099e-10            3.769e-08
+         0.5     59.288725306     59.288725306      2.343e-11            5.042e-09
+         0.0     11.433929168           FAILED  ValueError: f(a) and f(b) must have different signs
+Worst vda difference: 1.099e-10 uM
+Worst any-state difference: 4.238e-08 uM

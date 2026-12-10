@@ -1,0 +1,28 @@
+Python 3.12.3, NumPy 2.3.5, SciPy 1.17.0
+DAT fraction          ODE vda    algebraic vda  abs diff (uM)  max state diff (uM)
+         1.5     98.906886008     98.906886008      9.420e-11            4.238e-08
+         1.0     80.966213048     80.966213048      1.099e-10            3.769e-08
+         0.5     59.288725306     59.288725306      2.343e-11            5.042e-09
+Traceback (most recent call last):
+  File "/home/hatch/workspace/neurogenesis-audit-release/docs/release/solver_crosscheck.py", line 24, in <module>
+    alg = reduced_equilibrium(p)
+          ^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/neurogenesis-audit-release/neurogenesis/checks.py", line 34, in reduced_equilibrium
+    c=brentq(lambda c:algebra(c)[1],.1,7.,xtol=1e-13)
+      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/neurogenesis-audit-release/.venv-audit/lib/python3.12/site-packages/scipy/optimize/_zeros_py.py", line 846, in brentq
+    r = _zeros._brentq(f, a, b, xtol, rtol, maxiter, args, full_output, disp)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/neurogenesis-audit-release/.venv-audit/lib/python3.12/site-packages/scipy/optimize/_zeros_py.py", line 94, in f_raise
+    fx = f(x, *args)
+         ^^^^^^^^^^^
+  File "/home/hatch/workspace/neurogenesis-audit-release/neurogenesis/checks.py", line 34, in <lambda>
+    c=brentq(lambda c:algebra(c)[1],.1,7.,xtol=1e-13)
+                      ^^^^^^^^^^
+  File "/home/hatch/workspace/neurogenesis-audit-release/neurogenesis/checks.py", line 28, in algebra
+    b2=brentq(lambda b:redox(b)-q,0,total)
+       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/neurogenesis-audit-release/.venv-audit/lib/python3.12/site-packages/scipy/optimize/_zeros_py.py", line 846, in brentq
+    r = _zeros._brentq(f, a, b, xtol, rtol, maxiter, args, full_output, disp)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ValueError: f(a) and f(b) must have different signs
