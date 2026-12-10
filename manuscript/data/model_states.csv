@@ -1,0 +1,10 @@
+state_id,name,context,seed_uM
+bh2,dihydrobiopterin,cytosol,41
+bh4,tetrahydrobiopterin,cytosol,319
+tyr,free tyrosine,cytosol,126
+ldopa,L-DOPA,cytosol,0.36
+cda,dopamine,cytosol,2.65
+vda,dopamine,vesicles,81
+eda,dopamine,extracellular,0.002
+hva,homovanillic acid,lumped product,
+tyrpool,other tyrosine uses and sources,terminal lumped pool,

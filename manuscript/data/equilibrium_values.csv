@@ -1,0 +1,5 @@
+condition,dat_fraction,published_vda_uM,reconstructed_vda_uM,relative_deviation_percent
+DAT-tg,1.5,98.9,98.906886,0.006963
+WT,1.0,81,80.966213,-0.041712
+DAT+/-,0.5,59,59.288725,0.489365
+DAT-/-,0.0,11.4,11.433929,0.297624
