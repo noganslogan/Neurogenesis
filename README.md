@@ -13,7 +13,7 @@ Neurogenesis reproduces the nine-state dopaminergic nerve terminal model of Best
 | [Phase 0.4 report](docs/PHASE_0_4.md) | Attribution of the store's capacity response, and why tissue ratios cannot test a single-terminal model |
 | [Phase 0.5 report](docs/PHASE_0_5.md) | A chronic TH-capacity cap tested against the draft iron hypothesis, onset against sustained output, and amplitude-dependent readouts |
 | [Scientific charter](SCIENTIFIC_CHARTER.md) | Evidence and acceptance standards |
-| [Redistribution](docs/REDISTRIBUTION.md) | Rights, attribution and recommended license |
+| [Redistribution](docs/REDISTRIBUTION.md) | Rights, attribution and license scope |
 | [Roadmap](ROADMAP.md) | Scientific milestone sequence |
 
 ## Reproduce the results
@@ -38,3 +38,8 @@ Best JA, Nijhout HF, Reed MC. *Homeostatic mechanisms in dopamine synthesis and 
 [Phase 0.2C-1 scientific report](docs/PHASE_0_2C_1.md) · [Pulse records and verification outputs](results/phase-0.2C-1) · [Reproduction commands](experiments/phase02c1/README.md)
 
 [Phase 0.2C-2 scientific report](docs/PHASE_0_2C_2.md) · [Reuptake-reduction outputs](results/phase-0.2C-2) · [Reproduction commands](experiments/phase02c2/README.md)
+
+
+## License
+
+Original Neurogenesis software is available under the [BSD 3-Clause License](LICENSE), to the extent the project owner holds licensing rights. Third-party materials remain subject to their respective terms; see [redistribution and attribution](docs/REDISTRIBUTION.md). Cite the software using [CITATION.cff](CITATION.cff) and separately credit the original model and external research.
