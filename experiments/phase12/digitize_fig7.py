@@ -1,4 +1,4 @@
-"""Frozen digitizer (PROTOCOL.md section 5) for Best 2009 Figure 7 panels B, C, D.
+"""Frozen digitizer (PROTOCOL.md section 5, as amended by Amendment 1) for Best 2009 Figure 7 panels B, C, D.
 Model panels only (Figure 7A, third-party data, is not read). Run before any panel-D simulation.
 Run from repository root:  python -m experiments.phase12.digitize_fig7
 """
@@ -33,18 +33,21 @@ def read_all():
     for panel, z in ZERO.items():
         xs = X0[panel] + [789]
         for k, g in enumerate(GENOS):
-            pts = []
+            cols = []  # (x, top edge, median row)   -- Amendment 1: no steep-column skip
             for x in range(xs[k], xs[k + 1] - 1):
                 yy = np.flatnonzero(blue[z - 270:z + 3, x]) + z - 270
-                if len(yy) and np.ptp(yy) <= 14:
-                    pts.append((x, float(np.median(yy))))
-            pts = np.array(pts)
-            base = float(np.median(pts[:8, 1]))
-            ia = int(np.argmin(pts[:, 1]))
-            ax, ay = pts[ia]
-            onset = next(x for x, y in pts if y <= base - 2)
-            half_row = ay + (base - ay) / 2
-            after = [x for x, y in pts if x > ax and y >= half_row]
+                if len(yy):
+                    cols.append((x, float(yy.min()), float(np.median(yy))))
+            cols = np.array(cols)
+            h = float(np.median(cols[:8, 2] - cols[:8, 1]))
+            base_top = float(np.median(cols[:8, 1]))
+            top_min = cols[:, 1].min()
+            ax = float(cols[cols[:, 1] == top_min, 0].mean())
+            ay = top_min + h
+            base = base_top + h
+            onset = next(x for x, t, _ in cols if t <= base_top - 2)
+            half_top = (top_min + base_top) / 2
+            after = [x for x, t, _ in cols if x > ax and t >= half_top]
             hx = after[0] if after else np.nan
             u = PX_PER_UNIT[panel]
             out[(panel, g)] = dict(
@@ -52,7 +55,7 @@ def read_all():
                 uM_per_px=1 / PX_PER_UM[panel], apex_row=ay, base_row=base,
                 onset_units=(onset - X0[panel][k]) / u, apex_units=(ax - X0[panel][k]) / u,
                 rise_units=(ax - onset) / u, decay_half_units=(hx - ax) / u, units_per_px=1 / u,
-                n_columns=len(pts))
+                n_columns=len(cols))
     return out
 
 

@@ -1,21 +1,21 @@
-B TG  apex 0.1042 uM  base 0.0174  onset 23.58 apex 23.58 rise 0.00 decay1/2 0.56 units (0.561 units/px)
-B WT  apex 0.4306 uM  base 0.1250  onset 24.14 apex 24.14 rise 0.00 decay1/2 1.12 units (0.561 units/px)
-B HET apex 2.0347 uM  base 1.7986  onset 13.47 apex 13.47 rise 0.00 decay1/2 1.12 units (0.561 units/px)
-B KO  apex 0.4861 uM  base 0.0278  onset 9.54 apex 13.47 rise 3.93 decay1/2 59.51 units (0.561 units/px)
-C TG  apex 0.0069 uM  base 0.0008  onset 14.18 apex 14.18 rise 0.00 decay1/2 0.51 units (0.506 units/px)
-C WT  apex 0.0086 uM  base 0.0020  onset 14.68 apex 14.68 rise 0.00 decay1/2 1.01 units (0.506 units/px)
-C HET apex 0.0180 uM  base 0.0029  onset 16.20 apex 16.20 rise 0.00 decay1/2 1.52 units (0.506 units/px)
-C KO  apex 0.0473 uM  base 0.0020  onset 10.13 apex 14.18 rise 4.05 decay1/2 61.27 units (0.506 units/px)
-D TG  apex 0.1061 uM  base 0.0000  onset 15.13 apex 15.13 rise 0.00 decay1/2 0.50 units (0.504 units/px)
-D WT  apex 0.1714 uM  base 0.0000  onset 16.13 apex 16.13 rise 0.00 decay1/2 1.01 units (0.504 units/px)
-D HET apex 0.4082 uM  base 0.0000  onset 8.57 apex 17.65 rise 9.08 decay1/2 1.51 units (0.504 units/px)
+B TG  apex 2.5729 uM  base 1.4688  onset 11.23 apex 12.63 rise 1.40 decay1/2 2.53 units (0.561 units/px)
+B WT  apex 2.2639 uM  base 1.1806  onset 11.23 apex 12.91 rise 1.68 decay1/2 3.37 units (0.561 units/px)
+B HET apex 1.7396 uM  base 1.1146  onset 11.23 apex 12.63 rise 1.40 decay1/2 3.65 units (0.561 units/px)
+B KO  apex 0.4861 uM  base 0.0278  onset 9.54 apex 13.19 rise 3.65 decay1/2 60.35 units (0.561 units/px)
+C TG  apex 0.1200 uM  base 0.0008  onset 9.11 apex 11.90 rise 2.78 decay1/2 1.77 units (0.506 units/px)
+C WT  apex 0.1384 uM  base 0.0020  onset 8.61 apex 11.65 rise 3.04 decay1/2 1.52 units (0.506 units/px)
+C HET apex 0.1506 uM  base 0.0029  onset 8.10 apex 11.39 rise 3.29 decay1/2 2.78 units (0.506 units/px)
+C KO  apex 0.0478 uM  base 0.0020  onset 9.62 apex 13.67 rise 4.05 decay1/2 60.76 units (0.506 units/px)
+D TG  apex 3.0367 uM  base 0.0000  onset 9.08 apex 11.85 rise 2.77 decay1/2 1.76 units (0.504 units/px)
+D WT  apex 3.1510 uM  base 0.0000  onset 9.08 apex 12.10 rise 3.03 decay1/2 2.02 units (0.504 units/px)
+D HET apex 3.0041 uM  base 0.0000  onset 8.57 apex 11.85 rise 3.28 decay1/2 3.28 units (0.504 units/px)
 D KO  apex 0.8327 uM  base 0.0327  onset 9.58 apex 13.61 rise 4.03 decay1/2 61.01 units (0.504 units/px)
-validation B TG archived 3.1528  new 0.1042  diff -219.50 px
-validation B WT archived 2.7361  new 0.4306  diff -166.00 px
-validation B HET archived 2.1389  new 2.0347  diff -7.50 px
+validation B TG archived 3.1528  new 2.5729  diff -41.75 px
+validation B WT archived 2.7361  new 2.2639  diff -34.00 px
+validation B HET archived 2.1389  new 1.7396  diff -28.75 px
 validation B KO archived 0.5000  new 0.4861  diff -1.00 px
-validation C TG archived 0.1205  new 0.0069  diff -139.10 px
-validation C WT archived 0.1385  new 0.0086  diff -159.19 px
-validation C HET archived 0.1508  new 0.0180  diff -162.75 px
-validation C KO archived 0.0475  new 0.0473  diff -0.24 px
+validation C TG archived 0.1205  new 0.1200  diff -0.60 px
+validation C WT archived 0.1385  new 0.1384  diff -0.19 px
+validation C HET archived 0.1508  new 0.1506  diff -0.25 px
+validation C KO archived 0.0475  new 0.0478  diff 0.26 px
 DIGITIZER VALIDATION (|diff| <= 1.5 px for all B/C): FAIL

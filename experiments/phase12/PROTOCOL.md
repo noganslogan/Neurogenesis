@@ -226,3 +226,16 @@ Rise times are reported but are not decisive (only 3–8 px).
   - half-decay = first column after the apex column where top edge ≥ (apex top + baseline top)/2.
 
 **Unchanged.** The validation criterion (≤ 1.5 px against archived B/C readings) and the consequence of failure (D reported UNRESOLVED) are unchanged. This amendment changes measurement only. No panel D model output had been computed when it was written.
+
+### Amendment 2 — 2026-12-10, line-thickness and hidden-baseline rule (committed before any panel D simulation)
+
+**What happened.** The Amendment 1 digitizer validated panel C (all four within 0.6 px) and DAT−/− in panel B (1.0 px). It **failed** for TG, WT and HET in panel B (−29 to −42 px). Output preserved as `fig7_digitized_FAILED_rule_v2.csv`.
+
+**Cause** (diagnosed by printing raw columns). In panel B the plotted pre-stimulus baseline coincides with the black axis line. The first blue columns are therefore already the steep rise, and the thickness estimate h (taken from the first 8 columns) measured the rise instead of the line width.
+
+**Amended rule.**
+- h = median of (median row − top edge) over all columns of the subplot whose blue span is ≤ 6 px (flat line segments).
+- Baseline top = median top edge of the first 8 columns with span ≤ 6 px that occur **before** the apex column. If the first blue column of the subplot already has span > 6 px (no visible pre-stimulus line), the baseline is taken to coincide with the axis: baseline top = zero row − h.
+- Everything else as in Amendment 1. The validation criterion and the consequence of failure are unchanged.
+
+**Disclosure.** Two measurement amendments were needed to meet a validation target that is itself a prior digitization. The agreement therefore validates the two digitizations against each other, not against an independent ground truth. Panel D model outputs had still not been computed.
