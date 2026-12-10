@@ -306,3 +306,5 @@ python -m experiments.phase12.make_figures
 ```
 
 Stdout logs: `results/phase-1.2/logs/`. Manifests (environment, git head, protocol commit, model-unchanged check): `results/phase-1.2/*/manifest_*.json`.
+
+**Clean-clone check (2026-12-10).** A fresh clone of `publication/phase-1.2` (`3dace25`) re-ran `digitize_fig7`, `ea_targets`, `ea_inconsistencies`, `fig7`, `ed_yaokim` and `ng013_correction`. Every result CSV was byte-identical to the committed outputs; only the manifest timestamps differed. `neurogenesis/` was identical to `v0.3.0`. `ee_ablation` (~10 min) was not re-run in the clean clone.
