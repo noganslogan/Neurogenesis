@@ -1,0 +1,5110 @@
+{
+ "primary_cell": {
+  "bath": 1.0,
+  "period": 120.0
+ },
+ "decisions": {
+  "B1_P120": {
+   "Q1": {
+    "outcome": "Not reproduced (control facilitation, K4)",
+    "K4": {
+     "claim": "K4",
+     "cls": "HELD",
+     "counted": false,
+     "band": [
+      1.4,
+      1.71
+     ],
+     "value": 1.0076034247081618,
+     "status": "NOT MET"
+    },
+    "K6": {
+     "claim": "K6",
+     "cls": "FIT",
+     "counted": false,
+     "band": [
+      0.66,
+      0.95
+     ],
+     "value": 0.7589793481447621,
+     "status": "MET"
+    },
+    "K13": {
+     "claim": "K13",
+     "cls": "STRUCT",
+     "counted": false,
+     "band": [
+      0.9,
+      1.1
+     ],
+     "value": 1.0076034247081618,
+     "status": "MET"
+    },
+    "m_cal": 320.0,
+    "endpoints": {
+     "E1": "NOT MET",
+     "E2": "NOT EVALUABLE",
+     "E3": "NOT EVALUABLE",
+     "E4": "NOT EVALUABLE"
+    }
+   },
+   "Q2": {
+    "per_lambda": {
+     "0": {
+      "top": 13.0,
+      "best": [
+       "vmat@P+xd",
+       "th@P+xd",
+       "dat0.75+vmat@P+xd",
+       "dat0.75+th@P+xd",
+       "dat0.5+vmat@P+xd",
+       "dat0.5+th@P+xd"
+      ],
+      "leaders": [
+       "vmat@P+xd",
+       "th@P+xd",
+       "dat0.75+vmat@P+xd",
+       "dat0.75+th@P+xd",
+       "dat0.5+vmat@P+xd",
+       "dat0.5+th@P+xd"
+      ],
+      "classes": [
+       "C5"
+      ]
+     },
+     "0.25": {
+      "top": 11.0,
+      "best": [
+       "vmat@P+xd",
+       "th@P+xd"
+      ],
+      "leaders": [
+       "vmat@P+xd",
+       "th@P+xd",
+       "dat0.75+vmat@P+xd",
+       "dat0.75+th@P+xd",
+       "dat0.5+vmat@P+xd",
+       "dat0.5+th@P+xd"
+      ],
+      "classes": [
+       "C5"
+      ]
+     },
+     "0.5": {
+      "top": 9.0,
+      "best": [
+       "vmat@P+xd",
+       "th@P+xd"
+      ],
+      "leaders": [
+       "vmat@P+xd",
+       "th@P+xd"
+      ],
+      "classes": [
+       "C5"
+      ]
+     },
+     "1": {
+      "top": 6.0,
+      "best": [
+       "th@A",
+       "vmat@A",
+       "km@A",
+       "leak@A",
+       "datx1.5"
+      ],
+      "leaders": [
+       "th@A",
+       "vmat@A",
+       "km@A",
+       "leak@A",
+       "datx1.5"
+      ],
+      "classes": [
+       "C1",
+       "C2",
+       "C3"
+      ]
+     }
+    },
+    "verdict": "not distinguished within 0.5 claims at lambda 1"
+   },
+   "Q3": {
+    "sufficient_by_endpoint": {
+     "E1": [],
+     "E2": [],
+     "E3": [
+      "datx1.25",
+      "datx1.5"
+     ],
+     "E4": []
+    },
+    "sufficient_jointly": [],
+    "sufficient_by_endpoint_insufficiency_arms": {
+     "E1": [],
+     "E2": [],
+     "E3": [],
+     "E4": []
+    },
+    "pairs": [
+     {
+      "arm": "dat0.75+th@P",
+      "without": "th@P",
+      "T_with": 6,
+      "T_without": 6,
+      "P_with": 4,
+      "P_without": 3,
+      "diff": {
+       "0": 0.0,
+       "0.25": -0.25,
+       "0.5": -0.5,
+       "1": -1.0
+      },
+      "necessary": false,
+      "meets_all": false
+     },
+     {
+      "arm": "dat0.75+vmat@P",
+      "without": "vmat@P",
+      "T_with": 6,
+      "T_without": 6,
+      "P_with": 4,
+      "P_without": 3,
+      "diff": {
+       "0": 0.0,
+       "0.25": -0.25,
+       "0.5": -0.5,
+       "1": -1.0
+      },
+      "necessary": false,
+      "meets_all": false
+     },
+     {
+      "arm": "dat0.75+xd",
+      "without": "xd_s1800_p3600",
+      "T_with": 12,
+      "T_without": 12,
+      "P_with": 8,
+      "P_without": 7,
+      "diff": {
+       "0": 0.0,
+       "0.25": -0.25,
+       "0.5": -0.5,
+       "1": -1.0
+      },
+      "necessary": false,
+      "meets_all": true
+     },
+     {
+      "arm": "dat0.5+th@P",
+      "without": "th@P",
+      "T_with": 6,
+      "T_without": 6,
+      "P_with": 4,
+      "P_without": 3,
+      "diff": {
+       "0": 0.0,
+       "0.25": -0.25,
+       "0.5": -0.5,
+       "1": -1.0
+      },
+      "necessary": false,
+      "meets_all": false
+     },
+     {
+      "arm": "dat0.5+vmat@P",
+      "without": "vmat@P",
+      "T_with": 6,
+      "T_without": 6,
+      "P_with": 4,
+      "P_without": 3,
+      "diff": {
+       "0": 0.0,
+       "0.25": -0.25,
+       "0.5": -0.5,
+       "1": -1.0
+      },
+      "necessary": false,
+      "meets_all": false
+     },
+     {
+      "arm": "dat0.5+xd",
+      "without": "xd_s1800_p3600",
+      "T_with": 11,
+      "T_without": 12,
+      "P_with": 8,
+      "P_without": 7,
+      "diff": {
+       "0": -1.0,
+       "0.25": -1.25,
+       "0.5": -1.5,
+       "1": -2.0
+      },
+      "necessary": false,
+      "meets_all": true
+     },
+     {
+      "arm": "dat0.75+vmat@P+xd",
+      "without": "vmat@P+xd",
+      "T_with": 13,
+      "T_without": 13,
+      "P_with": 9,
+      "P_without": 8,
+      "diff": {
+       "0": 0.0,
+       "0.25": -0.25,
+       "0.5": -0.5,
+       "1": -1.0
+      },
+      "necessary": false,
+      "meets_all": true
+     },
+     {
+      "arm": "dat0.75+th@P+xd",
+      "without": "th@P+xd",
+      "T_with": 13,
+      "T_without": 13,
+      "P_with": 9,
+      "P_without": 8,
+      "diff": {
+       "0": 0.0,
+       "0.25": -0.25,
+       "0.5": -0.5,
+       "1": -1.0
+      },
+      "necessary": false,
+      "meets_all": true
+     },
+     {
+      "arm": "dat0.5+vmat@P+xd",
+      "without": "vmat@P+xd",
+      "T_with": 13,
+      "T_without": 13,
+      "P_with": 9,
+      "P_without": 8,
+      "diff": {
+       "0": 0.0,
+       "0.25": -0.25,
+       "0.5": -0.5,
+       "1": -1.0
+      },
+      "necessary": false,
+      "meets_all": true
+     },
+     {
+      "arm": "dat0.5+th@P+xd",
+      "without": "th@P+xd",
+      "T_with": 13,
+      "T_without": 13,
+      "P_with": 9,
+      "P_without": 8,
+      "diff": {
+       "0": 0.0,
+       "0.25": -0.25,
+       "0.5": -0.5,
+       "1": -1.0
+      },
+      "necessary": false,
+      "meets_all": true
+     }
+    ]
+   },
+   "Q4": {
+    "C3_best": {
+     "0": {
+      "value": 9.0,
+      "arms": [
+       "km@A",
+       "leak@A",
+       "vmat@A"
+      ]
+     },
+     "0.25": {
+      "value": 8.25,
+      "arms": [
+       "km@A",
+       "leak@A",
+       "vmat@A"
+      ]
+     },
+     "0.5": {
+      "value": 7.5,
+      "arms": [
+       "km@A",
+       "leak@A",
+       "vmat@A"
+      ]
+     },
+     "1": {
+      "value": 6.0,
+      "arms": [
+       "km@A",
+       "leak@A",
+       "vmat@A"
+      ]
+     }
+    },
+    "C4_best": {
+     "0": {
+      "value": 12.0,
+      "arms": [
+       "xb_s300",
+       "xd_s1800_p14400",
+       "xd_s1800_p3600",
+       "xd_s1800_p900",
+       "xd_s300_p14400",
+       "xd_s300_p3600",
+       "xd_s300_p900"
+      ]
+     },
+     "0.25": {
+      "value": 10.25,
+      "arms": [
+       "xb_s300",
+       "xd_s1800_p14400",
+       "xd_s1800_p3600",
+       "xd_s1800_p900",
+       "xd_s300_p14400",
+       "xd_s300_p3600",
+       "xd_s300_p900"
+      ]
+     },
+     "0.5": {
+      "value": 8.5,
+      "arms": [
+       "xb_s300",
+       "xd_s1800_p14400",
+       "xd_s1800_p3600",
+       "xd_s1800_p900",
+       "xd_s300_p14400",
+       "xd_s300_p3600",
+       "xd_s300_p900"
+      ]
+     },
+     "1": {
+      "value": 5.0,
+      "arms": [
+       "xb_s300",
+       "xc_p14400_a1",
+       "xc_p3600_a1",
+       "xc_p900_a1",
+       "xd_s1800_p14400",
+       "xd_s1800_p3600",
+       "xd_s1800_p900",
+       "xd_s300_p14400",
+       "xd_s300_p3600",
+       "xd_s300_p900"
+      ]
+     }
+    },
+    "C3_reach": {
+     "E1": [],
+     "E2": [],
+     "E3": [
+      "km@A",
+      "kmx2",
+      "kmx4",
+      "leak@A",
+      "leakx2",
+      "leakx4",
+      "vmat@A",
+      "vmatx0.5",
+      "vmatx0.75"
+     ],
+     "E4": []
+    },
+    "C4_reach": {
+     "E1": [
+      "xb_s1800",
+      "xb_s300",
+      "xd_s1800_p14400",
+      "xd_s1800_p3600",
+      "xd_s1800_p900",
+      "xd_s300_p14400",
+      "xd_s300_p3600",
+      "xd_s300_p900"
+     ],
+     "E2": [
+      "xb_s1800",
+      "xb_s300",
+      "xd_s1800_p14400",
+      "xd_s1800_p3600",
+      "xd_s1800_p900",
+      "xd_s300_p14400",
+      "xd_s300_p3600",
+      "xd_s300_p900"
+     ],
+     "E3": [
+      "xa_k0.25",
+      "xa_k0.5",
+      "xa_k2",
+      "xb_s1800",
+      "xb_s300",
+      "xc_p14400_a1",
+      "xc_p14400_a4",
+      "xc_p3600_a1",
+      "xc_p3600_a4",
+      "xc_p900_a1",
+      "xc_p900_a4",
+      "xd_s1800_p14400",
+      "xd_s1800_p3600",
+      "xd_s1800_p900",
+      "xd_s300_p14400",
+      "xd_s300_p3600",
+      "xd_s300_p900"
+     ],
+     "E4": [
+      "xb_s1800",
+      "xb_s300",
+      "xd_s1800_p14400",
+      "xd_s1800_p3600",
+      "xd_s1800_p900",
+      "xd_s300_p14400",
+      "xd_s300_p3600",
+      "xd_s300_p900"
+     ]
+    }
+   },
+   "NG_H5": {
+    "row": "iii",
+    "status": "Unvalidated mechanistic hypothesis; partly compatible",
+    "meets_E1_to_E4": [
+     "dat0.75+xd",
+     "dat0.5+xd",
+     "dat0.75+vmat@P+xd",
+     "dat0.75+th@P+xd",
+     "dat0.5+vmat@P+xd",
+     "dat0.5+th@P+xd"
+    ],
+    "meets_E1_to_E4_and_necessary": [],
+    "meets_E1_and_E2": [
+     "dat0.75+xd",
+     "dat0.5+xd",
+     "dat0.75+vmat@P+xd",
+     "dat0.75+th@P+xd",
+     "dat0.5+vmat@P+xd",
+     "dat0.5+th@P+xd"
+    ]
+   },
+   "representatives": [
+    "auto@P",
+    "autox1.5",
+    "dat0.5+th@P",
+    "dat0.5+th@P+xd",
+    "dat0.5+vmat@P",
+    "dat0.5+vmat@P+xd",
+    "dat0.5+xd",
+    "dat0.75+th@P",
+    "dat0.75+th@P+xd",
+    "dat0.75+vmat@P",
+    "dat0.75+vmat@P+xd",
+    "dat0.75+xd",
+    "dat@A",
+    "datx1.5",
+    "km@A",
+    "km@P",
+    "kmx2",
+    "leak@A",
+    "leak@P",
+    "leakx2",
+    "th@A",
+    "th@P",
+    "th@P+xd",
+    "thx0.25",
+    "vmat@A",
+    "vmat@P",
+    "vmat@P+xd",
+    "vmatx0.5",
+    "xa_k0.25",
+    "xa_k0.5",
+    "xa_k2",
+    "xb_s1800",
+    "xb_s300",
+    "xc_p14400_a1",
+    "xc_p14400_a4",
+    "xc_p3600_a1",
+    "xc_p3600_a4",
+    "xc_p900_a1",
+    "xc_p900_a4",
+    "xd_s1800_p14400",
+    "xd_s1800_p3600",
+    "xd_s1800_p900",
+    "xd_s300_p14400",
+    "xd_s300_p3600",
+    "xd_s300_p900"
+   ],
+   "excluded": {
+    "dat@P": "UNREACHABLE",
+    "auto@A": "UNREACHABLE"
+   }
+  },
+  "B1_P125": {
+   "Q1": {
+    "outcome": "Not reproduced (control facilitation, K4)",
+    "K4": {
+     "claim": "K4",
+     "cls": "HELD",
+     "counted": false,
+     "band": [
+      1.4,
+      1.71
+     ],
+     "value": 1.0075682849456402,
+     "status": "NOT MET"
+    },
+    "K6": {
+     "claim": "K6",
+     "cls": "FIT",
+     "counted": false,
+     "band": [
+      0.66,
+      0.95
+     ],
+     "value": 0.7598444600684207,
+     "status": "MET"
+    },
+    "K13": {
+     "claim": "K13",
+     "cls": "STRUCT",
+     "counted": false,
+     "band": [
+      0.9,
+      1.1
+     ],
+     "value": 1.0075682849456402,
+     "status": "MET"
+    },
+    "m_cal": 320.0,
+    "endpoints": {
+     "E1": "NOT MET",
+     "E2": "NOT EVALUABLE",
+     "E3": "NOT EVALUABLE",
+     "E4": "NOT EVALUABLE"
+    }
+   },
+   "Q2": {
+    "per_lambda": {
+     "0": {
+      "top": 13.0,
+      "best": [
+       "vmat@P+xd",
+       "th@P+xd",
+       "dat0.75+vmat@P+xd",
+       "dat0.75+th@P+xd",
+       "dat0.5+vmat@P+xd",
+       "dat0.5+th@P+xd"
+      ],
+      "leaders": [
+       "vmat@P+xd",
+       "th@P+xd",
+       "dat0.75+vmat@P+xd",
+       "dat0.75+th@P+xd",
+       "dat0.5+vmat@P+xd",
+       "dat0.5+th@P+xd"
+      ],
+      "classes": [
+       "C5"
+      ]
+     },
+     "0.25": {
+      "top": 11.0,
+      "best": [
+       "vmat@P+xd",
+       "th@P+xd"
+      ],
+      "leaders": [
+       "vmat@P+xd",
+       "th@P+xd",
+       "dat0.75+vmat@P+xd",
+       "dat0.75+th@P+xd",
+       "dat0.5+vmat@P+xd",
+       "dat0.5+th@P+xd"
+      ],
+      "classes": [
+       "C5"
+      ]
+     },
+     "0.5": {
+      "top": 9.0,
+      "best": [
+       "vmat@P+xd",
+       "th@P+xd"
+      ],
+      "leaders": [
+       "vmat@P+xd",
+       "th@P+xd"
+      ],
+      "classes": [
+       "C5"
+      ]
+     },
+     "1": {
+      "top": 6.0,
+      "best": [
+       "th@A",
+       "vmat@A",
+       "km@A",
+       "leak@A",
+       "datx1.5"
+      ],
+      "leaders": [
+       "th@A",
+       "vmat@A",
+       "km@A",
+       "leak@A",
+       "datx1.5"
+      ],
+      "classes": [
+       "C1",
+       "C2",
+       "C3"
+      ]
+     }
+    },
+    "verdict": "not distinguished within 0.5 claims at lambda 1"
+   },
+   "Q3": {
+    "sufficient_by_endpoint": {
+     "E1": [],
+     "E2": [],
+     "E3": [
+      "datx1.25",
+      "datx1.5"
+     ],
+     "E4": []
+    },
+    "sufficient_jointly": [],
+    "sufficient_by_endpoint_insufficiency_arms": {
+     "E1": [],
+     "E2": [],
+     "E3": [],
+     "E4": []
+    },
+    "pairs": [
+     {
+      "arm": "dat0.75+th@P",
+      "without": "th@P",
+      "T_with": 6,
+      "T_without": 6,
+      "P_with": 4,
+      "P_without": 3,
+      "diff": {
+       "0": 0.0,
+       "0.25": -0.25,
+       "0.5": -0.5,
+       "1": -1.0
+      },
+      "necessary": false,
+      "meets_all": false
+     },
+     {
+      "arm": "dat0.75+vmat@P",
+      "without": "vmat@P",
+      "T_with": 6,
+      "T_without": 6,
+      "P_with": 4,
+      "P_without": 3,
+      "diff": {
+       "0": 0.0,
+       "0.25": -0.25,
+       "0.5": -0.5,
+       "1": -1.0
+      },
+      "necessary": false,
+      "meets_all": false
+     },
+     {
+      "arm": "dat0.75+xd",
+      "without": "xd_s1800_p3600",
+      "T_with": 12,
+      "T_without": 12,
+      "P_with": 8,
+      "P_without": 7,
+      "diff": {
+       "0": 0.0,
+       "0.25": -0.25,
+       "0.5": -0.5,
+       "1": -1.0
+      },
+      "necessary": false,
+      "meets_all": true
+     },
+     {
+      "arm": "dat0.5+th@P",
+      "without": "th@P",
+      "T_with": 6,
+      "T_without": 6,
+      "P_with": 4,
+      "P_without": 3,
+      "diff": {
+       "0": 0.0,
+       "0.25": -0.25,
+       "0.5": -0.5,
+       "1": -1.0
+      },
+      "necessary": false,
+      "meets_all": false
+     },
+     {
+      "arm": "dat0.5+vmat@P",
+      "without": "vmat@P",
+      "T_with": 6,
+      "T_without": 6,
+      "P_with": 4,
+      "P_without": 3,
+      "diff": {
+       "0": 0.0,
+       "0.25": -0.25,
+       "0.5": -0.5,
+       "1": -1.0
+      },
+      "necessary": false,
+      "meets_all": false
+     },
+     {
+      "arm": "dat0.5+xd",
+      "without": "xd_s1800_p3600",
+      "T_with": 11,
+      "T_without": 12,
+      "P_with": 8,
+      "P_without": 7,
+      "diff": {
+       "0": -1.0,
+       "0.25": -1.25,
+       "0.5": -1.5,
+       "1": -2.0
+      },
+      "necessary": false,
+      "meets_all": true
+     },
+     {
+      "arm": "dat0.75+vmat@P+xd",
+      "without": "vmat@P+xd",
+      "T_with": 13,
+      "T_without": 13,
+      "P_with": 9,
+      "P_without": 8,
+      "diff": {
+       "0": 0.0,
+       "0.25": -0.25,
+       "0.5": -0.5,
+       "1": -1.0
+      },
+      "necessary": false,
+      "meets_all": true
+     },
+     {
+      "arm": "dat0.75+th@P+xd",
+      "without": "th@P+xd",
+      "T_with": 13,
+      "T_without": 13,
+      "P_with": 9,
+      "P_without": 8,
+      "diff": {
+       "0": 0.0,
+       "0.25": -0.25,
+       "0.5": -0.5,
+       "1": -1.0
+      },
+      "necessary": false,
+      "meets_all": true
+     },
+     {
+      "arm": "dat0.5+vmat@P+xd",
+      "without": "vmat@P+xd",
+      "T_with": 13,
+      "T_without": 13,
+      "P_with": 9,
+      "P_without": 8,
+      "diff": {
+       "0": 0.0,
+       "0.25": -0.25,
+       "0.5": -0.5,
+       "1": -1.0
+      },
+      "necessary": false,
+      "meets_all": true
+     },
+     {
+      "arm": "dat0.5+th@P+xd",
+      "without": "th@P+xd",
+      "T_with": 13,
+      "T_without": 13,
+      "P_with": 9,
+      "P_without": 8,
+      "diff": {
+       "0": 0.0,
+       "0.25": -0.25,
+       "0.5": -0.5,
+       "1": -1.0
+      },
+      "necessary": false,
+      "meets_all": true
+     }
+    ]
+   },
+   "Q4": {
+    "C3_best": {
+     "0": {
+      "value": 9.0,
+      "arms": [
+       "km@A",
+       "leak@A",
+       "vmat@A"
+      ]
+     },
+     "0.25": {
+      "value": 8.25,
+      "arms": [
+       "km@A",
+       "leak@A",
+       "vmat@A"
+      ]
+     },
+     "0.5": {
+      "value": 7.5,
+      "arms": [
+       "km@A",
+       "leak@A",
+       "vmat@A"
+      ]
+     },
+     "1": {
+      "value": 6.0,
+      "arms": [
+       "km@A",
+       "leak@A",
+       "vmat@A"
+      ]
+     }
+    },
+    "C4_best": {
+     "0": {
+      "value": 12.0,
+      "arms": [
+       "xb_s300",
+       "xd_s1800_p14400",
+       "xd_s1800_p3600",
+       "xd_s1800_p900",
+       "xd_s300_p14400",
+       "xd_s300_p3600",
+       "xd_s300_p900"
+      ]
+     },
+     "0.25": {
+      "value": 10.25,
+      "arms": [
+       "xb_s300",
+       "xd_s1800_p14400",
+       "xd_s1800_p3600",
+       "xd_s1800_p900",
+       "xd_s300_p14400",
+       "xd_s300_p3600",
+       "xd_s300_p900"
+      ]
+     },
+     "0.5": {
+      "value": 8.5,
+      "arms": [
+       "xb_s300",
+       "xd_s1800_p14400",
+       "xd_s1800_p3600",
+       "xd_s1800_p900",
+       "xd_s300_p14400",
+       "xd_s300_p3600",
+       "xd_s300_p900"
+      ]
+     },
+     "1": {
+      "value": 5.0,
+      "arms": [
+       "xb_s300",
+       "xc_p14400_a1",
+       "xc_p3600_a1",
+       "xc_p900_a1",
+       "xd_s1800_p14400",
+       "xd_s1800_p3600",
+       "xd_s1800_p900",
+       "xd_s300_p14400",
+       "xd_s300_p3600",
+       "xd_s300_p900"
+      ]
+     }
+    },
+    "C3_reach": {
+     "E1": [],
+     "E2": [],
+     "E3": [
+      "km@A",
+      "kmx2",
+      "kmx4",
+      "leak@A",
+      "leakx2",
+      "leakx4",
+      "vmat@A",
+      "vmatx0.5",
+      "vmatx0.75"
+     ],
+     "E4": []
+    },
+    "C4_reach": {
+     "E1": [
+      "xb_s1800",
+      "xb_s300",
+      "xd_s1800_p14400",
+      "xd_s1800_p3600",
+      "xd_s1800_p900",
+      "xd_s300_p14400",
+      "xd_s300_p3600",
+      "xd_s300_p900"
+     ],
+     "E2": [
+      "xb_s1800",
+      "xb_s300",
+      "xd_s1800_p14400",
+      "xd_s1800_p3600",
+      "xd_s1800_p900",
+      "xd_s300_p14400",
+      "xd_s300_p3600",
+      "xd_s300_p900"
+     ],
+     "E3": [
+      "xa_k0.25",
+      "xa_k0.5",
+      "xa_k2",
+      "xb_s1800",
+      "xb_s300",
+      "xc_p14400_a1",
+      "xc_p14400_a4",
+      "xc_p3600_a1",
+      "xc_p3600_a4",
+      "xc_p900_a1",
+      "xc_p900_a4",
+      "xd_s1800_p14400",
+      "xd_s1800_p3600",
+      "xd_s1800_p900",
+      "xd_s300_p14400",
+      "xd_s300_p3600",
+      "xd_s300_p900"
+     ],
+     "E4": [
+      "xb_s1800",
+      "xb_s300",
+      "xd_s1800_p14400",
+      "xd_s1800_p3600",
+      "xd_s1800_p900",
+      "xd_s300_p14400",
+      "xd_s300_p3600",
+      "xd_s300_p900"
+     ]
+    }
+   },
+   "NG_H5": {
+    "row": "iii",
+    "status": "Unvalidated mechanistic hypothesis; partly compatible",
+    "meets_E1_to_E4": [
+     "dat0.75+xd",
+     "dat0.5+xd",
+     "dat0.75+vmat@P+xd",
+     "dat0.75+th@P+xd",
+     "dat0.5+vmat@P+xd",
+     "dat0.5+th@P+xd"
+    ],
+    "meets_E1_to_E4_and_necessary": [],
+    "meets_E1_and_E2": [
+     "dat0.75+xd",
+     "dat0.5+xd",
+     "dat0.75+vmat@P+xd",
+     "dat0.75+th@P+xd",
+     "dat0.5+vmat@P+xd",
+     "dat0.5+th@P+xd"
+    ]
+   },
+   "representatives": [
+    "auto@P",
+    "autox1.5",
+    "dat0.5+th@P",
+    "dat0.5+th@P+xd",
+    "dat0.5+vmat@P",
+    "dat0.5+vmat@P+xd",
+    "dat0.5+xd",
+    "dat0.75+th@P",
+    "dat0.75+th@P+xd",
+    "dat0.75+vmat@P",
+    "dat0.75+vmat@P+xd",
+    "dat0.75+xd",
+    "dat@A",
+    "datx1.5",
+    "km@A",
+    "km@P",
+    "kmx2",
+    "leak@A",
+    "leak@P",
+    "leakx2",
+    "th@A",
+    "th@P",
+    "th@P+xd",
+    "thx0.25",
+    "vmat@A",
+    "vmat@P",
+    "vmat@P+xd",
+    "vmatx0.5",
+    "xa_k0.25",
+    "xa_k0.5",
+    "xa_k2",
+    "xb_s1800",
+    "xb_s300",
+    "xc_p14400_a1",
+    "xc_p14400_a4",
+    "xc_p3600_a1",
+    "xc_p3600_a4",
+    "xc_p900_a1",
+    "xc_p900_a4",
+    "xd_s1800_p14400",
+    "xd_s1800_p3600",
+    "xd_s1800_p900",
+    "xd_s300_p14400",
+    "xd_s300_p3600",
+    "xd_s300_p900"
+   ],
+   "excluded": {
+    "dat@P": "UNREACHABLE",
+    "auto@A": "UNREACHABLE"
+   }
+  },
+  "B10_P120": {
+   "Q1": {
+    "outcome": "Not reproduced (control facilitation, K4)",
+    "K4": {
+     "claim": "K4",
+     "cls": "HELD",
+     "counted": false,
+     "band": [
+      1.4,
+      1.71
+     ],
+     "value": 1.0042503797156401,
+     "status": "NOT MET"
+    },
+    "K6": {
+     "claim": "K6",
+     "cls": "FIT",
+     "counted": false,
+     "band": [
+      0.66,
+      0.95
+     ],
+     "value": 0.8195480122966243,
+     "status": "MET"
+    },
+    "K13": {
+     "claim": "K13",
+     "cls": "STRUCT",
+     "counted": false,
+     "band": [
+      0.9,
+      1.1
+     ],
+     "value": 1.0042503797156401,
+     "status": "MET"
+    },
+    "m_cal": 160.0,
+    "endpoints": {
+     "E1": "NOT MET",
+     "E2": "NOT EVALUABLE",
+     "E3": "NOT EVALUABLE",
+     "E4": "NOT EVALUABLE"
+    }
+   },
+   "Q2": {
+    "per_lambda": {
+     "0": {
+      "top": 12.0,
+      "best": [
+       "xb_s300",
+       "xb_s1800",
+       "xd_s300_p900",
+       "xd_s300_p3600",
+       "xd_s300_p14400",
+       "xd_s1800_p900",
+       "xd_s1800_p3600",
+       "xd_s1800_p14400",
+       "vmat@P+xd",
+       "th@P+xd",
+       "dat0.75+th@P+xd"
+      ],
+      "leaders": [
+       "xb_s300",
+       "xb_s1800",
+       "xd_s300_p900",
+       "xd_s300_p3600",
+       "xd_s300_p14400",
+       "xd_s1800_p900",
+       "xd_s1800_p3600",
+       "xd_s1800_p14400",
+       "vmat@P+xd",
+       "th@P+xd",
+       "dat0.75+th@P+xd"
+      ],
+      "classes": [
+       "C4",
+       "C5"
+      ]
+     },
+     "0.25": {
+      "top": 10.25,
+      "best": [
+       "xb_s300",
+       "xb_s1800",
+       "xd_s300_p900",
+       "xd_s300_p3600",
+       "xd_s300_p14400",
+       "xd_s1800_p900",
+       "xd_s1800_p3600",
+       "xd_s1800_p14400"
+      ],
+      "leaders": [
+       "xb_s300",
+       "xb_s1800",
+       "xd_s300_p900",
+       "xd_s300_p3600",
+       "xd_s300_p14400",
+       "xd_s1800_p900",
+       "xd_s1800_p3600",
+       "xd_s1800_p14400",
+       "vmat@P+xd",
+       "th@P+xd"
+      ],
+      "classes": [
+       "C4",
+       "C5"
+      ]
+     },
+     "0.5": {
+      "top": 8.5,
+      "best": [
+       "xb_s300",
+       "xb_s1800",
+       "xd_s300_p900",
+       "xd_s300_p3600",
+       "xd_s300_p14400",
+       "xd_s1800_p900",
+       "xd_s1800_p3600",
+       "xd_s1800_p14400"
+      ],
+      "leaders": [
+       "xb_s300",
+       "xb_s1800",
+       "xd_s300_p900",
+       "xd_s300_p3600",
+       "xd_s300_p14400",
+       "xd_s1800_p900",
+       "xd_s1800_p3600",
+       "xd_s1800_p14400"
+      ],
+      "classes": [
+       "C4"
+      ]
+     },
+     "1": {
+      "top": 6.0,
+      "best": [
+       "th@A",
+       "vmat@A",
+       "km@A",
+       "leak@A",
+       "datx1.5"
+      ],
+      "leaders": [
+       "th@A",
+       "vmat@A",
+       "km@A",
+       "leak@A",
+       "datx1.5"
+      ],
+      "classes": [
+       "C1",
+       "C2",
+       "C3"
+      ]
+     }
+    },
+    "verdict": "not distinguished within 0.5 claims at lambda 0, 0.25, 1"
+   },
+   "Q3": {
+    "sufficient_by_endpoint": {
+     "E1": [],
+     "E2": [],
+     "E3": [
+      "datx0.75",
+      "datx1.25",
+      "datx1.5"
+     ],
+     "E4": []
+    },
+    "sufficient_jointly": [],
+    "sufficient_by_endpoint_insufficiency_arms": {
+     "E1": [],
+     "E2": [],
+     "E3": [
+      "datx0.75"
+     ],
+     "E4": []
+    },
+    "pairs": [
+     {
+      "arm": "dat0.75+th@P",
+      "without": "th@P",
+      "T_with": 7,
+      "T_without": 8,
+      "P_with": 4,
+      "P_without": 3,
+      "diff": {
+       "0": -1.0,
+       "0.25": -1.25,
+       "0.5": -1.5,
+       "1": -2.0
+      },
+      "necessary": false,
+      "meets_all": false
+     },
+     {
+      "arm": "dat0.75+xd",
+      "without": "xd_s1800_p3600",
+      "T_with": 11,
+      "T_without": 12,
+      "P_with": 8,
+      "P_without": 7,
+      "diff": {
+       "0": -1.0,
+       "0.25": -1.25,
+       "0.5": -1.5,
+       "1": -2.0
+      },
+      "necessary": false,
+      "meets_all": false
+     },
+     {
+      "arm": "dat0.5+th@P",
+      "without": "th@P",
+      "T_with": 6,
+      "T_without": 8,
+      "P_with": 4,
+      "P_without": 3,
+      "diff": {
+       "0": -2.0,
+       "0.25": -2.25,
+       "0.5": -2.5,
+       "1": -3.0
+      },
+      "necessary": false,
+      "meets_all": false
+     },
+     {
+      "arm": "dat0.5+xd",
+      "without": "xd_s1800_p3600",
+      "T_with": 10,
+      "T_without": 12,
+      "P_with": 8,
+      "P_without": 7,
+      "diff": {
+       "0": -2.0,
+       "0.25": -2.25,
+       "0.5": -2.5,
+       "1": -3.0
+      },
+      "necessary": false,
+      "meets_all": false
+     },
+     {
+      "arm": "dat0.75+th@P+xd",
+      "without": "th@P+xd",
+      "T_with": 12,
+      "T_without": 12,
+      "P_with": 9,
+      "P_without": 8,
+      "diff": {
+       "0": 0.0,
+       "0.25": -0.25,
+       "0.5": -0.5,
+       "1": -1.0
+      },
+      "necessary": false,
+      "meets_all": false
+     },
+     {
+      "arm": "dat0.5+th@P+xd",
+      "without": "th@P+xd",
+      "T_with": 11,
+      "T_without": 12,
+      "P_with": 9,
+      "P_without": 8,
+      "diff": {
+       "0": -1.0,
+       "0.25": -1.25,
+       "0.5": -1.5,
+       "1": -2.0
+      },
+      "necessary": false,
+      "meets_all": false
+     }
+    ]
+   },
+   "Q4": {
+    "C3_best": {
+     "0": {
+      "value": 9.0,
+      "arms": [
+       "km@A",
+       "leak@A",
+       "vmat@A"
+      ]
+     },
+     "0.25": {
+      "value": 8.25,
+      "arms": [
+       "km@A",
+       "leak@A",
+       "vmat@A"
+      ]
+     },
+     "0.5": {
+      "value": 7.5,
+      "arms": [
+       "km@A",
+       "leak@A",
+       "vmat@A"
+      ]
+     },
+     "1": {
+      "value": 6.0,
+      "arms": [
+       "km@A",
+       "leak@A",
+       "vmat@A"
+      ]
+     }
+    },
+    "C4_best": {
+     "0": {
+      "value": 12.0,
+      "arms": [
+       "xb_s1800",
+       "xb_s300",
+       "xd_s1800_p14400",
+       "xd_s1800_p3600",
+       "xd_s1800_p900",
+       "xd_s300_p14400",
+       "xd_s300_p3600",
+       "xd_s300_p900"
+      ]
+     },
+     "0.25": {
+      "value": 10.25,
+      "arms": [
+       "xb_s1800",
+       "xb_s300",
+       "xd_s1800_p14400",
+       "xd_s1800_p3600",
+       "xd_s1800_p900",
+       "xd_s300_p14400",
+       "xd_s300_p3600",
+       "xd_s300_p900"
+      ]
+     },
+     "0.5": {
+      "value": 8.5,
+      "arms": [
+       "xb_s1800",
+       "xb_s300",
+       "xd_s1800_p14400",
+       "xd_s1800_p3600",
+       "xd_s1800_p900",
+       "xd_s300_p14400",
+       "xd_s300_p3600",
+       "xd_s300_p900"
+      ]
+     },
+     "1": {
+      "value": 5.0,
+      "arms": [
+       "xb_s1800",
+       "xb_s300",
+       "xc_p14400_a1",
+       "xc_p3600_a1",
+       "xd_s1800_p14400",
+       "xd_s1800_p3600",
+       "xd_s1800_p900",
+       "xd_s300_p14400",
+       "xd_s300_p3600",
+       "xd_s300_p900"
+      ]
+     }
+    },
+    "C3_reach": {
+     "E1": [],
+     "E2": [],
+     "E3": [
+      "km@A",
+      "km@P",
+      "kmx0.5",
+      "kmx2",
+      "kmx4",
+      "leak@A",
+      "leak@P",
+      "leakx2",
+      "leakx4",
+      "vmat@A",
+      "vmat@P",
+      "vmatx0.5",
+      "vmatx0.75",
+      "vmatx1.5"
+     ],
+     "E4": []
+    },
+    "C4_reach": {
+     "E1": [
+      "xb_s1800",
+      "xb_s300",
+      "xd_s1800_p14400",
+      "xd_s1800_p3600",
+      "xd_s1800_p900",
+      "xd_s300_p14400",
+      "xd_s300_p3600",
+      "xd_s300_p900"
+     ],
+     "E2": [
+      "xb_s1800",
+      "xb_s300",
+      "xd_s1800_p14400",
+      "xd_s1800_p3600",
+      "xd_s1800_p900",
+      "xd_s300_p14400",
+      "xd_s300_p3600",
+      "xd_s300_p900"
+     ],
+     "E3": [
+      "xa_k0.25",
+      "xa_k0.5",
+      "xb_s1800",
+      "xb_s300",
+      "xc_p14400_a1",
+      "xc_p14400_a4",
+      "xc_p3600_a1",
+      "xc_p3600_a4",
+      "xc_p900_a4",
+      "xd_s1800_p14400",
+      "xd_s1800_p3600",
+      "xd_s1800_p900",
+      "xd_s300_p14400",
+      "xd_s300_p3600",
+      "xd_s300_p900"
+     ],
+     "E4": [
+      "xb_s1800",
+      "xb_s300",
+      "xd_s1800_p14400",
+      "xd_s1800_p3600",
+      "xd_s1800_p900",
+      "xd_s300_p14400",
+      "xd_s300_p3600",
+      "xd_s300_p900"
+     ]
+    }
+   },
+   "NG_H5": {
+    "row": "iii",
+    "status": "Unvalidated mechanistic hypothesis; partly compatible",
+    "meets_E1_to_E4": [],
+    "meets_E1_to_E4_and_necessary": [],
+    "meets_E1_and_E2": [
+     "dat0.75+xd",
+     "dat0.5+xd",
+     "dat0.75+th@P+xd",
+     "dat0.5+th@P+xd"
+    ]
+   },
+   "representatives": [
+    "auto@P",
+    "autox1.5",
+    "dat0.5+th@P",
+    "dat0.5+th@P+xd",
+    "dat0.5+xd",
+    "dat0.75+th@P",
+    "dat0.75+th@P+xd",
+    "dat0.75+xd",
+    "dat@A",
+    "datx1.5",
+    "km@A",
+    "km@P",
+    "kmx0.5",
+    "leak@A",
+    "leak@P",
+    "leakx2",
+    "th@A",
+    "th@P",
+    "th@P+xd",
+    "thx0.25",
+    "vmat@A",
+    "vmat@P",
+    "vmat@P+xd",
+    "vmatx0.5",
+    "xa_k0.25",
+    "xa_k0.5",
+    "xa_k2",
+    "xb_s1800",
+    "xb_s300",
+    "xc_p14400_a1",
+    "xc_p14400_a4",
+    "xc_p3600_a1",
+    "xc_p3600_a4",
+    "xc_p900_a1",
+    "xc_p900_a4",
+    "xd_s1800_p14400",
+    "xd_s1800_p3600",
+    "xd_s1800_p900",
+    "xd_s300_p14400",
+    "xd_s300_p3600",
+    "xd_s300_p900"
+   ],
+   "excluded": {
+    "dat@P": "UNREACHABLE",
+    "auto@A": "UNREACHABLE",
+    "dat0.75+vmat@P": "UNREACHABLE",
+    "dat0.5+vmat@P": "UNREACHABLE",
+    "dat0.75+vmat@P+xd": "UNREACHABLE",
+    "dat0.5+vmat@P+xd": "UNREACHABLE"
+   }
+  },
+  "B10_P125": {
+   "Q1": {
+    "outcome": "Not reproduced (control facilitation, K4)",
+    "K4": {
+     "claim": "K4",
+     "cls": "HELD",
+     "counted": false,
+     "band": [
+      1.4,
+      1.71
+     ],
+     "value": 1.0042298575698627,
+     "status": "NOT MET"
+    },
+    "K6": {
+     "claim": "K6",
+     "cls": "FIT",
+     "counted": false,
+     "band": [
+      0.66,
+      0.95
+     ],
+     "value": 0.8203127864589245,
+     "status": "MET"
+    },
+    "K13": {
+     "claim": "K13",
+     "cls": "STRUCT",
+     "counted": false,
+     "band": [
+      0.9,
+      1.1
+     ],
+     "value": 1.0042298575698627,
+     "status": "MET"
+    },
+    "m_cal": 160.0,
+    "endpoints": {
+     "E1": "NOT MET",
+     "E2": "NOT EVALUABLE",
+     "E3": "NOT EVALUABLE",
+     "E4": "NOT EVALUABLE"
+    }
+   },
+   "Q2": {
+    "per_lambda": {
+     "0": {
+      "top": 13.0,
+      "best": [
+       "th@P+xd"
+      ],
+      "leaders": [
+       "th@P+xd"
+      ],
+      "classes": [
+       "C5"
+      ]
+     },
+     "0.25": {
+      "top": 11.0,
+      "best": [
+       "th@P+xd"
+      ],
+      "leaders": [
+       "th@P+xd"
+      ],
+      "classes": [
+       "C5"
+      ]
+     },
+     "0.5": {
+      "top": 9.0,
+      "best": [
+       "th@P+xd"
+      ],
+      "leaders": [
+       "th@P+xd"
+      ],
+      "classes": [
+       "C5"
+      ]
+     },
+     "1": {
+      "top": 6.0,
+      "best": [
+       "th@A",
+       "vmat@A",
+       "km@A",
+       "leak@A",
+       "datx1.5"
+      ],
+      "leaders": [
+       "th@A",
+       "vmat@A",
+       "km@A",
+       "leak@A",
+       "datx1.5"
+      ],
+      "classes": [
+       "C1",
+       "C2",
+       "C3"
+      ]
+     }
+    },
+    "verdict": "not distinguished within 0.5 claims at lambda 1"
+   },
+   "Q3": {
+    "sufficient_by_endpoint": {
+     "E1": [],
+     "E2": [],
+     "E3": [
+      "datx0.75",
+      "datx1.25",
+      "datx1.5"
+     ],
+     "E4": []
+    },
+    "sufficient_jointly": [],
+    "sufficient_by_endpoint_insufficiency_arms": {
+     "E1": [],
+     "E2": [],
+     "E3": [
+      "datx0.75"
+     ],
+     "E4": []
+    },
+    "pairs": [
+     {
+      "arm": "dat0.75+th@P",
+      "without": "th@P",
+      "T_with": 7,
+      "T_without": 8,
+      "P_with": 4,
+      "P_without": 3,
+      "diff": {
+       "0": -1.0,
+       "0.25": -1.25,
+       "0.5": -1.5,
+       "1": -2.0
+      },
+      "necessary": false,
+      "meets_all": false
+     },
+     {
+      "arm": "dat0.75+xd",
+      "without": "xd_s1800_p3600",
+      "T_with": 11,
+      "T_without": 12,
+      "P_with": 8,
+      "P_without": 7,
+      "diff": {
+       "0": -1.0,
+       "0.25": -1.25,
+       "0.5": -1.5,
+       "1": -2.0
+      },
+      "necessary": false,
+      "meets_all": false
+     },
+     {
+      "arm": "dat0.5+th@P",
+      "without": "th@P",
+      "T_with": 6,
+      "T_without": 8,
+      "P_with": 4,
+      "P_without": 3,
+      "diff": {
+       "0": -2.0,
+       "0.25": -2.25,
+       "0.5": -2.5,
+       "1": -3.0
+      },
+      "necessary": false,
+      "meets_all": false
+     },
+     {
+      "arm": "dat0.5+xd",
+      "without": "xd_s1800_p3600",
+      "T_with": 10,
+      "T_without": 12,
+      "P_with": 8,
+      "P_without": 7,
+      "diff": {
+       "0": -2.0,
+       "0.25": -2.25,
+       "0.5": -2.5,
+       "1": -3.0
+      },
+      "necessary": false,
+      "meets_all": false
+     },
+     {
+      "arm": "dat0.75+th@P+xd",
+      "without": "th@P+xd",
+      "T_with": 12,
+      "T_without": 13,
+      "P_with": 9,
+      "P_without": 8,
+      "diff": {
+       "0": -1.0,
+       "0.25": -1.25,
+       "0.5": -1.5,
+       "1": -2.0
+      },
+      "necessary": false,
+      "meets_all": false
+     },
+     {
+      "arm": "dat0.5+th@P+xd",
+      "without": "th@P+xd",
+      "T_with": 11,
+      "T_without": 13,
+      "P_with": 9,
+      "P_without": 8,
+      "diff": {
+       "0": -2.0,
+       "0.25": -2.25,
+       "0.5": -2.5,
+       "1": -3.0
+      },
+      "necessary": false,
+      "meets_all": false
+     }
+    ]
+   },
+   "Q4": {
+    "C3_best": {
+     "0": {
+      "value": 9.0,
+      "arms": [
+       "km@A",
+       "leak@A",
+       "vmat@A"
+      ]
+     },
+     "0.25": {
+      "value": 8.25,
+      "arms": [
+       "km@A",
+       "leak@A",
+       "vmat@A"
+      ]
+     },
+     "0.5": {
+      "value": 7.5,
+      "arms": [
+       "km@A",
+       "leak@A",
+       "vmat@A"
+      ]
+     },
+     "1": {
+      "value": 6.0,
+      "arms": [
+       "km@A",
+       "leak@A",
+       "vmat@A"
+      ]
+     }
+    },
+    "C4_best": {
+     "0": {
+      "value": 12.0,
+      "arms": [
+       "xb_s1800",
+       "xb_s300",
+       "xd_s1800_p14400",
+       "xd_s1800_p3600",
+       "xd_s1800_p900",
+       "xd_s300_p14400",
+       "xd_s300_p3600",
+       "xd_s300_p900"
+      ]
+     },
+     "0.25": {
+      "value": 10.25,
+      "arms": [
+       "xb_s1800",
+       "xb_s300",
+       "xd_s1800_p14400",
+       "xd_s1800_p3600",
+       "xd_s1800_p900",
+       "xd_s300_p14400",
+       "xd_s300_p3600",
+       "xd_s300_p900"
+      ]
+     },
+     "0.5": {
+      "value": 8.5,
+      "arms": [
+       "xb_s1800",
+       "xb_s300",
+       "xd_s1800_p14400",
+       "xd_s1800_p3600",
+       "xd_s1800_p900",
+       "xd_s300_p14400",
+       "xd_s300_p3600",
+       "xd_s300_p900"
+      ]
+     },
+     "1": {
+      "value": 5.0,
+      "arms": [
+       "xb_s1800",
+       "xb_s300",
+       "xc_p14400_a1",
+       "xc_p3600_a1",
+       "xd_s1800_p14400",
+       "xd_s1800_p3600",
+       "xd_s1800_p900",
+       "xd_s300_p14400",
+       "xd_s300_p3600",
+       "xd_s300_p900"
+      ]
+     }
+    },
+    "C3_reach": {
+     "E1": [],
+     "E2": [],
+     "E3": [
+      "km@A",
+      "km@P",
+      "kmx0.5",
+      "kmx2",
+      "kmx4",
+      "leak@A",
+      "leak@P",
+      "leakx2",
+      "leakx4",
+      "vmat@A",
+      "vmat@P",
+      "vmatx0.5",
+      "vmatx0.75",
+      "vmatx1.5"
+     ],
+     "E4": []
+    },
+    "C4_reach": {
+     "E1": [
+      "xb_s1800",
+      "xb_s300",
+      "xd_s1800_p14400",
+      "xd_s1800_p3600",
+      "xd_s1800_p900",
+      "xd_s300_p14400",
+      "xd_s300_p3600",
+      "xd_s300_p900"
+     ],
+     "E2": [
+      "xb_s1800",
+      "xb_s300",
+      "xd_s1800_p14400",
+      "xd_s1800_p3600",
+      "xd_s1800_p900",
+      "xd_s300_p14400",
+      "xd_s300_p3600",
+      "xd_s300_p900"
+     ],
+     "E3": [
+      "xa_k0.25",
+      "xa_k0.5",
+      "xb_s1800",
+      "xb_s300",
+      "xc_p14400_a1",
+      "xc_p14400_a4",
+      "xc_p3600_a1",
+      "xc_p3600_a4",
+      "xc_p900_a4",
+      "xd_s1800_p14400",
+      "xd_s1800_p3600",
+      "xd_s1800_p900",
+      "xd_s300_p14400",
+      "xd_s300_p3600",
+      "xd_s300_p900"
+     ],
+     "E4": [
+      "xb_s1800",
+      "xb_s300",
+      "xd_s1800_p14400",
+      "xd_s1800_p3600",
+      "xd_s1800_p900",
+      "xd_s300_p14400",
+      "xd_s300_p3600",
+      "xd_s300_p900"
+     ]
+    }
+   },
+   "NG_H5": {
+    "row": "iii",
+    "status": "Unvalidated mechanistic hypothesis; partly compatible",
+    "meets_E1_to_E4": [],
+    "meets_E1_to_E4_and_necessary": [],
+    "meets_E1_and_E2": [
+     "dat0.75+xd",
+     "dat0.5+xd",
+     "dat0.75+th@P+xd",
+     "dat0.5+th@P+xd"
+    ]
+   },
+   "representatives": [
+    "auto@P",
+    "autox1.5",
+    "dat0.5+th@P",
+    "dat0.5+th@P+xd",
+    "dat0.5+xd",
+    "dat0.75+th@P",
+    "dat0.75+th@P+xd",
+    "dat0.75+xd",
+    "dat@A",
+    "datx1.5",
+    "km@A",
+    "km@P",
+    "kmx0.5",
+    "leak@A",
+    "leak@P",
+    "leakx2",
+    "th@A",
+    "th@P",
+    "th@P+xd",
+    "thx0.25",
+    "vmat@A",
+    "vmat@P",
+    "vmat@P+xd",
+    "vmatx0.5",
+    "xa_k0.25",
+    "xa_k0.5",
+    "xa_k2",
+    "xb_s1800",
+    "xb_s300",
+    "xc_p14400_a1",
+    "xc_p14400_a4",
+    "xc_p3600_a1",
+    "xc_p3600_a4",
+    "xc_p900_a1",
+    "xc_p900_a4",
+    "xd_s1800_p14400",
+    "xd_s1800_p3600",
+    "xd_s1800_p900",
+    "xd_s300_p14400",
+    "xd_s300_p3600",
+    "xd_s300_p900"
+   ],
+   "excluded": {
+    "dat@P": "UNREACHABLE",
+    "auto@A": "UNREACHABLE",
+    "dat0.75+vmat@P": "UNREACHABLE",
+    "dat0.5+vmat@P": "UNREACHABLE",
+    "dat0.75+vmat@P+xd": "UNREACHABLE",
+    "dat0.5+vmat@P+xd": "UNREACHABLE"
+   }
+  },
+  "B100_P120": {
+   "Q1": {
+    "outcome": "Not reproduced (control facilitation, K4)",
+    "K4": {
+     "claim": "K4",
+     "cls": "HELD",
+     "counted": false,
+     "band": [
+      1.4,
+      1.71
+     ],
+     "value": 1.0014265075083975,
+     "status": "NOT MET"
+    },
+    "K6": {
+     "claim": "K6",
+     "cls": "FIT",
+     "counted": false,
+     "band": [
+      0.66,
+      0.95
+     ],
+     "value": 0.8505585716201081,
+     "status": "MET"
+    },
+    "K13": {
+     "claim": "K13",
+     "cls": "STRUCT",
+     "counted": false,
+     "band": [
+      0.9,
+      1.1
+     ],
+     "value": 1.0014265075083975,
+     "status": "MET"
+    },
+    "m_cal": 80.0,
+    "endpoints": {
+     "E1": "NOT MET",
+     "E2": "NOT EVALUABLE",
+     "E3": "NOT EVALUABLE",
+     "E4": "NOT EVALUABLE"
+    }
+   },
+   "Q2": {
+    "per_lambda": {
+     "0": {
+      "top": 13.0,
+      "best": [
+       "xd_s300_p900"
+      ],
+      "leaders": [
+       "xd_s300_p900"
+      ],
+      "classes": [
+       "C4"
+      ]
+     },
+     "0.25": {
+      "top": 11.25,
+      "best": [
+       "xd_s300_p900"
+      ],
+      "leaders": [
+       "xd_s300_p900"
+      ],
+      "classes": [
+       "C4"
+      ]
+     },
+     "0.5": {
+      "top": 9.5,
+      "best": [
+       "xd_s300_p900"
+      ],
+      "leaders": [
+       "xd_s300_p900"
+      ],
+      "classes": [
+       "C4"
+      ]
+     },
+     "1": {
+      "top": 6.0,
+      "best": [
+       "vmat@A",
+       "leak@A",
+       "xd_s300_p900"
+      ],
+      "leaders": [
+       "vmat@A",
+       "leak@A",
+       "xd_s300_p900"
+      ],
+      "classes": [
+       "C3",
+       "C4"
+      ]
+     }
+    },
+    "verdict": "not distinguished within 0.5 claims at lambda 1"
+   },
+   "Q3": {
+    "sufficient_by_endpoint": {
+     "E1": [],
+     "E2": [],
+     "E3": [
+      "datx0.25",
+      "datx0.4",
+      "datx0.5",
+      "datx0.6",
+      "datx0.75",
+      "datx1.25",
+      "datx1.5"
+     ],
+     "E4": []
+    },
+    "sufficient_jointly": [],
+    "sufficient_by_endpoint_insufficiency_arms": {
+     "E1": [],
+     "E2": [],
+     "E3": [
+      "datx0.25",
+      "datx0.4",
+      "datx0.5",
+      "datx0.6",
+      "datx0.75"
+     ],
+     "E4": []
+    },
+    "pairs": [
+     {
+      "arm": "dat0.75+xd",
+      "without": "xd_s1800_p3600",
+      "T_with": 12,
+      "T_without": 12,
+      "P_with": 8,
+      "P_without": 7,
+      "diff": {
+       "0": 0.0,
+       "0.25": -0.25,
+       "0.5": -0.5,
+       "1": -1.0
+      },
+      "necessary": false,
+      "meets_all": true
+     },
+     {
+      "arm": "dat0.5+xd",
+      "without": "xd_s1800_p3600",
+      "T_with": 12,
+      "T_without": 12,
+      "P_with": 8,
+      "P_without": 7,
+      "diff": {
+       "0": 0.0,
+       "0.25": -0.25,
+       "0.5": -0.5,
+       "1": -1.0
+      },
+      "necessary": false,
+      "meets_all": true
+     }
+    ]
+   },
+   "Q4": {
+    "C3_best": {
+     "0": {
+      "value": 9.0,
+      "arms": [
+       "leak@A",
+       "vmat@A"
+      ]
+     },
+     "0.25": {
+      "value": 8.25,
+      "arms": [
+       "leak@A",
+       "vmat@A"
+      ]
+     },
+     "0.5": {
+      "value": 7.5,
+      "arms": [
+       "leak@A",
+       "vmat@A"
+      ]
+     },
+     "1": {
+      "value": 6.0,
+      "arms": [
+       "leak@A",
+       "vmat@A"
+      ]
+     }
+    },
+    "C4_best": {
+     "0": {
+      "value": 13.0,
+      "arms": [
+       "xd_s300_p900"
+      ]
+     },
+     "0.25": {
+      "value": 11.25,
+      "arms": [
+       "xd_s300_p900"
+      ]
+     },
+     "0.5": {
+      "value": 9.5,
+      "arms": [
+       "xd_s300_p900"
+      ]
+     },
+     "1": {
+      "value": 6.0,
+      "arms": [
+       "xd_s300_p900"
+      ]
+     }
+    },
+    "C3_reach": {
+     "E1": [],
+     "E2": [],
+     "E3": [
+      "km@A",
+      "kmx0.5",
+      "kmx2",
+      "kmx4",
+      "leak@A",
+      "leakx0.5",
+      "leakx2",
+      "leakx4",
+      "vmat@A",
+      "vmatx0.5",
+      "vmatx0.75",
+      "vmatx1.5",
+      "vmatx2"
+     ],
+     "E4": []
+    },
+    "C4_reach": {
+     "E1": [
+      "xb_s1800",
+      "xb_s300",
+      "xd_s1800_p14400",
+      "xd_s1800_p3600",
+      "xd_s1800_p900",
+      "xd_s300_p14400",
+      "xd_s300_p3600",
+      "xd_s300_p900"
+     ],
+     "E2": [
+      "xb_s1800",
+      "xb_s300",
+      "xd_s1800_p14400",
+      "xd_s1800_p3600",
+      "xd_s1800_p900",
+      "xd_s300_p14400",
+      "xd_s300_p3600",
+      "xd_s300_p900"
+     ],
+     "E3": [
+      "xa_k0.25",
+      "xa_k0.5",
+      "xb_s1800",
+      "xb_s300",
+      "xc_p14400_a1",
+      "xc_p14400_a4",
+      "xc_p3600_a1",
+      "xc_p3600_a4",
+      "xc_p900_a1",
+      "xc_p900_a4",
+      "xd_s1800_p14400",
+      "xd_s1800_p3600",
+      "xd_s1800_p900",
+      "xd_s300_p14400",
+      "xd_s300_p3600",
+      "xd_s300_p900"
+     ],
+     "E4": [
+      "xb_s1800",
+      "xb_s300",
+      "xd_s1800_p14400",
+      "xd_s1800_p3600",
+      "xd_s1800_p900",
+      "xd_s300_p14400",
+      "xd_s300_p3600",
+      "xd_s300_p900"
+     ]
+    }
+   },
+   "NG_H5": {
+    "row": "iii",
+    "status": "Unvalidated mechanistic hypothesis; partly compatible",
+    "meets_E1_to_E4": [
+     "dat0.75+xd",
+     "dat0.5+xd"
+    ],
+    "meets_E1_to_E4_and_necessary": [],
+    "meets_E1_and_E2": [
+     "dat0.75+xd",
+     "dat0.5+xd"
+    ]
+   },
+   "representatives": [
+    "autox1.5",
+    "dat0.5+xd",
+    "dat0.75+xd",
+    "datx1.25",
+    "km@A",
+    "kmx0.5",
+    "leak@A",
+    "leakx0.5",
+    "th@A",
+    "thx1.25",
+    "vmat@A",
+    "vmatx1.5",
+    "xa_k0.25",
+    "xa_k0.5",
+    "xa_k2",
+    "xb_s1800",
+    "xb_s300",
+    "xc_p14400_a1",
+    "xc_p14400_a4",
+    "xc_p3600_a1",
+    "xc_p3600_a4",
+    "xc_p900_a1",
+    "xc_p900_a4",
+    "xd_s1800_p14400",
+    "xd_s1800_p3600",
+    "xd_s1800_p900",
+    "xd_s300_p14400",
+    "xd_s300_p3600",
+    "xd_s300_p900"
+   ],
+   "excluded": {
+    "th@P": "UNREACHABLE",
+    "auto@P": "UNREACHABLE",
+    "vmat@P": "UNREACHABLE",
+    "km@P": "UNREACHABLE",
+    "leak@P": "UNREACHABLE",
+    "dat@P": "UNREACHABLE",
+    "auto@A": "UNREACHABLE",
+    "dat@A": "UNREACHABLE",
+    "dat0.75+th@P": "UNREACHABLE",
+    "dat0.75+vmat@P": "UNREACHABLE",
+    "dat0.5+th@P": "UNREACHABLE",
+    "dat0.5+vmat@P": "UNREACHABLE",
+    "vmat@P+xd": "UNREACHABLE",
+    "th@P+xd": "UNREACHABLE",
+    "dat0.75+vmat@P+xd": "UNREACHABLE",
+    "dat0.75+th@P+xd": "UNREACHABLE",
+    "dat0.5+vmat@P+xd": "UNREACHABLE",
+    "dat0.5+th@P+xd": "UNREACHABLE"
+   }
+  },
+  "B100_P125": {
+   "Q1": {
+    "outcome": "Not reproduced (control facilitation, K4)",
+    "K4": {
+     "claim": "K4",
+     "cls": "HELD",
+     "counted": false,
+     "band": [
+      1.4,
+      1.71
+     ],
+     "value": 1.001417922165937,
+     "status": "NOT MET"
+    },
+    "K6": {
+     "claim": "K6",
+     "cls": "FIT",
+     "counted": false,
+     "band": [
+      0.66,
+      0.95
+     ],
+     "value": 0.8514836797753953,
+     "status": "MET"
+    },
+    "K13": {
+     "claim": "K13",
+     "cls": "STRUCT",
+     "counted": false,
+     "band": [
+      0.9,
+      1.1
+     ],
+     "value": 1.001417922165937,
+     "status": "MET"
+    },
+    "m_cal": 80.0,
+    "endpoints": {
+     "E1": "NOT MET",
+     "E2": "NOT EVALUABLE",
+     "E3": "NOT EVALUABLE",
+     "E4": "NOT EVALUABLE"
+    }
+   },
+   "Q2": {
+    "per_lambda": {
+     "0": {
+      "top": 13.0,
+      "best": [
+       "xd_s300_p900"
+      ],
+      "leaders": [
+       "xd_s300_p900"
+      ],
+      "classes": [
+       "C4"
+      ]
+     },
+     "0.25": {
+      "top": 11.25,
+      "best": [
+       "xd_s300_p900"
+      ],
+      "leaders": [
+       "xd_s300_p900"
+      ],
+      "classes": [
+       "C4"
+      ]
+     },
+     "0.5": {
+      "top": 9.5,
+      "best": [
+       "xd_s300_p900"
+      ],
+      "leaders": [
+       "xd_s300_p900"
+      ],
+      "classes": [
+       "C4"
+      ]
+     },
+     "1": {
+      "top": 6.0,
+      "best": [
+       "vmat@A",
+       "leak@A",
+       "xd_s300_p900"
+      ],
+      "leaders": [
+       "vmat@A",
+       "leak@A",
+       "xd_s300_p900"
+      ],
+      "classes": [
+       "C3",
+       "C4"
+      ]
+     }
+    },
+    "verdict": "not distinguished within 0.5 claims at lambda 1"
+   },
+   "Q3": {
+    "sufficient_by_endpoint": {
+     "E1": [],
+     "E2": [],
+     "E3": [
+      "datx0.25",
+      "datx0.4",
+      "datx0.5",
+      "datx0.6",
+      "datx0.75",
+      "datx1.25",
+      "datx1.5"
+     ],
+     "E4": []
+    },
+    "sufficient_jointly": [],
+    "sufficient_by_endpoint_insufficiency_arms": {
+     "E1": [],
+     "E2": [],
+     "E3": [
+      "datx0.25",
+      "datx0.4",
+      "datx0.5",
+      "datx0.6",
+      "datx0.75"
+     ],
+     "E4": []
+    },
+    "pairs": [
+     {
+      "arm": "dat0.75+xd",
+      "without": "xd_s1800_p3600",
+      "T_with": 12,
+      "T_without": 12,
+      "P_with": 8,
+      "P_without": 7,
+      "diff": {
+       "0": 0.0,
+       "0.25": -0.25,
+       "0.5": -0.5,
+       "1": -1.0
+      },
+      "necessary": false,
+      "meets_all": true
+     },
+     {
+      "arm": "dat0.5+xd",
+      "without": "xd_s1800_p3600",
+      "T_with": 12,
+      "T_without": 12,
+      "P_with": 8,
+      "P_without": 7,
+      "diff": {
+       "0": 0.0,
+       "0.25": -0.25,
+       "0.5": -0.5,
+       "1": -1.0
+      },
+      "necessary": false,
+      "meets_all": true
+     }
+    ]
+   },
+   "Q4": {
+    "C3_best": {
+     "0": {
+      "value": 9.0,
+      "arms": [
+       "leak@A",
+       "vmat@A"
+      ]
+     },
+     "0.25": {
+      "value": 8.25,
+      "arms": [
+       "leak@A",
+       "vmat@A"
+      ]
+     },
+     "0.5": {
+      "value": 7.5,
+      "arms": [
+       "leak@A",
+       "vmat@A"
+      ]
+     },
+     "1": {
+      "value": 6.0,
+      "arms": [
+       "leak@A",
+       "vmat@A"
+      ]
+     }
+    },
+    "C4_best": {
+     "0": {
+      "value": 13.0,
+      "arms": [
+       "xd_s300_p900"
+      ]
+     },
+     "0.25": {
+      "value": 11.25,
+      "arms": [
+       "xd_s300_p900"
+      ]
+     },
+     "0.5": {
+      "value": 9.5,
+      "arms": [
+       "xd_s300_p900"
+      ]
+     },
+     "1": {
+      "value": 6.0,
+      "arms": [
+       "xd_s300_p900"
+      ]
+     }
+    },
+    "C3_reach": {
+     "E1": [],
+     "E2": [],
+     "E3": [
+      "km@A",
+      "kmx0.5",
+      "kmx2",
+      "kmx4",
+      "leak@A",
+      "leakx0.5",
+      "leakx2",
+      "leakx4",
+      "vmat@A",
+      "vmatx0.5",
+      "vmatx0.75",
+      "vmatx1.5",
+      "vmatx2"
+     ],
+     "E4": []
+    },
+    "C4_reach": {
+     "E1": [
+      "xb_s1800",
+      "xb_s300",
+      "xd_s1800_p14400",
+      "xd_s1800_p3600",
+      "xd_s1800_p900",
+      "xd_s300_p14400",
+      "xd_s300_p3600",
+      "xd_s300_p900"
+     ],
+     "E2": [
+      "xb_s1800",
+      "xb_s300",
+      "xd_s1800_p14400",
+      "xd_s1800_p3600",
+      "xd_s1800_p900",
+      "xd_s300_p14400",
+      "xd_s300_p3600",
+      "xd_s300_p900"
+     ],
+     "E3": [
+      "xa_k0.25",
+      "xa_k0.5",
+      "xb_s1800",
+      "xb_s300",
+      "xc_p14400_a1",
+      "xc_p14400_a4",
+      "xc_p3600_a1",
+      "xc_p3600_a4",
+      "xc_p900_a1",
+      "xc_p900_a4",
+      "xd_s1800_p14400",
+      "xd_s1800_p3600",
+      "xd_s1800_p900",
+      "xd_s300_p14400",
+      "xd_s300_p3600",
+      "xd_s300_p900"
+     ],
+     "E4": [
+      "xb_s1800",
+      "xb_s300",
+      "xd_s1800_p14400",
+      "xd_s1800_p3600",
+      "xd_s1800_p900",
+      "xd_s300_p14400",
+      "xd_s300_p3600",
+      "xd_s300_p900"
+     ]
+    }
+   },
+   "NG_H5": {
+    "row": "iii",
+    "status": "Unvalidated mechanistic hypothesis; partly compatible",
+    "meets_E1_to_E4": [
+     "dat0.75+xd",
+     "dat0.5+xd"
+    ],
+    "meets_E1_to_E4_and_necessary": [],
+    "meets_E1_and_E2": [
+     "dat0.75+xd",
+     "dat0.5+xd"
+    ]
+   },
+   "representatives": [
+    "autox1.5",
+    "dat0.5+xd",
+    "dat0.75+xd",
+    "datx1.25",
+    "km@A",
+    "kmx0.5",
+    "leak@A",
+    "leakx0.5",
+    "th@A",
+    "thx1.25",
+    "vmat@A",
+    "vmatx1.5",
+    "xa_k0.25",
+    "xa_k0.5",
+    "xa_k2",
+    "xb_s1800",
+    "xb_s300",
+    "xc_p14400_a1",
+    "xc_p14400_a4",
+    "xc_p3600_a1",
+    "xc_p3600_a4",
+    "xc_p900_a1",
+    "xc_p900_a4",
+    "xd_s1800_p14400",
+    "xd_s1800_p3600",
+    "xd_s1800_p900",
+    "xd_s300_p14400",
+    "xd_s300_p3600",
+    "xd_s300_p900"
+   ],
+   "excluded": {
+    "th@P": "UNREACHABLE",
+    "auto@P": "UNREACHABLE",
+    "vmat@P": "UNREACHABLE",
+    "km@P": "UNREACHABLE",
+    "leak@P": "UNREACHABLE",
+    "dat@P": "UNREACHABLE",
+    "auto@A": "UNREACHABLE",
+    "dat@A": "UNREACHABLE",
+    "dat0.75+th@P": "UNREACHABLE",
+    "dat0.75+vmat@P": "UNREACHABLE",
+    "dat0.5+th@P": "UNREACHABLE",
+    "dat0.5+vmat@P": "UNREACHABLE",
+    "vmat@P+xd": "UNREACHABLE",
+    "th@P+xd": "UNREACHABLE",
+    "dat0.75+vmat@P+xd": "UNREACHABLE",
+    "dat0.75+th@P+xd": "UNREACHABLE",
+    "dat0.5+vmat@P+xd": "UNREACHABLE",
+    "dat0.5+th@P+xd": "UNREACHABLE"
+   }
+  }
+ },
+ "primary": {
+  "Q1": {
+   "outcome": "Not reproduced (control facilitation, K4)",
+   "K4": {
+    "claim": "K4",
+    "cls": "HELD",
+    "counted": false,
+    "band": [
+     1.4,
+     1.71
+    ],
+    "value": 1.0076034247081618,
+    "status": "NOT MET"
+   },
+   "K6": {
+    "claim": "K6",
+    "cls": "FIT",
+    "counted": false,
+    "band": [
+     0.66,
+     0.95
+    ],
+    "value": 0.7589793481447621,
+    "status": "MET"
+   },
+   "K13": {
+    "claim": "K13",
+    "cls": "STRUCT",
+    "counted": false,
+    "band": [
+     0.9,
+     1.1
+    ],
+    "value": 1.0076034247081618,
+    "status": "MET"
+   },
+   "m_cal": 320.0,
+   "endpoints": {
+    "E1": "NOT MET",
+    "E2": "NOT EVALUABLE",
+    "E3": "NOT EVALUABLE",
+    "E4": "NOT EVALUABLE"
+   }
+  },
+  "Q2": {
+   "per_lambda": {
+    "0": {
+     "top": 13.0,
+     "best": [
+      "vmat@P+xd",
+      "th@P+xd",
+      "dat0.75+vmat@P+xd",
+      "dat0.75+th@P+xd",
+      "dat0.5+vmat@P+xd",
+      "dat0.5+th@P+xd"
+     ],
+     "leaders": [
+      "vmat@P+xd",
+      "th@P+xd",
+      "dat0.75+vmat@P+xd",
+      "dat0.75+th@P+xd",
+      "dat0.5+vmat@P+xd",
+      "dat0.5+th@P+xd"
+     ],
+     "classes": [
+      "C5"
+     ]
+    },
+    "0.25": {
+     "top": 11.0,
+     "best": [
+      "vmat@P+xd",
+      "th@P+xd"
+     ],
+     "leaders": [
+      "vmat@P+xd",
+      "th@P+xd",
+      "dat0.75+vmat@P+xd",
+      "dat0.75+th@P+xd",
+      "dat0.5+vmat@P+xd",
+      "dat0.5+th@P+xd"
+     ],
+     "classes": [
+      "C5"
+     ]
+    },
+    "0.5": {
+     "top": 9.0,
+     "best": [
+      "vmat@P+xd",
+      "th@P+xd"
+     ],
+     "leaders": [
+      "vmat@P+xd",
+      "th@P+xd"
+     ],
+     "classes": [
+      "C5"
+     ]
+    },
+    "1": {
+     "top": 6.0,
+     "best": [
+      "th@A",
+      "vmat@A",
+      "km@A",
+      "leak@A",
+      "datx1.5"
+     ],
+     "leaders": [
+      "th@A",
+      "vmat@A",
+      "km@A",
+      "leak@A",
+      "datx1.5"
+     ],
+     "classes": [
+      "C1",
+      "C2",
+      "C3"
+     ]
+    }
+   },
+   "verdict": "not distinguished within 0.5 claims at lambda 1"
+  },
+  "Q3": {
+   "sufficient_by_endpoint": {
+    "E1": [],
+    "E2": [],
+    "E3": [
+     "datx1.25",
+     "datx1.5"
+    ],
+    "E4": []
+   },
+   "sufficient_jointly": [],
+   "sufficient_by_endpoint_insufficiency_arms": {
+    "E1": [],
+    "E2": [],
+    "E3": [],
+    "E4": []
+   },
+   "pairs": [
+    {
+     "arm": "dat0.75+th@P",
+     "without": "th@P",
+     "T_with": 6,
+     "T_without": 6,
+     "P_with": 4,
+     "P_without": 3,
+     "diff": {
+      "0": 0.0,
+      "0.25": -0.25,
+      "0.5": -0.5,
+      "1": -1.0
+     },
+     "necessary": false,
+     "meets_all": false
+    },
+    {
+     "arm": "dat0.75+vmat@P",
+     "without": "vmat@P",
+     "T_with": 6,
+     "T_without": 6,
+     "P_with": 4,
+     "P_without": 3,
+     "diff": {
+      "0": 0.0,
+      "0.25": -0.25,
+      "0.5": -0.5,
+      "1": -1.0
+     },
+     "necessary": false,
+     "meets_all": false
+    },
+    {
+     "arm": "dat0.75+xd",
+     "without": "xd_s1800_p3600",
+     "T_with": 12,
+     "T_without": 12,
+     "P_with": 8,
+     "P_without": 7,
+     "diff": {
+      "0": 0.0,
+      "0.25": -0.25,
+      "0.5": -0.5,
+      "1": -1.0
+     },
+     "necessary": false,
+     "meets_all": true
+    },
+    {
+     "arm": "dat0.5+th@P",
+     "without": "th@P",
+     "T_with": 6,
+     "T_without": 6,
+     "P_with": 4,
+     "P_without": 3,
+     "diff": {
+      "0": 0.0,
+      "0.25": -0.25,
+      "0.5": -0.5,
+      "1": -1.0
+     },
+     "necessary": false,
+     "meets_all": false
+    },
+    {
+     "arm": "dat0.5+vmat@P",
+     "without": "vmat@P",
+     "T_with": 6,
+     "T_without": 6,
+     "P_with": 4,
+     "P_without": 3,
+     "diff": {
+      "0": 0.0,
+      "0.25": -0.25,
+      "0.5": -0.5,
+      "1": -1.0
+     },
+     "necessary": false,
+     "meets_all": false
+    },
+    {
+     "arm": "dat0.5+xd",
+     "without": "xd_s1800_p3600",
+     "T_with": 11,
+     "T_without": 12,
+     "P_with": 8,
+     "P_without": 7,
+     "diff": {
+      "0": -1.0,
+      "0.25": -1.25,
+      "0.5": -1.5,
+      "1": -2.0
+     },
+     "necessary": false,
+     "meets_all": true
+    },
+    {
+     "arm": "dat0.75+vmat@P+xd",
+     "without": "vmat@P+xd",
+     "T_with": 13,
+     "T_without": 13,
+     "P_with": 9,
+     "P_without": 8,
+     "diff": {
+      "0": 0.0,
+      "0.25": -0.25,
+      "0.5": -0.5,
+      "1": -1.0
+     },
+     "necessary": false,
+     "meets_all": true
+    },
+    {
+     "arm": "dat0.75+th@P+xd",
+     "without": "th@P+xd",
+     "T_with": 13,
+     "T_without": 13,
+     "P_with": 9,
+     "P_without": 8,
+     "diff": {
+      "0": 0.0,
+      "0.25": -0.25,
+      "0.5": -0.5,
+      "1": -1.0
+     },
+     "necessary": false,
+     "meets_all": true
+    },
+    {
+     "arm": "dat0.5+vmat@P+xd",
+     "without": "vmat@P+xd",
+     "T_with": 13,
+     "T_without": 13,
+     "P_with": 9,
+     "P_without": 8,
+     "diff": {
+      "0": 0.0,
+      "0.25": -0.25,
+      "0.5": -0.5,
+      "1": -1.0
+     },
+     "necessary": false,
+     "meets_all": true
+    },
+    {
+     "arm": "dat0.5+th@P+xd",
+     "without": "th@P+xd",
+     "T_with": 13,
+     "T_without": 13,
+     "P_with": 9,
+     "P_without": 8,
+     "diff": {
+      "0": 0.0,
+      "0.25": -0.25,
+      "0.5": -0.5,
+      "1": -1.0
+     },
+     "necessary": false,
+     "meets_all": true
+    }
+   ]
+  },
+  "Q4": {
+   "C3_best": {
+    "0": {
+     "value": 9.0,
+     "arms": [
+      "km@A",
+      "leak@A",
+      "vmat@A"
+     ]
+    },
+    "0.25": {
+     "value": 8.25,
+     "arms": [
+      "km@A",
+      "leak@A",
+      "vmat@A"
+     ]
+    },
+    "0.5": {
+     "value": 7.5,
+     "arms": [
+      "km@A",
+      "leak@A",
+      "vmat@A"
+     ]
+    },
+    "1": {
+     "value": 6.0,
+     "arms": [
+      "km@A",
+      "leak@A",
+      "vmat@A"
+     ]
+    }
+   },
+   "C4_best": {
+    "0": {
+     "value": 12.0,
+     "arms": [
+      "xb_s300",
+      "xd_s1800_p14400",
+      "xd_s1800_p3600",
+      "xd_s1800_p900",
+      "xd_s300_p14400",
+      "xd_s300_p3600",
+      "xd_s300_p900"
+     ]
+    },
+    "0.25": {
+     "value": 10.25,
+     "arms": [
+      "xb_s300",
+      "xd_s1800_p14400",
+      "xd_s1800_p3600",
+      "xd_s1800_p900",
+      "xd_s300_p14400",
+      "xd_s300_p3600",
+      "xd_s300_p900"
+     ]
+    },
+    "0.5": {
+     "value": 8.5,
+     "arms": [
+      "xb_s300",
+      "xd_s1800_p14400",
+      "xd_s1800_p3600",
+      "xd_s1800_p900",
+      "xd_s300_p14400",
+      "xd_s300_p3600",
+      "xd_s300_p900"
+     ]
+    },
+    "1": {
+     "value": 5.0,
+     "arms": [
+      "xb_s300",
+      "xc_p14400_a1",
+      "xc_p3600_a1",
+      "xc_p900_a1",
+      "xd_s1800_p14400",
+      "xd_s1800_p3600",
+      "xd_s1800_p900",
+      "xd_s300_p14400",
+      "xd_s300_p3600",
+      "xd_s300_p900"
+     ]
+    }
+   },
+   "C3_reach": {
+    "E1": [],
+    "E2": [],
+    "E3": [
+     "km@A",
+     "kmx2",
+     "kmx4",
+     "leak@A",
+     "leakx2",
+     "leakx4",
+     "vmat@A",
+     "vmatx0.5",
+     "vmatx0.75"
+    ],
+    "E4": []
+   },
+   "C4_reach": {
+    "E1": [
+     "xb_s1800",
+     "xb_s300",
+     "xd_s1800_p14400",
+     "xd_s1800_p3600",
+     "xd_s1800_p900",
+     "xd_s300_p14400",
+     "xd_s300_p3600",
+     "xd_s300_p900"
+    ],
+    "E2": [
+     "xb_s1800",
+     "xb_s300",
+     "xd_s1800_p14400",
+     "xd_s1800_p3600",
+     "xd_s1800_p900",
+     "xd_s300_p14400",
+     "xd_s300_p3600",
+     "xd_s300_p900"
+    ],
+    "E3": [
+     "xa_k0.25",
+     "xa_k0.5",
+     "xa_k2",
+     "xb_s1800",
+     "xb_s300",
+     "xc_p14400_a1",
+     "xc_p14400_a4",
+     "xc_p3600_a1",
+     "xc_p3600_a4",
+     "xc_p900_a1",
+     "xc_p900_a4",
+     "xd_s1800_p14400",
+     "xd_s1800_p3600",
+     "xd_s1800_p900",
+     "xd_s300_p14400",
+     "xd_s300_p3600",
+     "xd_s300_p900"
+    ],
+    "E4": [
+     "xb_s1800",
+     "xb_s300",
+     "xd_s1800_p14400",
+     "xd_s1800_p3600",
+     "xd_s1800_p900",
+     "xd_s300_p14400",
+     "xd_s300_p3600",
+     "xd_s300_p900"
+    ]
+   }
+  },
+  "NG_H5": {
+   "row": "iii",
+   "status": "Unvalidated mechanistic hypothesis; partly compatible",
+   "meets_E1_to_E4": [
+    "dat0.75+xd",
+    "dat0.5+xd",
+    "dat0.75+vmat@P+xd",
+    "dat0.75+th@P+xd",
+    "dat0.5+vmat@P+xd",
+    "dat0.5+th@P+xd"
+   ],
+   "meets_E1_to_E4_and_necessary": [],
+   "meets_E1_and_E2": [
+    "dat0.75+xd",
+    "dat0.5+xd",
+    "dat0.75+vmat@P+xd",
+    "dat0.75+th@P+xd",
+    "dat0.5+vmat@P+xd",
+    "dat0.5+th@P+xd"
+   ]
+  },
+  "representatives": [
+   "auto@P",
+   "autox1.5",
+   "dat0.5+th@P",
+   "dat0.5+th@P+xd",
+   "dat0.5+vmat@P",
+   "dat0.5+vmat@P+xd",
+   "dat0.5+xd",
+   "dat0.75+th@P",
+   "dat0.75+th@P+xd",
+   "dat0.75+vmat@P",
+   "dat0.75+vmat@P+xd",
+   "dat0.75+xd",
+   "dat@A",
+   "datx1.5",
+   "km@A",
+   "km@P",
+   "kmx2",
+   "leak@A",
+   "leak@P",
+   "leakx2",
+   "th@A",
+   "th@P",
+   "th@P+xd",
+   "thx0.25",
+   "vmat@A",
+   "vmat@P",
+   "vmat@P+xd",
+   "vmatx0.5",
+   "xa_k0.25",
+   "xa_k0.5",
+   "xa_k2",
+   "xb_s1800",
+   "xb_s300",
+   "xc_p14400_a1",
+   "xc_p14400_a4",
+   "xc_p3600_a1",
+   "xc_p3600_a4",
+   "xc_p900_a1",
+   "xc_p900_a4",
+   "xd_s1800_p14400",
+   "xd_s1800_p3600",
+   "xd_s1800_p900",
+   "xd_s300_p14400",
+   "xd_s300_p3600",
+   "xd_s300_p900"
+  ],
+  "excluded": {
+   "dat@P": "UNREACHABLE",
+   "auto@A": "UNREACHABLE"
+  }
+ },
+ "sd19_primary": {
+  "Q1": {
+   "outcome": "Not reproduced (control facilitation, K4)",
+   "K4": {
+    "claim": "K4",
+    "cls": "HELD",
+    "counted": false,
+    "band": [
+     1.52,
+     1.59
+    ],
+    "value": 1.0076034247081618,
+    "status": "NOT MET"
+   },
+   "K6": {
+    "claim": "K6",
+    "cls": "FIT",
+    "counted": false,
+    "band": [
+     0.66,
+     0.95
+    ],
+    "value": 0.7589793481447621,
+    "status": "MET"
+   },
+   "K13": {
+    "claim": "K13",
+    "cls": "STRUCT",
+    "counted": false,
+    "band": [
+     0.9,
+     1.1
+    ],
+    "value": 1.0076034247081618,
+    "status": "MET"
+   },
+   "m_cal": 320.0,
+   "endpoints": {
+    "E1": "NOT MET",
+    "E2": "NOT EVALUABLE",
+    "E3": "NOT EVALUABLE",
+    "E4": "NOT EVALUABLE"
+   }
+  },
+  "Q2": {
+   "per_lambda": {
+    "0": {
+     "top": 9.0,
+     "best": [
+      "vmat@P+xd",
+      "th@P+xd",
+      "dat0.75+vmat@P+xd",
+      "dat0.75+th@P+xd",
+      "dat0.5+vmat@P+xd",
+      "dat0.5+th@P+xd"
+     ],
+     "leaders": [
+      "vmat@P+xd",
+      "th@P+xd",
+      "dat0.75+vmat@P+xd",
+      "dat0.75+th@P+xd",
+      "dat0.5+vmat@P+xd",
+      "dat0.5+th@P+xd"
+     ],
+     "classes": [
+      "C5"
+     ]
+    },
+    "0.25": {
+     "top": 7.0,
+     "best": [
+      "vmat@P+xd",
+      "th@P+xd"
+     ],
+     "leaders": [
+      "vmat@P+xd",
+      "th@P+xd",
+      "dat0.75+vmat@P+xd",
+      "dat0.75+th@P+xd",
+      "dat0.5+vmat@P+xd",
+      "dat0.5+th@P+xd"
+     ],
+     "classes": [
+      "C5"
+     ]
+    },
+    "0.5": {
+     "top": 5.0,
+     "best": [
+      "xa_k0.25",
+      "vmat@P+xd",
+      "th@P+xd"
+     ],
+     "leaders": [
+      "xa_k0.25",
+      "vmat@P+xd",
+      "th@P+xd"
+     ],
+     "classes": [
+      "C4",
+      "C5"
+     ]
+    },
+    "1": {
+     "top": 3.0,
+     "best": [
+      "vmat@A",
+      "leak@A",
+      "datx1.5"
+     ],
+     "leaders": [
+      "vmat@A",
+      "leak@A",
+      "datx1.5"
+     ],
+     "classes": [
+      "C1",
+      "C3"
+     ]
+    }
+   },
+   "verdict": "not distinguished within 0.5 claims at lambda 0.5, 1"
+  },
+  "Q3": {
+   "sufficient_by_endpoint": {
+    "E1": [],
+    "E2": [],
+    "E3": [],
+    "E4": []
+   },
+   "sufficient_jointly": [],
+   "sufficient_by_endpoint_insufficiency_arms": {
+    "E1": [],
+    "E2": [],
+    "E3": [],
+    "E4": []
+   },
+   "pairs": [
+    {
+     "arm": "dat0.75+th@P",
+     "without": "th@P",
+     "T_with": 5,
+     "T_without": 5,
+     "P_with": 4,
+     "P_without": 3,
+     "diff": {
+      "0": 0.0,
+      "0.25": -0.25,
+      "0.5": -0.5,
+      "1": -1.0
+     },
+     "necessary": false,
+     "meets_all": false
+    },
+    {
+     "arm": "dat0.75+vmat@P",
+     "without": "vmat@P",
+     "T_with": 5,
+     "T_without": 5,
+     "P_with": 4,
+     "P_without": 3,
+     "diff": {
+      "0": 0.0,
+      "0.25": -0.25,
+      "0.5": -0.5,
+      "1": -1.0
+     },
+     "necessary": false,
+     "meets_all": false
+    },
+    {
+     "arm": "dat0.75+xd",
+     "without": "xd_s1800_p3600",
+     "T_with": 7,
+     "T_without": 7,
+     "P_with": 8,
+     "P_without": 7,
+     "diff": {
+      "0": 0.0,
+      "0.25": -0.25,
+      "0.5": -0.5,
+      "1": -1.0
+     },
+     "necessary": false,
+     "meets_all": false
+    },
+    {
+     "arm": "dat0.5+th@P",
+     "without": "th@P",
+     "T_with": 5,
+     "T_without": 5,
+     "P_with": 4,
+     "P_without": 3,
+     "diff": {
+      "0": 0.0,
+      "0.25": -0.25,
+      "0.5": -0.5,
+      "1": -1.0
+     },
+     "necessary": false,
+     "meets_all": false
+    },
+    {
+     "arm": "dat0.5+vmat@P",
+     "without": "vmat@P",
+     "T_with": 5,
+     "T_without": 5,
+     "P_with": 4,
+     "P_without": 3,
+     "diff": {
+      "0": 0.0,
+      "0.25": -0.25,
+      "0.5": -0.5,
+      "1": -1.0
+     },
+     "necessary": false,
+     "meets_all": false
+    },
+    {
+     "arm": "dat0.5+xd",
+     "without": "xd_s1800_p3600",
+     "T_with": 7,
+     "T_without": 7,
+     "P_with": 8,
+     "P_without": 7,
+     "diff": {
+      "0": 0.0,
+      "0.25": -0.25,
+      "0.5": -0.5,
+      "1": -1.0
+     },
+     "necessary": false,
+     "meets_all": false
+    },
+    {
+     "arm": "dat0.75+vmat@P+xd",
+     "without": "vmat@P+xd",
+     "T_with": 9,
+     "T_without": 9,
+     "P_with": 9,
+     "P_without": 8,
+     "diff": {
+      "0": 0.0,
+      "0.25": -0.25,
+      "0.5": -0.5,
+      "1": -1.0
+     },
+     "necessary": false,
+     "meets_all": false
+    },
+    {
+     "arm": "dat0.75+th@P+xd",
+     "without": "th@P+xd",
+     "T_with": 9,
+     "T_without": 9,
+     "P_with": 9,
+     "P_without": 8,
+     "diff": {
+      "0": 0.0,
+      "0.25": -0.25,
+      "0.5": -0.5,
+      "1": -1.0
+     },
+     "necessary": false,
+     "meets_all": false
+    },
+    {
+     "arm": "dat0.5+vmat@P+xd",
+     "without": "vmat@P+xd",
+     "T_with": 9,
+     "T_without": 9,
+     "P_with": 9,
+     "P_without": 8,
+     "diff": {
+      "0": 0.0,
+      "0.25": -0.25,
+      "0.5": -0.5,
+      "1": -1.0
+     },
+     "necessary": false,
+     "meets_all": false
+    },
+    {
+     "arm": "dat0.5+th@P+xd",
+     "without": "th@P+xd",
+     "T_with": 9,
+     "T_without": 9,
+     "P_with": 9,
+     "P_without": 8,
+     "diff": {
+      "0": 0.0,
+      "0.25": -0.25,
+      "0.5": -0.5,
+      "1": -1.0
+     },
+     "necessary": false,
+     "meets_all": false
+    }
+   ]
+  },
+  "Q4": {
+   "C3_best": {
+    "0": {
+     "value": 6.0,
+     "arms": [
+      "leak@A",
+      "vmat@A"
+     ]
+    },
+    "0.25": {
+     "value": 5.25,
+     "arms": [
+      "leak@A",
+      "vmat@A"
+     ]
+    },
+    "0.5": {
+     "value": 4.5,
+     "arms": [
+      "leak@A",
+      "vmat@A"
+     ]
+    },
+    "1": {
+     "value": 3.0,
+     "arms": [
+      "leak@A",
+      "vmat@A"
+     ]
+    }
+   },
+   "C4_best": {
+    "0": {
+     "value": 8.0,
+     "arms": [
+      "xa_k0.25"
+     ]
+    },
+    "0.25": {
+     "value": 6.5,
+     "arms": [
+      "xa_k0.25"
+     ]
+    },
+    "0.5": {
+     "value": 5.0,
+     "arms": [
+      "xa_k0.25"
+     ]
+    },
+    "1": {
+     "value": 2.0,
+     "arms": [
+      "xa_k0.25",
+      "xc_p3600_a1",
+      "xc_p900_a1"
+     ]
+    }
+   },
+   "C3_reach": {
+    "E1": [],
+    "E2": [],
+    "E3": [
+     "leakx4"
+    ],
+    "E4": []
+   },
+   "C4_reach": {
+    "E1": [
+     "xb_s1800",
+     "xb_s300",
+     "xd_s1800_p14400",
+     "xd_s1800_p3600",
+     "xd_s1800_p900",
+     "xd_s300_p14400",
+     "xd_s300_p3600",
+     "xd_s300_p900"
+    ],
+    "E2": [
+     "xb_s1800",
+     "xb_s300",
+     "xd_s1800_p14400",
+     "xd_s1800_p3600",
+     "xd_s1800_p900",
+     "xd_s300_p14400",
+     "xd_s300_p3600",
+     "xd_s300_p900"
+    ],
+    "E3": [
+     "xa_k0.25"
+    ],
+    "E4": []
+   }
+  },
+  "NG_H5": {
+   "row": "iii",
+   "status": "Unvalidated mechanistic hypothesis; partly compatible",
+   "meets_E1_to_E4": [],
+   "meets_E1_to_E4_and_necessary": [],
+   "meets_E1_and_E2": [
+    "dat0.75+xd",
+    "dat0.5+xd",
+    "dat0.75+vmat@P+xd",
+    "dat0.75+th@P+xd",
+    "dat0.5+vmat@P+xd",
+    "dat0.5+th@P+xd"
+   ]
+  },
+  "representatives": [
+   "auto@P",
+   "autox1.5",
+   "dat0.5+th@P",
+   "dat0.5+th@P+xd",
+   "dat0.5+vmat@P",
+   "dat0.5+vmat@P+xd",
+   "dat0.5+xd",
+   "dat0.75+th@P",
+   "dat0.75+th@P+xd",
+   "dat0.75+vmat@P",
+   "dat0.75+vmat@P+xd",
+   "dat0.75+xd",
+   "dat@A",
+   "datx1.5",
+   "km@A",
+   "km@P",
+   "kmx0.5",
+   "leak@A",
+   "leak@P",
+   "leakx4",
+   "th@A",
+   "th@P",
+   "th@P+xd",
+   "thx2",
+   "vmat@A",
+   "vmat@P",
+   "vmat@P+xd",
+   "vmatx1.5",
+   "xa_k0.25",
+   "xa_k0.5",
+   "xa_k2",
+   "xb_s1800",
+   "xb_s300",
+   "xc_p14400_a1",
+   "xc_p14400_a4",
+   "xc_p3600_a1",
+   "xc_p3600_a4",
+   "xc_p900_a1",
+   "xc_p900_a4",
+   "xd_s1800_p14400",
+   "xd_s1800_p3600",
+   "xd_s1800_p900",
+   "xd_s300_p14400",
+   "xd_s300_p3600",
+   "xd_s300_p900"
+  ],
+  "excluded": {
+   "dat@P": "UNREACHABLE",
+   "auto@A": "UNREACHABLE"
+  }
+ },
+ "persistence_reproducing": {
+  "xb_s300": [
+   "tau48h(48)",
+   "tau96h(96)"
+  ],
+  "xb_s1800": [
+   "tau48h(48)",
+   "tau96h(96)"
+  ],
+  "xd_s300_p900": [
+   "tau48h(48)",
+   "tau96h(96)"
+  ],
+  "xd_s300_p3600": [
+   "tau48h(48)",
+   "tau96h(96)"
+  ],
+  "xd_s300_p14400": [
+   "tau48h(48)",
+   "tau96h(96)"
+  ],
+  "xd_s1800_p900": [
+   "tau48h(48)",
+   "tau96h(96)"
+  ],
+  "xd_s1800_p3600": [
+   "tau48h(48)",
+   "tau96h(96)"
+  ],
+  "xd_s1800_p14400": [
+   "tau48h(48)",
+   "tau96h(96)"
+  ],
+  "dat0.75+xd": [
+   "tau48h(48)",
+   "tau96h(96)"
+  ],
+  "vmat@P+xd": [
+   "tau48h(48)",
+   "tau96h(96)"
+  ],
+  "th@P+xd": [
+   "tau48h(48)",
+   "tau96h(96)"
+  ],
+  "dat0.75+vmat@P+xd": [
+   "tau48h(48)",
+   "tau96h(96)"
+  ],
+  "dat0.75+th@P+xd": [
+   "tau48h(48)",
+   "tau96h(96)"
+  ],
+  "dat0.5+vmat@P+xd": [
+   "tau48h(48)",
+   "tau96h(96)"
+  ],
+  "dat0.5+th@P+xd": [
+   "tau48h(48)",
+   "tau96h(96)"
+  ]
+ },
+ "persistence_reproducing_sd19": {
+  "vmat@P+xd": [],
+  "dat0.75+th@P+xd": [],
+  "datx0.25": [],
+  "autox8": [],
+  "vmatx0.75": [],
+  "autox2": [],
+  "kmx0.5": [],
+  "dat@A": [],
+  "vmatx0.5": [],
+  "xa_k0.25": [],
+  "xc_p900_a4": [],
+  "dat0.75+xd": [],
+  "dat0.75+th@P": [],
+  "xc_p14400_a1": [],
+  "xc_p900_a1": [],
+  "dat0.5+vmat@P": [],
+  "xa_k0.5": [],
+  "vmatx1.5": [],
+  "thx1.25": [],
+  "vmat@A": [],
+  "kmx4": [],
+  "thx0.5": [],
+  "dat0.75+vmat@P": [],
+  "datx0.6": [],
+  "xd_s1800_p3600": [],
+  "dat0.5+th@P": [],
+  "autox4": [],
+  "th@P": [],
+  "leak@P": [],
+  "leak@A": [],
+  "xb_s300": [],
+  "vmatx2": [],
+  "leakx0.5": [],
+  "xd_s300_p900": [],
+  "xd_s300_p3600": [],
+  "xd_s300_p14400": [],
+  "datx0.4": [],
+  "datx1.25": [],
+  "km@A": [],
+  "xc_p3600_a1": [],
+  "xc_p3600_a4": [],
+  "dat0.5+xd": [],
+  "thx0.25": [],
+  "leakx4": [],
+  "xc_p14400_a4": [],
+  "dat0.5+th@P+xd": [],
+  "thx1.5": [],
+  "vmat@P": [],
+  "thx0.75": [],
+  "xd_s1800_p14400": [],
+  "km@P": [],
+  "xd_s1800_p900": [],
+  "th@P+xd": [],
+  "autox1.5": [],
+  "thx2": [],
+  "xb_s1800": [],
+  "xa_k2": [],
+  "th@A": [],
+  "dat0.5+vmat@P+xd": [],
+  "datx0.5": [],
+  "datx0.75": [],
+  "datx1.5": [],
+  "leakx2": [],
+  "auto@P": [],
+  "kmx2": [],
+  "dat0.75+vmat@P+xd": []
+ },
+ "rescue": {
+  "datx0.75": {
+   "fully_rescue": [
+    "dat"
+   ],
+   "not_rescuing": [],
+   "undefined": [],
+   "pairs": [],
+   "observables_defined": [
+    "V41"
+   ]
+  },
+  "datx0.6": {
+   "fully_rescue": [
+    "dat"
+   ],
+   "not_rescuing": [],
+   "undefined": [],
+   "pairs": [],
+   "observables_defined": [
+    "V41"
+   ]
+  },
+  "datx0.5": {
+   "fully_rescue": [
+    "dat"
+   ],
+   "not_rescuing": [],
+   "undefined": [],
+   "pairs": [],
+   "observables_defined": [
+    "V41"
+   ]
+  },
+  "datx0.4": {
+   "fully_rescue": [
+    "dat"
+   ],
+   "not_rescuing": [],
+   "undefined": [],
+   "pairs": [],
+   "observables_defined": [
+    "V41"
+   ]
+  },
+  "datx0.25": {
+   "fully_rescue": [
+    "dat"
+   ],
+   "not_rescuing": [],
+   "undefined": [],
+   "pairs": [],
+   "observables_defined": [
+    "V41"
+   ]
+  },
+  "datx1.25": {
+   "fully_rescue": [
+    "dat"
+   ],
+   "not_rescuing": [],
+   "undefined": [],
+   "pairs": [],
+   "observables_defined": [
+    "V41"
+   ]
+  },
+  "datx1.5": {
+   "fully_rescue": [
+    "dat"
+   ],
+   "not_rescuing": [],
+   "undefined": [],
+   "pairs": [],
+   "observables_defined": [
+    "V41"
+   ]
+  },
+  "thx0.25": {
+   "fully_rescue": [
+    "synth"
+   ],
+   "not_rescuing": [],
+   "undefined": [],
+   "pairs": [],
+   "observables_defined": [
+    "V41"
+   ]
+  },
+  "thx0.5": {
+   "fully_rescue": [
+    "synth"
+   ],
+   "not_rescuing": [],
+   "undefined": [],
+   "pairs": [],
+   "observables_defined": [
+    "V41"
+   ]
+  },
+  "thx0.75": {
+   "fully_rescue": [],
+   "not_rescuing": [],
+   "undefined": [
+    "synth"
+   ],
+   "pairs": [],
+   "observables_defined": []
+  },
+  "thx1.25": {
+   "fully_rescue": [],
+   "not_rescuing": [],
+   "undefined": [
+    "synth"
+   ],
+   "pairs": [],
+   "observables_defined": []
+  },
+  "thx1.5": {
+   "fully_rescue": [],
+   "not_rescuing": [],
+   "undefined": [
+    "synth"
+   ],
+   "pairs": [],
+   "observables_defined": []
+  },
+  "thx2": {
+   "fully_rescue": [
+    "synth"
+   ],
+   "not_rescuing": [],
+   "undefined": [],
+   "pairs": [],
+   "observables_defined": [
+    "V41"
+   ]
+  },
+  "autox1.5": {
+   "fully_rescue": [
+    "synth"
+   ],
+   "not_rescuing": [],
+   "undefined": [],
+   "pairs": [],
+   "observables_defined": [
+    "V41"
+   ]
+  },
+  "autox2": {
+   "fully_rescue": [
+    "synth"
+   ],
+   "not_rescuing": [],
+   "undefined": [],
+   "pairs": [],
+   "observables_defined": [
+    "V41"
+   ]
+  },
+  "autox4": {
+   "fully_rescue": [
+    "synth"
+   ],
+   "not_rescuing": [],
+   "undefined": [],
+   "pairs": [],
+   "observables_defined": [
+    "V41"
+   ]
+  },
+  "autox8": {
+   "fully_rescue": [
+    "synth"
+   ],
+   "not_rescuing": [],
+   "undefined": [],
+   "pairs": [],
+   "observables_defined": [
+    "V41"
+   ]
+  },
+  "vmatx0.5": {
+   "fully_rescue": [
+    "load"
+   ],
+   "not_rescuing": [],
+   "undefined": [],
+   "pairs": [],
+   "observables_defined": [
+    "V41"
+   ]
+  },
+  "vmatx0.75": {
+   "fully_rescue": [
+    "load"
+   ],
+   "not_rescuing": [],
+   "undefined": [],
+   "pairs": [],
+   "observables_defined": [
+    "V41"
+   ]
+  },
+  "vmatx1.5": {
+   "fully_rescue": [
+    "load"
+   ],
+   "not_rescuing": [],
+   "undefined": [],
+   "pairs": [],
+   "observables_defined": [
+    "V41"
+   ]
+  },
+  "vmatx2": {
+   "fully_rescue": [
+    "load"
+   ],
+   "not_rescuing": [],
+   "undefined": [],
+   "pairs": [],
+   "observables_defined": [
+    "V41"
+   ]
+  },
+  "kmx0.5": {
+   "fully_rescue": [
+    "load"
+   ],
+   "not_rescuing": [],
+   "undefined": [],
+   "pairs": [],
+   "observables_defined": [
+    "V41"
+   ]
+  },
+  "kmx2": {
+   "fully_rescue": [
+    "load"
+   ],
+   "not_rescuing": [],
+   "undefined": [],
+   "pairs": [],
+   "observables_defined": [
+    "V41"
+   ]
+  },
+  "kmx4": {
+   "fully_rescue": [
+    "load"
+   ],
+   "not_rescuing": [],
+   "undefined": [],
+   "pairs": [],
+   "observables_defined": [
+    "V41"
+   ]
+  },
+  "leakx0.5": {
+   "fully_rescue": [
+    "load"
+   ],
+   "not_rescuing": [],
+   "undefined": [],
+   "pairs": [],
+   "observables_defined": [
+    "V41"
+   ]
+  },
+  "leakx2": {
+   "fully_rescue": [
+    "load"
+   ],
+   "not_rescuing": [],
+   "undefined": [],
+   "pairs": [],
+   "observables_defined": [
+    "V41"
+   ]
+  },
+  "leakx4": {
+   "fully_rescue": [
+    "load"
+   ],
+   "not_rescuing": [],
+   "undefined": [],
+   "pairs": [],
+   "observables_defined": [
+    "V41"
+   ]
+  },
+  "th@P": {
+   "fully_rescue": [
+    "synth"
+   ],
+   "not_rescuing": [],
+   "undefined": [],
+   "pairs": [],
+   "observables_defined": [
+    "V41"
+   ]
+  },
+  "auto@P": {
+   "fully_rescue": [
+    "synth"
+   ],
+   "not_rescuing": [],
+   "undefined": [],
+   "pairs": [],
+   "observables_defined": [
+    "V41"
+   ]
+  },
+  "vmat@P": {
+   "fully_rescue": [
+    "load"
+   ],
+   "not_rescuing": [],
+   "undefined": [],
+   "pairs": [],
+   "observables_defined": [
+    "V41"
+   ]
+  },
+  "km@P": {
+   "fully_rescue": [
+    "load"
+   ],
+   "not_rescuing": [],
+   "undefined": [],
+   "pairs": [],
+   "observables_defined": [
+    "V41"
+   ]
+  },
+  "leak@P": {
+   "fully_rescue": [
+    "load"
+   ],
+   "not_rescuing": [],
+   "undefined": [],
+   "pairs": [],
+   "observables_defined": [
+    "V41"
+   ]
+  },
+  "th@A": {
+   "fully_rescue": [
+    "synth"
+   ],
+   "not_rescuing": [],
+   "undefined": [],
+   "pairs": [],
+   "observables_defined": [
+    "V41"
+   ]
+  },
+  "vmat@A": {
+   "fully_rescue": [
+    "load"
+   ],
+   "not_rescuing": [],
+   "undefined": [],
+   "pairs": [],
+   "observables_defined": [
+    "V41"
+   ]
+  },
+  "km@A": {
+   "fully_rescue": [
+    "load"
+   ],
+   "not_rescuing": [],
+   "undefined": [],
+   "pairs": [],
+   "observables_defined": [
+    "V41"
+   ]
+  },
+  "leak@A": {
+   "fully_rescue": [
+    "load"
+   ],
+   "not_rescuing": [],
+   "undefined": [],
+   "pairs": [],
+   "observables_defined": [
+    "V41"
+   ]
+  },
+  "dat@A": {
+   "fully_rescue": [
+    "dat"
+   ],
+   "not_rescuing": [],
+   "undefined": [],
+   "pairs": [],
+   "observables_defined": [
+    "V41"
+   ]
+  },
+  "xa_k0.25": {
+   "fully_rescue": [
+    "exo"
+   ],
+   "not_rescuing": [],
+   "undefined": [],
+   "pairs": [],
+   "observables_defined": [
+    "V41",
+    "E41"
+   ]
+  },
+  "xa_k0.5": {
+   "fully_rescue": [
+    "exo"
+   ],
+   "not_rescuing": [],
+   "undefined": [],
+   "pairs": [],
+   "observables_defined": [
+    "V41",
+    "E41"
+   ]
+  },
+  "xa_k2": {
+   "fully_rescue": [
+    "exo"
+   ],
+   "not_rescuing": [],
+   "undefined": [],
+   "pairs": [],
+   "observables_defined": [
+    "V41"
+   ]
+  },
+  "xb_s300": {
+   "fully_rescue": [
+    "exo"
+   ],
+   "not_rescuing": [],
+   "undefined": [],
+   "pairs": [],
+   "observables_defined": [
+    "F41",
+    "V41"
+   ]
+  },
+  "xb_s1800": {
+   "fully_rescue": [
+    "exo"
+   ],
+   "not_rescuing": [],
+   "undefined": [],
+   "pairs": [],
+   "observables_defined": [
+    "F41",
+    "V41"
+   ]
+  },
+  "xc_p900_a4": {
+   "fully_rescue": [
+    "exo"
+   ],
+   "not_rescuing": [],
+   "undefined": [],
+   "pairs": [],
+   "observables_defined": [
+    "E41"
+   ]
+  },
+  "xc_p3600_a4": {
+   "fully_rescue": [
+    "exo"
+   ],
+   "not_rescuing": [],
+   "undefined": [],
+   "pairs": [],
+   "observables_defined": [
+    "E41"
+   ]
+  },
+  "xc_p14400_a4": {
+   "fully_rescue": [],
+   "not_rescuing": [],
+   "undefined": [
+    "exo"
+   ],
+   "pairs": [],
+   "observables_defined": []
+  },
+  "xd_s300_p900": {
+   "fully_rescue": [
+    "exo"
+   ],
+   "not_rescuing": [],
+   "undefined": [],
+   "pairs": [],
+   "observables_defined": [
+    "F41"
+   ]
+  },
+  "xd_s300_p3600": {
+   "fully_rescue": [
+    "exo"
+   ],
+   "not_rescuing": [],
+   "undefined": [],
+   "pairs": [],
+   "observables_defined": [
+    "F41"
+   ]
+  },
+  "xd_s300_p14400": {
+   "fully_rescue": [
+    "exo"
+   ],
+   "not_rescuing": [],
+   "undefined": [],
+   "pairs": [],
+   "observables_defined": [
+    "F41"
+   ]
+  },
+  "xd_s1800_p900": {
+   "fully_rescue": [
+    "exo"
+   ],
+   "not_rescuing": [],
+   "undefined": [],
+   "pairs": [],
+   "observables_defined": [
+    "F41"
+   ]
+  },
+  "xd_s1800_p3600": {
+   "fully_rescue": [
+    "exo"
+   ],
+   "not_rescuing": [],
+   "undefined": [],
+   "pairs": [],
+   "observables_defined": [
+    "F41"
+   ]
+  },
+  "xd_s1800_p14400": {
+   "fully_rescue": [
+    "exo"
+   ],
+   "not_rescuing": [],
+   "undefined": [],
+   "pairs": [],
+   "observables_defined": [
+    "F41"
+   ]
+  },
+  "dat0.75+th@P": {
+   "fully_rescue": [],
+   "not_rescuing": [
+    "dat",
+    "synth"
+   ],
+   "undefined": [],
+   "pairs": [
+    {
+     "a": "dat",
+     "b": "synth",
+     "degenerate": true
+    }
+   ],
+   "observables_defined": [
+    "V41"
+   ]
+  },
+  "dat0.75+vmat@P": {
+   "fully_rescue": [],
+   "not_rescuing": [
+    "dat",
+    "load"
+   ],
+   "undefined": [],
+   "pairs": [
+    {
+     "a": "dat",
+     "b": "load",
+     "degenerate": false
+    }
+   ],
+   "observables_defined": [
+    "V41"
+   ]
+  },
+  "dat0.75+xd": {
+   "fully_rescue": [],
+   "not_rescuing": [
+    "dat",
+    "exo"
+   ],
+   "undefined": [],
+   "pairs": [
+    {
+     "a": "dat",
+     "b": "exo",
+     "degenerate": false
+    }
+   ],
+   "observables_defined": [
+    "F41",
+    "V41"
+   ]
+  },
+  "dat0.5+th@P": {
+   "fully_rescue": [],
+   "not_rescuing": [
+    "dat",
+    "synth"
+   ],
+   "undefined": [],
+   "pairs": [
+    {
+     "a": "dat",
+     "b": "synth",
+     "degenerate": false
+    }
+   ],
+   "observables_defined": [
+    "V41"
+   ]
+  },
+  "dat0.5+vmat@P": {
+   "fully_rescue": [],
+   "not_rescuing": [
+    "dat",
+    "load"
+   ],
+   "undefined": [],
+   "pairs": [
+    {
+     "a": "dat",
+     "b": "load",
+     "degenerate": true
+    }
+   ],
+   "observables_defined": [
+    "V41"
+   ]
+  },
+  "dat0.5+xd": {
+   "fully_rescue": [],
+   "not_rescuing": [
+    "dat",
+    "exo"
+   ],
+   "undefined": [],
+   "pairs": [
+    {
+     "a": "dat",
+     "b": "exo",
+     "degenerate": false
+    }
+   ],
+   "observables_defined": [
+    "F41",
+    "V41"
+   ]
+  },
+  "vmat@P+xd": {
+   "fully_rescue": [],
+   "not_rescuing": [
+    "exo",
+    "load"
+   ],
+   "undefined": [],
+   "pairs": [
+    {
+     "a": "exo",
+     "b": "load",
+     "degenerate": false
+    }
+   ],
+   "observables_defined": [
+    "F41",
+    "V41"
+   ]
+  },
+  "th@P+xd": {
+   "fully_rescue": [],
+   "not_rescuing": [
+    "exo",
+    "synth"
+   ],
+   "undefined": [],
+   "pairs": [
+    {
+     "a": "exo",
+     "b": "synth",
+     "degenerate": false
+    }
+   ],
+   "observables_defined": [
+    "F41",
+    "V41"
+   ]
+  },
+  "dat0.75+vmat@P+xd": {
+   "fully_rescue": [],
+   "not_rescuing": [
+    "dat",
+    "exo",
+    "load"
+   ],
+   "undefined": [],
+   "pairs": [
+    {
+     "a": "dat",
+     "b": "exo",
+     "degenerate": false
+    },
+    {
+     "a": "dat",
+     "b": "load",
+     "degenerate": false
+    },
+    {
+     "a": "exo",
+     "b": "load",
+     "degenerate": false
+    }
+   ],
+   "observables_defined": [
+    "F41",
+    "V41"
+   ]
+  },
+  "dat0.75+th@P+xd": {
+   "fully_rescue": [],
+   "not_rescuing": [
+    "dat",
+    "exo",
+    "synth"
+   ],
+   "undefined": [],
+   "pairs": [
+    {
+     "a": "dat",
+     "b": "exo",
+     "degenerate": false
+    },
+    {
+     "a": "dat",
+     "b": "synth",
+     "degenerate": true
+    },
+    {
+     "a": "exo",
+     "b": "synth",
+     "degenerate": false
+    }
+   ],
+   "observables_defined": [
+    "F41",
+    "V41"
+   ]
+  },
+  "dat0.5+vmat@P+xd": {
+   "fully_rescue": [],
+   "not_rescuing": [
+    "dat",
+    "exo",
+    "load"
+   ],
+   "undefined": [],
+   "pairs": [
+    {
+     "a": "dat",
+     "b": "exo",
+     "degenerate": false
+    },
+    {
+     "a": "dat",
+     "b": "load",
+     "degenerate": true
+    },
+    {
+     "a": "exo",
+     "b": "load",
+     "degenerate": false
+    }
+   ],
+   "observables_defined": [
+    "F41",
+    "V41"
+   ]
+  },
+  "dat0.5+th@P+xd": {
+   "fully_rescue": [],
+   "not_rescuing": [
+    "dat",
+    "exo",
+    "synth"
+   ],
+   "undefined": [],
+   "pairs": [
+    {
+     "a": "dat",
+     "b": "exo",
+     "degenerate": false
+    },
+    {
+     "a": "dat",
+     "b": "synth",
+     "degenerate": false
+    },
+    {
+     "a": "exo",
+     "b": "synth",
+     "degenerate": false
+    }
+   ],
+   "observables_defined": [
+    "F41",
+    "V41"
+   ]
+  }
+ },
+ "identifiability": {
+  "a": {
+   "T_max": 10,
+   "arms_at_max": [
+    "xa_k0.25"
+   ],
+   "parameters": {
+    "tau_s": {
+     "best_T_by_value": {
+      "1800.0": 10
+     },
+     "maximal_at": [
+      1800.0
+     ]
+    },
+    "tau_p": {
+     "best_T_by_value": {
+      "3600.0": 10
+     },
+     "maximal_at": [
+      3600.0
+     ]
+    },
+    "kappa_I": {
+     "best_T_by_value": {
+      "0.25": 10,
+      "0.5": 9,
+      "2.0": 9
+     },
+     "maximal_at": [
+      0.25
+     ]
+    },
+    "a_I": {
+     "best_T_by_value": {
+      "1.0": 10
+     },
+     "maximal_at": [
+      1.0
+     ]
+    }
+   }
+  },
+  "b": {
+   "T_max": 12,
+   "arms_at_max": [
+    "xb_s300"
+   ],
+   "parameters": {
+    "tau_s": {
+     "best_T_by_value": {
+      "300.0": 12,
+      "1800.0": 11
+     },
+     "maximal_at": [
+      300.0
+     ]
+    },
+    "tau_p": {
+     "best_T_by_value": {
+      "3600.0": 12
+     },
+     "maximal_at": [
+      3600.0
+     ]
+    },
+    "kappa_I": {
+     "best_T_by_value": {
+      "1.0": 12
+     },
+     "maximal_at": [
+      1.0
+     ]
+    },
+    "a_I": {
+     "best_T_by_value": {
+      "1.0": 12
+     },
+     "maximal_at": [
+      1.0
+     ]
+    }
+   }
+  },
+  "c": {
+   "T_max": 9,
+   "arms_at_max": [
+    "xc_p900_a1",
+    "xc_p900_a4",
+    "xc_p3600_a1",
+    "xc_p3600_a4",
+    "xc_p14400_a1",
+    "xc_p14400_a4"
+   ],
+   "parameters": {
+    "tau_s": {
+     "best_T_by_value": {
+      "1800.0": 9
+     },
+     "maximal_at": [
+      1800.0
+     ]
+    },
+    "tau_p": {
+     "best_T_by_value": {
+      "900.0": 9,
+      "3600.0": 9,
+      "14400.0": 9
+     },
+     "maximal_at": [
+      900.0,
+      3600.0,
+      14400.0
+     ]
+    },
+    "kappa_I": {
+     "best_T_by_value": {
+      "1.0": 9
+     },
+     "maximal_at": [
+      1.0
+     ]
+    },
+    "a_I": {
+     "best_T_by_value": {
+      "1.0": 9,
+      "4.0": 9
+     },
+     "maximal_at": [
+      1.0,
+      4.0
+     ]
+    }
+   }
+  },
+  "d": {
+   "T_max": 12,
+   "arms_at_max": [
+    "xd_s300_p900",
+    "xd_s300_p3600",
+    "xd_s300_p14400",
+    "xd_s1800_p900",
+    "xd_s1800_p3600",
+    "xd_s1800_p14400"
+   ],
+   "parameters": {
+    "tau_s": {
+     "best_T_by_value": {
+      "300.0": 12,
+      "1800.0": 12
+     },
+     "maximal_at": [
+      300.0,
+      1800.0
+     ]
+    },
+    "tau_p": {
+     "best_T_by_value": {
+      "900.0": 12,
+      "3600.0": 12,
+      "14400.0": 12
+     },
+     "maximal_at": [
+      900.0,
+      3600.0,
+      14400.0
+     ]
+    },
+    "kappa_I": {
+     "best_T_by_value": {
+      "1.0": 12
+     },
+     "maximal_at": [
+      1.0
+     ]
+    },
+    "a_I": {
+     "best_T_by_value": {
+      "1.0": 12
+     },
+     "maximal_at": [
+      1.0
+     ]
+    }
+   }
+  }
+ },
+ "applicability_dependent": {
+  "B10_P120": {
+   "Q2": "not distinguished within 0.5 claims at lambda 0, 0.25, 1",
+   "Q2_classes": {
+    "0": [
+     "C4",
+     "C5"
+    ],
+    "0.25": [
+     "C4",
+     "C5"
+    ],
+    "0.5": [
+     "C4"
+    ],
+    "1": [
+     "C1",
+     "C2",
+     "C3"
+    ]
+   },
+   "Q3_sufficient_insufficiency_arms": {
+    "E1": false,
+    "E2": false,
+    "E3": true,
+    "E4": false
+   }
+  },
+  "B10_P125": {
+   "Q3_sufficient_insufficiency_arms": {
+    "E1": false,
+    "E2": false,
+    "E3": true,
+    "E4": false
+   }
+  },
+  "B100_P120": {
+   "Q2_classes": {
+    "0": [
+     "C4"
+    ],
+    "0.25": [
+     "C4"
+    ],
+    "0.5": [
+     "C4"
+    ],
+    "1": [
+     "C3",
+     "C4"
+    ]
+   },
+   "Q3_sufficient_insufficiency_arms": {
+    "E1": false,
+    "E2": false,
+    "E3": true,
+    "E4": false
+   }
+  },
+  "B100_P125": {
+   "Q2_classes": {
+    "0": [
+     "C4"
+    ],
+    "0.25": [
+     "C4"
+    ],
+    "0.5": [
+     "C4"
+    ],
+    "1": [
+     "C3",
+     "C4"
+    ]
+   },
+   "Q3_sufficient_insufficiency_arms": {
+    "E1": false,
+    "E2": false,
+    "E3": true,
+    "E4": false
+   }
+  }
+ },
+ "n_surprises": 80,
+ "bands_sem": {
+  "K1": [
+   1.05,
+   1.51
+  ],
+  "K1A": [
+   0.44,
+   0.68
+  ],
+  "K2": [
+   0.93,
+   1.25
+  ],
+  "K3": [
+   0.77,
+   1.16
+  ],
+  "K4": [
+   1.4,
+   1.71
+  ],
+  "K5": [
+   0.61,
+   0.84
+  ],
+  "K6": [
+   0.66,
+   0.95
+  ],
+  "K6c": [
+   1.05,
+   null
+  ],
+  "K7": [
+   0.77,
+   1.23
+  ],
+  "K7R": [
+   0.77,
+   1.23
+  ],
+  "K8": [
+   0.0,
+   0.84
+  ],
+  "K9": [
+   0.55,
+   0.76
+  ],
+  "K10": [
+   0.81,
+   1.3
+  ],
+  "K11": [
+   0.88,
+   1.3
+  ],
+  "K11A": [
+   0.58,
+   0.86
+  ],
+  "K12": [
+   0.0,
+   0.95
+  ],
+  "K13": [
+   0.9,
+   1.1
+  ]
+ },
+ "bands_sd19": {
+  "K1": [
+   1.19,
+   1.31
+  ],
+  "K1A": [
+   0.53,
+   0.59
+  ],
+  "K2": [
+   1.05,
+   1.13
+  ],
+  "K3": [
+   0.92,
+   1.01
+  ],
+  "K4": [
+   1.52,
+   1.59
+  ],
+  "K5": [
+   0.69,
+   0.75
+  ],
+  "K6": [
+   0.66,
+   0.95
+  ],
+  "K6c": [
+   1.05,
+   null
+  ],
+  "K7": [
+   0.95,
+   1.05
+  ],
+  "K7R": [
+   0.95,
+   1.05
+  ],
+  "K8": [
+   0.0,
+   0.84
+  ],
+  "K9": [
+   0.63,
+   0.68
+  ],
+  "K10": [
+   1.0,
+   1.11
+  ],
+  "K11": [
+   1.04,
+   1.14
+  ],
+  "K11A": [
+   0.69,
+   0.75
+  ],
+  "K12": [
+   0.0,
+   0.95
+  ],
+  "K13": [
+   0.9,
+   1.1
+  ]
+ }
+}
