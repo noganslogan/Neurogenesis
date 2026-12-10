@@ -1,0 +1,53 @@
+id	location	printed	quantity	rule	protocol_assumption	status
+A01	Fig 1 label	41	bh2 at WT steady state (uM)	T1		HELD-OUT (exposed); CALIBRATION-OVERLAP (unknown: cofactors from Yao & Kim; pterin total 360 is an input)
+A02	Fig 1 label	319	bh4 at WT steady state (uM)	T1		HELD-OUT (exposed); CALIBRATION-OVERLAP (unknown)
+A03	Fig 1; p.6	126	tyr at WT steady state (uM)	T1		HELD-OUT (exposed)
+A04	Fig 1; p.7	0.36	l-dopa at WT steady state (uM)	T1		HELD-OUT (exposed)
+A05	Fig 1; p.7	2.65	cda at WT steady state (uM)	T1		CALIBRATED (Best chose MAT Vmax for cda 2-3 uM)
+A06	Fig 1; p.7	81	vda at WT steady state (uM)	T1		CALIBRATED (k_out for 97% storage; also seed)
+A07	Fig 1	0.002	eda at WT steady state (uM)	T1		CALIBRATED (autoreceptor reference normalised to WT eda)
+A08	Fig 1; p.7	27.3	TH flux (uM/h)	T1		HELD-OUT (exposed)
+A09	Fig 1	27.3	DRR net flux (uM/h)	T1		STRUCTURAL (= TH at steady state)
+A10	Fig 1	27.3	AADC flux (uM/h)	T1		STRUCTURAL (= TH at steady state)
+A11	Fig 1	241	V_TYRin at btyr 97 (uM/h)	T1		STRUCTURAL (400*97/(64+97))
+A12	p.6 text	244	V_TYRin at btyr 97 (uM/h)	T1		STRUCTURAL
+A13	Fig 1; p.7	81	MAT net flux (uM/h)	T1		STRUCTURAL (= release = fire*vda at steady state)
+A14	Fig 1; p.7	81	release fire*vda (uM/h)	T1		STRUCTURAL (given vda)
+A15	Fig 1; p.7	80.1	DAT flux (uM/h)	T1		HELD-OUT (exposed)
+A16	Fig 1; p.7	26.5	cytosolic catabolism k_cda*cda (uM/h)	T1		STRUCTURAL (given cda)
+A17	Fig 1; p.7	0.81	removal k_rem*eda (uM/h)	T1		STRUCTURAL (given eda)
+A18	Fig 1; p.7	0.02	extracellular catabolism (uM/h)	T1		STRUCTURAL (given eda)
+A19	p.7 'only about 10%'	10	% of tyrosine input to DA synthesis (TH/TYRin*100)	T2		HELD-OUT (exposed)
+A20	p.7 '(80%)'	80	% of tyrosine input to net pool exchange	T2		HELD-OUT (exposed)
+A21	p.7 '(10%)'	10	% of tyrosine input catabolized (k_tyr*tyr)	T2		HELD-OUT (exposed)
+A22	p.6 'approximately 10 time larger'	10	tyrpool/tyr ratio	T2		STRUCTURAL (k1/(k-1+k_pool))
+A23	p.6 '97%'	97	% of cellular DA in vesicles vda/(vda+cda)*100	T2		CALIBRATED
+A24	p.6 'at the normal steady state it equals one'	1	autoreceptor factor g_E at WT	T2		CALIBRATED/STRUCTURAL (reference normalisation)
+A25	p.6 'overall value of this term is one'	1	substrate factor g_T at WT	T2		STRUCTURAL
+A26	p.6 'approaches 0.5'	0.5	g_E as eda -> infinity	T1		STRUCTURAL
+A27	p.6 'approaches 5'	5	g_E as eda -> 0	T1		STRUCTURAL
+A28	p.6 'corresponds almost exactly to the 4 uM/min'	240	V_TYRin vs literature 4 uM/min (uM/h)	T2		STRUCTURAL
+A29	p.8 '.25 x 97 = 24.2'	24.2	0.25*97 (uM)	T1		STRUCTURAL
+A30	p.8 'daily average of 97'	97	24-h mean blood tyrosine (uM) under meal windows	T1	meal windows 07-10,12-15,18-21	STRUCTURAL
+A31	p.8 'varies from 23.5'	23.5	min TH (uM/h), substrate factor fixed at WT value, meals, day 2	T1	meal protocol as protocols.tsv	HELD-OUT (archived, not seen by reviewer)
+A32	p.8 'to 28'	28	max TH (uM/h), substrate factor fixed, meals, day 2	T1	meal protocol	HELD-OUT (archived, not seen by reviewer)
+A33	p.8 'ranges only from 27'	27	min TH (uM/h), substrate inhibition on, meals, day 2	T1	meal protocol	HELD-OUT (archived, not seen by reviewer)
+A34	p.8 'to 28 uM/hr'	28	max TH (uM/h), substrate inhibition on, meals, day 2	T1	meal protocol	HELD-OUT (archived, not seen by reviewer)
+A35	p.9 'rises by a factor of 10'	10	eda(DAT 0)/eda(WT) steady state	T3		STRUCTURAL given printed vda 11.4 (see I2)
+A36	p.9 'declines from 81 uM to 11 uM'	11	vda at DAT 0 (uM)	T1		HELD-OUT (exposed)
+A37	p.9 'eda increases by 50%'	50	% increase of eda at DAT 0.5	T2		HELD-OUT (exposed)
+A38	p.9 'vda declines by 27%'	27	% decline of vda at DAT 0.5	T1		HELD-OUT (exposed)
+A39	p.9; Fig 5 '2 hours and 40 minutes'	160	eda half-life after alpha-MT, WT (min)	T1	V_TH=0 from t=0	HELD-OUT (exposed)
+A40	p.9; Fig 5 '37 minutes'	37	eda half-life after alpha-MT, DAT-/- (min)	T1	V_TH=0 from t=0	HELD-OUT (exposed)
+A41	p.10; Fig 6 '.067 seconds'	0.067	half-life of eda excess after 10x bolus, WT (s)	T1	eda x10 at t=0	HELD-OUT (exposed)
+A42	p.10 'approximately 6 seconds'	6	half-life of eda excess after 10x bolus, DAT-/- (s)	T2	eda x10 at t=0	HELD-OUT (exposed)
+A43	p.10 'about 90'	90	ratio of bolus half-lives DAT-/- : WT	T3		HELD-OUT (exposed)
+A44	p.11	98.9	vda DAT x1.5 (uM)	T1		HELD-OUT (exposed)
+A45	p.11	81	vda WT (uM)	T1		CALIBRATED
+A46	p.11	59	vda DAT x0.5 (uM)	T1		HELD-OUT (exposed)
+A47	p.11	11.4	vda DAT x0 (uM)	T1		HELD-OUT (exposed)
+A48	Fig 11 legend 'eda immediately triples'	3	eda(t=step+60 s)/eda(WT) after fire 1->3 /h	T3	fire proportional to frequency (protocols.tsv)	HELD-OUT (unexposed)
+A49	Fig 11 legend 'over a nine hour period'	9	t90 of vda decline after fire 1->3 /h (h)	T3	fire proportional to frequency	HELD-OUT (unexposed)
+A50	p.14 '2 Vmax/Km ~ 40'	40	2*4/0.2	T2		STRUCTURAL
+A51	p.7 HVA 'approximately 15 hr' half-life with k_hva=3.45/hr	15	ln2/k_hva (h)	T2		STRUCTURAL
+A52	p.7 'somewhat less than the synthesis rate'	Q	cda catabolism < TH flux	Q		HELD-OUT (exposed)
