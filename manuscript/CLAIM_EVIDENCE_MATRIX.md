@@ -1,0 +1,48 @@
+# Claim-to-evidence matrix — paper.md
+
+Every substantive claim in `paper.md`, traced to the frozen release
+(commit `1c408d1ef1946eabc504dac14c61b57fe4ff955b`, tag v0.3.0).
+Verification status: **E** = verified by execution in the release audit;
+**R** = verified by reading the frozen release; **X** = externally
+verified in this manuscript session; **U** = unverified/flagged.
+
+| # | Manuscript claim | Source / experiment | Exact repository path | Numerical evidence | Assumptions | Limitations | Status |
+|---|---|---|---|---|---|---|---|
+| 1 | Four printed vesicular DA equilibrium values reproduced | Phase 0.3 reconstruction check; release audit fresh rerun | `results/phase-0.3/reconstruction_check.csv`; `experiments/phase03/reconstruction_check.py`; `docs/release/AUDIT_REPORT.md` §1 | 98.906886, 80.966213, 59.288725, 11.433929 µM vs printed 98.9, 81, 59, 11.4 | DAT scaled 1.5/1.0/0.5/0×; conditional inputs (#6,#7) | Printed targets have 2–3 sig figs | E |
+| 2 | Max abs relative deviation = 0.489365%, across those four values only | Auditor recomputation from fresh CSV | `docs/release/AUDIT_REPORT.md` §1 | +0.006963%, −0.041712%, +0.489365%, +0.297624% | Deviation measured against printed (rounded) values | Not a model-accuracy figure; within printed rounding for DAT+/− | E |
+| 3 | 42 tests pass at v0.3.0 | Finalisation clean-clone suite run | `docs/release/verification-logs/` (finalization logs); `tests/` incl. `tests/test_phase03_output_guard.py` | 42/42, exit 0 (38/38 in the earlier audit run before the guard test existed) | Pinned package versions; interpreter 3.12.3 vs lock header 3.12.16 | Tests establish regression/consistency only, not biological validity or agreement with original code | E |
+| 4 | Figure 7B WT 300 ms peak disagrees: 5.178 µM simulated vs ≈2.736 µM digitised (+89.23%) | Phase 0.1 discrepancy analysis | `docs/PHASE_0_1.md`; `results/phase-0.1/discrepancy/fig7_peaks.csv`; `docs/release/AUDIT_REPORT.md` §3.3 | 5.177505 vs 2.736111 µM (summary rounding: 5.178/2.736) | Digitisation of printed figure; pulse mapping as implemented | Digitisation error unquantified in manuscript; cause undiscriminated | R (values read from frozen reports; not re-executed in this session) |
+| 5 | Figure 7C disagrees at both pulse widths; DAT-null/WT peak ratio 13.78 vs ≈10 stated | Phase 0.1/0.3/0.4 reports | `docs/PHASE_0_1.md`; `docs/REPRODUCTION_SUMMARY.md` | Ratio 13.78 vs ~10 | As #4 | Unresolved | R |
+| 6 | NADPH/NADP (330/26 µM) are not in Best 2009; taken from Yao & Kim 2025 §4.1 | Parameter provenance register | `neurogenesis/data/parameters.tsv` (nadph, nadp rows); `evidence/unresolved.tsv` | 330 µM, 26 µM fixed | Yao & Kim's values transfer to this reconstruction | Original 2009 values unknown; equilibrium claim is conditional | R; Yao & Kim citation X (PLOS/PMC verified 2026-12-10) |
+| 7 | Original initial vector unknown; 7 states seeded from rounded Fig 1 labels, HVA/pool inferred; pterin total 360 µM by construction | Model implementation + docs | `neurogenesis/model.py::seed()`; `neurogenesis/data/states.tsv`; `docs/MODEL.md` | Seeds 41/319/126/0.36/2.65/81/0.002 µM; B2+B4=360 | Figure 1 labels are equilibrium values | Seed sensitivity not re-run in this session | R |
+| 8 | `reduced_equilibrium()` fails at DAT 0.0 (brentq bracket ValueError); agrees ≤1.1e-10 µM (vda) at DAT 1.5/1.0/0.5; hard-codes total=360, nominal bracket, unguarded singularity | Release-audit solver cross-check (execution) | `neurogenesis/checks.py`; `docs/release/verification-logs/solver-crosscheck.log`; preserved crash log `solver-crosscheck-attempt2-crashed-at-KO.log` | ≤1.1e-10 µM; ≤4.24e-8 µM any state; crash at 0.0 | — | In-package solver only; separately transcribed solver covers all four genotypes | E |
+| 9 | Separately transcribed algebraic solver reproduced all four values, max residual 2.49e-13 µM/h | Phase 0.3 independent equilibrium script, audit rerun | `experiments/phase03/independent_equilibrium.py`; `results/phase-0.3/independent_equilibrium.log` | 2.49e-13 µM/h | Shares equations/parameters with ODE model | Numerical cross-check only, not independent validation | E |
+| 10 | NG-011 withdrawn in Phase 0.4; whole-tissue vs per-terminal comparison invalid; NG-013: per-terminal direction not contradicted, ~20% magnitude gap remains | Phase 0.4 correction | `docs/PHASE_0_4.md` §5; `DISCOVERIES.md` (NG-011/NG-013); `docs/PHASE_0_3.md` §§3–4 withdrawal banner | DAT-tg tissue DA dominated by reported 30–36% neuron loss | Neuron-loss figures from cited literature (#11) | Magnitude gap unresolved; no aggregation model supplied | R |
+| 11 | DAT-tg whole tissue dominated by 30–36% dopamine-neuron loss | Literature cited by Phase 0.4 | `evidence/bibliography.csv` entries 74 (Salahpour 2008), 24 (Jones 1998) | 30–36% as stated in frozen Phase 0.4/summary | Phase 0.4's reading of those papers | Manuscript-session verification limited to bibliographic records (DOI/PMID in frozen bibliography); the 30–36% figure itself was not re-derived from the primary papers in this session — HUMAN REVIEW item | R/U |
+| 12 | NG-005: eight summaries cannot locally identify 39 inputs | Release sensitivity/identifiability analysis | `DISCOVERIES.md` (NG-005); `docs/release/AUDIT_REPORT.md` §3.4 | 8 summaries, 39 inputs | Local analysis at nominal point | Local, not global, identifiability statement | R |
+| 13 | No held-out biological validation; West 2024 pilot insufficient for full-transient validation | Scientific charter / checkpoint / audit | `SCIENTIFIC_CHARTER.md`; `CHECKPOINT.md`; `docs/VALIDATION.md`; `docs/release/AUDIT_REPORT.md` §3.4 | — | — | Negative claim about the release contents; based on full read of frozen release docs | R |
+| 14 | Original MATLAB code, solver settings and raw traces never recovered | Evidence register | `evidence/unresolved.tsv` (12 entries) | — | — | Negative claim; consistent across all frozen docs | R |
+| 15 | SBML encoding (MODEL1502230000) is non-curated, omits some initial concentrations, VMAT reaction differs from printed equation | BioModels record + Phase 0.1 SBML audit | `evidence/MODEL1502230000_url.xml`; `results/phase-0.1/sbml/`; OmicsDI/BioModels record | — | — | External record wording ("Encoded non-curated model… VMAT requires two substrates") matches the frozen audit | R/X |
+| 16 | Solver settings: BDF, rtol 1e-9, atol 1e-12, 144 h blocks ×≤5, residual <1e-8 µM/h | Implementation | `neurogenesis/model.py::integrate/equilibrium` | As coded | — | Read from frozen source in this session | R |
+| 17 | Autoreceptor reference 0.002024 µM normalised to model's own rounded WT equilibrium; joint rescaling invariance | Model documentation | `docs/MODEL.md` ("Scope of the normalization") | auto_ref 0.002024 µM | Fixed exponent n=4 | Calibration circularity disclosed in paper | R |
+| 18 | `fire` is a fractional rate (h⁻¹), not Hz; stimulation mapping uncalibrated | Model documentation | `docs/MODEL.md`; `neurogenesis/data/parameters.tsv` (fire row) | fire = 1 /h baseline | — | Contributes to Figure 7 uncertainty | R |
+| 19 | Software archived as v0.3.0 at doi:10.5281/zenodo.25034987, frozen commit 1c408d1… | Author-supplied publication facts + frozen tag | Tag `v0.3.0` at 1c408d1 (verified via remote ls-remote in the parent audit session); `CITATION.cff` (version 0.3.0, date-released 2026-12-10, ORCID) and `.zenodo.json` in frozen release match title/version/license/creator | DOI 10.5281/zenodo.25034987 | DOI taken as given by the author | Earlier session: direct verification blocked (API HTTP 403). **RESOLVED 2026-12-10 (completion session): Zenodo API record 25034987 fetched successfully (HTTP 200) — title matches `.zenodo.json`, version 0.3.0, licence bsd-3-clause, creator Logan, Noah with ORCID 0009-0000-4737-2555, state done, single archived file `noganslogan/Neurogenesis-v0.3.0.zip` (26,915,866 bytes). Log: `manuscript/logs/zenodo-verification.log`** | E |
+| 20 | ReScience C category/format/licence/reproducibility rules as stated in JOURNAL_REQUIREMENTS.md | Journal author guidelines | External: https://resciencec.readthedocs.io/en/latest/submitting.html (accessed 2026-12-10, read in full) | — | Guidelines as published on access date | Journal has no AI policy on that page — eligibility inference not made | X |
+| 21 | Author contributions (Noah: origination/direction/decisions; AI: most coding, design detail, analysis, literature, debugging, documentation; Muse: separate AI audit) | Author specification + frozen release attribution | `docs/REPRODUCTION_SUMMARY.md` attribution section; `docs/release/AUDIT_REPORT.md` §4; task specification from the author | — | Author's own account of roles | Not independently verifiable; author's attestation | R |
+
+## Claims removed or qualified during drafting
+
+- "Reproduces the Best et al. model" (unqualified) — **removed** everywhere;
+  replaced with partial-replication language tied to the four values.
+- Any phrasing of 0.489365% as accuracy — **removed**; the figure is always
+  bound to "across these four values only" plus the sig-fig qualification.
+- "Independent verification" for the Muse audit — **qualified** to
+  "separate AI-assisted computational audit"; never "peer review".
+- West 2024 dataset bibliographic entry — **flagged incomplete** in
+  references.bib (author list/title not verified); the paper text makes no
+  claim depending on it beyond its insufficiency, which is documented in
+  the release itself.
+- No ADHD, DDRI, disease-mechanism or clinical claims appear anywhere in
+  paper.md (checked by drafting discipline; DDRI appears only as an
+  explicit non-claim in release documentation, and is not mentioned in the
+  manuscript beyond the scope disclaimer).
