@@ -1,0 +1,22 @@
+# Stage A3 audit gates, new file only. 2026-12-10T00:23:08Z
+# command: python -m unittest discover -s tests -p 'test_phase05a3_audit.py' -v  (numpy 2.3.5, Python 3.13.18)
+test_cited_crossing_times (test_phase05a3_audit.AuditInputs.test_cited_crossing_times) ... ok
+test_cited_floor_numbers_for_the_dat_only_system (test_phase05a3_audit.AuditInputs.test_cited_floor_numbers_for_the_dat_only_system) ... ok
+test_cited_floor_numbers_for_the_th_only_systems (test_phase05a3_audit.AuditInputs.test_cited_floor_numbers_for_the_th_only_systems) ... ok
+test_cited_secant_exponents (test_phase05a3_audit.AuditInputs.test_cited_secant_exponents) ... ok
+test_first_crossing_logic_on_a_synthetic_series (test_phase05a3_audit.AuditInputs.test_first_crossing_logic_on_a_synthetic_series) ... ok
+test_input_files_are_the_archived_ones (test_phase05a3_audit.AuditInputs.test_input_files_are_the_archived_ones) ... ok
+test_late_floor_is_steady_so_disposal_equals_synthesis (test_phase05a3_audit.AuditInputs.test_late_floor_is_steady_so_disposal_equals_synthesis)
+The supply/loss reading needs |external| << AADC over pulses 3301-3600. ... ok
+test_records_are_numerically_clean (test_phase05a3_audit.AuditInputs.test_records_are_numerically_clean) ... ok
+test_resting_synthesis_follows_the_autoreceptor_factor_across_the_dat_grid (test_phase05a3_audit.AuditInputs.test_resting_synthesis_follows_the_autoreceptor_factor_across_the_dat_grid) ... ok
+test_shares_sum_to_one (test_phase05a3_audit.AuditInputs.test_shares_sum_to_one) ... ok
+test_stage_a_pulse_1000_matches_the_separately_coded_atlas (test_phase05a3_audit.AuditInputs.test_stage_a_pulse_1000_matches_the_separately_coded_atlas)
+Cross-code numerical agreement. Skipped where the atlas ref is not fetched. ... ok
+test_stage_a_resting_th_flux_for_the_dat_lesion_matches_the_atlas (test_phase05a3_audit.AuditInputs.test_stage_a_resting_th_flux_for_the_dat_lesion_matches_the_atlas) ... ok
+
+----------------------------------------------------------------------
+Ran 12 tests in 0.064s
+
+OK
+# exit status: 0

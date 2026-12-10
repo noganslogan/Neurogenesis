@@ -1,0 +1,121 @@
+AUDIT OF ARCHIVED DATA FOR STAGE A3 (read-only; no model integration)
+python 3.13.18 numpy 2.3.5
+sha256 results/phase-0.5/s2_pulses.npz 50592368831d1102473e5ef303c237bdf18610c6540aba3007053ab350fc3a0f
+sha256 results/phase-0.5/systems.csv 19c0fc7d17bc200e1e443cf77b9af0161c7e32c3aa7afbecf9d51f6a3a784399
+atlas ref origin/phase-0.5b-1 = e693cb0515079f3fbb73955215d83c91c34a2e49
+
+1. INTEGRITY (reference arm records used below)
+  chronic_phi1_d1          max balance err 1.63e-13   min state 3.15e-04
+  chronic_phi1_d0.75       max balance err 1.43e-13   min state 7.25e-04
+  chronic_phi0.75_d1       max balance err 7.94e-14   min state 2.49e-04
+  chronic_phi0.5_d1        max balance err 1.04e-13   min state 1.80e-04
+  chronic_phi0.25_d1       max balance err 1.08e-13   min state 1.05e-04
+  chronic_phi0.1_d1        max balance err 1.47e-13   min state 5.29e-05
+  chronic_phi0.5_d0.75     max balance err 9.66e-14   min state 4.31e-04
+  chronic_phi0.1_d0.75     max balance err 1.29e-13   min state 1.22e-04
+
+2. LATE-FLOOR DECOMPOSITION, mean of pulses 3301-3600 (uM-equivalent per 1 s cycle)
+   gross = D / eps exactly; D = disposal = AADC - external; eps = D / gross
+  system                       gross      AADC         D   eps % |    g/gR    D/DR  AADC/AR  epsR/eps | supply share loss share | |ext|/AADC
+  chronic_phi1_d1            0.41690   0.00930   0.00930   2.231 |  1.0000  1.0000   1.0000    1.0000 |          nan        nan |     0.0002
+  chronic_phi1_d0.75         0.25776   0.00626   0.00626   2.430 |  0.6183  0.6734   0.6735    0.9181 |        0.822      0.178 |     0.0000
+  chronic_phi0.75_d1         0.36505   0.00774   0.00775   2.123 |  0.8756  0.8332   0.8327    1.0509 |        1.374     -0.374 |     0.0008
+  chronic_phi0.5_d1          0.29658   0.00588   0.00590   1.988 |  0.7114  0.6338   0.6317    1.1223 |        1.339     -0.339 |     0.0036
+  chronic_phi0.25_d1         0.19824   0.00351   0.00359   1.809 |  0.4755  0.3856   0.3774    1.2333 |        1.282     -0.282 |     0.0217
+  chronic_phi0.1_d1          0.11055   0.00167   0.00184   1.665 |  0.2652  0.1978   0.1795    1.3403 |        1.221     -0.221 |     0.1025
+  chronic_phi0.5_d0.75       0.18913   0.00427   0.00427   2.257 |  0.4536  0.4588   0.4586    0.9887 |        0.986      0.014 |     0.0006
+  chronic_phi0.1_d0.75       0.07361   0.00142   0.00147   1.991 |  0.1766  0.1575   0.1522    1.1210 |        1.066     -0.066 |     0.0348
+   supply share = ln(D/D_ref)/ln(gross/gross_ref); loss share = ln(eps_ref/eps)/ln(gross/gross_ref);
+   the two shares sum to 1 by the identity. A negative share means that factor moved against the deficit.
+
+3. WINDOWED BUDGET (sums over each window of pulses; pool P = cda+vda+eda at window end)
+  REFERENCE   resting pool P0 = 83.6152
+        window   release  recapt %     AADC        D   eps %   net ext    P end  vda end
+       1-10       44.547     48.71   0.0721   11.888  26.686   -11.816   72.809   43.700
+      11-30       47.183     90.36   0.1256   16.429  34.819   -16.303   55.679   24.037
+      31-100     111.734     96.65   0.3363   10.378   9.288   -10.042   45.539   19.903
+     101-300     286.433     96.58   0.7735   19.273   6.728   -18.499   26.998   16.965
+     301-900     534.708     97.69   2.4556   19.818   3.706   -17.362    9.597    7.715
+     901-1800    426.232     98.57   7.2161   10.070   2.362    -2.853    6.738    5.530
+    1801-3600    753.037     98.67  16.6774   16.826   2.234    -0.148    6.589    5.413
+  DAT-only d=0.75   resting pool P0 = 72.4669
+        window   release  recapt %     AADC        D   eps %   net ext    P end  vda end
+       1-10       38.862     41.81   0.0578   11.364  29.243   -11.306   62.160   38.391
+      11-30       42.232     76.79   0.1047   19.051  45.110   -18.946   42.546   21.923
+      31-100     102.503     93.98   0.3063   12.116  11.820   -11.810   30.484   17.869
+     101-300     230.886     95.48   0.7663   14.807   6.413   -14.041   16.390   12.243
+     301-900     353.836     97.46   2.2848   12.665   3.579   -10.381    5.986    4.933
+     901-1800    264.257     98.31   4.7810    6.692   2.532    -1.911    4.071    3.392
+    1801-3600    464.786     98.40  11.2452   11.301   2.431    -0.056    4.015    3.347
+  TH-only phi=0.5   resting pool P0 = 68.9605
+        window   release  recapt %     AADC        D   eps %   net ext    P end  vda end
+       1-10       37.359     57.62   0.0512    8.606  23.036    -8.555   61.107   37.490
+      11-30       42.581     96.13   0.0850   10.297  24.182   -10.212   50.306   22.763
+      31-100     109.198     96.32   0.2003    9.172   8.399    -8.971   41.299   19.531
+     101-300     277.319     96.70   0.3951   17.140   6.180   -16.745   24.516   16.152
+     301-900     495.555     97.82   1.3047   17.233   3.478   -15.928    8.554    6.939
+     901-1800    353.738     98.70   4.2788    7.770   2.196    -3.491    5.058    4.201
+    1801-3600    544.260     98.85  10.4458   10.881   1.999    -0.435    4.622    3.849
+
+   DAT-only / REFERENCE by window
+        window   release        D     AADC eps ratio    P end
+       1-10       0.8724   0.9560   0.8019    1.0958   0.8537
+      11-30       0.8951   1.1596   0.8339    1.2955   0.7641
+      31-100      0.9174   1.1674   0.9109    1.2726   0.6694
+     101-300      0.8061   0.7683   0.9907    0.9532   0.6071
+     301-900      0.6617   0.6391   0.9305    0.9658   0.6237
+     901-1800     0.6200   0.6646   0.6625    1.0719   0.6042
+    1801-3600     0.6172   0.6717   0.6743    1.0882   0.6093
+
+4. FADE METRICS FROM THE ARCHIVE (single pulse values; context, not scored)
+   system                     g10/g1   g30/g1  g100/g1  g300/g1  g900/g1 g1800/g1 g3600/g1  n(g/g1<.5)  n(g/g1<.25)
+   chronic_phi1_d1            0.5794   0.3170   0.2619   0.2233   0.1016   0.0728   0.0712          14          179
+   chronic_phi1_d0.75         0.5853   0.3324   0.2705   0.1854   0.0747   0.0514   0.0507          14          149
+   chronic_phi0.5_d1          0.5997   0.3623   0.3103   0.2567   0.1103   0.0668   0.0612          15          320
+   chronic_phi0.1_d1          0.6749   0.5205   0.4694   0.3560   0.1471   0.0638   0.0374          43          521
+   g_n/g_100 (slow phase)      n=300    n=900   n=1800   n=3600
+   chronic_phi1_d1            0.8525   0.3878   0.2779   0.2720
+   chronic_phi1_d0.75         0.6853   0.2762   0.1899   0.1873
+   chronic_phi0.5_d1          0.8271   0.3554   0.2151   0.1971
+
+4b. RETENTION RELATIVE TO REFERENCE  R_n = (g_n/g_1)_system / (g_n/g_1)_reference  (context, not scored)
+   system                       R30    R100    R300    R900   R1800   R3600   first n with R<0.9   first n with R<0.8
+   chronic_phi1_d0.75        1.0487  1.0327  0.8301  0.7355  0.7056  0.7111                 220                 351
+   chronic_phi0.75_d1        1.0566  1.0739  1.0605  1.0322  0.9658  0.9472                  -1                  -1
+   chronic_phi0.5_d1         1.1429  1.1849  1.1496  1.0860  0.9173  0.8585                1966                  -1
+   chronic_phi0.25_d1        1.3158  1.4024  1.3171  1.2056  0.8583  0.6949                1664                2050
+   chronic_phi0.1_d1         1.6420  1.7921  1.5943  1.4485  0.8762  0.5246                1755                1965
+   (-1 means no crossing within 3600 pulses; crossings counted from pulse 11)
+
+   secant exponent k in  gross_n(system)/gross_n(reference) = (capacity)^k  at a 25% capacity cut
+    pulse n  DAT d=.75  TH phi=.75   DAT/TH
+         30      0.321       0.082     3.92
+        100      0.374       0.025    14.69
+        300      1.133       0.069    16.43
+       1000      1.587       0.186     8.55
+       1800      1.698       0.394     4.31
+       3600      1.671       0.462     3.62
+
+5. ATLAS CROSS-CHECKS (phase-0.5b-1 @ e693cb0; separately frozen protocol and code)
+   resting equilibria, TH intact: ratios to WT
+     DAT     vda   eda nM     cda  TH flux autoreceptor  |TH-auto|
+    0.25  0.6104   4.8584  1.2024   0.5134       0.5167     0.0033
+    0.50  0.7323   2.9468  1.5679   0.6186       0.6216     0.0030
+    0.75  0.8695   2.3418  2.0639   0.7912       0.7932     0.0020
+    1.00  1.0000   2.0237  2.6469   1.0000       1.0000     0.0000
+    1.25  1.1177   1.8113  3.3013   1.2365       1.2336     0.0029
+    1.50  1.2216   1.6507  4.0193   1.4971       1.4910     0.0061
+   largest |TH flux ratio - autoreceptor ratio| over the DAT grid: 0.0061
+
+   pulse-1000 release on the 1 s train (late release), ratio to WT, atlas values
+    capacity  DAT-only  TH-only
+        0.25    0.1476   0.8010
+        0.50    0.3464   0.8860
+        0.75    0.6335   0.9480
+        1.00    1.0000   1.0000
+        1.25    1.3608   1.0460
+        1.50    1.6827   1.0879
+   secant exponent k in (late release / WT) = (capacity)^k at 0.75: DAT 1.587, TH 0.186, ratio 8.5
+   Stage A gross-release ratio DAT-only d=0.75 / reference: pulse 900 0.6395; pulse 1000 0.6335; atlas pulse 1000 0.6335
+
+END OF AUDIT
