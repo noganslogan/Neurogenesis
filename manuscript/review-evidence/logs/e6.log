@@ -1,0 +1,5 @@
+fitted amplitude scale on WT-B: s=0.558937
+B peaks {'TG': np.float64(3.1741), 'WT': np.float64(2.7361), 'HET': np.float64(2.1403), 'KO': np.float64(0.4884)} err% {'TG': np.float64(0.7), 'WT': np.float64(-0.0), 'HET': np.float64(0.1), 'KO': np.float64(-2.3)} TG>WT>HET
+C peaks {'TG': np.float64(0.1221), 'WT': np.float64(0.1398), 'HET': np.float64(0.1514), 'KO': np.float64(0.074)} err% {'TG': np.float64(1.3), 'WT': np.float64(0.9), 'HET': np.float64(0.4), 'KO': np.float64(55.6)} TG<WT<HET
+B excess {'TG': np.float64(3.1725), 'WT': np.float64(2.7341), 'HET': np.float64(2.1373), 'KO': np.float64(0.4605)}
+C excess {'TG': np.float64(0.1204), 'WT': np.float64(0.1378), 'HET': np.float64(0.1485), 'KO': np.float64(0.0461)}

@@ -1,0 +1,9 @@
+span 0.0056 h, rtol 0.001: max eda over output steps 0.0020 uM (6 steps)
+span 0.0056 h, rtol 1e-06: max eda over output steps 0.0020 uM (6 steps)
+span 0.0500 h, rtol 0.001: max eda over output steps 0.0020 uM (8 steps)
+span 0.0500 h, rtol 1e-06: max eda over output steps 0.0020 uM (8 steps)
+span 0.5000 h, rtol 0.001: max eda over output steps 0.0020 uM (10 steps)
+span 0.5000 h, rtol 1e-06: max eda over output steps 0.0020 uM (10 steps)
+span 2.0000 h, rtol 0.001: max eda over output steps 0.0020 uM (11 steps)
+span 2.0000 h, rtol 1e-06: max eda over output steps 0.0020 uM (11 steps)
+reference (max_step 3.6 ms): 5.1775 uM

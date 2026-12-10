@@ -1,0 +1,16 @@
+seed pterin total 360.0
+DAT 1.5: 20 random seeds on pterin=360 surface -> vda range 98.906886008..98.906886008
+DAT 1.0: 20 random seeds on pterin=360 surface -> vda range 80.966213048..80.966213048
+DAT 0.5: 20 random seeds on pterin=360 surface -> vda range 59.288725306..59.288725306
+DAT 0.0: 20 random seeds on pterin=360 surface -> vda range 11.433929168..11.433929168
+pterin total  180 -> vda [np.float64(97.221), np.float64(79.64), np.float64(57.943), np.float64(10.884)]
+pterin total  300 -> vda [np.float64(98.603), np.float64(80.716), np.float64(59.026), np.float64(11.326)]
+pterin total  340 -> vda [np.float64(98.819), np.float64(80.893), np.float64(59.212), np.float64(11.402)]
+pterin total  360 -> vda [np.float64(98.907), np.float64(80.966), np.float64(59.289), np.float64(11.434)]
+pterin total  380 -> vda [np.float64(98.984), np.float64(81.031), np.float64(59.357), np.float64(11.462)]
+pterin total  450 -> vda [np.float64(99.195), np.float64(81.209), np.float64(59.547), np.float64(11.541)]
+pterin total  720 -> vda [np.float64(99.598), np.float64(81.558), np.float64(59.928), np.float64(11.701)]
+reduced_equilibrium DAT 1.5 ok
+reduced_equilibrium DAT 1.0 ok
+reduced_equilibrium DAT 0.5 ok
+reduced_equilibrium DAT 0.0 -> ValueError f(a) and f(b) must have different signs

@@ -1,0 +1,15 @@
+Wrote /home/claude/runlogs/rerun.csv
+Best 2009 p11 stated store values versus this reconstruction
+genotype     DAT   stated   rebuilt     diff   rel %
+DAT-tg       1.5     98.9   98.9069  +0.0069  +0.007
+WT           1.0     81.0   80.9662  -0.0338  -0.042
+DAT+/-       0.5     59.0   59.2887  +0.2887  +0.489
+DAT-/-       0.0     11.4   11.4339  +0.0339  +0.298
+
+Largest relative deviation from a stated value: 0.489%
+Stated values carry 3 significant figures, so agreement is limited by their printed precision, not by the reconstruction.
+
+Model store ratios (no tissue-direction verdict; see retraction note)
+  DAT-/-   model store 0.141 of WT
+  DAT-tg   model store 1.222 of WT
+  NG-011 RETRACTED in Phase 0.4 (docs/PHASE_0_4.md section 5); NG-013: whole-tissue dopamine ratios cannot test this single-terminal model without terminal-density normalization.

@@ -1,0 +1,15 @@
+x0.9: 16/39 single-parameter perturbations still round to all four printed values
+   passing: aadc_k, aadc_v, drr_k2, drr_kred, drr_f, drr_k4, drr_kox, drr_b, th_ki_c, loss_t, cat_v, cat_k, loss_h, remove, nadph, nadp
+x1.1: 15/39 single-parameter perturbations still round to all four printed values
+   passing: aadc_k, aadc_v, drr_k2, drr_kred, drr_f, drr_k4, drr_kox, drr_b, th_ki_c, cat_v, cat_k, loss_h, remove, nadph, nadp
+x0.5: 8/39 single-parameter perturbations still round to all four printed values
+   passing: aadc_k, aadc_v, drr_kred, drr_k4, th_ki_c, cat_v, cat_k, loss_h
+x2.0: 8/39 single-parameter perturbations still round to all four printed values
+   passing: aadc_k, aadc_v, drr_k4, th_ki_c, cat_v, cat_k, loss_h, nadph
+no autoreceptor feedback                                       [np.float64(81.396), np.float64(80.954), np.float64(79.634), np.float64(22.764)]  maxdev 99.685% pass=False
+substrate factor fixed =1 (Best prose)                         [np.float64(123.142), np.float64(110.299), np.float64(100.19), np.float64(34.834)]  maxdev 205.565% pass=False
+substrate factor fixed at WT value (no inhibition dynamics)    [np.float64(98.297), np.float64(80.966), np.float64(59.84), np.float64(11.748)]  maxdev 3.048% pass=False
+no TH product inhibition (Ki,C x1e6)                           [np.float64(98.951), np.float64(80.992), np.float64(59.306), np.float64(11.435)]  maxdev 0.518% pass=False
+NADPH/NADP = 100/10                                            [np.float64(98.828), np.float64(80.946), np.float64(59.288), np.float64(11.436)]  maxdev 0.488% pass=False
+NADPH/NADP = 1000/1                                            [np.float64(99.022), np.float64(81.04), np.float64(59.353), np.float64(11.459)]  maxdev 0.598% pass=False
+NADPH/NADP = 50/50                                             [np.float64(92.401), np.float64(79.387), np.float64(58.665), np.float64(11.234)]  maxdev 6.572% pass=False

@@ -1,0 +1,12 @@
+WT state: {'bh2': 40.85519, 'bh4': 319.14481, 'tyr': 125.7027, 'ldopa': 0.35586, 'cda': 2.64695, 'vda': 80.96621, 'eda': 0.00202, 'hva': 7.67818, 'pool': 942.77028}
+WT fluxes: {'TH': 27.2992, 'DRR': 27.2992, 'TYRin': 240.9938, 'AADC': 27.2992, 'MAT': 80.9662, 'DAT': 80.1365, 'release': 80.9662, 'CATAB': 0.0202, 'removal': 0.8095, 'cda_loss': 26.4695, 'hva_loss': 26.4897, 'tyr_loss': 25.1405, 'pool_loss': 188.5541, 'exchange': 188.5541}
+sub factor at WT: 0.31361271323331436
+auto factor at WT: 1.000277401742399
+tyr partition: TH 0.113, pool-net 0.782, loss 0.104
+DAT+/- eda ratio 1.4562 (Best ~1.5), vda decline 26.77% (Best 27%)
+DAT-/- eda ratio 13.7837 (Best 'factor of 10')
+analytic eda_KO from printed vda 11.4: 0.02781; ratio vs 0.002024 = 13.74, vs 0.002 = 13.91
+alpha-MT eda half-life WT: 2.659 h = 159.6 min
+alpha-MT eda half-life KO: 0.616 h = 36.9 min
+bolus WT: excess half-life 0.0671 s ; time to 50% of total (5x) 0.0782 s
+bolus KO: excess half-life 6.0971 s ; time to 50% of total (5x) 7.1327 s

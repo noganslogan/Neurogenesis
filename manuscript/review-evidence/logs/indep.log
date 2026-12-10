@@ -1,0 +1,7 @@
+Python 3.13.18, NumPy 2.3.5, SciPy 1.17.0
+Independent algebraic equilibrium check; not full repository test suite.
+DAT-tg: 98.906886008 uM, published 98.9, error +0.006963%, residual 7.95e-14 uM/h
+WT: 80.966213048 uM, published 81, error -0.041712%, residual 2.49e-13 uM/h
+DAT+/-: 59.288725306 uM, published 59, error +0.489365%, residual 3.55e-15 uM/h
+DAT-/-: 11.433929168 uM, published 11.4, error +0.297624%, residual 5.33e-15 uM/h
+Maximum absolute relative deviation: 0.489365%
