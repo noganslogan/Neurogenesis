@@ -30,6 +30,7 @@ import sys
 from pathlib import Path
 
 import numpy as np
+from scipy.integrate import trapezoid
 
 from neurogenesis.model import BASE
 
@@ -126,6 +127,22 @@ def table_crossings(a, out):
             n09 = a.metrics[jid]['n09']
             out.append(f'    {kind:8s} {jid:11s}: early maximum {hi:.4f} at n = {n_hi}; '
                        f'R_n < 1 from n = {n_below}; first R_n < 0.9 (n09) = {n09}')
+
+
+def table_recovery(a, out, directory=RUN):
+    """r(t) = first probe pulse / the system's own first release, and A_rec (the C11 quantity)."""
+    probes = (10, 30, 100, 300, 1000, 3000, 10800)
+    first = {}
+    for row in csv.DictReader(open(directory / 'recovery.csv')):
+        if int(row['pulse']) == 1:
+            first.setdefault(row['jid'], {})[int(row['rest_s'])] = float(row['gross'])
+    out.append('T9  recovery r(t) = first probe pulse / own first release, and A_rec = trapezoid of r over log10 t')
+    out.append('    system            ' + ' '.join(f'{t:7d}' for t in probes) + '    A_rec')
+    for jid in ('V0/d1', 'V0/d0.75', 'V0/thstar_d0.75', 'V0/d0.5', 'V0/thstar_d0.5'):
+        g1 = float(a.col(jid, 'gross')[0])
+        r = [first[jid][t] / g1 for t in probes]
+        out.append(f'    {jid:17s} ' + ' '.join(f'{x:7.4f}' for x in r)
+                   + f'  {float(trapezoid(r, np.log10(probes))):.4f}')
 
 
 def table_cycles(a, out):
@@ -242,6 +259,8 @@ def main():
     table_retention(a, out)
     out.append('')
     table_crossings(a, out)
+    out.append('')
+    table_recovery(a, out)
     out.append('')
     table_cycles(a, out)
     out.append('')

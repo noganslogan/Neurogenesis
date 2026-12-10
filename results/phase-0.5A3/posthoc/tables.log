@@ -34,6 +34,14 @@ T8  where R_n sits below the C2 floor 0.98 (gain) and where it crosses 1 (n = 1-
     TH loss  V0/phi0.5  : early maximum 1.1868 at n = 74; R_n < 1 from n = 1323; first R_n < 0.9 (n09) = 1966.0
     TH loss  V0/phi0.25 : early maximum 1.4083 at n = 71; R_n < 1 from n = 1405; first R_n < 0.9 (n09) = 1664.0
 
+T9  recovery r(t) = first probe pulse / own first release, and A_rec = trapezoid of r over log10 t
+    system                 10      30     100     300    1000    3000   10800    A_rec
+    V0/d1              0.1068  0.1107  0.1347  0.2216  0.4916  0.8035  0.9866  1.1944
+    V0/d0.75           0.0764  0.0805  0.1075  0.2076  0.4968  0.7776  0.9736  1.1370
+    V0/thstar_d0.75    0.1110  0.1138  0.1302  0.1898  0.3917  0.7404  0.9796  1.0943
+    V0/d0.5            0.0495  0.0542  0.0863  0.2048  0.4878  0.7211  0.9392  1.0622
+    V0/thstar_d0.5     0.1189  0.1206  0.1310  0.1683  0.2979  0.6043  0.9571  0.9657
+
 T3  per-cycle accounting (uM-equivalent per cycle of 1 s)
     n                      1        2        5       10       30       70      150      300     1000     3600
     d=1.5  rest vda 98.907  rest cda 4.019
