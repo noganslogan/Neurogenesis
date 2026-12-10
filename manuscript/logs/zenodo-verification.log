@@ -1,0 +1,8 @@
+title: Neurogenesis: computational reconstruction and numerical verification of the Best, Nijhout & Reed (2009) dopamine homeostasis model
+version: 0.3.0
+license: bsd-3-clause
+creators: [('Logan, Noah', '0009-0000-4737-2555')]
+doi: 10.5281/zenodo.25034987 | state: done | submitted: True
+files: [('noganslogan/Neurogenesis-v0.3.0.zip', 26915866)]
+CITATION version match: True
+.zenodo.json title match: True

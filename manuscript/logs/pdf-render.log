@@ -1,0 +1,20 @@
+[WARNING] Could not convert TeX math J_{\mathrm{TH}}=g_T\,g_E\,V_{\mathrm{TH}}\,
+  \frac{T B_4}{T B_4+K_{\mathrm{TH},T}B_4+
+  K_{\mathrm{TH},T}K_{\mathrm{TH},4}(1+C/K_{i,C})}, rendering as TeX
+[WARNING] Could not convert TeX math \begin{aligned}
+  \dot B_2 &= J_{\mathrm{TH}}-J_{\mathrm{DRR}}, &
+  \dot B_4 &= J_{\mathrm{DRR}}-J_{\mathrm{TH}},\\
+  \dot T &= J_{\mathrm{in}}-J_{\mathrm{TH}}-J_{\mathrm{exch}}-J_{T\mathrm{loss}}, &
+  \dot L &= J_{\mathrm{TH}}-J_{\mathrm{AADC}},\\
+  \dot C &= J_{\mathrm{AADC}}-J_{\mathrm{MAT}}+J_{\mathrm{DAT}}-J_{C\mathrm{loss}}, &
+  \dot V &= J_{\mathrm{MAT}}-J_{\mathrm{rel}},\\
+  \dot E &= J_{\mathrm{rel}}-J_{\mathrm{DAT}}-J_{\mathrm{cat}}-J_{\mathrm{rem}}, &
+  \dot H &= J_{C\mathrm{loss}}+J_{\mathrm{cat}}-J_{H\mathrm{loss}},\\
+  \dot P &= J_{\mathrm{exch}}-J_{P\mathrm{loss}}.
+  \end{aligned}, rendering as TeX
+WARNING: Ignored `text-rendering: optimizeLegibility` at 18:7, unknown property.
+WARNING: Expected a media type, got '(max-width: 600px)'
+WARNING: Invalid media type ' (max-width: 600px) ' the whole @media rule was ignored at 21:5.
+WARNING: Ignored `overflow-x: auto` at 115:7, unknown property.
+WARNING: Ignored `overflow-x: auto` at 153:28, unknown property.
+WARNING: Ignored `user-select: none` at 191:32, unknown property.
