@@ -1,0 +1,43 @@
+panel,arm,interval_s,value
+"F4/F1, control",xd_s300_p3600,30.0,1.7114985679291679
+"F4/F1, control",xd_s300_p3600,60.0,1.66570708048393
+"F4/F1, control",xd_s300_p3600,120.0,1.553599999305331
+"F4/F1, control",xd_s300_p3600,240.0,1.3413545499231894
+"F4/F1, control",xd_s300_p3600,480.0,1.1252978397817328
+"F4/F1, control",xd_s300_p3600,960.0,1.0218382209299437
+"F4/F1, control",xd_s1800_p3600,30.0,1.5869754390529314
+"F4/F1, control",xd_s1800_p3600,60.0,1.5757437851854619
+"F4/F1, control",xd_s1800_p3600,120.0,1.5535999997226628
+"F4/F1, control",xd_s1800_p3600,240.0,1.509668655843668
+"F4/F1, control",xd_s1800_p3600,480.0,1.425859518309573
+"F4/F1, control",xd_s1800_p3600,960.0,1.289341615403769
+"F4/F1, iron deficient",xd_s300_p3600,30.0,0.5263294946811299
+"F4/F1, iron deficient",xd_s300_p3600,60.0,0.6032688773792915
+"F4/F1, iron deficient",xd_s300_p3600,120.0,0.7213000003888759
+"F4/F1, iron deficient",xd_s300_p3600,240.0,0.8556175742581356
+"F4/F1, iron deficient",xd_s300_p3600,480.0,0.951923054063253
+"F4/F1, iron deficient",xd_s300_p3600,960.0,0.9918687978096539
+"F4/F1, iron deficient",xd_s1800_p3600,30.0,0.69191105698916
+"F4/F1, iron deficient",xd_s1800_p3600,60.0,0.7022193999784277
+"F4/F1, iron deficient",xd_s1800_p3600,120.0,0.7213000002120484
+"F4/F1, iron deficient",xd_s1800_p3600,240.0,0.7552390750358882
+"F4/F1, iron deficient",xd_s1800_p3600,480.0,0.8098178867073526
+"F4/F1, iron deficient",xd_s1800_p3600,960.0,0.8814630394893815
+E4/E1 (control; equal in iron deficient),xd_s1800_p900,30.0,0.048361291811907334
+E4/E1 (control; equal in iron deficient),xd_s1800_p900,60.0,0.08627947501185633
+E4/E1 (control; equal in iron deficient),xd_s1800_p900,120.0,0.15700694937383913
+E4/E1 (control; equal in iron deficient),xd_s1800_p900,240.0,0.2804581789481894
+E4/E1 (control; equal in iron deficient),xd_s1800_p900,480.0,0.47077475966790155
+E4/E1 (control; equal in iron deficient),xd_s1800_p900,960.0,0.7057272742355385
+E4/E1 (control; equal in iron deficient),xd_s1800_p3600,30.0,0.018728828543625026
+E4/E1 (control; equal in iron deficient),xd_s1800_p3600,60.0,0.02872516784773063
+E4/E1 (control; equal in iron deficient),xd_s1800_p3600,120.0,0.04836568019581808
+E4/E1 (control; equal in iron deficient),xd_s1800_p3600,240.0,0.08628368854398838
+E4/E1 (control; equal in iron deficient),xd_s1800_p3600,480.0,0.15701083688790068
+E4/E1 (control; equal in iron deficient),xd_s1800_p3600,960.0,0.2804614970122125
+E4/E1 (control; equal in iron deficient),xd_s1800_p14400,30.0,0.011153441435614397
+E4/E1 (control; equal in iron deficient),xd_s1800_p14400,60.0,0.013686186605035443
+E4/E1 (control; equal in iron deficient),xd_s1800_p14400,120.0,0.018729111610261907
+E4/E1 (control; equal in iron deficient),xd_s1800_p14400,240.0,0.028725448033592747
+E4/E1 (control; equal in iron deficient),xd_s1800_p14400,480.0,0.048365954723171484
+E4/E1 (control; equal in iron deficient),xd_s1800_p14400,960.0,0.08628395212181754

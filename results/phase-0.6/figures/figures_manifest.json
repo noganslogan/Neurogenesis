@@ -1,0 +1,80 @@
+{
+ "command": "python -m experiments.phase06.figures --run results/phase-0.6/run --posthoc results/phase-0.6/posthoc --out results/phase-0.6/figures",
+ "figures": [
+  "fig1_endpoints_vs_bands",
+  "fig2_fraction_of_release",
+  "fig3_claim_scorecard",
+  "fig4_store_transmission_signatures",
+  "fig5_restoration_state_vs_parameter_lag",
+  "fig6_interval_dependence_posthoc"
+ ],
+ "git_head": "0e707cd4d0f6975d84b09763e6f295657e8560c0",
+ "input_sha256": {
+  "results/phase-0.6/posthoc/conceal.csv": "fdb220039e0fa70cf9c2f75ac0b7bc401c100a48288334169d78f929c66aa1b0",
+  "results/phase-0.6/posthoc/drive_fine.csv": "2941f1049f35baf4f696bd7130c5eece6fbc2bd4486ab86c271574cf27d284b8",
+  "results/phase-0.6/posthoc/drive_fine_summary.csv": "b07798abeb7f22621d63fcf19872f8a4d948b1c267ab8affc53f66778dfc94e9",
+  "results/phase-0.6/posthoc/isi.csv": "ad806ca2592a207e6bcdd2f0d6c21ff65355a53902216c6889f4686ef1bc06b5",
+  "results/phase-0.6/posthoc/lags.csv": "f93e7c248676ee867ebfc61c326acb67d306e7d96152f92e4f397de866f1ccad",
+  "results/phase-0.6/posthoc/variants.csv": "37120a839ea5f6de232d12aa567f78895b883591d91dc94af1da48265b705158",
+  "results/phase-0.6/posthoc/watch.csv": "f1a709e119e4bd0b8a1a5263db504a901eebae271a4d88b0f6226337b5d3eaa3",
+  "results/phase-0.6/run/arms.csv": "d3b75574c76c7d54d1c77337567ec0b70473fdafb863614c7aab8587988a3a5b",
+  "results/phase-0.6/run/calibrations.csv": "357ae4aa6f65f3a113f76616e01b796fefb8b28482c704e1fd4787fa3049e56a",
+  "results/phase-0.6/run/claims.csv": "3cfa6a5a4e317f983c81079d319c93b631656a7b432aa586b0c7474148f729bb",
+  "results/phase-0.6/run/drive_selection.json": "fc93184cd1aefa75fae687f4fb0b3468ec140bfb5e9dffa1bdf972306e4badc2",
+  "results/phase-0.6/run/failures.csv": "e8887b6d26853f30d796dd9c161f44d09b33afafa54ddc8a81221e5a834c5707",
+  "results/phase-0.6/run/gate8_scorer_tests.log": "c6d4dcbb8599b68d005dc49d0557bec80cbb62564b5fcafe4f29e19f82c749f6",
+  "results/phase-0.6/run/gates.json": "23a35dfabc905ea582b779d9cdd2b177822ad36844517c3b4c1a704a3284f51f",
+  "results/phase-0.6/run/observables.csv": "595ed02e5c3cddaf1e9c0cb7b2c302d4f8097982c84559b8a2962d9e012cd538",
+  "results/phase-0.6/run/reference_drive.csv": "4ed75d77db101c62473b56135ec9f541d8253de2af8708311e7bffa7c0f86239",
+  "results/phase-0.6/run/rescue.csv": "264c76e387ee1c5301b3e6a68e3737b6ae4a682062001c3309990382743be88e",
+  "results/phase-0.6/run/robustness.csv": "aaf791108c9317810b7c6263e4e395563e0c8257dd8a76100e266e00723b19a8",
+  "results/phase-0.6/run/run_manifest.json": "36f5e35cb8260ecb49c5b6df4eb71ab1b0e55013400decdd9a45a2658437f7af",
+  "results/phase-0.6/run/scenario_schedules.csv": "f0b314be5bb161cb583689fb083620d55688f92d85fa7a39506964fa2393e73a",
+  "results/phase-0.6/run/scenarios.csv": "4ecb7ec079fd6b6ed7c3f26fcdff4a7e04dbc1d2c7c04caf821eec5c23b7efd9",
+  "results/phase-0.6/run/schedules.csv": "baf20da552a169439f2f8dc9ee48e48a7e81a4f686e2cf83e119d3c156989500",
+  "results/phase-0.6/run/score_manifest.json": "0a57bbd680a76afe0282b3efc3c8de5abb26ad0bab53518030ed7b138fc6320c",
+  "results/phase-0.6/run/severity_table.csv": "015db45f25d8e22e1be2eeddd2a20cac9478181a7d6b551a56a3afe1d94d6583",
+  "results/phase-0.6/run/surprises.csv": "fc2a8d05472e44f2fe29212fbe27a4725aa1542ae595a264c18b0b50d47a2d9f",
+  "results/phase-0.6/run/systems.csv": "838ad5b22957be43a0980b4d5abd324083d678c38637052e6c67fd9f4e903375",
+  "results/phase-0.6/run/verdict.json": "b5aca46ca7d6955e88c15de51655839375c9914860dc269664fccb748fe27ac9"
+ },
+ "label": "figures draw frozen outputs; post hoc figures draw the post hoc tables and change no verdict",
+ "output_sha256": {
+  "results/phase-0.6/figures/fig1_endpoints_vs_bands.csv": "107830d6fadf671c6c6ab42808ff7e8d1c16ab43eb264d269c1cd8f74a02c908",
+  "results/phase-0.6/figures/fig1_endpoints_vs_bands.png": "fe3f5cc233ab0f8e35c0c3889c756468432d14cc31b5f2cc6058a10e234694cc",
+  "results/phase-0.6/figures/fig2_fraction_of_release.csv": "b305cf2cdcc58b7e4d0a6af86814f159bc494c6499fd745535509243a0c4f819",
+  "results/phase-0.6/figures/fig2_fraction_of_release.png": "a1f89282e52ab01d6099d5538efc7a7bc82cf985a5ac24c5fa16d2d3affacdad",
+  "results/phase-0.6/figures/fig3_claim_scorecard.csv": "c79336df4479d6530884612479dc7f95e05e1b803961a6b93e9d5007ac5a8d5d",
+  "results/phase-0.6/figures/fig3_claim_scorecard.png": "97bee2f44bc50b5e9b5d0599d0e253f6f5ec2ca81db28a35aaadda1c9c85ad0c",
+  "results/phase-0.6/figures/fig4_store_transmission_signatures.csv": "a4c748289c075d208379834e00935b051c38e5a7a753739fc39cea5f3906edbc",
+  "results/phase-0.6/figures/fig4_store_transmission_signatures.png": "7f25743446b7716cd65d9dfc5bfc96735ea5a3de1e1b9be41315c3013a3c888d",
+  "results/phase-0.6/figures/fig5_restoration_state_vs_parameter_lag.csv": "c99598e6bcfe20f26511ed30d2909383d30ac1a4d3896735af1f2f9bd8cf2994",
+  "results/phase-0.6/figures/fig5_restoration_state_vs_parameter_lag.png": "ba690f9b58d1d83420347a571bc89db0183ebd761868d6398ba297b6a94287cd",
+  "results/phase-0.6/figures/fig6_interval_dependence_posthoc.csv": "31a3cc01182b0611b635c3eaa72c36a8697ede7fe185e6c36e997bb2191a3e5e",
+  "results/phase-0.6/figures/fig6_interval_dependence_posthoc.png": "c5e1be71415cc00f075373c09ec9d80388e5810d1c40213a729ace5953b4cdc5"
+ },
+ "random_seeds": "none; deterministic",
+ "source_sha256": {
+  "experiments/phase06/figures.py": "95bab774de6332412fa5e7655774fc666a1004a21006d359dbe2e4c9486bc1bc",
+  "experiments/phase06/protocol_constants.py": "bae8d232ec9f77bf3755d49282ac7eb40dbe8edcd8b20e49f513c7233c02a6de",
+  "experiments/phase06/provenance.py": "2521e0229fdd2efacadf9dddee2ac9a1861735be16ced73112d9c0c1d3bc4720",
+  "experiments/phase06/reference_data.py": "e64935ae8ad186ccf3e65c0dfc4fcb3bf83bf241c8b43e62cab84f91bf97b710",
+  "experiments/phase06/score.py": "ec6741214a0a0394d7ded1a4ae7d872b5ca91c6215fd316391b7e88895a99811"
+ },
+ "uncommitted_in_code_paths": [
+  "M experiments/phase06/posthoc.py",
+  "M tests/test_phase06_posthoc.py",
+  "?? experiments/phase06/figures.py",
+  "?? experiments/phase06/provenance.py",
+  "?? experiments/phase06/report_tables.py",
+  "?? tests/test_phase06_figures.py",
+  "?? tests/test_phase06_provenance.py"
+ ],
+ "versions": {
+  "matplotlib": "3.10.8",
+  "numpy": "2.3.5",
+  "platform": "Linux-6.18.44-fc-v1478-x86_64-with-glibc2.39",
+  "python": "3.13.18",
+  "scipy": "1.17.0"
+ }
+}

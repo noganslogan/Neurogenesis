@@ -64,5 +64,61 @@ class PostHocHelpers(unittest.TestCase):
             self.assertNotEqual(by[(120., 'C')]['F41'], by[(960., 'C')]['F41'])
 
 
+def summary(v0=80., v_pre=(80., 72., 66., 60.), g=(30., 27., 24., 22.), f=(.36, .36, .36, .36), ebar=None):
+    return dict(V0=v0, V_pre=list(v_pre), G=list(g), F=list(f), Ebar=None if ebar is None else list(ebar))
+
+
+class DriveAndWatch(unittest.TestCase):
+    def test_fine_drive_grid_contains_the_frozen_grid(self):
+        for m in K.M_GRID:
+            self.assertIn(float(m), P.M_FINE)
+
+    def test_drive_job_at_a_frozen_grid_point_equals_the_primary_run(self):
+        arm = next(a for a in C.build_arms(1.) if a.aid == 'datx0.5')
+        rows = P.drive_job(('datx0.5', 1., K.PERIOD_PRIMARY, (160.,)))
+        ref = X.run_cell(arm, 1., K.PERIOD_PRIMARY, m_grid=(160.,))['obs']['160']
+        self.assertAlmostEqual(rows[0]['V41_C'], ref['C']['V_pre'][3] / ref['C']['V_pre'][0], places=12)
+        self.assertAlmostEqual(rows[0]['V41_I'], ref['I']['V_pre'][3] / ref['I']['V_pre'][0], places=12)
+
+    def test_drive_summary_interpolates_the_control_target_on_the_log_drive_axis(self):
+        rows = [dict(arm='a', m=100., status='ok', V41_C=.9, V41_I=.8, K6=True, K7=True, K6_and_K7=True),
+                dict(arm='a', m=200., status='ok', V41_C=.7, V41_I=.6, K6=True, K7=False, K6_and_K7=False)]
+        out = P.drive_summary(rows)[0]
+        t = (.805 - .9) / (.7 - .9)
+        self.assertAlmostEqual(out['m_at_control_target'], 100. * 2. ** t, places=9)
+        self.assertAlmostEqual(out['V41_I_there'], .8 + t * (.6 - .8), places=12)
+        self.assertEqual((out['n_K6_and_K7'], out['m_min_K6_and_K7'], out['m_max_K6_and_K7']), (1, 100., 100.))
+        self.assertFalse(out['K7_there'])                        # 0.705 lies below the band's lower end 0.77
+
+
+    def test_watch_row_flags_store_up_release_down_and_the_signatures(self):
+        C = summary(v_pre=(80., 72., 66., 60.), g=(30., 27., 24., 22.))
+        # an arm with a larger store whose fourth evoked release falls below the control's
+        I = summary(v0=100., v_pre=(100., 90., 85., 80.), g=(40., 12., 5., 2.), f=(.61, .55, .49, .44),
+                    ebar=(.8, .18, .06, .04))
+        row = P.watch_row('x', 'C4', 640., C, I)
+        self.assertTrue(row['store_up_release_down'])
+        self.assertTrue(row['per_event_fraction_changes'])
+        self.assertFalse(row['faster_fractional_store_loss'])
+        self.assertAlmostEqual(row['V0_ratio'], 1.25)
+        self.assertAlmostEqual(row['G4_ratio'], 2. / 22.)
+        # a store-lowering lesion with a faster fractional loss and a structural, constant fraction
+        J = summary(v0=60., v_pre=(60., 48., 40., 34.), g=(22., 17., 14., 12.))
+        row = P.watch_row('y', 'C1', 320., C, J)
+        self.assertTrue(row['faster_fractional_store_loss'])
+        self.assertFalse(row['store_up_release_down'])
+        self.assertFalse(row['per_event_fraction_changes'])
+
+    def test_conceal_row_compares_resting_first_and_fourth_window(self):
+        N = summary(v0=100., v_pre=(100., 90., 82., 74.), g=(36., 32., 29., 26.))
+        W = summary(v0=100., v_pre=(100., 83., 70., 60.), g=(36., 30., 25., 22.))
+        row = P.conceal_row('w', 'n', W, N)
+        self.assertEqual(row['V0_ratio'], 1.)
+        self.assertEqual(row['G1_ratio'], 1.)
+        self.assertAlmostEqual(row['V_pre4_ratio'], 60. / 74.)
+        self.assertAlmostEqual(row['G4_ratio'], 22. / 26.)
+        self.assertLess(row['G41_with'], row['G41_without'])
+
+
 if __name__ == '__main__':
     unittest.main()

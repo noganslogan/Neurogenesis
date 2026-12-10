@@ -1,0 +1,11 @@
+# Post hoc rerun check: first run (05:36 to 05:42) against rerun (05:48 to 05:55), same code except the added provenance manifest
+# first-run hashes: results/phase-0.6/posthoc_first_run_sha256.txt
+$ sha256sum -c results/phase-0.6/posthoc_first_run_sha256.txt
+results/phase-0.6/posthoc/conceal.csv: OK
+results/phase-0.6/posthoc/drive_fine.csv: OK
+results/phase-0.6/posthoc/drive_fine_summary.csv: OK
+results/phase-0.6/posthoc/isi.csv: OK
+results/phase-0.6/posthoc/lags.csv: OK
+results/phase-0.6/posthoc/variants.csv: OK
+results/phase-0.6/posthoc/watch.csv: OK
+exit status: 0

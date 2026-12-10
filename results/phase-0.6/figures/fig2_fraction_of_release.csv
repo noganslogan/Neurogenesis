@@ -1,0 +1,71 @@
+condition,arm,drive_multiplier,stimulation,model_fraction,kind
+C,control,320,1,0.3631263177392875,pool fraction G/V
+C,control,320,2,0.36410446958568154,pool fraction G/V
+C,control,320,3,0.36503398056259906,pool fraction G/V
+C,control,320,4,0.36588732135577023,pool fraction G/V
+C,datx0.5,320,1,0.3631263177392875,pool fraction G/V
+C,datx0.5,320,2,0.36410446958568154,pool fraction G/V
+C,datx0.5,320,3,0.36503398056259906,pool fraction G/V
+C,datx0.5,320,4,0.36588732135577023,pool fraction G/V
+C,th@P,320,1,0.3631263177392875,pool fraction G/V
+C,th@P,320,2,0.36410446958568154,pool fraction G/V
+C,th@P,320,3,0.36503398056259906,pool fraction G/V
+C,th@P,320,4,0.36588732135577023,pool fraction G/V
+C,vmat@P,320,1,0.3631263177392875,pool fraction G/V
+C,vmat@P,320,2,0.36410446958568154,pool fraction G/V
+C,vmat@P,320,3,0.36503398056259906,pool fraction G/V
+C,vmat@P,320,4,0.36588732135577023,pool fraction G/V
+C,xd_s1800_p3600,640,1,0.5599999999968529,per-event fraction
+C,xd_s1800_p3600,640,2,0.6964486745638675,per-event fraction
+C,xd_s1800_p3600,640,3,0.7995068817789844,per-event fraction
+C,xd_s1800_p3600,640,4,0.8700159998398018,per-event fraction
+C,vmat@P+xd,640,1,0.5599999999968529,per-event fraction
+C,vmat@P+xd,640,2,0.6964486745638675,per-event fraction
+C,vmat@P+xd,640,3,0.7995068817789844,per-event fraction
+C,vmat@P+xd,640,4,0.8700159998398018,per-event fraction
+C,published,,1,0.56,"printed percent / 100, plus/minus 0.02"
+C,published,,4,0.87,"printed percent / 100, plus/minus 0.03"
+I,datx0.5,320,1,0.3635273838885502,pool fraction G/V
+I,datx0.5,320,2,0.36470441837494016,pool fraction G/V
+I,datx0.5,320,3,0.36587370754104603,pool fraction G/V
+I,datx0.5,320,4,0.3669946519546879,pool fraction G/V
+I,th@P,320,1,0.36145717948410216,pool fraction G/V
+I,th@P,320,2,0.3623758735653868,pool fraction G/V
+I,th@P,320,3,0.3632787118642995,pool fraction G/V
+I,th@P,320,4,0.364118130253108,pool fraction G/V
+I,vmat@P,320,1,0.3648502514292575,pool fraction G/V
+I,vmat@P,320,2,0.3662744745191835,pool fraction G/V
+I,vmat@P,320,3,0.3676742773114245,pool fraction G/V
+I,vmat@P,320,4,0.36901188730043155,pool fraction G/V
+I,xd_s1800_p3600,640,1,0.6100000000006613,per-event fraction
+I,xd_s1800_p3600,640,2,0.5504676898299916,per-event fraction
+I,xd_s1800_p3600,640,3,0.4933240474696293,per-event fraction
+I,xd_s1800_p3600,640,4,0.43999300012982656,per-event fraction
+I,vmat@P+xd,640,1,0.6100000000008171,per-event fraction
+I,vmat@P+xd,640,2,0.5504676898299709,per-event fraction
+I,vmat@P+xd,640,3,0.49332404744975134,per-event fraction
+I,vmat@P+xd,640,4,0.43999300014970305,per-event fraction
+I,published,,1,0.61,"printed percent / 100, plus/minus 0.04"
+I,published,,4,0.44,"printed percent / 100, plus/minus 0.02"
+R,datx0.5,320,1,0.363338920280023,pool fraction G/V
+R,datx0.5,320,2,0.3643734182738181,pool fraction G/V
+R,datx0.5,320,3,0.36536409391537056,pool fraction G/V
+R,datx0.5,320,4,0.36627963006733505,pool fraction G/V
+R,th@P,320,1,0.3620852267354406,pool fraction G/V
+R,th@P,320,2,0.36303799023794026,pool fraction G/V
+R,th@P,320,3,0.3639587264989245,pool fraction G/V
+R,th@P,320,4,0.36480856087054736,pool fraction G/V
+R,vmat@P,320,1,0.36410343433492387,pool fraction G/V
+R,vmat@P,320,2,0.3653224693920439,pool fraction G/V
+R,vmat@P,320,3,0.36650352156045474,pool fraction G/V
+R,vmat@P,320,4,0.3676128577159417,pool fraction G/V
+R,xd_s1800_p3600,640,1,0.5399999999986278,per-event fraction
+R,xd_s1800_p3600,640,2,0.5828054343972298,per-event fraction
+R,xd_s1800_p3600,640,3,0.6218146502002613,per-event fraction
+R,xd_s1800_p3600,640,4,0.6569453478379466,per-event fraction
+R,vmat@P+xd,640,1,0.5399999999993889,per-event fraction
+R,vmat@P+xd,640,2,0.5828054343972515,per-event fraction
+R,vmat@P+xd,640,3,0.6218146502115629,per-event fraction
+R,vmat@P+xd,640,4,0.6569453478289125,per-event fraction
+R,published,,1,0.54,"printed percent / 100, plus/minus 0.05"
+R,published,,4,0.57,"printed percent / 100, plus/minus 0.04"
