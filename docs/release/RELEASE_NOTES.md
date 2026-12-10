@@ -127,6 +127,10 @@ historical runs used Python 3.13.x in places against the 3.12 pin; this
 audit's interpreter was Python 3.12.3, not the lock file's stated 3.12.16.
 Full ranked list: `docs/release/AUDIT_REPORT.md`.
 
+## Research direction and AI assistance
+
+Noah Logan conceived Neurogenesis, originated the project's research questions and hypotheses, set its scientific objectives, directed the research, and made decisions about the investigation and its release. The work was human-directed and substantially AI-assisted. ChatGPT and Claude assisted with software implementation (including most coding), detailed experimental design, numerical methods and analysis, literature work, debugging, and documentation. Muse (Merlin) performed a separate AI-assisted software audit and reproduction check. AI tools are not credited as human authors or as the project's research director. Logan is responsible for the scientific claims and their limitations. This attribution does not imply that Logan personally wrote most of the code.
+
 ## License
 
 Original software: BSD-3-Clause, © 2026 Noah Logan (root `LICENSE`).
