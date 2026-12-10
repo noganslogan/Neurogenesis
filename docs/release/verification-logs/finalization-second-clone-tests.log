@@ -1,0 +1,53 @@
+test_balances_off_equilibrium (test_model.Verification.test_balances_off_equilibrium) ... ok
+test_block_ldopa_analytic_decay (test_model.Verification.test_block_ldopa_analytic_decay) ... ok
+test_bolus_event_uses_baseline_subtraction (test_model.Verification.test_bolus_event_uses_baseline_subtraction) ... ok
+test_equilibrium_and_independent_reduction (test_model.Verification.test_equilibrium_and_independent_reduction) ... ok
+test_inward_vector_field_on_zero_faces (test_model.Verification.test_inward_vector_field_on_zero_faces) ... ok
+test_metadata_complete (test_model.Verification.test_metadata_complete) ... ok
+test_nonnegativity_and_invariant_in_protocols (test_model.Verification.test_nonnegativity_and_invariant_in_protocols) ... ok
+test_publication_at_printed_precision (test_model.Verification.test_publication_at_printed_precision) ... ok
+test_spike_transfer_conserves_total_dopamine (test_model.Verification.test_spike_transfer_conserves_total_dopamine) ... ok
+test_substrate_factor_conflict_is_preserved (test_model.Verification.test_substrate_factor_conflict_is_preserved) ... ok
+test_tolerance_and_cross_integrator_agreement (test_model.Verification.test_tolerance_and_cross_integrator_agreement) ... ok
+test_units_every_rate_and_ode (test_model.Verification.test_units_every_rate_and_ode) ... ok
+test_nominal_sensitivity_protocol_and_product_equivalence (test_phase01.ScenarioTests.test_nominal_sensitivity_protocol_and_product_equivalence) ... ok
+test_unit_volumes_reduce_to_reference (test_phase01.ScenarioTests.test_unit_volumes_reduce_to_reference) ... ok
+test_validation_pairing_deduplicates_by_placement (test_phase01.ScenarioTests.test_validation_pairing_deduplicates_by_placement) ... ok
+test_weighted_internal_amount_balance (test_phase01.ScenarioTests.test_weighted_internal_amount_balance) ... ok
+test_caption_and_cross_panel_prediction (test_phase02a.ExperimentalModelTests.test_caption_and_cross_panel_prediction) ... ok
+test_floor_low_flux_enhancement_mass_and_units (test_phase02a.ExperimentalModelTests.test_floor_low_flux_enhancement_mass_and_units) ... ok
+test_independent_scalar_equilibrium_and_convergence (test_phase02a.ExperimentalModelTests.test_independent_scalar_equilibrium_and_convergence) ... ok
+test_matched_storage_and_recovery_crossings (test_phase02a.ExperimentalModelTests.test_matched_storage_and_recovery_crossings) ... ok
+test_zero_cost_is_reference_and_wt_anchor_is_fixed (test_phase02a.ExperimentalModelTests.test_zero_cost_is_reference_and_wt_anchor_is_fixed) ... ok
+test_equal_rest_different_loading_and_repeated_release (test_phase02b.ReleaseDynamics.test_equal_rest_different_loading_and_repeated_release) ... ok
+test_integrated_flux_and_convergence (test_phase02b.ReleaseDynamics.test_integrated_flux_and_convergence) ... ok
+test_reference_balances_and_initial_slope (test_phase02b.ReleaseDynamics.test_reference_balances_and_initial_slope) ... ok
+test_source_example_and_declining_release_pool (test_phase02b.ReleaseDynamics.test_source_example_and_declining_release_pool) ... ok
+test_first_pulse_conservation_and_convergence (test_phase02c1.CompensatedTurnover.test_first_pulse_conservation_and_convergence) ... ok
+test_gross_and_net_at_rest (test_phase02c1.CompensatedTurnover.test_gross_and_net_at_rest) ... ok
+test_reversal_from_saved_states (test_phase02c1.CompensatedTurnover.test_reversal_from_saved_states) ... ok
+test_balances_and_positivity_hold_in_every_archived_run (test_phase02c2.ArchivedRecords.test_balances_and_positivity_hold_in_every_archived_run) ... ok
+test_blockade_lowers_cumulative_release_monotonically (test_phase02c2.ArchivedRecords.test_blockade_lowers_cumulative_release_monotonically) ... ok
+test_extracellular_peak_crosses_over_within_the_train (test_phase02c2.ArchivedRecords.test_extracellular_peak_crosses_over_within_the_train)
+Higher early peak excess, lower late: the sign change is the scored result. ... ok
+test_only_the_instantaneous_onset_flux_is_reuptake_invariant (test_phase02c2.ArchivedRecords.test_only_the_instantaneous_onset_flux_is_reuptake_invariant)
+Onset flux is fire x store, so it is exactly invariant under an acute DAT change. ... ok
+test_recapture_fraction_falls_with_blockade (test_phase02c2.ArchivedRecords.test_recapture_fraction_falls_with_blockade) ... ok
+test_unblocked_reproduces_phase02c1_control (test_phase02c2.ArchivedRecords.test_unblocked_reproduces_phase02c1_control)
+b=0 must recover the archived 0.2C-1 control train, not merely resemble it. ... ok
+test_verdicts_record_one_failed_prediction (test_phase02c2.ArchivedRecords.test_verdicts_record_one_failed_prediction) ... ok
+test_acute_blockade_leaves_the_resting_state_untouched (test_phase02c2.FreshIntegration.test_acute_blockade_leaves_the_resting_state_untouched)
+The run starts from the unblocked equilibrium by design; no silent re-equilibration. ... ok
+test_reequilibrated_blockade_raises_extracellular_rest (test_phase02c2.FreshIntegration.test_reequilibrated_blockade_raises_extracellular_rest) ... ok
+test_ten_pulses_match_the_archive_under_an_independent_solver (test_phase02c2.FreshIntegration.test_ten_pulses_match_the_archive_under_an_independent_solver) ... ok
+test_default_is_not_historical (test_phase03_output_guard.TestPhase03OutputGuard.test_default_is_not_historical) ... ok
+test_fresh_path_allowed_without_force (test_phase03_output_guard.TestPhase03OutputGuard.test_fresh_path_allowed_without_force) ... ok
+test_historical_with_force_allowed (test_phase03_output_guard.TestPhase03OutputGuard.test_historical_with_force_allowed) ... ok
+test_historical_without_force_refused (test_phase03_output_guard.TestPhase03OutputGuard.test_historical_without_force_refused) ... Refusing to overwrite the historical archived result results/phase-0.3/reconstruction_check.csv. Re-run with --force only if you intentionally want to replace it, or choose a fresh --output path (default: results/phase-0.3/reproduction-rerun.csv).
+Refusing to overwrite the historical archived result results/phase-0.3/reconstruction_check.csv. Re-run with --force only if you intentionally want to replace it, or choose a fresh --output path (default: results/phase-0.3/reproduction-rerun.csv).
+ok
+
+----------------------------------------------------------------------
+Ran 42 tests in 7.793s
+
+OK
