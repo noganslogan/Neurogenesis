@@ -132,3 +132,13 @@ Starting SHA 66d188a verified. Protocol freeze b62ea55 precedes the A–F calcul
 Phase 0.2B completed its controlled reference experiments, four H2 registry entries, detector and sensitivity analyses, source-clamp controls, standalone SUR implementation comparison and external timing pilot. Expanded tests passed 25/25 locally. The [scientific report](docs/PHASE_0_2B.md), [evidence review](docs/PHASE_0_2B_EVIDENCE.md), [commands](experiments/phase02b/README.md) and [numerical archive](results/phase-0.2B/) preserve results. Absolute optical calibration, electrical-to-release mapping, spatial geometry, raw matched FSCV traces and direct fusion measurements remain open.
 
 Post-score normalization audit: D's 2.31-fold onset flux difference represents a change in amount per unit time with nearly identical pulse shape. Both extreme cases delivered half their own pulse amount at about 147.2 ms. The mathematical derivation and matched-dynamics plot are in the phase report.
+
+## Phase 1.2 (2026-12-10, branch publication/phase-1.2): replication expansion
+
+- Protocol frozen at `2cc0219` before execution; 3 dated amendments. Report: [docs/PHASE_1_2.md](docs/PHASE_1_2.md).
+- **E-A.** 45/52 printed targets pass; 25/27 non-calibrated, non-structural targets pass. Failures: five structural inconsistencies of the original, A19 (printed approximation), A49 (Fig 11 "nine hour", frozen t90 rule).
+- **Figure 7.** B and C are consistent with one release factor (s = 0.559, 6/7 held-out). Unexposed panel D fails under s. All five single-parameter hypotheses are disfavoured. Timing is unresolved under the frozen rule.
+- **Yao & Kim.** Their rate functions agree with Neurogenesis to ≤ 1.1e-12 (Octave); their "99.9%" statement is not matched.
+- **Identifiability.** Conservative rank 22/39; product inhibition is unconstrained by any printed number.
+- **NG-013-C1** appended: the direction claim is withdrawn; the sources are corrected to Masoud et al. 2015.
+- v0.3.0 is unchanged. Not merged. AI-conducted, not human-reviewed.
