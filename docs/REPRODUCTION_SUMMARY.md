@@ -22,12 +22,14 @@ Maximum absolute relative deviation: 0.489365% across these four endpoints only.
 
 The [archived integration results](../results/phase-0.3/reconstruction_check.csv) were cross-checked by a separately written algebraic equilibrium solver in Python 3.13.5, NumPy 2.3.5, SciPy 1.17.0. The independently executed calculation reproduced all four to the displayed precision; maximum reported reduced-equation residual was 2.49e-13 µM/h. The algebraic check shares the model's equations and parameters and is not independent biological validation.
 
+**Auditor verification, 10 December 2026 (this release branch, `c31e796` base):** a fresh checkout in a Python 3.12.3 venv built from `requirements-phase01-lock.txt` (NumPy 2.3.5, SciPy 1.17.0, matplotlib 3.10.8) was executed by the independent auditor (Merlin/Muse). The full suite passed **38/38** before and after the Phase 0.3 script correction described in the [audit report](release/AUDIT_REPORT.md). Re-running the reconstruction check reproduced all four values; the fresh CSV differed from the archived CSV only at ~1e-11 µM (floating-point last digits), and the recomputed maximum absolute relative deviation was **0.489365%** (DAT+/−), confirming the claim above. The separately transcribed algebraic solver (`experiments/phase03/independent_equilibrium.py`) reproduced all four values in this environment with maximum residual 2.49e-13 µM/h. The in-package algebraic reduction (`neurogenesis/checks.py::reduced_equilibrium()`) agreed with the ODE equilibrium to ≤1.1e-10 µM in vesicular store at DAT fractions 1.5, 1.0 and 0.5, but **failed at DAT fraction 0.0** (brentq bracket error) — a disclosed solver-generality limitation, not a model error. Full logs: [release verification logs](release/verification-logs/).
+
 Run from the repository root:
 ```sh
 python -m unittest discover -s tests -v
 python experiments/phase03/independent_equilibrium.py
 ```
-The [actual algebraic check log](../results/phase-0.3/independent_equilibrium.log) is preserved. The historical Phase 0.4 report documents 38 passing tests. A fresh full-suite run in a clean checkout of this release candidate has **not** yet been completed by this review; the direct GitHub checkout was unavailable in the execution environment.
+The [actual algebraic check log](../results/phase-0.3/independent_equilibrium.log) is preserved.
 
 ## Unresolved discrepancies and corrections
 
@@ -46,7 +48,7 @@ AI assistance (ChatGPT and Claude) was substantial in implementation, experiment
 ## Before tagging or archiving
 
 1. **Completed:** Owner approved BSD-3-Clause for original software within his licensing rights; copyright notice 2026, Noah Logan. Root LICENSE and redistribution scope are recorded.
-2. Audit exact release contents and attribution against REDISTRIBUTION.md; exclude uncleared third-party material rather than applying the project license to it.
-3. **ORCID recorded:** 0009-0000-4737-2555 in CITATION.cff; add version metadata when the version is agreed.
-4. Fresh checkout in pinned environment, full suite and reproduction run, preserve logs and hashes without overwriting historical results; ensure archived corrections are prominent.
-5. Owner reviews summary and approves release. Configure Zenodo before publishing a new GitHub release; record the resulting version DOI. No release or DOI has been created by this preparation.
+2. **Completed (auditor, 2026-12-10):** file-level redistribution audit of the exact release-branch contents is appended to the [audit report](release/AUDIT_REPORT.md); uncleared third-party material (Fig 7A underlying panels) is identified and must be excluded rather than covered by the project license.
+3. **ORCID recorded:** 0009-0000-4737-2555 in CITATION.cff. **Version metadata added:** version 0.3.0, date-released 2026-12-10. NOTE: no version number was documented anywhere in the repository; **0.3.0 is the auditor's assumption** for the Phase 0.3 verification release and the owner must confirm or change it before tagging.
+4. **Completed (auditor, 2026-12-10):** fresh checkout in the pinned environment, full suite (38/38) and reproduction run, logs and hashes preserved under `docs/release/` without overwriting historical results; the Phase 0.3 script's retracted NG-011 verdict was corrected so archived corrections are no longer contradicted by executable code.
+5. Owner reviews summary and approves release. Configure Zenodo before publishing a new GitHub release; record the resulting version DOI. No release or DOI has been created by this preparation. A `.zenodo.json` metadata file has been prepared at the repository root for owner review.
