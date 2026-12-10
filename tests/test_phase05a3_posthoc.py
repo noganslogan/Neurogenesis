@@ -9,6 +9,7 @@ import numpy as np
 from scipy.integrate import solve_ivp
 
 from experiments.phase05a3 import engine as E
+from experiments.phase05a3 import posthoc_plot as PL
 from experiments.phase05a3 import posthoc_runs as PR
 from experiments.phase05a3 import posthoc_tables as PT
 from neurogenesis.model import BASE, VDA, derivative, fluxes
@@ -133,6 +134,30 @@ class NewIntegrationHelpers(unittest.TestCase):
     def test_posthoc_outputs_are_outside_the_scored_run(self):
         self.assertNotEqual(PT.OUT, PT.RUN)
         self.assertEqual(PT.OUT.as_posix(), 'results/phase-0.5A3/posthoc')
+
+
+class FigureHelpers(unittest.TestCase):
+    """posthoc_plot.py only draws; these pin its two helpers so the figure cannot drift from the records."""
+
+    def test_n0_9_is_the_first_crossing_from_pulse_11(self):
+        r = np.ones(100)
+        r[4] = 0.5                                        # n = 5 is before the window and is ignored
+        self.assertIsNone(PL.n0_9(r))
+        r[20:] = 0.85                                     # first n >= 11 below 0.9 is the 1-based pulse 21
+        self.assertEqual(PL.n0_9(r), 21)
+        self.assertIsNone(PL.n0_9(np.full(100, 0.9)))     # strict inequality: exactly 0.9 does not cross
+
+    def test_th_gain_guard_accepts_the_recorded_pa1_value_only(self):
+        r = np.ones(400)
+        r[78] = 0.8313                                    # PA1 recorded: min R = 0.8313 at n = 79
+        self.assertEqual(PL.check_against_pa1(r), (0.8313, 79))
+        r[78], r[80] = 1.0, 0.8313                        # same depth at another pulse
+        with self.assertRaises(AssertionError):
+            PL.check_against_pa1(r)
+        r[80] = 0.84                                      # different depth
+        r[78] = 0.84
+        with self.assertRaises(AssertionError):
+            PL.check_against_pa1(r)
 
 
 if __name__ == '__main__':
