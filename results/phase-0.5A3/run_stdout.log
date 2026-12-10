@@ -57,3 +57,17 @@ I0.5/thstar0.75                        4.2s ok
 I3/wt                                 10.1s ok
 I3/d0.75                               9.4s ok
 I3/d0.5                                9.9s ok
+I3/thstar0.75                         11.9s ok
+S/dat_v_x0.5/wt                       22.5s ok
+S/dat_v_x0.5/d0.75                    19.6s ok
+S/dat_v_x0.5/phi0.75                  21.6s ok
+S/dat_v_x2/wt                         39.2s ok
+S/dat_v_x2/d0.75                      32.7s ok
+S/dat_v_x2/phi0.75                    34.0s ok
+S/dat_k_1.6/wt                        13.8s ok
+S/dat_k_1.6/d0.75                     12.7s ok
+S/dat_k_1.6/phi0.75                   13.2s ok
+S/dat_k_2/wt                          12.2s ok
+S/dat_k_2/d0.75                       10.5s ok
+S/dat_k_2/phi0.75                     11.0s ok
+S/auto_amp_3/wt                       26.4s ok
