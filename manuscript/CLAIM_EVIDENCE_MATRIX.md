@@ -18,7 +18,7 @@ The Phase 1.0 and Phase 1.2 matrices are preserved separately.
 | 9 | Vmax×8 panel-D improvement | `exploratory/x1_fig7d.csv` | Errors 0.52/0.37/0.04/0.78% | Post hoc; incompatible jointly with B/C factor; timing not fixed | V |
 | 10 | Specification inconsistencies I1–I11 | `ea/inconsistencies.csv`; original article | Derivations in Table 3 | Distinguish contradictions, approximations, typos, choices; I11 needs confirmation | V/R |
 | 11 | Yao & Kim shared rate laws agree ≤1.1e-12 | `ed/d1_reduced_cross_implementation.csv` | Four DAT levels, autoreceptors on/off | Tyr/BH4 clamped; four shared states; Octave not rerun in Phase 1.3 environment | R |
-| 12 | Yao & Kim reduced/full criterion fails | `ed/d2_reduced_vs_full.csv` | 99.991% vs 99.9% ±0.05 pp | Their unpublished full value may differ | R |
+| 12 | Yao & Kim reduced/full criterion fails | `ed/d2_reduced_vs_full.csv` | 99.99055412159016% (unrounded, Phase 1.5 verified) vs 99.9% ±0.05 pp | Their unpublished full value may differ | R |
 | 13 | Reduced stores miss two printed rounding intervals; full rounds to four | D2 CSV plus A44–A47 printed precision | Reduced 98.79/80.96/59.42/11.51 µM | Evidence about retained states, not proof of original code | V |
 | 14 | Ablation scores and no-pool compute failure | `ee/ablation_matrix.csv`; `ee_summary.json` | Denominator 51 quantitative targets; B/C denominator 8 incl. fitted peak | Gross vs net losses; pixel-tolerance script inconsistency immaterial; fresh rerun recorded separately | V/R |
 | 15 | Five parameters locally unconstrained at ±10% | `ee/diagnostic_power.csv` | K_i,C, K_DRR,BH4, V_cat, K_cat, k_hva | Only loss of previously passing targets counted | V |
