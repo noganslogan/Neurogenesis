@@ -1,0 +1,532 @@
+variant,target,quantity,printed,model,result
+reference,A01,bh2 at WT steady state (uM),41,40.85518598130077,PASS
+reference,A02,bh4 at WT steady state (uM),319,319.144814018699,PASS
+reference,A03,tyr at WT steady state (uM),126,125.70270342752804,PASS
+reference,A04,l-dopa at WT steady state (uM),0.36,0.3558609807523169,PASS
+reference,A05,cda at WT steady state (uM),2.65,2.6469496086676427,PASS
+reference,A06,vda at WT steady state (uM),81,80.96621304812626,PASS
+reference,A07,eda at WT steady state (uM),0.002,0.0020236842793727263,PASS
+reference,A08,TH flux (uM/h),27.3,27.299192999451186,PASS
+reference,A09,DRR net flux (uM/h),27.3,27.299192999437253,PASS
+reference,A10,AADC flux (uM/h),27.3,27.29919299945106,PASS
+reference,A11,V_TYRin at btyr 97 (uM/h),241,240.9937888198758,PASS
+reference,A12,V_TYRin at btyr 97 (uM/h),244,240.9937888198758,FAIL
+reference,A13,MAT net flux (uM/h),81,80.96621304814835,PASS
+reference,A14,release fire*vda (uM/h),81,80.96621304812626,PASS
+reference,A15,DAT flux (uM/h),80.1,80.13651613537478,PASS
+reference,A16,cytosolic catabolism k_cda*cda (uM/h),26.5,26.46949608667643,PASS
+reference,A17,removal k_rem*eda (uM/h),0.81,0.8094737117490906,PASS
+reference,A18,extracellular catabolism (uM/h),0.02,0.02022320100241154,PASS
+reference,A19,% of tyrosine input to DA synthesis (TH/TYRin*100),10,11.327757919875364,FAIL
+reference,A20,% of tyrosine input to net pool exchange,80,78.24021360011047,PASS
+reference,A21,% of tyrosine input catabolized (k_tyr*tyr),10,10.43202848032578,PASS
+reference,A22,tyrpool/tyr ratio,10,7.500000000074543,FAIL
+reference,A23,% of cellular DA in vesicles vda/(vda+cda)*100,97,96.83429076886787,PASS
+reference,A24,autoreceptor factor g_E at WT,1,1.000277401742399,PASS
+reference,A25,substrate factor g_T at WT,1,0.31361271323331436,FAIL
+reference,A26,g_E as eda -> infinity,0.5,0.5,PASS
+reference,A27,g_E as eda -> 0,5,5.0,PASS
+reference,A28,V_TYRin vs literature 4 uM/min (uM/h),240,240.9937888198758,PASS
+reference,A29,0.25*97 (uM),24.2,24.25,PASS
+reference,A30,24-h mean blood tyrosine (uM) under meal windows,97,97.0,PASS
+reference,A31,"min TH (uM/h), substrate factor fixed at WT value, meals, day 2",23.5,23.456825731381212,PASS
+reference,A32,"max TH (uM/h), substrate factor fixed, meals, day 2",28,28.019891663694363,PASS
+reference,A33,"min TH (uM/h), substrate inhibition on, meals, day 2",27,26.719825595535085,PASS
+reference,A34,"max TH (uM/h), substrate inhibition on, meals, day 2",28,28.03073273504186,PASS
+reference,A35,eda(DAT 0)/eda(WT) steady state,10,13.783721055526179,FAIL
+reference,A36,vda at DAT 0 (uM),11,11.433929167923377,PASS
+reference,A37,% increase of eda at DAT 0.5,50,45.616398408227596,PASS
+reference,A38,% decline of vda at DAT 0.5,27,26.773498384001314,PASS
+reference,A39,"eda half-life after alpha-MT, WT (min)",160,159.5653388867233,PASS
+reference,A40,"eda half-life after alpha-MT, DAT-/- (min)",37,36.94638720939448,PASS
+reference,A41,"half-life of eda excess after 10x bolus, WT (s)",0.067,0.0670447114941135,PASS
+reference,A42,"half-life of eda excess after 10x bolus, DAT-/- (s)",6,6.097118843738173,PASS
+reference,A43,ratio of bolus half-lives DAT-/- : WT,90,90.94108555114744,PASS
+reference,A44,vda DAT x1.5 (uM),98.9,98.9068860080537,PASS
+reference,A45,vda WT (uM),81,80.96621304812626,PASS
+reference,A46,vda DAT x0.5 (uM),59,59.28872530609912,PASS
+reference,A47,vda DAT x0 (uM),11.4,11.433929167923377,PASS
+reference,A48,eda(t=step+60 s)/eda(WT) after fire 1->3 /h,3,3.0468338853066577,PASS
+reference,A49,t90 of vda decline after fire 1->3 /h (h),9,4.7612000000000005,FAIL
+reference,A50,2*4/0.2,40,40.0,PASS
+reference,A51,ln2/k_hva (h),15,0.2009122262492595,FAIL
+reference,F7B_TG,Fig 7 abs peak with frozen s,3.1527777777777777,3.1741237525600523,PASS
+reference,F7B_WT,Fig 7 abs peak with frozen s,2.736111111111111,2.736111111099097,PASS
+reference,F7B_HET,Fig 7 abs peak with frozen s,2.138888888888889,2.1402703802280567,PASS
+reference,F7B_KO,Fig 7 abs peak with frozen s,0.5,0.4884316525490461,PASS
+reference,F7C_TG,Fig 7 abs peak with frozen s,0.12049180327868853,0.12207863117906345,PASS
+reference,F7C_WT,Fig 7 abs peak with frozen s,0.13852459016393442,0.13978001308947133,PASS
+reference,F7C_HET,Fig 7 abs peak with frozen s,0.15081967213114753,0.15142532590341234,PASS
+reference,F7C_KO,Fig 7 abs peak with frozen s,0.047540983606557376,0.07398250448439676,FAIL
+a_no_autoreceptors,A01,bh2 at WT steady state (uM),41,40.84588727227694,PASS
+a_no_autoreceptors,A02,bh4 at WT steady state (uM),319,319.1541127277232,PASS
+a_no_autoreceptors,A03,tyr at WT steady state (uM),126,125.70720691844987,PASS
+a_no_autoreceptors,A04,l-dopa at WT steady state (uM),0.36,0.355760908000659,PASS
+a_no_autoreceptors,A05,cda at WT steady state (uM),2.65,2.646196680085783,PASS
+a_no_autoreceptors,A06,vda at WT steady state (uM),81,80.95397598530693,PASS
+a_no_autoreceptors,A07,eda at WT steady state (uM),0.002,0.002023375361667724,PASS
+a_no_autoreceptors,A08,TH flux (uM/h),27.3,27.291537061545068,PASS
+a_no_autoreceptors,A09,DRR net flux (uM/h),27.3,27.29153706153072,PASS
+a_no_autoreceptors,A10,AADC flux (uM/h),27.3,27.291537061544933,PASS
+a_no_autoreceptors,A11,V_TYRin at btyr 97 (uM/h),241,240.9937888198758,PASS
+a_no_autoreceptors,A12,V_TYRin at btyr 97 (uM/h),244,240.9937888198758,FAIL
+a_no_autoreceptors,A13,MAT net flux (uM/h),81,80.953975985336,PASS
+a_no_autoreceptors,A14,release fire*vda (uM/h),81,80.95397598530693,PASS
+a_no_autoreceptors,A15,DAT flux (uM/h),80.1,80.12440572465133,PASS
+a_no_autoreceptors,A16,cytosolic catabolism k_cda*cda (uM/h),26.5,26.46196680085783,PASS
+a_no_autoreceptors,A17,removal k_rem*eda (uM/h),0.81,0.8093501446670895,PASS
+a_no_autoreceptors,A18,extracellular catabolism (uM/h),0.02,0.020220115988510166,PASS
+a_no_autoreceptors,A19,% of tyrosine input to DA synthesis (TH/TYRin*100),10,11.324581100280298,FAIL
+a_no_autoreceptors,A20,% of tyrosine input to net pool exchange,80,78.24301667622387,PASS
+a_no_autoreceptors,A21,% of tyrosine input catabolized (k_tyr*tyr),10,10.432402223644551,PASS
+a_no_autoreceptors,A22,tyrpool/tyr ratio,10,7.500000000035476,FAIL
+a_no_autoreceptors,A23,% of cellular DA in vesicles vda/(vda+cda)*100,97,96.8346995039387,PASS
+a_no_autoreceptors,A24,autoreceptor factor g_E at WT,1,1.0005489984764624,PASS
+a_no_autoreceptors,A25,substrate factor g_T at WT,1,0.31360776987881434,FAIL
+a_no_autoreceptors,A26,g_E as eda -> infinity,0.5,0.5,PASS
+a_no_autoreceptors,A27,g_E as eda -> 0,5,5.0,PASS
+a_no_autoreceptors,A28,V_TYRin vs literature 4 uM/min (uM/h),240,240.9937888198758,PASS
+a_no_autoreceptors,A29,0.25*97 (uM),24.2,24.25,PASS
+a_no_autoreceptors,A30,24-h mean blood tyrosine (uM) under meal windows,97,97.0,PASS
+a_no_autoreceptors,A31,"min TH (uM/h), substrate factor fixed at WT value, meals, day 2",23.5,20.53091917372953,FAIL
+a_no_autoreceptors,A32,"max TH (uM/h), substrate factor fixed, meals, day 2",28,28.182652442593877,PASS
+a_no_autoreceptors,A33,"min TH (uM/h), substrate inhibition on, meals, day 2",27,26.329266627593178,FAIL
+a_no_autoreceptors,A34,"max TH (uM/h), substrate inhibition on, meals, day 2",28,27.845974602576998,PASS
+a_no_autoreceptors,A35,eda(DAT 0)/eda(WT) steady state,10,27.452575665189705,FAIL
+a_no_autoreceptors,A36,vda at DAT 0 (uM),11,22.764116859314225,FAIL
+a_no_autoreceptors,A37,% increase of eda at DAT 0.5,50,96.58978364248433,FAIL
+a_no_autoreceptors,A38,% decline of vda at DAT 0.5,27,1.6300128149260074,FAIL
+a_no_autoreceptors,A39,"eda half-life after alpha-MT, WT (min)",160,159.5762068246373,PASS
+a_no_autoreceptors,A40,"eda half-life after alpha-MT, DAT-/- (min)",37,36.74168955002466,PASS
+a_no_autoreceptors,A41,"half-life of eda excess after 10x bolus, WT (s)",0.067,0.0670438968781157,PASS
+a_no_autoreceptors,A42,"half-life of eda excess after 10x bolus, DAT-/- (s)",6,6.106637191342591,PASS
+a_no_autoreceptors,A43,ratio of bolus half-lives DAT-/- : WT,90,91.08416240249758,PASS
+a_no_autoreceptors,A44,vda DAT x1.5 (uM),98.9,81.39575300712968,FAIL
+a_no_autoreceptors,A45,vda WT (uM),81,80.95397598530693,PASS
+a_no_autoreceptors,A46,vda DAT x0.5 (uM),59,79.6344158025543,FAIL
+a_no_autoreceptors,A47,vda DAT x0 (uM),11.4,22.764116859314225,FAIL
+a_no_autoreceptors,A48,eda(t=step+60 s)/eda(WT) after fire 1->3 /h,3,3.0498198537119654,PASS
+a_no_autoreceptors,A49,t90 of vda decline after fire 1->3 /h (h),9,3.6971000000000003,FAIL
+a_no_autoreceptors,A50,2*4/0.2,40,40.0,PASS
+a_no_autoreceptors,A51,ln2/k_hva (h),15,0.2009122262492595,FAIL
+a_no_autoreceptors,F7B_TG,Fig 7 abs peak with frozen s,3.1527777777777777,2.4936993849891897,FAIL
+a_no_autoreceptors,F7B_WT,Fig 7 abs peak with frozen s,2.736111111111111,2.7356304133563984,PASS
+a_no_autoreceptors,F7B_HET,Fig 7 abs peak with frozen s,2.138888888888889,2.9491958359203863,FAIL
+a_no_autoreceptors,F7B_KO,Fig 7 abs peak with frozen s,0.5,0.9724770930981694,FAIL
+a_no_autoreceptors,F7C_TG,Fig 7 abs peak with frozen s,0.12049180327868853,0.09362155999603362,FAIL
+a_no_autoreceptors,F7C_WT,Fig 7 abs peak with frozen s,0.13852459016393442,0.1397523597415832,PASS
+a_no_autoreceptors,F7C_HET,Fig 7 abs peak with frozen s,0.15081967213114753,0.2145458632366451,FAIL
+a_no_autoreceptors,F7C_KO,Fig 7 abs peak with frozen s,0.047540983606557376,0.14730692669984405,FAIL
+b_no_product_inhibition,A01,bh2 at WT steady state (uM),41,40.8747551913705,PASS
+b_no_product_inhibition,A02,bh4 at WT steady state (uM),319,319.1252448086297,PASS
+b_no_product_inhibition,A03,tyr at WT steady state (uM),126,125.6932277223546,PASS
+b_no_product_inhibition,A04,l-dopa at WT steady state (uM),0.36,0.35607154217323467,PASS
+b_no_product_inhibition,A05,cda at WT steady state (uM),2.65,2.6485338401844145,PASS
+b_no_product_inhibition,A06,vda at WT steady state (uM),81,80.9919503088542,PASS
+b_no_product_inhibition,A07,eda at WT steady state (uM),0.002,0.0020243340049623036,PASS
+b_no_product_inhibition,A08,TH flux (uM/h),27.3,27.315301693334433,PASS
+b_no_product_inhibition,A09,DRR net flux (uM/h),27.3,27.315301693332927,PASS
+b_no_product_inhibition,A10,AADC flux (uM/h),27.3,27.315301693334415,PASS
+b_no_product_inhibition,A11,V_TYRin at btyr 97 (uM/h),241,240.9937888198758,PASS
+b_no_product_inhibition,A12,V_TYRin at btyr 97 (uM/h),244,240.9937888198758,FAIL
+b_no_product_inhibition,A13,MAT net flux (uM/h),81,80.99195030885858,PASS
+b_no_product_inhibition,A14,release fire*vda (uM/h),81,80.9919503088542,PASS
+b_no_product_inhibition,A15,DAT flux (uM/h),80.1,80.16198701736911,FAIL
+b_no_product_inhibition,A16,cytosolic catabolism k_cda*cda (uM/h),26.5,26.485338401844146,PASS
+b_no_product_inhibition,A17,removal k_rem*eda (uM/h),0.81,0.8097336019849214,PASS
+b_no_product_inhibition,A18,extracellular catabolism (uM/h),0.02,0.02022968950016803,PASS
+b_no_product_inhibition,A19,% of tyrosine input to DA synthesis (TH/TYRin*100),10,11.334442197491864,FAIL
+b_no_product_inhibition,A20,% of tyrosine input to net pool exchange,80,78.23431570809552,PASS
+b_no_product_inhibition,A21,% of tyrosine input catabolized (k_tyr*tyr),10,10.431242094484068,PASS
+b_no_product_inhibition,A22,tyrpool/tyr ratio,10,7.500000000017096,FAIL
+b_no_product_inhibition,A23,% of cellular DA in vesicles vda/(vda+cda)*100,97,96.83343076366583,PASS
+b_no_product_inhibition,A24,autoreceptor factor g_E at WT,1,0.9997067266659989,PASS
+b_no_product_inhibition,A25,substrate factor g_T at WT,1,0.31362311495558454,FAIL
+b_no_product_inhibition,A26,g_E as eda -> infinity,0.5,0.5,PASS
+b_no_product_inhibition,A27,g_E as eda -> 0,5,5.0,PASS
+b_no_product_inhibition,A28,V_TYRin vs literature 4 uM/min (uM/h),240,240.9937888198758,PASS
+b_no_product_inhibition,A29,0.25*97 (uM),24.2,24.25,PASS
+b_no_product_inhibition,A30,24-h mean blood tyrosine (uM) under meal windows,97,97.0,PASS
+b_no_product_inhibition,A31,"min TH (uM/h), substrate factor fixed at WT value, meals, day 2",23.5,23.473775632438354,PASS
+b_no_product_inhibition,A32,"max TH (uM/h), substrate factor fixed, meals, day 2",28,28.03495002761623,PASS
+b_no_product_inhibition,A33,"min TH (uM/h), substrate inhibition on, meals, day 2",27,26.743874895372628,PASS
+b_no_product_inhibition,A34,"max TH (uM/h), substrate inhibition on, meals, day 2",28,28.048666851067587,PASS
+b_no_product_inhibition,A35,eda(DAT 0)/eda(WT) steady state,10,13.780464287636272,FAIL
+b_no_product_inhibition,A36,vda at DAT 0 (uM),11,11.434897503188786,PASS
+b_no_product_inhibition,A37,% increase of eda at DAT 0.5,50,45.61167909641013,PASS
+b_no_product_inhibition,A38,% decline of vda at DAT 0.5,27,26.775939157562156,PASS
+b_no_product_inhibition,A39,"eda half-life after alpha-MT, WT (min)",160,159.54248139802783,PASS
+b_no_product_inhibition,A40,"eda half-life after alpha-MT, DAT-/- (min)",37,36.9463702695197,PASS
+b_no_product_inhibition,A41,"half-life of eda excess after 10x bolus, WT (s)",0.067,0.06704642482695507,PASS
+b_no_product_inhibition,A42,"half-life of eda excess after 10x bolus, DAT-/- (s)",6,6.097119710083263,PASS
+b_no_product_inhibition,A43,ratio of bolus half-lives DAT-/- : WT,90,90.93877452555833,PASS
+b_no_product_inhibition,A44,vda DAT x1.5 (uM),98.9,98.9506341210312,FAIL
+b_no_product_inhibition,A45,vda WT (uM),81,80.9919503088542,PASS
+b_no_product_inhibition,A46,vda DAT x0.5 (uM),59,59.30559497163242,PASS
+b_no_product_inhibition,A47,vda DAT x0 (uM),11.4,11.434897503188786,PASS
+b_no_product_inhibition,A48,eda(t=step+60 s)/eda(WT) after fire 1->3 /h,3,3.046849864486325,PASS
+b_no_product_inhibition,A49,t90 of vda decline after fire 1->3 /h (h),9,4.7631000000000006,FAIL
+b_no_product_inhibition,A50,2*4/0.2,40,40.0,PASS
+b_no_product_inhibition,A51,ln2/k_hva (h),15,0.2009122262492595,FAIL
+b_no_product_inhibition,F7B_TG,Fig 7 abs peak with frozen s,3.1527777777777777,3.175834026076061,PASS
+b_no_product_inhibition,F7B_WT,Fig 7 abs peak with frozen s,2.736111111111111,2.7371221376107577,PASS
+b_no_product_inhibition,F7B_HET,Fig 7 abs peak with frozen s,2.138888888888889,2.1409381819464723,PASS
+b_no_product_inhibition,F7B_KO,Fig 7 abs peak with frozen s,0.5,0.48847301975156276,PASS
+b_no_product_inhibition,F7C_TG,Fig 7 abs peak with frozen s,0.12049180327868853,0.12215380103869664,PASS
+b_no_product_inhibition,F7C_WT,Fig 7 abs peak with frozen s,0.13852459016393442,0.13983818035713766,PASS
+b_no_product_inhibition,F7C_HET,Fig 7 abs peak with frozen s,0.15081967213114753,0.15147582814317828,PASS
+b_no_product_inhibition,F7C_KO,Fig 7 abs peak with frozen s,0.047540983606557376,0.07398877060647581,FAIL
+c_substrate_factor_fixed_WT,A01,bh2 at WT steady state (uM),41,40.855185981104135,PASS
+c_substrate_factor_fixed_WT,A02,bh4 at WT steady state (uM),319,319.14481401889554,PASS
+c_substrate_factor_fixed_WT,A03,tyr at WT steady state (uM),126,125.7027034226281,PASS
+c_substrate_factor_fixed_WT,A04,l-dopa at WT steady state (uM),0.36,0.35586098075014355,PASS
+c_substrate_factor_fixed_WT,A05,cda at WT steady state (uM),2.65,2.6469496086517754,PASS
+c_substrate_factor_fixed_WT,A06,vda at WT steady state (uM),81,80.96621304786852,PASS
+c_substrate_factor_fixed_WT,A07,eda at WT steady state (uM),0.002,0.00202368427936622,PASS
+c_substrate_factor_fixed_WT,A08,TH flux (uM/h),27.3,27.299192999284973,PASS
+c_substrate_factor_fixed_WT,A09,DRR net flux (uM/h),27.3,27.299192999275355,PASS
+c_substrate_factor_fixed_WT,A10,AADC flux (uM/h),27.3,27.299192999284788,PASS
+c_substrate_factor_fixed_WT,A11,V_TYRin at btyr 97 (uM/h),241,240.9937888198758,PASS
+c_substrate_factor_fixed_WT,A12,V_TYRin at btyr 97 (uM/h),244,240.9937888198758,FAIL
+c_substrate_factor_fixed_WT,A13,MAT net flux (uM/h),81,80.96621304788596,PASS
+c_substrate_factor_fixed_WT,A14,release fire*vda (uM/h),81,80.96621304786852,PASS
+c_substrate_factor_fixed_WT,A15,DAT flux (uM/h),80.1,80.13651613511969,PASS
+c_substrate_factor_fixed_WT,A16,cytosolic catabolism k_cda*cda (uM/h),26.5,26.469496086517754,PASS
+c_substrate_factor_fixed_WT,A17,removal k_rem*eda (uM/h),0.81,0.809473711746488,PASS
+c_substrate_factor_fixed_WT,A18,extracellular catabolism (uM/h),0.02,0.02022320100234656,PASS
+c_substrate_factor_fixed_WT,A19,% of tyrosine input to DA synthesis (TH/TYRin*100),10,11.327757919806393,FAIL
+c_substrate_factor_fixed_WT,A20,% of tyrosine input to net pool exchange,80,78.24021360017123,PASS
+c_substrate_factor_fixed_WT,A21,% of tyrosine input catabolized (k_tyr*tyr),10,10.432028479919136,PASS
+c_substrate_factor_fixed_WT,A22,tyrpool/tyr ratio,10,7.49999999997515,FAIL
+c_substrate_factor_fixed_WT,A23,% of cellular DA in vesicles vda/(vda+cda)*100,97,96.83429076887649,PASS
+c_substrate_factor_fixed_WT,A24,autoreceptor factor g_E at WT,1,1.0002774017481175,PASS
+c_substrate_factor_fixed_WT,A25,substrate factor g_T at WT,1,0.31361271323331436,FAIL
+c_substrate_factor_fixed_WT,A26,g_E as eda -> infinity,0.5,0.5,PASS
+c_substrate_factor_fixed_WT,A27,g_E as eda -> 0,5,5.0,PASS
+c_substrate_factor_fixed_WT,A28,V_TYRin vs literature 4 uM/min (uM/h),240,240.9937888198758,PASS
+c_substrate_factor_fixed_WT,A29,0.25*97 (uM),24.2,24.25,PASS
+c_substrate_factor_fixed_WT,A30,24-h mean blood tyrosine (uM) under meal windows,97,97.0,PASS
+c_substrate_factor_fixed_WT,A31,"min TH (uM/h), substrate factor fixed at WT value, meals, day 2",23.5,23.456825731381212,PASS
+c_substrate_factor_fixed_WT,A32,"max TH (uM/h), substrate factor fixed, meals, day 2",28,28.019891663694363,PASS
+c_substrate_factor_fixed_WT,A33,"min TH (uM/h), substrate inhibition on, meals, day 2",27,23.456825731381212,FAIL
+c_substrate_factor_fixed_WT,A34,"max TH (uM/h), substrate inhibition on, meals, day 2",28,28.019891663694363,PASS
+c_substrate_factor_fixed_WT,A35,eda(DAT 0)/eda(WT) steady state,10,14.16183581566901,FAIL
+c_substrate_factor_fixed_WT,A36,vda at DAT 0 (uM),11,11.747512744400133,FAIL
+c_substrate_factor_fixed_WT,A37,% increase of eda at DAT 0.5,50,46.99123951671134,PASS
+c_substrate_factor_fixed_WT,A38,% decline of vda at DAT 0.5,27,26.092054467355275,FAIL
+c_substrate_factor_fixed_WT,A39,"eda half-life after alpha-MT, WT (min)",160,159.56533888695088,PASS
+c_substrate_factor_fixed_WT,A40,"eda half-life after alpha-MT, DAT-/- (min)",37,36.94089661758737,PASS
+c_substrate_factor_fixed_WT,A41,"half-life of eda excess after 10x bolus, WT (s)",0.067,0.06704471149409642,PASS
+c_substrate_factor_fixed_WT,A42,"half-life of eda excess after 10x bolus, DAT-/- (s)",6,6.09739889668114,PASS
+c_substrate_factor_fixed_WT,A43,ratio of bolus half-lives DAT-/- : WT,90,90.94526265830889,PASS
+c_substrate_factor_fixed_WT,A44,vda DAT x1.5 (uM),98.9,98.29678231696947,FAIL
+c_substrate_factor_fixed_WT,A45,vda WT (uM),81,80.96621304786852,PASS
+c_substrate_factor_fixed_WT,A46,vda DAT x0.5 (uM),59,59.84046463926376,FAIL
+c_substrate_factor_fixed_WT,A47,vda DAT x0 (uM),11.4,11.747512744400133,FAIL
+c_substrate_factor_fixed_WT,A48,eda(t=step+60 s)/eda(WT) after fire 1->3 /h,3,3.046834676149707,PASS
+c_substrate_factor_fixed_WT,A49,t90 of vda decline after fire 1->3 /h (h),9,4.5715,FAIL
+c_substrate_factor_fixed_WT,A50,2*4/0.2,40,40.0,PASS
+c_substrate_factor_fixed_WT,A51,ln2/k_hva (h),15,0.2009122262492595,FAIL
+c_substrate_factor_fixed_WT,F7B_TG,Fig 7 abs peak with frozen s,3.1527777777777777,3.1502771264540446,PASS
+c_substrate_factor_fixed_WT,F7B_WT,Fig 7 abs peak with frozen s,2.736111111111111,2.7361111110889715,PASS
+c_substrate_factor_fixed_WT,F7B_HET,Fig 7 abs peak with frozen s,2.138888888888889,2.162114684814818,PASS
+c_substrate_factor_fixed_WT,F7B_KO,Fig 7 abs peak with frozen s,0.5,0.501827934070949,PASS
+c_substrate_factor_fixed_WT,F7C_TG,Fig 7 abs peak with frozen s,0.12049180327868853,0.12103244992759708,PASS
+c_substrate_factor_fixed_WT,F7C_WT,Fig 7 abs peak with frozen s,0.13852459016393442,0.13978001308888885,PASS
+c_substrate_factor_fixed_WT,F7C_HET,Fig 7 abs peak with frozen s,0.15081967213114753,0.15307876448141333,PASS
+c_substrate_factor_fixed_WT,F7C_KO,Fig 7 abs peak with frozen s,0.047540983606557376,0.07601171677005221,FAIL
+d_substrate_factor_1_prose,A01,bh2 at WT steady state (uM),41,83.20316071946293,FAIL
+d_substrate_factor_1_prose,A02,bh4 at WT steady state (uM),319,276.7968392805369,FAIL
+d_substrate_factor_1_prose,A03,tyr at WT steady state (uM),126,109.9169774370591,FAIL
+d_substrate_factor_1_prose,A04,l-dopa at WT steady state (uM),0.36,0.7075845571915719,FAIL
+d_substrate_factor_1_prose,A05,cda at WT steady state (uM),2.65,5.300053604734332,FAIL
+d_substrate_factor_1_prose,A06,vda at WT steady state (uM),81,110.29896330977863,FAIL
+d_substrate_factor_1_prose,A07,eda at WT steady state (uM),0.002,0.002766869824502103,FAIL
+d_substrate_factor_1_prose,A08,TH flux (uM/h),27.3,54.134927180293936,FAIL
+d_substrate_factor_1_prose,A09,DRR net flux (uM/h),27.3,54.134927180453445,FAIL
+d_substrate_factor_1_prose,A10,AADC flux (uM/h),27.3,54.13492718029425,FAIL
+d_substrate_factor_1_prose,A11,V_TYRin at btyr 97 (uM/h),241,240.9937888198758,PASS
+d_substrate_factor_1_prose,A12,V_TYRin at btyr 97 (uM/h),244,240.9937888198758,FAIL
+d_substrate_factor_1_prose,A13,MAT net flux (uM/h),81,110.29896330968677,FAIL
+d_substrate_factor_1_prose,A14,release fire*vda (uM/h),81,110.29896330977863,FAIL
+d_substrate_factor_1_prose,A15,DAT flux (uM/h),80.1,109.16457217678102,FAIL
+d_substrate_factor_1_prose,A16,cytosolic catabolism k_cda*cda (uM/h),26.5,53.00053604734332,FAIL
+d_substrate_factor_1_prose,A17,removal k_rem*eda (uM/h),0.81,1.1067479298008411,FAIL
+d_substrate_factor_1_prose,A18,extracellular catabolism (uM/h),0.02,0.027643203196761796,FAIL
+d_substrate_factor_1_prose,A19,% of tyrosine input to DA synthesis (TH/TYRin*100),10,22.46320431965805,FAIL
+d_substrate_factor_1_prose,A20,% of tyrosine input to net pool exchange,80,68.41481971794633,FAIL
+d_substrate_factor_1_prose,A21,% of tyrosine input catabolized (k_tyr*tyr),10,9.12197596256006,PASS
+d_substrate_factor_1_prose,A22,tyrpool/tyr ratio,10,7.5000000000458265,FAIL
+d_substrate_factor_1_prose,A23,% of cellular DA in vesicles vda/(vda+cda)*100,97,95.41513955204844,PASS
+d_substrate_factor_1_prose,A24,autoreceptor factor g_E at WT,1,0.6555022628375167,FAIL
+d_substrate_factor_1_prose,A25,substrate factor g_T at WT,1,1.0,PASS
+d_substrate_factor_1_prose,A26,g_E as eda -> infinity,0.5,0.5,PASS
+d_substrate_factor_1_prose,A27,g_E as eda -> 0,5,5.0,PASS
+d_substrate_factor_1_prose,A28,V_TYRin vs literature 4 uM/min (uM/h),240,240.9937888198758,PASS
+d_substrate_factor_1_prose,A29,0.25*97 (uM),24.2,24.25,PASS
+d_substrate_factor_1_prose,A30,24-h mean blood tyrosine (uM) under meal windows,97,97.0,PASS
+d_substrate_factor_1_prose,A31,"min TH (uM/h), substrate factor fixed at WT value, meals, day 2",23.5,41.65988100102607,FAIL
+d_substrate_factor_1_prose,A32,"max TH (uM/h), substrate factor fixed, meals, day 2",28,56.066503516647224,FAIL
+d_substrate_factor_1_prose,A33,"min TH (uM/h), substrate inhibition on, meals, day 2",27,41.65988100102607,FAIL
+d_substrate_factor_1_prose,A34,"max TH (uM/h), substrate inhibition on, meals, day 2",28,56.066503516647224,FAIL
+d_substrate_factor_1_prose,A35,eda(DAT 0)/eda(WT) steady state,10,30.72754044740108,FAIL
+d_substrate_factor_1_prose,A36,vda at DAT 0 (uM),11,34.834402665729506,FAIL
+d_substrate_factor_1_prose,A37,% increase of eda at DAT 0.5,50,81.78597859446096,FAIL
+d_substrate_factor_1_prose,A38,% decline of vda at DAT 0.5,27,9.165105916124505,FAIL
+d_substrate_factor_1_prose,A39,"eda half-life after alpha-MT, WT (min)",160,133.78105163528699,FAIL
+d_substrate_factor_1_prose,A40,"eda half-life after alpha-MT, DAT-/- (min)",37,36.50849300078408,PASS
+d_substrate_factor_1_prose,A41,"half-life of eda excess after 10x bolus, WT (s)",0.067,0.06901014940111569,FAIL
+d_substrate_factor_1_prose,A42,"half-life of eda excess after 10x bolus, DAT-/- (s)",6,6.115578098059743,PASS
+d_substrate_factor_1_prose,A43,ratio of bolus half-lives DAT-/- : WT,90,88.6185314932947,PASS
+d_substrate_factor_1_prose,A44,vda DAT x1.5 (uM),98.9,123.14223640577804,FAIL
+d_substrate_factor_1_prose,A45,vda WT (uM),81,110.29896330977863,FAIL
+d_substrate_factor_1_prose,A46,vda DAT x0.5 (uM),59,100.1899464980501,FAIL
+d_substrate_factor_1_prose,A47,vda DAT x0 (uM),11.4,34.834402665729506,FAIL
+d_substrate_factor_1_prose,A48,eda(t=step+60 s)/eda(WT) after fire 1->3 /h,3,3.060752777577551,PASS
+d_substrate_factor_1_prose,A49,t90 of vda decline after fire 1->3 /h (h),9,2.0683000000000002,FAIL
+d_substrate_factor_1_prose,A50,2*4/0.2,40,40.0,PASS
+d_substrate_factor_1_prose,A51,ln2/k_hva (h),15,0.2009122262492595,FAIL
+d_substrate_factor_1_prose,F7B_TG,Fig 7 abs peak with frozen s,3.1527777777777777,4.127036744923082,FAIL
+d_substrate_factor_1_prose,F7B_WT,Fig 7 abs peak with frozen s,2.736111111111111,3.895842328315272,FAIL
+d_substrate_factor_1_prose,F7B_HET,Fig 7 abs peak with frozen s,2.138888888888889,3.771097471370161,FAIL
+d_substrate_factor_1_prose,F7B_KO,Fig 7 abs peak with frozen s,0.5,1.4881804850076754,FAIL
+d_substrate_factor_1_prose,F7C_TG,Fig 7 abs peak with frozen s,0.12049180327868853,0.1668347555494694,FAIL
+d_substrate_factor_1_prose,F7C_WT,Fig 7 abs peak with frozen s,0.13852459016393442,0.21110141861991674,FAIL
+d_substrate_factor_1_prose,F7C_HET,Fig 7 abs peak with frozen s,0.15081967213114753,0.28211801606321096,FAIL
+d_substrate_factor_1_prose,F7C_KO,Fig 7 abs peak with frozen s,0.047540983606557376,0.22543496643452113,FAIL
+e_K_TH_bh4_13,A01,bh2 at WT steady state (uM),41,41.53620172575368,FAIL
+e_K_TH_bh4_13,A02,bh4 at WT steady state (uM),319,318.4637982742464,FAIL
+e_K_TH_bh4_13,A03,tyr at WT steady state (uM),126,125.374481459857,FAIL
+e_K_TH_bh4_13,A04,l-dopa at WT steady state (uM),0.36,0.36315486109705,PASS
+e_K_TH_bh4_13,A05,cda at WT steady state (uM),2.65,2.7018330412726392,FAIL
+e_K_TH_bh4_13,A06,vda at WT steady state (uM),81,81.84950887312023,FAIL
+e_K_TH_bh4_13,A07,eda at WT steady state (uM),0.002,0.0020459850508598803,PASS
+e_K_TH_bh4_13,A08,TH flux (uM/h),27.3,27.85717033957965,FAIL
+e_K_TH_bh4_13,A09,DRR net flux (uM/h),27.3,27.85717033957804,FAIL
+e_K_TH_bh4_13,A10,AADC flux (uM/h),27.3,27.85717033957902,FAIL
+e_K_TH_bh4_13,A11,V_TYRin at btyr 97 (uM/h),241,240.9937888198758,PASS
+e_K_TH_bh4_13,A12,V_TYRin at btyr 97 (uM/h),244,240.9937888198758,FAIL
+e_K_TH_bh4_13,A13,MAT net flux (uM/h),81,81.84950887317973,FAIL
+e_K_TH_bh4_13,A14,release fire*vda (uM/h),81,81.84950887312023,FAIL
+e_K_TH_bh4_13,A15,DAT flux (uM/h),80.1,81.01066894627404,FAIL
+e_K_TH_bh4_13,A16,cytosolic catabolism k_cda*cda (uM/h),26.5,27.018330412726392,FAIL
+e_K_TH_bh4_13,A17,removal k_rem*eda (uM/h),0.81,0.8183940203439521,FAIL
+e_K_TH_bh4_13,A18,extracellular catabolism (uM/h),0.02,0.020445906502247178,PASS
+e_K_TH_bh4_13,A19,% of tyrosine input to DA synthesis (TH/TYRin*100),10,11.559289754310111,FAIL
+e_K_TH_bh4_13,A20,% of tyrosine input to net pool exchange,80,78.03592080502085,PASS
+e_K_TH_bh4_13,A21,% of tyrosine input catabolized (k_tyr*tyr),10,10.404789440740709,PASS
+e_K_TH_bh4_13,A22,tyrpool/tyr ratio,10,7.500000000017123,FAIL
+e_K_TH_bh4_13,A23,% of cellular DA in vesicles vda/(vda+cda)*100,97,96.80450601953993,PASS
+e_K_TH_bh4_13,A24,autoreceptor factor g_E at WT,1,0.9811139143273873,PASS
+e_K_TH_bh4_13,A25,substrate factor g_T at WT,1,0.3139734132556062,FAIL
+e_K_TH_bh4_13,A26,g_E as eda -> infinity,0.5,0.5,PASS
+e_K_TH_bh4_13,A27,g_E as eda -> 0,5,5.0,PASS
+e_K_TH_bh4_13,A28,V_TYRin vs literature 4 uM/min (uM/h),240,240.9937888198758,PASS
+e_K_TH_bh4_13,A29,0.25*97 (uM),24.2,24.25,PASS
+e_K_TH_bh4_13,A30,24-h mean blood tyrosine (uM) under meal windows,97,97.0,PASS
+e_K_TH_bh4_13,A31,"min TH (uM/h), substrate factor fixed at WT value, meals, day 2",23.5,24.146544580401457,FAIL
+e_K_TH_bh4_13,A32,"max TH (uM/h), substrate factor fixed, meals, day 2",28,28.528992066025342,FAIL
+e_K_TH_bh4_13,A33,"min TH (uM/h), substrate inhibition on, meals, day 2",27,27.42178392741271,PASS
+e_K_TH_bh4_13,A34,"max TH (uM/h), substrate inhibition on, meals, day 2",28,28.666136578779607,FAIL
+e_K_TH_bh4_13,A35,eda(DAT 0)/eda(WT) steady state,10,14.120400910128104,FAIL
+e_K_TH_bh4_13,A36,vda at DAT 0 (uM),11,11.842197366073954,FAIL
+e_K_TH_bh4_13,A37,% increase of eda at DAT 0.5,50,46.4268914998413,PASS
+e_K_TH_bh4_13,A38,% decline of vda at DAT 0.5,27,26.37531287984467,FAIL
+e_K_TH_bh4_13,A39,"eda half-life after alpha-MT, WT (min)",160,158.78103161906145,FAIL
+e_K_TH_bh4_13,A40,"eda half-life after alpha-MT, DAT-/- (min)",37,36.93923688576087,PASS
+e_K_TH_bh4_13,A41,"half-life of eda excess after 10x bolus, WT (s)",0.067,0.06710352370058296,PASS
+e_K_TH_bh4_13,A42,"half-life of eda excess after 10x bolus, DAT-/- (s)",6,6.097483259305466,PASS
+e_K_TH_bh4_13,A43,ratio of bolus half-lives DAT-/- : WT,90,90.86681180130775,PASS
+e_K_TH_bh4_13,A44,vda DAT x1.5 (uM),98.9,99.90899307898765,FAIL
+e_K_TH_bh4_13,A45,vda WT (uM),81,81.84950887312023,FAIL
+e_K_TH_bh4_13,A46,vda DAT x0.5 (uM),59,60.261444817218546,FAIL
+e_K_TH_bh4_13,A47,vda DAT x0 (uM),11.4,11.842197366073954,FAIL
+e_K_TH_bh4_13,A48,eda(t=step+60 s)/eda(WT) after fire 1->3 /h,3,3.0473717188862666,PASS
+e_K_TH_bh4_13,A49,t90 of vda decline after fire 1->3 /h (h),9,4.7412,FAIL
+e_K_TH_bh4_13,A50,2*4/0.2,40,40.0,PASS
+e_K_TH_bh4_13,A51,ln2/k_hva (h),15,0.2009122262492595,FAIL
+e_K_TH_bh4_13,F7B_TG,Fig 7 abs peak with frozen s,3.1527777777777777,3.2133105865319416,PASS
+e_K_TH_bh4_13,F7B_WT,Fig 7 abs peak with frozen s,2.736111111111111,2.7708177958699416,PASS
+e_K_TH_bh4_13,F7B_HET,Fig 7 abs peak with frozen s,2.138888888888889,2.1787863660528433,PASS
+e_K_TH_bh4_13,F7B_KO,Fig 7 abs peak with frozen s,0.5,0.5058728651357233,PASS
+e_K_TH_bh4_13,F7C_TG,Fig 7 abs peak with frozen s,0.12049180327868853,0.1238056097393007,PASS
+e_K_TH_bh4_13,F7C_WT,Fig 7 abs peak with frozen s,0.13852459016393442,0.14178096077255523,PASS
+e_K_TH_bh4_13,F7C_HET,Fig 7 abs peak with frozen s,0.15081967213114753,0.15434271366296742,PASS
+e_K_TH_bh4_13,F7C_KO,Fig 7 abs peak with frozen s,0.047540983606557376,0.07662442684310783,FAIL
+f_NADPH_NADP_50_50,A01,bh2 at WT steady state (uM),41,233.17981133509565,FAIL
+f_NADPH_NADP_50_50,A02,bh4 at WT steady state (uM),319,126.82018866490424,FAIL
+f_NADPH_NADP_50_50,A03,tyr at WT steady state (uM),126,126.27412433622523,PASS
+f_NADPH_NADP_50_50,A04,l-dopa at WT steady state (uM),0.36,0.343164582904963,FAIL
+f_NADPH_NADP_50_50,A05,cda at WT steady state (uM),2.65,2.5514417225309494,FAIL
+f_NADPH_NADP_50_50,A06,vda at WT steady state (uM),81,79.38746489296803,FAIL
+f_NADPH_NADP_50_50,A07,eda at WT steady state (uM),0.002,0.0019838373976655064,PASS
+f_NADPH_NADP_50_50,A08,TH flux (uM/h),27.3,26.32777744832898,FAIL
+f_NADPH_NADP_50_50,A09,DRR net flux (uM/h),27.3,26.32777744876213,FAIL
+f_NADPH_NADP_50_50,A10,AADC flux (uM/h),27.3,26.327777448328916,FAIL
+f_NADPH_NADP_50_50,A11,V_TYRin at btyr 97 (uM/h),241,240.9937888198758,PASS
+f_NADPH_NADP_50_50,A12,V_TYRin at btyr 97 (uM/h),244,240.9937888198758,FAIL
+f_NADPH_NADP_50_50,A13,MAT net flux (uM/h),81,79.38746489297773,FAIL
+f_NADPH_NADP_50_50,A14,release fire*vda (uM/h),81,79.38746489296803,FAIL
+f_NADPH_NADP_50_50,A15,DAT flux (uM/h),80.1,78.57410466995852,FAIL
+f_NADPH_NADP_50_50,A16,cytosolic catabolism k_cda*cda (uM/h),26.5,25.514417225309494,FAIL
+f_NADPH_NADP_50_50,A17,removal k_rem*eda (uM/h),0.81,0.7935349590662025,FAIL
+f_NADPH_NADP_50_50,A18,extracellular catabolism (uM/h),0.02,0.019825263943311952,PASS
+f_NADPH_NADP_50_50,A19,% of tyrosine input to DA synthesis (TH/TYRin*100),10,10.9246705391262,PASS
+f_NADPH_NADP_50_50,A20,% of tyrosine input to net pool exchange,80,78.59587893606539,PASS
+f_NADPH_NADP_50_50,A21,% of tyrosine input catabolized (k_tyr*tyr),10,10.479450524810444,PASS
+f_NADPH_NADP_50_50,A22,tyrpool/tyr ratio,10,7.500000000000411,FAIL
+f_NADPH_NADP_50_50,A23,% of cellular DA in vesicles vda/(vda+cda)*100,97,96.88616576920695,PASS
+f_NADPH_NADP_50_50,A24,autoreceptor factor g_E at WT,1,1.0367578034857199,PASS
+f_NADPH_NADP_50_50,A25,substrate factor g_T at WT,1,0.3129867228054673,FAIL
+f_NADPH_NADP_50_50,A26,g_E as eda -> infinity,0.5,0.5,PASS
+f_NADPH_NADP_50_50,A27,g_E as eda -> 0,5,5.0,PASS
+f_NADPH_NADP_50_50,A28,V_TYRin vs literature 4 uM/min (uM/h),240,240.9937888198758,PASS
+f_NADPH_NADP_50_50,A29,0.25*97 (uM),24.2,24.25,PASS
+f_NADPH_NADP_50_50,A30,24-h mean blood tyrosine (uM) under meal windows,97,97.0,PASS
+f_NADPH_NADP_50_50,A31,"min TH (uM/h), substrate factor fixed at WT value, meals, day 2",23.5,22.569597506304316,FAIL
+f_NADPH_NADP_50_50,A32,"max TH (uM/h), substrate factor fixed, meals, day 2",28,27.212967126637082,FAIL
+f_NADPH_NADP_50_50,A33,"min TH (uM/h), substrate inhibition on, meals, day 2",27,25.356386836681292,FAIL
+f_NADPH_NADP_50_50,A34,"max TH (uM/h), substrate inhibition on, meals, day 2",28,27.00340208725557,FAIL
+f_NADPH_NADP_50_50,A35,eda(DAT 0)/eda(WT) steady state,10,13.814170358663459,FAIL
+f_NADPH_NADP_50_50,A36,vda at DAT 0 (uM),11,11.233596990851996,PASS
+f_NADPH_NADP_50_50,A37,% increase of eda at DAT 0.5,50,46.95599572753939,PASS
+f_NADPH_NADP_50_50,A38,% decline of vda at DAT 0.5,27,26.103060454603632,FAIL
+f_NADPH_NADP_50_50,A39,"eda half-life after alpha-MT, WT (min)",160,160.96794172087007,FAIL
+f_NADPH_NADP_50_50,A40,"eda half-life after alpha-MT, DAT-/- (min)",37,36.94988980281457,PASS
+f_NADPH_NADP_50_50,A41,"half-life of eda excess after 10x bolus, WT (s)",0.067,0.06693965137753233,PASS
+f_NADPH_NADP_50_50,A42,"half-life of eda excess after 10x bolus, DAT-/- (s)",6,6.096939404331525,PASS
+f_NADPH_NADP_50_50,A43,ratio of bolus half-lives DAT-/- : WT,90,91.08113470662481,PASS
+f_NADPH_NADP_50_50,A44,vda DAT x1.5 (uM),98.9,92.40060629132505,FAIL
+f_NADPH_NADP_50_50,A45,vda WT (uM),81,79.38746489296803,FAIL
+f_NADPH_NADP_50_50,A46,vda DAT x0.5 (uM),59,58.66490693857935,PASS
+f_NADPH_NADP_50_50,A47,vda DAT x0 (uM),11.4,11.233596990851996,FAIL
+f_NADPH_NADP_50_50,A48,eda(t=step+60 s)/eda(WT) after fire 1->3 /h,3,3.0458622478158177,PASS
+f_NADPH_NADP_50_50,A49,t90 of vda decline after fire 1->3 /h (h),9,4.3339,FAIL
+f_NADPH_NADP_50_50,A50,2*4/0.2,40,40.0,PASS
+f_NADPH_NADP_50_50,A51,ln2/k_hva (h),15,0.2009122262492595,FAIL
+f_NADPH_NADP_50_50,F7B_TG,Fig 7 abs peak with frozen s,3.1527777777777777,2.9202837704477433,FAIL
+f_NADPH_NADP_50_50,F7B_WT,Fig 7 abs peak with frozen s,2.736111111111111,2.6741230547061825,PASS
+f_NADPH_NADP_50_50,F7B_HET,Fig 7 abs peak with frozen s,2.138888888888889,2.115580313634075,PASS
+f_NADPH_NADP_50_50,F7B_KO,Fig 7 abs peak with frozen s,0.5,0.4798734855385017,PASS
+f_NADPH_NADP_50_50,F7C_TG,Fig 7 abs peak with frozen s,0.12049180327868853,0.11112608113053743,FAIL
+f_NADPH_NADP_50_50,F7C_WT,Fig 7 abs peak with frozen s,0.13852459016393442,0.13622763221708953,PASS
+f_NADPH_NADP_50_50,F7C_HET,Fig 7 abs peak with frozen s,0.15081967213114753,0.14956014877181859,PASS
+f_NADPH_NADP_50_50,F7C_KO,Fig 7 abs peak with frozen s,0.047540983606557376,0.07268615194126328,FAIL
+g_no_extracellular_catabolism,A01,bh2 at WT steady state (uM),41,40.83554865695244,PASS
+g_no_extracellular_catabolism,A02,bh4 at WT steady state (uM),319,319.1644513430467,PASS
+g_no_extracellular_catabolism,A03,tyr at WT steady state (uM),126,125.71221474941737,PASS
+g_no_extracellular_catabolism,A04,l-dopa at WT steady state (uM),0.36,0.355649628489803,PASS
+g_no_extracellular_catabolism,A05,cda at WT steady state (uM),2.65,2.647328361488624,PASS
+g_no_extracellular_catabolism,A06,vda at WT steady state (uM),81,80.97236754058693,PASS
+g_no_extracellular_catabolism,A07,eda at WT steady state (uM),0.002,0.0020243503403698645,PASS
+g_no_extracellular_catabolism,A08,TH flux (uM/h),27.3,27.283023751053115,PASS
+g_no_extracellular_catabolism,A09,DRR net flux (uM/h),27.3,27.283023751041725,PASS
+g_no_extracellular_catabolism,A10,AADC flux (uM/h),27.3,27.283023751052998,PASS
+g_no_extracellular_catabolism,A11,V_TYRin at btyr 97 (uM/h),241,240.9937888198758,PASS
+g_no_extracellular_catabolism,A12,V_TYRin at btyr 97 (uM/h),244,240.9937888198758,FAIL
+g_no_extracellular_catabolism,A13,MAT net flux (uM/h),81,80.97236754060486,PASS
+g_no_extracellular_catabolism,A14,release fire*vda (uM/h),81,80.97236754058693,PASS
+g_no_extracellular_catabolism,A15,DAT flux (uM/h),80.1,80.16262740443898,FAIL
+g_no_extracellular_catabolism,A16,cytosolic catabolism k_cda*cda (uM/h),26.5,26.47328361488624,PASS
+g_no_extracellular_catabolism,A17,removal k_rem*eda (uM/h),0.81,0.8097401361479458,PASS
+g_no_extracellular_catabolism,A18,extracellular catabolism (uM/h),0.02,0.0,FAIL
+g_no_extracellular_catabolism,A19,% of tyrosine input to DA synthesis (TH/TYRin*100),10,11.321048515256576,FAIL
+g_no_extracellular_catabolism,A20,% of tyrosine input to net pool exchange,80,78.24613366300927,PASS
+g_no_extracellular_catabolism,A21,% of tyrosine input catabolized (k_tyr*tyr),10,10.43281782198773,PASS
+g_no_extracellular_catabolism,A22,tyrpool/tyr ratio,10,7.500000000060664,FAIL
+g_no_extracellular_catabolism,A23,% of cellular DA in vesicles vda/(vda+cda)*100,97,96.8340851602847,PASS
+g_no_extracellular_catabolism,A24,autoreceptor factor g_E at WT,1,0.9996923884504709,PASS
+g_no_extracellular_catabolism,A25,substrate factor g_T at WT,1,0.31360227310751587,FAIL
+g_no_extracellular_catabolism,A26,g_E as eda -> infinity,0.5,0.5,PASS
+g_no_extracellular_catabolism,A27,g_E as eda -> 0,5,5.0,PASS
+g_no_extracellular_catabolism,A28,V_TYRin vs literature 4 uM/min (uM/h),240,240.9937888198758,PASS
+g_no_extracellular_catabolism,A29,0.25*97 (uM),24.2,24.25,PASS
+g_no_extracellular_catabolism,A30,24-h mean blood tyrosine (uM) under meal windows,97,97.0,PASS
+g_no_extracellular_catabolism,A31,"min TH (uM/h), substrate factor fixed at WT value, meals, day 2",23.5,23.44213708360325,FAIL
+g_no_extracellular_catabolism,A32,"max TH (uM/h), substrate factor fixed, meals, day 2",28,28.003533699277813,PASS
+g_no_extracellular_catabolism,A33,"min TH (uM/h), substrate inhibition on, meals, day 2",27,26.704460802913385,PASS
+g_no_extracellular_catabolism,A34,"max TH (uM/h), substrate inhibition on, meals, day 2",28,28.014005001770037,PASS
+g_no_extracellular_catabolism,A35,eda(DAT 0)/eda(WT) steady state,10,14.120451134487224,FAIL
+g_no_extracellular_catabolism,A36,vda at DAT 0 (uM),11,11.43389602411008,PASS
+g_no_extracellular_catabolism,A37,% increase of eda at DAT 0.5,50,45.728026736338045,PASS
+g_no_extracellular_catabolism,A38,% decline of vda at DAT 0.5,27,26.73635538161684,PASS
+g_no_extracellular_catabolism,A39,"eda half-life after alpha-MT, WT (min)",160,159.70399957209105,PASS
+g_no_extracellular_catabolism,A40,"eda half-life after alpha-MT, DAT-/- (min)",37,36.95584070903258,PASS
+g_no_extracellular_catabolism,A41,"half-life of eda excess after 10x bolus, WT (s)",0.067,0.06706438679792079,PASS
+g_no_extracellular_catabolism,A42,"half-life of eda excess after 10x bolus, DAT-/- (s)",6,6.238324614193119,PASS
+g_no_extracellular_catabolism,A43,ratio of bolus half-lives DAT-/- : WT,90,93.01993072702675,PASS
+g_no_extracellular_catabolism,A44,vda DAT x1.5 (uM),98.9,98.90797990722619,PASS
+g_no_extracellular_catabolism,A45,vda WT (uM),81,80.97236754058693,PASS
+g_no_extracellular_catabolism,A46,vda DAT x0.5 (uM),59,59.32330759402665,PASS
+g_no_extracellular_catabolism,A47,vda DAT x0 (uM),11.4,11.43389602411008,PASS
+g_no_extracellular_catabolism,A48,eda(t=step+60 s)/eda(WT) after fire 1->3 /h,3,3.0468936852146915,PASS
+g_no_extracellular_catabolism,A49,t90 of vda decline after fire 1->3 /h (h),9,4.768400000000001,FAIL
+g_no_extracellular_catabolism,A50,2*4/0.2,40,40.0,PASS
+g_no_extracellular_catabolism,A51,ln2/k_hva (h),15,0.2009122262492595,FAIL
+g_no_extracellular_catabolism,F7B_TG,Fig 7 abs peak with frozen s,3.1527777777777777,3.174961932502283,PASS
+g_no_extracellular_catabolism,F7B_WT,Fig 7 abs peak with frozen s,2.736111111111111,2.7370771592536993,PASS
+g_no_extracellular_catabolism,F7B_HET,Fig 7 abs peak with frozen s,2.138888888888889,2.142254519440742,PASS
+g_no_extracellular_catabolism,F7B_KO,Fig 7 abs peak with frozen s,0.5,0.4892924876837973,PASS
+g_no_extracellular_catabolism,F7C_TG,Fig 7 abs peak with frozen s,0.12049180327868853,0.12211466661233535,PASS
+g_no_extracellular_catabolism,F7C_WT,Fig 7 abs peak with frozen s,0.13852459016393442,0.13983970681052665,PASS
+g_no_extracellular_catabolism,F7C_HET,Fig 7 abs peak with frozen s,0.15081967213114753,0.15158545874534202,PASS
+g_no_extracellular_catabolism,F7C_KO,Fig 7 abs peak with frozen s,0.047540983606557376,0.07469178423276593,FAIL
+h_linear_DAT_same_slope,A01,bh2 at WT steady state (uM),41,41.15483078736708,PASS
+h_linear_DAT_same_slope,A02,bh4 at WT steady state (uM),319,318.84516921263264,PASS
+h_linear_DAT_same_slope,A03,tyr at WT steady state (uM),126,125.55789789573359,PASS
+h_linear_DAT_same_slope,A04,l-dopa at WT steady state (uM),0.36,0.3590788067736733,PASS
+h_linear_DAT_same_slope,A05,cda at WT steady state (uM),2.65,2.6719783825592716,FAIL
+h_linear_DAT_same_slope,A06,vda at WT steady state (uM),81,81.3711472090489,PASS
+h_linear_DAT_same_slope,A07,eda at WT steady state (uM),0.002,0.0020136392199451227,PASS
+h_linear_DAT_same_slope,A08,TH flux (uM/h),27.3,27.545362399033802,FAIL
+h_linear_DAT_same_slope,A09,DRR net flux (uM/h),27.3,27.545362399031927,FAIL
+h_linear_DAT_same_slope,A10,AADC flux (uM/h),27.3,27.545362399033383,FAIL
+h_linear_DAT_same_slope,A11,V_TYRin at btyr 97 (uM/h),241,240.9937888198758,PASS
+h_linear_DAT_same_slope,A12,V_TYRin at btyr 97 (uM/h),244,240.9937888198758,FAIL
+h_linear_DAT_same_slope,A13,MAT net flux (uM/h),81,81.37114720905674,PASS
+h_linear_DAT_same_slope,A14,release fire*vda (uM/h),81,81.3711472090489,PASS
+h_linear_DAT_same_slope,A15,DAT flux (uM/h),80.1,80.54556863561518,FAIL
+h_linear_DAT_same_slope,A16,cytosolic catabolism k_cda*cda (uM/h),26.5,26.719783825592714,FAIL
+h_linear_DAT_same_slope,A17,removal k_rem*eda (uM/h),0.81,0.8054556879780491,PASS
+h_linear_DAT_same_slope,A18,extracellular catabolism (uM/h),0.02,0.020122885455660565,PASS
+h_linear_DAT_same_slope,A19,% of tyrosine input to DA synthesis (TH/TYRin*100),10,11.42990553155784,FAIL
+h_linear_DAT_same_slope,A20,% of tyrosine input to net pool exchange,80,78.15008335450807,PASS
+h_linear_DAT_same_slope,A21,% of tyrosine input catabolized (k_tyr*tyr),10,10.420011114027375,PASS
+h_linear_DAT_same_slope,A22,tyrpool/tyr ratio,10,7.500000000022303,FAIL
+h_linear_DAT_same_slope,A23,% of cellular DA in vesicles vda/(vda+cda)*100,97,96.82070560352165,PASS
+h_linear_DAT_same_slope,A24,autoreceptor factor g_E at WT,1,1.0091968478265914,PASS
+h_linear_DAT_same_slope,A25,substrate factor g_T at WT,1,0.31377174527568436,FAIL
+h_linear_DAT_same_slope,A26,g_E as eda -> infinity,0.5,0.5,PASS
+h_linear_DAT_same_slope,A27,g_E as eda -> 0,5,5.0,PASS
+h_linear_DAT_same_slope,A28,V_TYRin vs literature 4 uM/min (uM/h),240,240.9937888198758,PASS
+h_linear_DAT_same_slope,A29,0.25*97 (uM),24.2,24.25,PASS
+h_linear_DAT_same_slope,A30,24-h mean blood tyrosine (uM) under meal windows,97,97.0,PASS
+h_linear_DAT_same_slope,A31,"min TH (uM/h), substrate factor fixed at WT value, meals, day 2",23.5,23.646908020740103,FAIL
+h_linear_DAT_same_slope,A32,"max TH (uM/h), substrate factor fixed, meals, day 2",28,28.273183068404535,PASS
+h_linear_DAT_same_slope,A33,"min TH (uM/h), substrate inhibition on, meals, day 2",27,26.948864693844893,PASS
+h_linear_DAT_same_slope,A34,"max TH (uM/h), substrate inhibition on, meals, day 2",28,28.283078914132634,PASS
+h_linear_DAT_same_slope,A35,eda(DAT 0)/eda(WT) steady state,10,13.852481286139906,FAIL
+h_linear_DAT_same_slope,A36,vda at DAT 0 (uM),11,11.433929167923377,PASS
+h_linear_DAT_same_slope,A37,% increase of eda at DAT 0.5,50,45.03829865047943,PASS
+h_linear_DAT_same_slope,A38,% decline of vda at DAT 0.5,27,26.745093945714526,PASS
+h_linear_DAT_same_slope,A39,"eda half-life after alpha-MT, WT (min)",160,160.55520291845218,FAIL
+h_linear_DAT_same_slope,A40,"eda half-life after alpha-MT, DAT-/- (min)",37,36.94638720939448,PASS
+h_linear_DAT_same_slope,A41,"half-life of eda excess after 10x bolus, WT (s)",0.067,0.0617503959506162,FAIL
+h_linear_DAT_same_slope,A42,"half-life of eda excess after 10x bolus, DAT-/- (s)",6,6.097118843738173,PASS
+h_linear_DAT_same_slope,A43,ratio of bolus half-lives DAT-/- : WT,90,98.73813357592455,PASS
+h_linear_DAT_same_slope,A44,vda DAT x1.5 (uM),98.9,99.29291221551568,FAIL
+h_linear_DAT_same_slope,A45,vda WT (uM),81,81.3711472090489,PASS
+h_linear_DAT_same_slope,A46,vda DAT x0.5 (uM),59,59.608357443283104,FAIL
+h_linear_DAT_same_slope,A47,vda DAT x0 (uM),11.4,11.433929167923377,PASS
+h_linear_DAT_same_slope,A48,eda(t=step+60 s)/eda(WT) after fire 1->3 /h,3,2.9861768503152017,PASS
+h_linear_DAT_same_slope,A49,t90 of vda decline after fire 1->3 /h (h),9,4.7342,FAIL
+h_linear_DAT_same_slope,A50,2*4/0.2,40,40.0,PASS
+h_linear_DAT_same_slope,A51,ln2/k_hva (h),15,0.2009122262492595,FAIL
+h_linear_DAT_same_slope,F7B_TG,Fig 7 abs peak with frozen s,3.1527777777777777,0.794559867141683,FAIL
+h_linear_DAT_same_slope,F7B_WT,Fig 7 abs peak with frozen s,2.736111111111111,0.9487439035630458,FAIL
+h_linear_DAT_same_slope,F7B_HET,Fig 7 abs peak with frozen s,2.138888888888889,1.1705113145875996,FAIL
+h_linear_DAT_same_slope,F7B_KO,Fig 7 abs peak with frozen s,0.5,0.4884316525490461,PASS
+h_linear_DAT_same_slope,F7C_TG,Fig 7 abs peak with frozen s,0.12049180327868853,0.08188636131596568,FAIL
+h_linear_DAT_same_slope,F7C_WT,Fig 7 abs peak with frozen s,0.13852459016393442,0.09758025528221771,FAIL
+h_linear_DAT_same_slope,F7C_HET,Fig 7 abs peak with frozen s,0.15081967213114753,0.12032449575684219,FAIL
+h_linear_DAT_same_slope,F7C_KO,Fig 7 abs peak with frozen s,0.047540983606557376,0.07398250448439676,FAIL

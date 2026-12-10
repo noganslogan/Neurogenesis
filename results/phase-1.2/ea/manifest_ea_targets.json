@@ -1,11 +1,11 @@
 {
  "experiment": "ea_targets",
- "utc": "2026-12-10T14:21:41+00:00",
+ "utc": "2026-12-10T14:29:44+00:00",
  "python": "3.13.18",
  "numpy": "2.3.5",
  "scipy": "1.17.0",
- "git_head": "2cc0219d9a8d073809414411d3233401a4ad621c",
- "protocol_commit": "2cc0219d9a8d073809414411d3233401a4ad621c",
+ "git_head": "e13fb1392cf0b96d90a6aba80842a22b124ea670",
+ "protocol_commit": "e13fb1392cf0b96d90a6aba80842a22b124ea670",
  "model_identical_to_v0_3_0": true,
  "command": "python /home/claude/neurogenesis/experiments/phase12/ea_targets.py"
 }

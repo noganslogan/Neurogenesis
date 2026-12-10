@@ -1,0 +1,149 @@
+H0 printed protocol (no fit) theta=1.000000 held-out pass 2/11 rms_log 0.5793 {'B': np.True_, 'C': np.False_, 'D': np.False_}
+H1 release amplitude s theta=0.558939 held-out pass 6/11 rms_log 0.4193 {'B': np.True_, 'C': np.True_, 'D': np.False_}
+H2 pulse width w theta=0.509034 held-out pass 2/11 rms_log 0.4760 {'B': np.True_, 'C': np.False_, 'D': np.False_}
+H3 read-out gain g theta=0.528461 held-out pass 3/11 rms_log 0.4467 {'B': np.True_, 'C': np.False_, 'D': np.False_}
+H4 extracellular volume Ve theta=2.714542 held-out pass 2/11 rms_log 0.6403 {'B': np.False_, 'C': np.True_, 'D': np.False_}
+H5 DAT Km theta=2.041403 held-out pass 1/11 rms_log 0.6161 {'B': np.True_, 'C': np.False_, 'D': np.False_}
+leave-one-in fit on B TG s=0.55579
+leave-one-in fit on B WT s=0.55894
+leave-one-in fit on B HET s=0.55860
+leave-one-in fit on B KO s=0.57326
+leave-one-in fit on C TG s=0.55369
+leave-one-in fit on C WT s=0.55508
+leave-one-in fit on C HET s=0.55701
+leave-one-in fit on C KO s=0.24437
+leave-one-in fit on D TG s=1.03823
+leave-one-in fit on D WT s=1.10620
+leave-one-in fit on D HET s=1.19216
+leave-one-in fit on D KO s=0.99172
+{
+ "hypotheses": {
+  "H0": {
+   "name": "printed protocol (no fit)",
+   "theta": 1.0,
+   "heldout_pass": 2,
+   "heldout_n": 11,
+   "rms_log": 0.5793283363508204,
+   "orderings": {
+    "B": 1.0,
+    "C": 0.0,
+    "D": 0.0
+   }
+  },
+  "H1": {
+   "name": "release amplitude s",
+   "theta": 0.5589387850940006,
+   "heldout_pass": 6,
+   "heldout_n": 11,
+   "rms_log": 0.419288229573672,
+   "orderings": {
+    "B": 1.0,
+    "C": 1.0,
+    "D": 0.0
+   },
+   "verdict": "DISFAVOURED"
+  },
+  "H2": {
+   "name": "pulse width w",
+   "theta": 0.509033778896388,
+   "heldout_pass": 2,
+   "heldout_n": 11,
+   "rms_log": 0.4760385615879048,
+   "orderings": {
+    "B": 1.0,
+    "C": 0.0,
+    "D": 0.0
+   },
+   "verdict": "DISFAVOURED"
+  },
+  "H3": {
+   "name": "read-out gain g",
+   "theta": 0.5284613379788203,
+   "heldout_pass": 3,
+   "heldout_n": 11,
+   "rms_log": 0.44665359936263405,
+   "orderings": {
+    "B": 1.0,
+    "C": 0.0,
+    "D": 0.0
+   },
+   "verdict": "DISFAVOURED"
+  },
+  "H4": {
+   "name": "extracellular volume Ve",
+   "theta": 2.7145419039412455,
+   "heldout_pass": 2,
+   "heldout_n": 11,
+   "rms_log": 0.6403319316124431,
+   "orderings": {
+    "B": 0.0,
+    "C": 1.0,
+    "D": 0.0
+   },
+   "verdict": "DISFAVOURED"
+  },
+  "H5": {
+   "name": "DAT Km",
+   "theta": 2.04140321187003,
+   "heldout_pass": 1,
+   "heldout_n": 11,
+   "rms_log": 0.6160594137004077,
+   "orderings": {
+    "B": 1.0,
+    "C": 0.0,
+    "D": 0.0
+   },
+   "verdict": "DISFAVOURED"
+  }
+ },
+ "EB": {
+  "s": 0.5589387850940006,
+  "heldout_pass": 6,
+  "orderings": {
+   "B": 1.0,
+   "C": 1.0,
+   "D": 0.0
+  },
+  "claim_all_peaks_accepted": false,
+  "leave_one_in_cv_nonKO": 0.37817390175237425,
+  "stability_criterion_cv_lt_5pct": false,
+  "D_secondary_convention_peaks": {
+   "TG": 3.516472372863641,
+   "WT": 2.9769759235848117,
+   "HET": 2.2693179961132297,
+   "KO": 0.4884316525490461
+  }
+ },
+ "EF": {
+  "k_geometric_mean_decay": 8.881344484184526,
+  "n_within_30pct_of_k": 4,
+  "HT10": false,
+  "HT1": false,
+  "n_within_30pct_of_10": 6,
+  "n_within_30pct_of_1": 0
+ }
+}
+timing B TG  printed  rise 3.09/0.3000s=10.3  decay 5.89/0.8363s=7.05
+timing B TG  s-scaled rise 3.09/0.3000s=10.3  decay 5.89/0.4802s=12.28
+timing B WT  printed  rise 3.37/0.3000s=11.2  decay 7.30/1.0270s=7.11
+timing B WT  s-scaled rise 3.37/0.3000s=11.2  decay 7.30/0.6149s=11.87
+timing B HET printed  rise 3.09/0.3000s=10.3  decay 9.82/1.4558s=6.75
+timing B HET s-scaled rise 3.09/0.3000s=10.3  decay 9.82/0.9321s=10.54
+timing B KO  printed  rise 3.65/0.3000s=12.2  decay 60.35/6.0971s=9.90
+timing B KO  s-scaled rise 3.65/0.3000s=12.2  decay 60.35/6.0971s=9.90
+timing C TG  printed  rise 2.78/0.3000s=9.3  decay 1.77/0.0842s=21.05
+timing C TG  s-scaled rise 2.78/0.3000s=9.3  decay 1.77/0.0599s=29.57
+timing C WT  printed  rise 3.04/0.3000s=10.1  decay 1.52/0.1300s=11.69
+timing C WT  s-scaled rise 3.04/0.3000s=10.1  decay 1.52/0.0937s=16.20
+timing C HET printed  rise 3.29/0.3000s=11.0  decay 2.78/0.2532s=11.00
+timing C HET s-scaled rise 3.29/0.3000s=11.0  decay 2.78/0.1906s=14.61
+timing C KO  printed  rise 4.05/0.3000s=13.5  decay 60.76/6.0971s=9.97
+timing C KO  s-scaled rise 4.05/0.3000s=13.5  decay 60.76/6.0971s=9.97
+timing D TG  printed  rise 2.77/0.3000s=9.2  decay 1.76/0.6868s=2.57
+timing D TG  s-scaled rise 2.77/0.3000s=9.2  decay 1.76/0.5248s=3.36
+timing D WT  printed  rise 3.03/0.3000s=10.1  decay 2.02/0.9643s=2.09
+timing D WT  s-scaled rise 3.03/0.3000s=10.1  decay 2.02/0.7529s=2.68
+timing D HET printed  rise 3.28/0.3000s=10.9  decay 3.28/1.5912s=2.06
+timing D HET s-scaled rise 3.28/0.3000s=10.9  decay 3.28/1.3004s=2.52
+timing D KO  printed  rise 4.03/0.3000s=13.4  decay 61.01/6.0971s=10.01
+timing D KO  s-scaled rise 4.03/0.3000s=13.4  decay 61.01/6.0971s=10.01

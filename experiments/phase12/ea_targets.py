@@ -35,6 +35,16 @@ def score(rule, printed, value):
     raise ValueError(rule)
 
 
+def bolus_half(y0, p, fb):
+    y = y0.copy()
+    y[EDA] *= 10
+    half = 5.5 * y0[EDA]
+    ev = lambda t, z, *_: z[EDA] - half  # noqa: E731
+    ev.terminal = True
+    s = solve_ivp(derivative, (0, 60 / SEC), y, args=(p, fb), method="BDF", rtol=1e-9, atol=1e-12, events=ev)
+    return s.t_events[0][0] * SEC
+
+
 def compute(p=BASE, fb=Feedback()):
     """All computable target quantities for a parameter set / feedback variant."""
     v = {}
@@ -74,17 +84,16 @@ def compute(p=BASE, fb=Feedback()):
     v["A37"] = 100 * (g["HET"][EDA] / wt[EDA] - 1)
     v["A38"] = 100 * (1 - g["HET"][VDA] / wt[VDA])
     v["A44"], v["A45"], v["A46"], v["A47"] = g["TG"][VDA], wt[VDA], g["HET"][VDA], g["KO"][VDA]
-    # alpha-MT and bolus half-lives (archived protocol functions)
-    if fb == Feedback():
-        _, ev = decay(wt, p)
-        v["A39"] = ev[1] * 60
-        _, ev = decay(g["KO"], params("KO", p.dat_k, p))
-        v["A40"] = ev[1] * 60
-        _, ev = decay(wt, p, bolus=True)
-        v["A41"] = ev[0] * SEC
-        _, ev = decay(g["KO"], params("KO", p.dat_k, p), bolus=True)
-        v["A42"] = ev[0] * SEC
-        v["A43"] = v["A42"] / v["A41"]
+    # alpha-MT (archived protocol function; V_TH = 0 so feedback variants do not enter the dynamics)
+    _, ev = decay(wt, p)
+    v["A39"] = ev[1] * 60
+    pko = params("KO", p.dat_k, p)
+    _, ev = decay(g["KO"], pko)
+    v["A40"] = ev[1] * 60
+    # bolus: eda x10, half-life of the excess (feedback-aware; identical to archived decay() for default feedback)
+    v["A41"] = bolus_half(wt, p, fb)
+    v["A42"] = bolus_half(g["KO"], pko, fb)
+    v["A43"] = v["A42"] / v["A41"]
     # Fig 11: fire 1 -> 3 at t = 1 h
     p3 = p._replace(fire=3 * p.fire)
     new = equilibrium(p3, fb, initial=wt)

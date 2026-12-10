@@ -1,0 +1,27 @@
+auto=1 sdat=1.5 YK vda 98.793824782 NG-clamped vda 98.793824782  max rel diff 2.72e-14 PASS
+auto=1 sdat=1.0 YK vda 80.958565078 NG-clamped vda 80.958565078  max rel diff 2.60e-14 PASS
+auto=1 sdat=0.5 YK vda 59.420468737 NG-clamped vda 59.420468737  max rel diff 4.77e-15 PASS
+auto=1 sdat=0.0 YK vda 11.513495220 NG-clamped vda 11.513495220  max rel diff 1.07e-14 PASS
+auto=0 sdat=1.5 YK vda 81.380928647 NG-clamped vda 81.380928647  max rel diff 2.30e-13 PASS
+auto=0 sdat=1.0 YK vda 80.939085201 NG-clamped vda 80.939085201  max rel diff 1.71e-13 PASS
+auto=0 sdat=0.5 YK vda 79.619339944 NG-clamped vda 79.619339944  max rel diff 1.07e-12 PASS
+auto=0 sdat=0.0 YK vda 22.756240711 NG-clamped vda 22.756240711  max rel diff 8.99e-15 PASS
+{
+ "D1_pass": true,
+ "D2_ratio_pct": 99.99055412159016,
+ "D2_pass": false,
+ "D3": {
+  "yk_tyrpool": 910.61,
+  "analytic_tyrpool_at_tyr126": 945.0,
+  "ng_tyrpool": 942.7702757158305,
+  "ng_tyr": 125.70270342752804,
+  "yk_hva": 7.69,
+  "analytic_hva_at_cda265": 7.686952659579604,
+  "ng_hva": 7.678179503673835,
+  "ng_hva_analytic": 7.678179503675026
+ }
+}
+sdat 1.5  YK-reduced vda 98.793825  NG-full 98.906886  Best 98.9  reduced/full 99.8857%
+sdat 1.0  YK-reduced vda 80.958565  NG-full 80.966213  Best 81.0  reduced/full 99.9906%
+sdat 0.5  YK-reduced vda 59.420469  NG-full 59.288725  Best 59.0  reduced/full 100.2222%
+sdat 0.0  YK-reduced vda 11.513495  NG-full 11.433929  Best 11.4  reduced/full 100.6959%

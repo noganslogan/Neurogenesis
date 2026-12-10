@@ -1,0 +1,107 @@
+{
+ "hypotheses": {
+  "H0": {
+   "name": "printed protocol (no fit)",
+   "theta": 1.0,
+   "heldout_pass": 2,
+   "heldout_n": 11,
+   "rms_log": 0.5793283363508204,
+   "orderings": {
+    "B": 1.0,
+    "C": 0.0,
+    "D": 0.0
+   }
+  },
+  "H1": {
+   "name": "release amplitude s",
+   "theta": 0.5589387850940006,
+   "heldout_pass": 6,
+   "heldout_n": 11,
+   "rms_log": 0.419288229573672,
+   "orderings": {
+    "B": 1.0,
+    "C": 1.0,
+    "D": 0.0
+   },
+   "verdict": "DISFAVOURED"
+  },
+  "H2": {
+   "name": "pulse width w",
+   "theta": 0.509033778896388,
+   "heldout_pass": 2,
+   "heldout_n": 11,
+   "rms_log": 0.4760385615879048,
+   "orderings": {
+    "B": 1.0,
+    "C": 0.0,
+    "D": 0.0
+   },
+   "verdict": "DISFAVOURED"
+  },
+  "H3": {
+   "name": "read-out gain g",
+   "theta": 0.5284613379788203,
+   "heldout_pass": 3,
+   "heldout_n": 11,
+   "rms_log": 0.44665359936263405,
+   "orderings": {
+    "B": 1.0,
+    "C": 0.0,
+    "D": 0.0
+   },
+   "verdict": "DISFAVOURED"
+  },
+  "H4": {
+   "name": "extracellular volume Ve",
+   "theta": 2.7145419039412455,
+   "heldout_pass": 2,
+   "heldout_n": 11,
+   "rms_log": 0.6403319316124431,
+   "orderings": {
+    "B": 0.0,
+    "C": 1.0,
+    "D": 0.0
+   },
+   "verdict": "DISFAVOURED"
+  },
+  "H5": {
+   "name": "DAT Km",
+   "theta": 2.04140321187003,
+   "heldout_pass": 1,
+   "heldout_n": 11,
+   "rms_log": 0.6160594137004077,
+   "orderings": {
+    "B": 1.0,
+    "C": 0.0,
+    "D": 0.0
+   },
+   "verdict": "DISFAVOURED"
+  }
+ },
+ "EB": {
+  "s": 0.5589387850940006,
+  "heldout_pass": 6,
+  "orderings": {
+   "B": 1.0,
+   "C": 1.0,
+   "D": 0.0
+  },
+  "claim_all_peaks_accepted": false,
+  "leave_one_in_cv_nonKO": 0.37817390175237425,
+  "stability_criterion_cv_lt_5pct": false,
+  "D_secondary_convention_peaks": {
+   "TG": 3.516472372863641,
+   "WT": 2.9769759235848117,
+   "HET": 2.2693179961132297,
+   "KO": 0.4884316525490461
+  }
+ },
+ "EF": {
+  "k_geometric_mean_decay": 8.881344484184526,
+  "n_within_30pct_of_k": 4,
+  "HT10": false,
+  "HT1": false,
+  "n_within_30pct_of_10": 6,
+  "n_within_30pct_of_1": 0
+ }
+}

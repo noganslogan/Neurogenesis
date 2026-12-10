@@ -22,7 +22,8 @@ The [machine-readable register](evidence/discoveries.json) contains protocols, c
 | NG-011 | The model's store rises with transporter capacity, but measurement shows it falls above wild type | **RETRACTED** in Phase 0.4; see NG-013 |
 | NG-012 | Autoreceptor feedback on synthesis, not cytosolic loss, drives the store's rise with transporter capacity | Reproduced computational finding |
 | NG-013 | Whole-tissue dopamine ratios cannot test this model without terminal-density normalization | Open; replaces NG-011 |
+| NG-013-C1 | Appended correction to NG-013: per-terminal store direction is untested (tissue) and opposite in direction for release under DAT blockade; NG-013's "not a sign error" is withdrawn | Correction (Phase 1.2); NG-013 text preserved |
 
-[Phase 0.2C-1 follow-up on NG-H2D and NG-007](docs/PHASE_0_2C_1.md) · [Phase 0.2C-2 reuptake reduction, NG-008 and NG-009](docs/PHASE_0_2C_2.md) · [Phase 0.3 reconstruction check and store-sign limitation, NG-010 and NG-011](docs/PHASE_0_3.md) · [Phase 0.4 attribution, retraction of NG-011, NG-012 and NG-013](docs/PHASE_0_4.md)
+[Phase 0.2C-1 follow-up on NG-H2D and NG-007](docs/PHASE_0_2C_1.md) · [Phase 0.2C-2 reuptake reduction, NG-008 and NG-009](docs/PHASE_0_2C_2.md) · [Phase 0.3 reconstruction check and store-sign limitation, NG-010 and NG-011](docs/PHASE_0_3.md) · [Phase 0.4 attribution, retraction of NG-011, NG-012 and NG-013](docs/PHASE_0_4.md) · [Phase 1.2 replication expansion and NG-013-C1](docs/PHASE_1_2.md)
 
 Status vocabulary includes Established prior knowledge, Reproduced computational finding, Numerical or methodological discrepancy, Experimental contradiction, Unvalidated mechanistic hypothesis, Candidate novel prediction, Independently supported prediction, Falsified hypothesis and Inconclusive.

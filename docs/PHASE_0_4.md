@@ -63,3 +63,19 @@ This is the second comparison in two phases to fail on the observable rather tha
 The reference is faithful, and no scored comparison currently contradicts it on the direction of any per-terminal quantity. It remains untested above wild type in any properly normalized way, and three things remain genuinely open: the Figure 7B amplitude and peak-timing discrepancies, the 20% per-terminal magnitude gap with the VMAT2 reduction unmodelled, and the 1.4× loading arm of the turnover pair, which has no independent validation.
 
 The useful next measurement is explicit: per-terminal or per-neuron-normalized dopamine content and evoked release across a range of transporter expression, in the same animals, with terminal density counted rather than assumed. Without that normalization, no tissue-level ratio can test this model at all, in either direction.
+
+## 7. Appended scientific correction (Phase 1.2, 2026-12-10): NG-013-C1
+
+*This section is appended. Sections 1–6 above are preserved unchanged as the historical record.*
+
+Sections 4–6 above contain three errors.
+
+1. **Source attribution.** The neuron-loss, tissue-dopamine, evoked-release and VMAT2 figures come from **Masoud et al. 2015** (Neurobiol Dis 74:66–75, PMC4505366). They do not come from Salahpour 2008 or Jones 1998. Masoud et al. report four separate cell-loss measures: TH⁺ SNc −36%, TH⁺ VTA −28%, NeuN SNc −32% and NeuN VTA −30%. "30–36%" does not correspond to any single one of them. Masoud et al. *infer* per-cell dopamine accumulation but do not measure it. They did not measure striatal terminal density in untreated animals, so dividing by somatic survival is an unverified assumption.
+2. **"The model's direction is not contradicted."** Normalised by each measure separately, striatal tissue dopamine per terminal is 1.05× (TH⁺ SNc), 0.93× (TH⁺ VTA), 0.99× (NeuN SNc) and 0.96× (NeuN VTA). Three of the four are below WT, and the model gives 1.222×. The per-terminal store direction is therefore **untested**, not "not contradicted".
+3. **"A magnitude disagreement … not a sign error."** Per-terminal evoked release under DAT blockade is 0.75–0.84× WT under every measure, against the model's 1.222× store. Relative to WT these are **opposite directions**. Evoked release is not a pure store measurement (release probability and available pool also enter), so this is not a clean falsification. It is a directional disagreement, not a magnitude gap.
+
+The corrected statement for the record:
+
+> Whole-tissue DAT-tg measurements cannot test the single-terminal model without measured terminal density. Under the assumption that terminal number tracks somatic survival, tissue dopamine gives no directional test, and release under DAT blockade disagrees in direction with the model's per-terminal store.
+
+Computation: `python -m experiments.phase12.ng013_correction` (`results/phase-1.2/ng013/`). Registry: NG-013-C1 in `evidence/discoveries.json`. The literature values require human verification against Masoud et al. 2015.

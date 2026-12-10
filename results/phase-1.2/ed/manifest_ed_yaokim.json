@@ -1,0 +1,14 @@
+{
+ "experiment": "ed_yaokim",
+ "utc": "2026-12-10T14:28:41+00:00",
+ "python": "3.13.18",
+ "numpy": "2.3.5",
+ "scipy": "1.17.0",
+ "git_head": "e13fb1392cf0b96d90a6aba80842a22b124ea670",
+ "protocol_commit": "e13fb1392cf0b96d90a6aba80842a22b124ea670",
+ "model_identical_to_v0_3_0": true,
+ "command": "python /home/claude/neurogenesis/experiments/phase12/ed_yaokim.py",
+ "octave": "GNU Octave, version 8.4.0",
+ "yaokim_repo_commit": "2885611315350deec0484f2197adb47796f2aaa5",
+ "extract_sha256": "771fcc72d7588c09e7f6c033e941c2778c15bec9e789cd2afc71297beb2b380b"
+}

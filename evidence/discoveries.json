@@ -353,5 +353,25 @@
   "falsification_conditions": "Per-neuron-normalized tissue dopamine in a DAT-overexpressing line is found clearly below wild type",
   "independent_validation_requirements": "Per-terminal or per-neuron dopamine content and evoked release across transporter expression in the same animals, with terminal density counted",
   "status": "Open; replaces NG-011"
+ },
+ {
+  "id": "NG-013-C1",
+  "date_registered": "2026-12-10",
+  "originating_commit": "publication/phase-1.2 (see git log for experiments/phase12/ng013_correction.py)",
+  "model_version": "Best 2009 reconstructed reference (v0.3.0, unchanged)",
+  "corrects": "NG-013",
+  "claim": "Appended scientific correction to NG-013. Per-terminal normalisation does not show that the model's per-terminal store direction is 'not contradicted'. Under three of four reported cell-loss measures, normalised tissue DA falls below WT (0.93-0.99x); only TH+ SNc gives 1.05x. Per-terminal evoked release under DAT blockade is below WT under every measure (0.75-0.84x), opposite in direction to the model's 1.22x store. NG-013's statement that this is 'a magnitude disagreement ... not a sign error' is incorrect. The model's per-terminal store direction is UNTESTED (tissue) and CONTRADICTED in direction for release under blockade, with the caveat that release is not a pure store measurement.",
+  "protocol": "Divide whole-tissue ratios reported by Masoud et al. 2015 by the surviving fraction under each separately reported cell-loss measure (TH+ SNc 36%, TH+ VTA 28%, NeuN SNc 32%, NeuN VTA 30%); compare with the reference model's DAT x1.5 / WT store ratio 1.222",
+  "equations_and_parameters": "Unchanged reference",
+  "numerical_evidence": "results/phase-1.2/ng013/per_terminal_normalisation.csv",
+  "evidence_file": "docs/PHASE_0_4.md (appended correction, section 7)",
+  "reproduction_command": "python -m experiments.phase12.ng013_correction",
+  "literature_comparison": "Primary source for neuron loss, tissue DA, evoked release and VMAT2 is Masoud et al. 2015, Neurobiol Dis 74:66-75 (PMC4505366), not Salahpour 2008 or Jones 1998. Masoud et al. infer, but do not measure, per-cell DA accumulation. They did not measure striatal terminal density in untreated animals. Stereology n = 3-7 per group",
+  "alternative_explanations": "Terminal density may not scale with somatic loss; release depends on release probability and available pool as well as store; reduced VMAT2 in DAT-tg is a structural difference not represented by varying dat_v alone",
+  "evidence_classification": "correction of interpretation (appended; NG-013 text preserved)",
+  "confidence_and_limitations": "Arithmetic is exact; the literature values require human verification against Masoud et al. 2015; the normalisation assumption itself remains unverified",
+  "falsification_conditions": "Measured striatal terminal density in DAT-tg showing loss much smaller than somatic loss would change the normalised ratios",
+  "independent_validation_requirements": "Per-terminal store measurements with counted terminal density",
+  "status": "Correction to NG-013 (direction claim withdrawn; comparison remains open)"
  }
 ]

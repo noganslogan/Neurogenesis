@@ -1,0 +1,13 @@
+striatal tissue DA (0.67x)             TH+ SNc 36%    per-terminal 1.047 (above WT); model store 1.222
+striatal tissue DA (0.67x)             TH+ VTA 28%    per-terminal 0.931 (below WT); model store 1.222
+striatal tissue DA (0.67x)             NeuN SNc 32%   per-terminal 0.985 (below WT); model store 1.222
+striatal tissue DA (0.67x)             NeuN VTA 30%   per-terminal 0.957 (below WT); model store 1.222
+evoked release, DAT blocked (0.54x)    TH+ SNc 36%    per-terminal 0.844 (below WT); model store 1.222
+evoked release, DAT blocked (0.54x)    TH+ VTA 28%    per-terminal 0.750 (below WT); model store 1.222
+evoked release, DAT blocked (0.54x)    NeuN SNc 32%   per-terminal 0.794 (below WT); model store 1.222
+evoked release, DAT blocked (0.54x)    NeuN VTA 30%   per-terminal 0.771 (below WT); model store 1.222
+evoked release, no blocker (0.28x)     TH+ SNc 36%    per-terminal 0.438 (below WT); model store 1.222
+evoked release, no blocker (0.28x)     TH+ VTA 28%    per-terminal 0.389 (below WT); model store 1.222
+evoked release, no blocker (0.28x)     NeuN SNc 32%   per-terminal 0.412 (below WT); model store 1.222
+evoked release, no blocker (0.28x)     NeuN VTA 30%   per-terminal 0.400 (below WT); model store 1.222
+model extracellular eda TG/WT 0.816 vs Salahpour 2008 ~0.60

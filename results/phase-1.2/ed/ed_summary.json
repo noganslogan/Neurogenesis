@@ -1,0 +1,15 @@
+{
+ "D1_pass": true,
+ "D2_ratio_pct": 99.99055412159016,
+ "D2_pass": false,
+ "D3": {
+  "yk_tyrpool": 910.61,
+  "analytic_tyrpool_at_tyr126": 945.0,
+  "ng_tyrpool": 942.7702757158305,
+  "ng_tyr": 125.70270342752804,
+  "yk_hva": 7.69,
+  "analytic_hva_at_cda265": 7.686952659579604,
+  "ng_hva": 7.678179503673835,
+  "ng_hva_analytic": 7.678179503675026
+ }
+}
