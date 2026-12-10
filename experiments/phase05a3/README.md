@@ -20,7 +20,7 @@
 | `posthoc_pb2_check.py` | Diagnostic of the capacity-block jump with LSODA and Radau and a per-pulse trace. No pass or fail rule. |
 | `posthoc_plot.py` | The post hoc figure `results/phase-0.5A3/posthoc/retention_vs_pulse.png` (retention against pulse number, gain and loss systems). Reads the stored arrays and re-integrates one 400-pulse TH gain train, checked against the PA1 record. |
 | `../../tests/test_phase05a3_posthoc.py` | 13 tests of the post hoc helpers, including the figure's helpers. Verification only. |
-| `../../results/phase-0.5A3/` | Audit logs, the literature search log, full-suite logs (66 of 66 at the freeze and the registry commit; 126 of 126 before the aborted launch and 133 of 133 before the grid that was scored; 144 of 144 after all work), `run/` (the scored run and its arrays), `run_attempt1_aborted/` (the stopped first launch, kept), `posthoc/` (post hoc logs and prediction tables). |
+| `../../results/phase-0.5A3/` | Audit logs, the literature search log, full-suite logs (66 of 66 at the freeze and the registry commit; 126 of 126 before the aborted launch and 133 of 133 before the grid that was scored; 144 of 144 at f207b92 and 146 of 146 at the report commit), `run/` (the scored run and its arrays), `run_attempt1_aborted/` (the stopped first launch, kept), `posthoc/` (post hoc logs and prediction tables). |
 
 ```sh
 python -I experiments/phase05a3/audit_archive.py > results/phase-0.5A3/audit_archive.log
