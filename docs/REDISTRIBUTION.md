@@ -1,6 +1,6 @@
 # Redistribution and licensing
 
-**Recommendation.** Adopt BSD-3-Clause for original Neurogenesis software after the repository owner confirms the copyright holder and licensing. Its permissive terms and attribution requirements are compatible with scientific software reuse. The project software license awaits adoption. Preserve third-party grants individually. This is a file provenance record.
+**Adopted with explicit owner approval.** Noah Logan approved BSD-3-Clause for original Neurogenesis software to the extent he holds licensing rights, with copyright notice 2026, Noah Logan. See the [root LICENSE](../LICENSE). Third-party publications, datasets, figure material, code and other separately licensed assets retain their own terms; the project license does not supersede those terms. AI assistance is substantial; this adoption does not assert copyright in material that is not legally protectable or rights that the owner does not hold. This is a file provenance record, not a legal determination or completed release-content audit.
 
 | Asset | Evidence and treatment |
 |---|---|
@@ -13,4 +13,4 @@
 
 [Best et al. PDF](https://pmc.ncbi.nlm.nih.gov/articles/PMC2755466/pdf/) · [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/) · [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) · [West dataset rights](https://zenodo.org/records/10630239) · [Yao/Kim archive](https://github.com/rubyshkim/YaoKim_DA)
 
-The [BSD-3-Clause owner-review draft](BSD-3-Clause-proposal.txt) is ready for confirmation of holder, year and scope. Project-wide adoption remains pending. Phase 0.2A adds original scripts, model-derived data and plots, bibliographic links, and paraphrased experimental measurements. Published raster-derived coordinates retain their original attribution to Best et al.; no third-party manuscript or experimental figure was added.
+The [original BSD-3-Clause owner-review draft](BSD-3-Clause-proposal.txt) remains archived for provenance; the operative license is now the root LICENSE. A final audit of the exact release contents and attribution is still required before archiving. Phase 0.2A adds original scripts, model-derived data and plots, bibliographic links, and paraphrased experimental measurements. Published raster-derived coordinates retain their original attribution to Best et al.; no third-party manuscript or experimental figure was added.
