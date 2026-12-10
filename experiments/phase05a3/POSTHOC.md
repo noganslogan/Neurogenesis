@@ -49,3 +49,7 @@ C12a, C13b and C13c are described from the stored arrays only (values, which var
 ## Reporting
 
 Results go to `results/phase-0.5A3/posthoc/` (logs and tables) and are summarised in `docs/PHASE_0_5_A3.md` under a heading that says post hoc. Failed predictions stay in the record. New registry entries made from this analysis are marked as post hoc observations with their own falsification conditions and are not confirmations of NG-H4.
+
+## Addendum, written after PB2 had been seen: the capacity-block jump (a diagnostic, not a prediction)
+
+PB2 printed capacity-form values that are not monotone in drive: +0.6968, +0.5728, +2.7483 and +0.4264 at m = 0.03, 0.1, 0.3 and 1. No prediction had been registered for the capacity form, and the value at m = 0.3 was unexpected. `experiments/phase05a3/posthoc_pb2_check.py` was written after those values had been seen. It has no pass or fail rule. It reruns the unblocked and capacity-blocked wild type at m = 0.1, 0.2, 0.3, 0.5 and 1 for 10 pulses with LSODA and with Radau, to look for a numerical artefact, and prints the per-pulse gross release, peak excess and extracellular excess at pulse offset beside the DAT capacity per 1 s cycle (dat_v/3600 = 2.222 unblocked, 1.111 at b = 0.5, in uM-equivalent of the normalised common volume). Log: `results/phase-0.5A3/posthoc/pb2_capacity_check.log`. What it showed is summarised in `docs/PHASE_0_5_A3.md`, section 4, under the post hoc heading.
