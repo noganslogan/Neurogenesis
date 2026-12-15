@@ -1,0 +1,5 @@
+item,value
+rat: largest autoreceptor half-point multiplier with tissue ratio <= R2 upper edge,1.7340465613530347
+rat: largest multiplier with extracellular ratio <= R1 upper edge,1.9902412593767729
+heterozygote: smallest multiplier with extracellular ratio >= J1 lower edge,1.1045506156678775
+heterozygote: largest multiplier with tissue ratio <= J6 upper edge,1.5128772268129864
