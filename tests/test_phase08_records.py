@@ -160,5 +160,42 @@ class RetrievalLog(unittest.TestCase):
             self.assertIn(phrase, text)
 
 
+class Documents(unittest.TestCase):
+    DOCS = ('PHASE_0_8.md', 'PHASE_0_8_EXECUTIVE_SUMMARY.md', 'NOREPINEPHRINE_REFERENCE_AUDIT.md', 'NOREPINEPHRINE_PARAMETER_PROVENANCE.md',
+            'HUMAN_ADHD_DATA_ACCESS.md', 'HUMAN_ADHD_DATA_REQUEST_DRAFTS.md')
+
+    def text(self, name):
+        return (ROOT / 'docs' / name).read_text()
+
+    def test_documents_exist_have_no_contact_details_and_their_relative_links_resolve(self):
+        for name in self.DOCS:
+            t = self.text(name)
+            self.assertIsNone(re.search(r'[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\.[a-z]{2,}', t), name)
+            for target in re.findall(r'\]\((?!http|#)([^)#\s]+)', t):
+                self.assertTrue((ROOT / 'docs' / target).resolve().exists(), (name, target))
+
+    def test_draft_requests_are_marked_not_submitted(self):
+        t = self.text('HUMAN_ADHD_DATA_REQUEST_DRAFTS.md')
+        self.assertIn('NOTHING HERE HAS BEEN SUBMITTED, SIGNED OR SENT', t)
+        for k in ('DR01', 'DR02', 'DR03', 'DR04'):
+            self.assertIn(k, t)
+
+    def test_audit_lists_every_candidate_and_names_the_conditional_target(self):
+        t = self.text('NOREPINEPHRINE_REFERENCE_AUDIT.md')
+        for r in tsv(EV / 'model_candidates.tsv'):
+            self.assertIn(r['candidate_id'], t)
+        self.assertIn('Selected target, conditional: Goldstein 2019', t)
+        self.assertIn('The specification is insufficient.', t)
+
+    def test_report_states_that_nothing_was_reproduced_and_that_the_next_phase_is_not_started(self):
+        t = self.text('PHASE_0_8.md')
+        self.assertIn('No, and no reproduction was attempted.', t)
+        self.assertIn('not started; owner approval needed', t)
+        self.assertIn('No NE equation was implemented', t)
+        s = self.text('PHASE_0_8_EXECUTIVE_SUMMARY.md')
+        self.assertIn('did not invent them', s)
+        self.assertIn('submitted nothing', s)
+
+
 if __name__ == '__main__':
     unittest.main()
