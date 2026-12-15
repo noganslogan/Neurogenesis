@@ -1,0 +1,7 @@
+$ python -m experiments.phase07.score --run results/phase-0.7/run
+scored 474 claim rows; surprises 1
+Q1 Not reproduced: neither J1 nor J2 met
+Q2 Structural gap confirmed: no arm meets J1 and J2 together
+Q4 DAT-only lesion reproduces 3 of the four held-out rat claims (R1 to R4): R1, R2, R3
+Q5 P-ii Unvalidated mechanistic hypothesis; Phase 0.7: premise partly compatible (DAT-only lesion at the measured size meets 3 of R1 to R4); sustained release untested
+exit status: 0

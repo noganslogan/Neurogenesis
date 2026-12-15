@@ -1,0 +1,261 @@
+{
+ "primary_cell": {
+  "bath": 1.0,
+  "pulse": [
+   0.1,
+   0.5
+  ],
+  "kplus_m": 320.0,
+  "block": [
+   0.5,
+   600.0
+  ]
+ },
+ "decisions": {
+  "Q1": {
+   "arm": "datJ",
+   "outcome": "Not reproduced: neither J1 nor J2 met",
+   "J1": {
+    "status": "NOT MET",
+    "value": 1.3564074490626221
+   },
+   "J2": {
+    "status": "NOT MET",
+    "value": 0.7663736270355027
+   },
+   "others": {
+    "J3": {
+     "status": "MET",
+     "value": 1.3560816414311774
+    },
+    "J4": {
+     "status": "NOT MET",
+     "value": 0.8336065294171641
+    },
+    "J5": {
+     "status": "NOT MET",
+     "value": 0.834328355781601
+    },
+    "J6": {
+     "status": "MET",
+     "value": 0.7622274633925553
+    }
+   }
+  },
+  "Q2": {
+   "outcome": "Structural gap confirmed: no arm meets J1 and J2 together",
+   "arms_meeting_both": []
+  },
+  "Q3": {
+   "arms": {
+    "datJ": {
+     "met": [
+      "J3",
+      "J6"
+     ],
+     "n": 2
+    },
+    "datJ_D2a": {
+     "met": [
+      "J1",
+      "J3"
+     ],
+     "n": 2
+    },
+    "datJ_D2b": {
+     "met": [
+      "J3",
+      "J4"
+     ],
+     "n": 2
+    },
+    "datJ_TH41": {
+     "met": [
+      "J2"
+     ],
+     "n": 1
+    },
+    "datJ_comp": {
+     "met": [
+      "J1",
+      "J3"
+     ],
+     "n": 2
+    }
+   },
+   "leaders": [
+    "datJ",
+    "datJ_D2a",
+    "datJ_D2b",
+    "datJ_comp"
+   ]
+  },
+  "Q4": {
+   "arms": {
+    "datID70": {
+     "held_met": [
+      "R1",
+      "R2",
+      "R3"
+     ],
+     "n_held": 3,
+     "R5": "MET",
+     "values": {
+      "R1": 1.2002626129412948,
+      "R2": 0.838950553246367,
+      "R3": 1.0011990098582815,
+      "R4": 1.0049883986962511,
+      "R5": 0.701687141962759
+     }
+    },
+    "datID70_D2a": {
+     "held_met": [
+      "R3"
+     ],
+     "n_held": 1,
+     "R5": "MET",
+     "values": {
+      "R1": 1.6840444715163518,
+      "R2": 1.1829152362664594,
+      "R3": 0.9949453415412954,
+      "R4": 0.9910316027691204,
+      "R5": 0.6983590960021492
+     }
+    },
+    "datID70_D2b": {
+     "held_met": [
+      "R3",
+      "R4"
+     ],
+     "n_held": 2,
+     "R5": "MET",
+     "values": {
+      "R1": 2.106736559064519,
+      "R2": 1.4974793981855157,
+      "R3": 0.9920514530064393,
+      "R4": 0.9790248671131414,
+      "R5": 0.6954774138241107
+     }
+    },
+    "datID70_comp": {
+     "held_met": [
+      "R1",
+      "R2",
+      "R3"
+     ],
+     "n_held": 3,
+     "R5": "MET",
+     "values": {
+      "R1": 1.4283384987048404,
+      "R2": 1.0000000000000004,
+      "R3": 0.9976990803371513,
+      "R4": 1.011602024122975,
+      "R5": 0.7001141542475816
+     }
+    },
+    "datID80": {
+     "held_met": [
+      "R2",
+      "R3"
+     ],
+     "n_held": 2,
+     "R5": "MET",
+     "values": {
+      "R1": 1.1190522028937342,
+      "R2": 0.8941045910299965,
+      "R3": 1.0008913982591525,
+      "R4": 1.0034842827688062,
+      "R5": 0.8011063275698149
+     }
+    },
+    "datID80_D2a": {
+     "held_met": [
+      "R1",
+      "R3",
+      "R4"
+     ],
+     "n_held": 3,
+     "R5": "MET",
+     "values": {
+      "R1": 1.5728081961625384,
+      "R2": 1.2658559189947494,
+      "R3": 0.9944714995229538,
+      "R4": 0.9881811165699721,
+      "R5": 0.7975320659830348
+     }
+    },
+    "datID50": {
+     "held_met": [
+      "R1",
+      "R2",
+      "R3"
+     ],
+     "n_held": 3,
+     "R5": "MET",
+     "values": {
+      "R1": 1.4561639840822762,
+      "R2": 0.727835353802928,
+      "R3": 1.001104481084598,
+      "R4": 1.0065997689911563,
+      "R5": 0.5028726325912289
+     }
+    }
+   },
+   "outcome": "DAT-only lesion reproduces 3 of the four held-out rat claims (R1 to R4): R1, R2, R3"
+  },
+  "Q5": {
+   "row": "P-ii",
+   "wording": "premise partly compatible",
+   "n_held_met": 3,
+   "status_text": "Unvalidated mechanistic hypothesis; Phase 0.7: premise partly compatible (DAT-only lesion at the measured size meets 3 of R1 to R4); sustained release untested"
+  },
+  "Q6": {
+   "datK": {
+    "K1_status": "NOT MET",
+    "K1_value": 0.854146672369343,
+    "model_tau_ratio": 1.490335628078365,
+    "measured_tau_ratio": 1.584352078239609
+   },
+   "datK_D2a": {
+    "K1_status": "MET",
+    "K1_value": 1.2175310969548039,
+    "model_tau_ratio": 1.7144434728455384,
+    "measured_tau_ratio": 1.584352078239609
+   }
+  }
+ },
+ "applicability_dependent": {
+  "datJ:J2": {
+   "primary": "NOT MET",
+   "differs_in": [
+    "bath 10 w=0.05;P=0.25",
+    "bath 10 w=0.05;P=0.5",
+    "bath 10 w=0.05;P=1",
+    "bath 10 w=0.1;P=0.25",
+    "bath 10 w=0.1;P=0.5",
+    "bath 10 w=0.1;P=1",
+    "bath 10 w=0.3;P=0.25",
+    "bath 10 w=0.3;P=0.5",
+    "bath 10 w=0.3;P=1"
+   ]
+  },
+  "datID70:R1": {
+   "primary": "MET",
+   "differs_in": [
+    "bath 10"
+   ]
+  },
+  "datID70:R4": {
+   "primary": "NOT MET",
+   "differs_in": [
+    "bath 1 b=0.9;t=600",
+    "bath 10 b=0.5;t=1800",
+    "bath 10 b=0.5;t=60",
+    "bath 10 b=0.5;t=600",
+    "bath 10 b=0.9;t=600"
+   ]
+  }
+ },
+ "n_surprises": 1,
+ "unreachable": []
+}
