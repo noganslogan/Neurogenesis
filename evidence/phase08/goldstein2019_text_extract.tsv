@@ -1,0 +1,26 @@
+item_id	item	value	unit	locator	retrieval_level	usable_for_reconstruction	note
+E01	number of intraneuronal reactions in the model	17	reactions	Abstract (Methods)	verbatim (tool)	no	count only; the list of 17 is in Figure 1 and Table 7, not retrieved
+E02	number of intraneuronal reactants	9	reactants	Introduction	verbatim (tool)	no	names not retrieved for the 2019 model; the 2022 extension lists 11 reactants
+E03	method for rate constants	differential equations presuming equilibrium conditions	-	Introduction	verbatim (tool)	partly	first-order rate constants are computed from equilibrium amounts and rates (Tables 3, 4, 7); the equations were not retrieved
+E04	kTH relative to kLAAAD in controls	1.9	percent	Results	verbatim (tool)	partly	a ratio, not a value
+E05	kVMAT_DA relative to kMAO_DA in controls	about 7	fold	Results	verbatim (tool)	partly	ratio
+E06	kVMAT_NE relative to kMAO_NE in controls	about 11	fold	Results	verbatim (tool)	partly	ratio
+E07	kU1 relative to kNE_Loss in controls	about 11	fold	Results	verbatim (tool)	partly	ratio; the Discussion gives 11.5
+E08	kTH in controls	about 0.00020	per minute	Discussion	verbatim (tool)	yes (one value)	single value
+E09	kU1 in controls	almost 20	per minute	Discussion	verbatim (tool)	yes (one value)	approximate
+E10	vesicular leakage in controls	1.14	percent per minute	Discussion	verbatim (tool)	yes (one value)	"""set ... based on previously published data"" (source not retrieved); raised in Lewy body disease"
+E11	NE leakage relative to exocytotic NE release	about 5	fold	Discussion	verbatim (tool)	partly	ratio
+E12	rate constants in Lewy body disease, percent of control: kU1, kLAAAD, kTH, kNE_Loss, kMAO_DA, kVMAT_NE, kMAO_NE, kVMAT_DA	2, 8, 30, 19, 27, 28, 35, 74	percent	Results	verbatim (tool)	partly	relative changes only
+E13	rate constants higher in Lewy body disease, percent of control: kDBH, kLeak_DA, kLeak_NE, kNE_Release	320, 208, 205, 141	percent	Results	verbatim (tool)	partly	relative changes only
+E14	product of the percentages of control for TH, LAAAD and VMAT_DA	1.9 (printed); predicted dopamine decrease 98.1 percent against empirical 98 percent, 1-(0.0031/0.140)	percent	Results and Discussion	verbatim (tool)	verification only	arithmetic check: 0.30 x 0.08 x 0.74 = 0.0178 (1.8 percent) from the rounded percentages, 0.1 point below the printed 1.9 (rounding); 1-0.0031/0.140 = 0.978
+E15	printed inconsistency: vesicular uptake rate constant drop	Discussion 25.4 percent; rate-constant text 74 percent of control (26 percent drop)	percent	Discussion against Results	verbatim (tool)	no	kept as an unresolved printed discrepancy of 0.6 points
+E16	myocardial NE and dopamine in Lewy body disease relative to control	NE lower by 96 percent, dopamine by 95 percent	percent	Table 2 context	verbatim (tool)	no	tissue concentrations; table cells not retrieved
+E17	spillover decreases in Lewy body disease	NE 86, DHPG 97, DOPAC 84, DOPA 98	percent	Table 1 context	verbatim (tool)	no	table cells not retrieved
+E18	postmortem test results (PD against controls)	NE -99 percent; DHPG/NE 9.8x; DOPAC/NE 11.2x; DOPAC/DA 14.8x; DOPA/DOPAC 5.1x; Cys-DOPA/DOPAC 3.5x; (DOPA+Cys-DOPA)/DOPAC 5.0x; LAAAD-adjusted (DOPA+Cys-DOPA) about 30 percent; epinephrine 14.2 percent	mixed	Results	verbatim (tool)	no	held-out comparisons of the paper
+E19	postmortem sample sizes (apical left ventricle)	NE control 11, PD 11; dopamine 11 and 7; DHPG 11 and 7; DOPA 11 and 7	n	Figures 4 and 5 legends	verbatim (tool)	no	independent-means t tests on log-transformed data
+E20	source of control rate constants	Eisenhofer et al. 1996, with one minor adjustment to the NE production rate for conservation of mass	-	Methods	summary (tool)	no	unverified; the 1996 source was not retrieved
+E21	source of patient rate constants	coronary sinus spillover and arterial-coronary sinus differences	-	Methods	summary (tool)	no	unverified
+E22	extracellular NE input	"0.14, ""calculated indirectly"" from a rat microdialysate value of 0.001"	nmol; nmol/mL	Discussion	summary (tool)	no	a rat value is used to set a human heart input: provenance to be checked
+E23	kinetic-input cohorts	45 controls and 13 patients (7 pure autonomic failure, 6 Parkinson disease with orthostatic hypotension)	n	Methods	summary (tool)	no	unverified
+E24	table titles	Table 1 spillover rates; Table 2 myocardial catechol concentrations; Table 3 reactant amounts under equilibrium (controls); Table 4 reaction rates under equilibrium (controls); Table 5 reactant amounts (patients); Table 6 reaction rates (patients); Table 7 calculated rate constants per minute	-	PMC table captions	verbatim (tool)	no	Tables 3 to 7 hold what a reconstruction needs; they are images and were not retrieved
+E25	supplementary material	Supplemental Appendix 1 (DS1; jciinsight-4-130441-s150.pdf, 383.9 KB); Supplemental Tables 1 to 3 (individual data)	-	Methods and Discussion	verbatim (tool) and summary (tool)	no	not retrieved: the publisher-host download was denied by the session permission classifier
