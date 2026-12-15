@@ -29,7 +29,7 @@ from experiments.phase07 import constants as K                         # noqa: E
 INK, INK2, GRID, AXIS, SURFACE, BAND = '#191919', '#666666', '#e7e7e7', '#c2c2c2', '#ffffff', '#e9eef5'
 FAMILY = {'dat': ('#257de0', 'DAT only'), 'D2': ('#f47230', 'DAT + autoreceptor loss'), 'comp': ('#00b894', 'DAT + store held (TH solved)'),
           'TH': ('#f2a600', 'DAT + TH protein'), 'split': (INK2, 'post hoc evoked-factor split')}
-OFF1 = {'datJ_D2a': 7, 'datID70_comp': -1, 'datJ_comp': -9}
+OFF1 = {'datJ_D2a': 13, 'datID70_comp': -1, 'datJ_comp': -9}
 OFF2 = {'datID70_comp': 6, 'datJ_D2a': -7}
 MARK = {'datJ': 'o', 'datJ_D2a': 's', 'datJ_D2b': 'D', 'datJ_TH41': '^', 'datJ_comp': 'P', 'datID70': 'o', 'datID70_D2a': 's',
         'datID70_D2b': 'D', 'datID70_comp': 'P', 'datID80': 'o', 'datID80_D2a': 's', 'datID50': 'v', 'datK': 'o', 'datK_D2a': 's'}
@@ -196,7 +196,7 @@ def main(argv=None):
     fig2(vals, auto, out)
     fig3(trains, k4, out)
     manifest = dict(command=' '.join([sys.executable, '-m', 'experiments.phase07.figures'] + sys.argv[1:]),
-                    outputs={p.name: hashlib.sha256(p.read_bytes()).hexdigest() for p in sorted(out.glob('fig*'))},
+                    outputs={p.name: hashlib.sha256(p.read_bytes()).hexdigest() for p in sorted(out.glob('fig*')) if p.name != 'figures_manifest.json'},
                     note='figures read the committed scorer and post hoc outputs; nothing is integrated or selected here')
     (out / 'figures_manifest.json').write_text(json.dumps(manifest, indent=1) + '\n')
     print('figures written to', out)

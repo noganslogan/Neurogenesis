@@ -6,7 +6,7 @@
   "fig2_rat_plane.csv": "778bc41e17e6939dd4ee1ce805525652c79ce0fc736172668021d55d1d95fa0c",
   "fig2_rat_plane.png": "2950241f7b6e612c660594c0c5330989c045aa74ff0913574cde38d64b8d8754",
   "fig3_sustained_release_posthoc.csv": "ac4a41c68d59c567580c292d32b2e6d70dc56ac1941b3a88feb29fe345cd23a7",
-  "fig3_sustained_release_posthoc.png": "74660209c466f0e01bec8b227237b73654678f5200667a566491f1a736e9f118"
+  "fig3_sustained_release_posthoc.png": "f0b6b9c1c33b992e25ed50a483ebd916bcf178b9a03a2136948b08a6c4c36482"
  },
  "note": "figures read the committed scorer and post hoc outputs; nothing is integrated or selected here"
 }

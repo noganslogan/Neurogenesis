@@ -1,5 +1,6 @@
-# Full suite after all Phase 0.7 code, tests, report, registry and document edits, 2026-12-15T21:33:22Z
-# base commit d8c7d0a815f250ce00019c7742d9294c69542c61 plus uncommitted: experiments/phase07 figures.py, report_tables.py and README.md, tests/test_phase07_report_tables.py (corrected after suite_attempt1_one_test_failed.log) and test_phase07_figures.py, docs/PHASE_0_7.md, results/phase-0.7 figures, tables and logs, registry, index, CHECKPOINT, ROADMAP, README
+# Full suite after all Phase 0.7 code, tests, report, registry and document edits, 2026-12-15T21:36:40Z
+# base commit 8d08716f1baa2d1c5727f28cb6b6139ed1b51492 plus uncommitted: experiments/phase07/figures.py (one label offset of figure 3 and the figure manifest no longer hashing itself on a rerun), regenerated figure 3 and figures_manifest.json, figures_stdout.log
+# earlier in the same phase: suite_pre_run.log (340 tests before the grid ran) and suite_attempt1_one_test_failed.log (a corrected assertion in tests/test_phase07_report_tables.py)
 # /tmp/claude-0/s/276044616672/scratchpad/venv/bin/python -m unittest discover -s tests -v
 test_balances_off_equilibrium (test_model.Verification.test_balances_off_equilibrium) ... ok
 test_block_ldopa_analytic_decay (test_model.Verification.test_block_ldopa_analytic_decay) ... ok
@@ -211,7 +212,7 @@ test_onset_fraction_hits_its_target (test_phase06_engine.TwoStateSubsystem.test_
 test_pore_calibration_hits_both_targets_or_reports_unreachable (test_phase06_engine.TwoStateSubsystem.test_pore_calibration_hits_both_targets_or_reports_unreachable) ... ok
 test_unreachable_target_is_reported_not_returned (test_phase06_engine.TwoStateSubsystem.test_unreachable_target_is_reported_not_returned) ... ok
 test_without_availability_every_window_has_the_same_event_count (test_phase06_engine.TwoStateSubsystem.test_without_availability_every_window_has_the_same_event_count) ... ok
-figures written to /tmp/tmp1tfr_ddh ['fig1_endpoints_vs_bands', 'fig2_fraction_of_release', 'fig3_claim_scorecard', 'fig4_store_transmission_signatures', 'fig5_restoration_state_vs_parameter_lag', 'fig6_interval_dependence_posthoc']
+figures written to /tmp/tmpl3j4brs6 ['fig1_endpoints_vs_bands', 'fig2_fraction_of_release', 'fig3_claim_scorecard', 'fig4_store_transmission_signatures', 'fig5_restoration_state_vs_parameter_lag', 'fig6_interval_dependence_posthoc']
 test_every_figure_has_a_png_and_a_table_view (test_phase06_figures.FigureTests.test_every_figure_has_a_png_and_a_table_view) ... ok
 test_fig1_table_values_are_the_claim_values (test_phase06_figures.FigureTests.test_fig1_table_values_are_the_claim_values) ... ok
 test_fig3_table_status_is_the_claim_status (test_phase06_figures.FigureTests.test_fig3_table_status_is_the_claim_status) ... ok
@@ -335,7 +336,7 @@ test_a_block_raises_extracellular_dopamine_and_conserves_dopamine (test_phase07_
 test_no_block_leaves_the_resting_state_unchanged (test_phase07_engine.WindowsAndBlock.test_no_block_leaves_the_resting_state_unchanged) ... ok
 test_the_pool_fraction_is_nearly_independent_of_a_dat_lesion (test_phase07_engine.WindowsAndBlock.test_the_pool_fraction_is_nearly_independent_of_a_dat_lesion) ... ok
 test_the_potassium_window_reproduces_the_committed_control_pool_fraction (test_phase07_engine.WindowsAndBlock.test_the_potassium_window_reproduces_the_committed_control_pool_fraction) ... ok
-figures written to /tmp/tmpzlx5g3v_
+figures written to /tmp/tmpbd3fpipw
 test_every_figure_has_a_png_and_a_table_view (test_phase07_figures.FigureTests.test_every_figure_has_a_png_and_a_table_view) ... ok
 test_fig1_evoked_factor_points_sit_at_the_measured_ratio_and_keep_the_extracellular_value (test_phase07_figures.FigureTests.test_fig1_evoked_factor_points_sit_at_the_measured_ratio_and_keep_the_extracellular_value) ... ok
 test_fig1_points_are_the_primary_claim_values (test_phase07_figures.FigureTests.test_fig1_points_are_the_primary_claim_values) ... ok
@@ -383,7 +384,7 @@ test_surprises_use_the_priors_and_only_the_primary_arms (test_phase07_score.Scor
 test_the_primary_cell_is_unique_per_arm_and_claim (test_phase07_score.ScorerOnSyntheticArrays.test_the_primary_cell_is_unique_per_arm_and_claim) ... ok
 
 ----------------------------------------------------------------------
-Ran 352 tests in 66.655s
+Ran 352 tests in 71.414s
 
 OK
 exit status: 0
