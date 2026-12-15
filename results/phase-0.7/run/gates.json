@@ -1,0 +1,80 @@
+[
+ {
+  "gate": "8",
+  "name": "scorer tests on synthetic arrays (exit status of the unittest run, 0 = all passed)",
+  "passed": true,
+  "measured": 0,
+  "tolerance": 0,
+  "detail": "{\"score_sha256\": \"d1ad03fa669b71204217d9e89f4cdab4a5a27b5d4722e5cc9505ece8a4d806dd\", \"tests_sha256\": \"9fcbb42216bc1e1f664af344d16d8c4315e3e5ebecdf982f5ec3561b414de03c\", \"log\": \"gate8_scorer_tests.log\"}"
+ },
+ {
+  "gate": "1",
+  "name": "every resting equilibrium has an absolute rate residual below the limit (max, uM/h)",
+  "passed": true,
+  "measured": 8.86970497049333e-09,
+  "tolerance": 1e-08,
+  "detail": ""
+ },
+ {
+  "gate": "2",
+  "name": "ref equals the committed Phase 0.6 control (max relative difference of V and E)",
+  "passed": true,
+  "measured": 0.0,
+  "tolerance": 1e-09,
+  "detail": ""
+ },
+ {
+  "gate": "3",
+  "name": "k_tot of ref equals its algebra from the printed parameters (relative)",
+  "passed": true,
+  "measured": 2.220446049250313e-16,
+  "tolerance": 0.001,
+  "detail": ""
+ },
+ {
+  "gate": "4",
+  "name": "ref K+ pool fraction at m = 320 equals the committed Phase 0.6 value (relative)",
+  "passed": true,
+  "measured": 0.0,
+  "tolerance": 1e-09,
+  "detail": ""
+ },
+ {
+  "gate": "5",
+  "name": "largest total-dopamine balance error (uM-equivalent) and lowest state over all integrations",
+  "passed": true,
+  "measured": {
+   "balance": 4.234390615920347e-13,
+   "minimum": 0.0016341142789566652
+  },
+  "tolerance": {
+   "balance": 1e-06,
+   "minimum": -1e-09
+  },
+  "detail": ""
+ },
+ {
+  "gate": "6",
+  "name": "G of a pulse equals (m - 1) fire V w (largest relative deviation)",
+  "passed": true,
+  "measured": 0.010246198729689349,
+  "tolerance": 0.015,
+  "detail": ""
+ },
+ {
+  "gate": "7",
+  "name": "Radau replay of the primary-cell pulses agrees with LSODA on G and peak (max relative)",
+  "passed": true,
+  "measured": 2.72066862753264e-09,
+  "tolerance": 1e-06,
+  "detail": "datID70_D2a peak"
+ },
+ {
+  "gate": "9",
+  "name": "store-compensation solves return the control store (max absolute difference, uM)",
+  "passed": true,
+  "measured": 5.172751116333529e-12,
+  "tolerance": 1e-08,
+  "detail": ""
+ }
+]

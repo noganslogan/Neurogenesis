@@ -1,0 +1,29 @@
+$ /tmp/claude-0/s/276044616672/scratchpad/venv/bin/python -m unittest tests.test_phase07_score.ScorerOnSyntheticArrays -v
+exit status 0
+
+--- stdout ---
+scored 474 claim rows; surprises 5
+Q1 Partly reproduced: J1 met, J2 not met
+Q2 Structural gap confirmed: no arm meets J1 and J2 together
+Q4 DAT-only lesion reproduces 2 of the four held-out rat claims (R1 to R4): R2, R3
+Q5 P-ii Unvalidated mechanistic hypothesis; Phase 0.7: premise partly compatible (DAT-only lesion at the measured size meets 2 of R1 to R4); sustained release untested
+
+--- stderr ---
+test_a_claim_value_is_the_ratio_of_the_arm_to_the_control (tests.test_phase07_score.ScorerOnSyntheticArrays.test_a_claim_value_is_the_ratio_of_the_arm_to_the_control) ... ok
+test_applicability_flags_a_status_that_changes_with_a_variant (tests.test_phase07_score.ScorerOnSyntheticArrays.test_applicability_flags_a_status_that_changes_with_a_variant) ... ok
+test_bands_are_closed_intervals_and_nan_is_not_evaluable (tests.test_phase07_score.ScorerOnSyntheticArrays.test_bands_are_closed_intervals_and_nan_is_not_evaluable) ... ok
+test_claim_table_matches_the_frozen_structure (tests.test_phase07_score.ScorerOnSyntheticArrays.test_claim_table_matches_the_frozen_structure) ... ok
+test_claims_are_evaluated_only_on_their_preparation (tests.test_phase07_score.ScorerOnSyntheticArrays.test_claims_are_evaluated_only_on_their_preparation) ... ok
+test_files_are_written_and_a_failed_gate_stops_the_scorer (tests.test_phase07_score.ScorerOnSyntheticArrays.test_files_are_written_and_a_failed_gate_stops_the_scorer) ... ok
+test_q1_wording_covers_the_four_cases (tests.test_phase07_score.ScorerOnSyntheticArrays.test_q1_wording_covers_the_four_cases) ... ok
+test_q2_confirms_the_gap_only_when_no_arm_meets_both (tests.test_phase07_score.ScorerOnSyntheticArrays.test_q2_confirms_the_gap_only_when_no_arm_meets_both) ... ok
+test_q3_names_the_arm_with_the_most_claims_and_lists_ties (tests.test_phase07_score.ScorerOnSyntheticArrays.test_q3_names_the_arm_with_the_most_claims_and_lists_ties) ... ok
+test_q4_and_q5_rows_follow_the_count_of_held_out_rat_claims (tests.test_phase07_score.ScorerOnSyntheticArrays.test_q4_and_q5_rows_follow_the_count_of_held_out_rat_claims) ... ok
+test_r5_is_structural_and_never_counted_in_the_row (tests.test_phase07_score.ScorerOnSyntheticArrays.test_r5_is_structural_and_never_counted_in_the_row) ... ok
+test_surprises_use_the_priors_and_only_the_primary_arms (tests.test_phase07_score.ScorerOnSyntheticArrays.test_surprises_use_the_priors_and_only_the_primary_arms) ... ok
+test_the_primary_cell_is_unique_per_arm_and_claim (tests.test_phase07_score.ScorerOnSyntheticArrays.test_the_primary_cell_is_unique_per_arm_and_claim) ... ok
+
+----------------------------------------------------------------------
+Ran 13 tests in 0.143s
+
+OK

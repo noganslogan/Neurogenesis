@@ -1,0 +1,62 @@
+{
+ "command": "/tmp/claude-0/s/276044616672/scratchpad/venv/bin/python -m experiments.phase07.run --out results/phase-0.7/run",
+ "git_head": "13a2f3f835e32e6aa05010e547156a36b477f316",
+ "uncommitted_in_run_paths": "none",
+ "smoke": false,
+ "python": "3.13.18",
+ "numpy": "2.3.5",
+ "scipy": "1.17.0",
+ "platform": "Linux-6.18.44-fc-v1782-x86_64-with-glibc2.39",
+ "solver": "LSODA",
+ "replay_solver": "Radau",
+ "rtol": 2e-09,
+ "atol": 1e-12,
+ "balance_tolerance": 1e-06,
+ "positivity_tolerance": -1e-09,
+ "equilibrium_residual_tolerance": 1e-08,
+ "random_seeds": "none; deterministic",
+ "protocol_freeze_commit": "c0f4a9c",
+ "protocol_sha256_at_freeze": "9d780d9d44e4e64d29a07eba314e4ade72722365c847bc7e7f9ec4312ef57f50",
+ "protocol_sha256_now": "9d780d9d44e4e64d29a07eba314e4ade72722365c847bc7e7f9ec4312ef57f50",
+ "arms": 15,
+ "baths": [
+  1.0,
+  0.1,
+  10.0
+ ],
+ "observable_rows": 4950,
+ "numerical_failures": 0,
+ "gates": {
+  "8": true,
+  "1": true,
+  "2": true,
+  "3": true,
+  "4": true,
+  "5": true,
+  "6": true,
+  "7": true,
+  "9": true
+ },
+ "elapsed_s": 17.6,
+ "source_sha256": {
+  "neurogenesis/model.py": "8ba9f0afaeb5562bbff61780eb6a95cd93af2e4879e27788f1fe1b94eedd171d",
+  "neurogenesis/data/parameters.tsv": "6a8e61cf2339e35017ed681b61c305eef0c02a3677c2065b6a63e620fe9b5b9a",
+  "experiments/phase06/arms.py": "3e7c2060066dadd79eb78bca389292212814415172d3a109234585722c08be3b",
+  "experiments/phase06/engine.py": "bc37bc81b3bfeca623efb383452fabbc66622a171418524b71a8a7bb5c19d0c9",
+  "experiments/phase07/constants.py": "ff699b0b22b89249a686b72be12bb32f5740c36c9880f0b0b242bd35ab7aedb8",
+  "experiments/phase07/engine.py": "45c3f656ec5287a9a949496841b1ba07042823f18b9ddc9d5ba1c337f9fff4fd",
+  "experiments/phase07/run.py": "930549a90fc5d9b4e5aeeb919529b4b5d43fdd092a17d1078b4943870977b2da",
+  "experiments/phase07/score.py": "d1ad03fa669b71204217d9e89f4cdab4a5a27b5d4722e5cc9505ece8a4d806dd",
+  "tests/test_phase07_reference.py": "8716c5e0543cb6ef215c5c87d1e9ff8dc46f11a8b3a4bec8cdd75eadee8d8f6b",
+  "tests/test_phase07_engine.py": "3f588f8a03f13fe030adeefc16eaaf5ec7b5ce329a24f807fb3536f1aef8d940",
+  "tests/test_phase07_score.py": "9fcbb42216bc1e1f664af344d16d8c4315e3e5ebecdf982f5ec3561b414de03c",
+  "experiments/phase07/PROTOCOL.md": "9d780d9d44e4e64d29a07eba314e4ade72722365c847bc7e7f9ec4312ef57f50"
+ },
+ "input_sha256": {
+  "evidence/phase07/sources.tsv": "e3568cc15c85a257ec802423e6f793ffbadeea052588138dc9073db621757ef9",
+  "evidence/phase07/measurements.tsv": "3316a3311dc335433cedfb98d98e5e0ca592d3fbddb9708265d3b74df50a4498",
+  "evidence/phase07/derived.tsv": "5b6dc9d2d441dd655caf550b8accb34b8dda17ca0db84b9916d105af937275dd",
+  "results/phase-0.6/audit/resting_states.csv": "6f64e09aed39fc57440104fba7a0eff934614171ce1cc910bc7af73b8b29563a",
+  "results/phase-0.6/run/observables.csv": "595ed02e5c3cddaf1e9c0cb7b2c302d4f8097982c84559b8a2962d9e012cd538"
+ }
+}
