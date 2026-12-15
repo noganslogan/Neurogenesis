@@ -1,0 +1,219 @@
+Phase 0.7 reproducibility rerun of the frozen grid, scorer and post hoc job, compared with the committed outputs
+Written 2026-12-15. The rerun was executed at git HEAD d8c7d0a (with this phase's report, registry and test files uncommitted); the code that the run, scorer and
+gates read (experiments/phase07/engine.py, run.py, score.py, constants.py and neurogenesis/) is unchanged since 13a2f3f ('git diff --quiet 13a2f3f HEAD -- <those paths>' exits 0).
+The scratch directory /tmp/claude-0/s/276044616672/scratchpad/rerun07 is not committed; the hashes below identify its files.
+Rerun commands (about 40 s in all; stdout committed as results/phase-0.7/rerun_run_stdout.log, rerun_score_stdout.log, rerun_posthoc_stdout.log):
+  /tmp/claude-0/s/276044616672/scratchpad/venv/bin/python -m experiments.phase07.run --out /tmp/claude-0/s/276044616672/scratchpad/rerun07/run
+  /tmp/claude-0/s/276044616672/scratchpad/venv/bin/python -m experiments.phase07.score --run /tmp/claude-0/s/276044616672/scratchpad/rerun07/run
+  /tmp/claude-0/s/276044616672/scratchpad/venv/bin/python -m experiments.phase07.posthoc --run /tmp/claude-0/s/276044616672/scratchpad/rerun07/run --out /tmp/claude-0/s/276044616672/scratchpad/rerun07/posthoc
+Exit statuses of the three commands (from /tmp/claude-0/s/276044616672/scratchpad/rerun07/driver.log):
+  start 2026-12-15T21:25:49Z
+  run exit 0
+  score exit 0
+  posthoc exit 0
+  end 2026-12-15T21:26:28Z
+
+[git diff --quiet 13a2f3f HEAD -- frozen-run code: exit status 0]
+
+== run: committed (left) against rerun (right), data files and manifests ==
+$ sha256sum results/phase-0.7/run/arms.csv /tmp/claude-0/s/276044616672/scratchpad/rerun07/run/arms.csv
+b0a2c2b3066ea000389efa2d9bffeb411826598e895bffba5c527764ca444110  results/phase-0.7/run/arms.csv
+b0a2c2b3066ea000389efa2d9bffeb411826598e895bffba5c527764ca444110  /tmp/claude-0/s/276044616672/scratchpad/rerun07/run/arms.csv
+[IDENTICAL]
+
+$ sha256sum results/phase-0.7/run/claims.csv /tmp/claude-0/s/276044616672/scratchpad/rerun07/run/claims.csv
+529001e74fb1681d84ed2f3043a2ef9b0425a1999bddd732a5028fe27ce9c4ec  results/phase-0.7/run/claims.csv
+529001e74fb1681d84ed2f3043a2ef9b0425a1999bddd732a5028fe27ce9c4ec  /tmp/claude-0/s/276044616672/scratchpad/rerun07/run/claims.csv
+[IDENTICAL]
+
+$ sha256sum results/phase-0.7/run/drives.json /tmp/claude-0/s/276044616672/scratchpad/rerun07/run/drives.json
+de9d0e9c0e0a200ac1866aa7066c69c06a8bd4cc6d37d7aaa221d6614c3831e0  results/phase-0.7/run/drives.json
+de9d0e9c0e0a200ac1866aa7066c69c06a8bd4cc6d37d7aaa221d6614c3831e0  /tmp/claude-0/s/276044616672/scratchpad/rerun07/run/drives.json
+[IDENTICAL]
+
+$ sha256sum results/phase-0.7/run/failures.csv /tmp/claude-0/s/276044616672/scratchpad/rerun07/run/failures.csv
+84d203151a6a3762af7d8f32b68afefac07596e7ee0aedb7842f972c2c61eaad  results/phase-0.7/run/failures.csv
+84d203151a6a3762af7d8f32b68afefac07596e7ee0aedb7842f972c2c61eaad  /tmp/claude-0/s/276044616672/scratchpad/rerun07/run/failures.csv
+[IDENTICAL]
+
+$ sha256sum results/phase-0.7/run/gate8_scorer_tests.log /tmp/claude-0/s/276044616672/scratchpad/rerun07/run/gate8_scorer_tests.log
+f54b5c76025c8beb56c34c16bb9476213d1b8fcb3660e4f2a59d29995ca4a652  results/phase-0.7/run/gate8_scorer_tests.log
+f0d999def817329b0f7d7967be92831fe287072134232f2b8d44e6b66945df49  /tmp/claude-0/s/276044616672/scratchpad/rerun07/run/gate8_scorer_tests.log
+[DIFFERS]
+
+$ sha256sum results/phase-0.7/run/gates.json /tmp/claude-0/s/276044616672/scratchpad/rerun07/run/gates.json
+1e5f1d0897d029a3b67ef069624c243cc107122147b3e10bb0c55f3509c1852f  results/phase-0.7/run/gates.json
+1e5f1d0897d029a3b67ef069624c243cc107122147b3e10bb0c55f3509c1852f  /tmp/claude-0/s/276044616672/scratchpad/rerun07/run/gates.json
+[IDENTICAL]
+
+$ sha256sum results/phase-0.7/run/observables.csv /tmp/claude-0/s/276044616672/scratchpad/rerun07/run/observables.csv
+a39a423ace6adf9ea495962ed6a5d67b13b429ea9e5e6f5f33e424602e1b4191  results/phase-0.7/run/observables.csv
+a39a423ace6adf9ea495962ed6a5d67b13b429ea9e5e6f5f33e424602e1b4191  /tmp/claude-0/s/276044616672/scratchpad/rerun07/run/observables.csv
+[IDENTICAL]
+
+$ sha256sum results/phase-0.7/run/run_manifest.json /tmp/claude-0/s/276044616672/scratchpad/rerun07/run/run_manifest.json
+2961df0dc53cae31ead9e5f0161e8d8c951ebe2973bcba0c146674936c235604  results/phase-0.7/run/run_manifest.json
+db9590f0a3f4757a01834e52931b746d66239eadfce7bc77f3f66482e4567ae9  /tmp/claude-0/s/276044616672/scratchpad/rerun07/run/run_manifest.json
+[DIFFERS]
+
+$ sha256sum results/phase-0.7/run/score_manifest.json /tmp/claude-0/s/276044616672/scratchpad/rerun07/run/score_manifest.json
+74e2fa283f5408b5369e38eb0288f6073f57dc06612970b636554d967cda5dd3  results/phase-0.7/run/score_manifest.json
+8e9b84c53d9739f694208a1dd67b2ea8a1a6d06dc28665f5338f17073f40f0d5  /tmp/claude-0/s/276044616672/scratchpad/rerun07/run/score_manifest.json
+[DIFFERS]
+
+$ sha256sum results/phase-0.7/run/surprises.csv /tmp/claude-0/s/276044616672/scratchpad/rerun07/run/surprises.csv
+f478868a329ed25658e454c98499d44c71bf3b311d0870f70c3d52a0ac8a2443  results/phase-0.7/run/surprises.csv
+f478868a329ed25658e454c98499d44c71bf3b311d0870f70c3d52a0ac8a2443  /tmp/claude-0/s/276044616672/scratchpad/rerun07/run/surprises.csv
+[IDENTICAL]
+
+$ sha256sum results/phase-0.7/run/systems.csv /tmp/claude-0/s/276044616672/scratchpad/rerun07/run/systems.csv
+9c5332ab5f4f76b648626bdbef84dd73f12761ccb6cd9231e1406a3a371c775c  results/phase-0.7/run/systems.csv
+9c5332ab5f4f76b648626bdbef84dd73f12761ccb6cd9231e1406a3a371c775c  /tmp/claude-0/s/276044616672/scratchpad/rerun07/run/systems.csv
+[IDENTICAL]
+
+$ sha256sum results/phase-0.7/run/verdict.json /tmp/claude-0/s/276044616672/scratchpad/rerun07/run/verdict.json
+d605b8e5d71cc2e4fbf3ea1fdcb533083ec2b7a3e87b9d3bf195ded2e7148699  results/phase-0.7/run/verdict.json
+d605b8e5d71cc2e4fbf3ea1fdcb533083ec2b7a3e87b9d3bf195ded2e7148699  /tmp/claude-0/s/276044616672/scratchpad/rerun07/run/verdict.json
+[IDENTICAL]
+
+== posthoc: committed (left) against rerun (right), data files and manifests ==
+$ sha256sum results/phase-0.7/posthoc/posthoc1_trains.csv /tmp/claude-0/s/276044616672/scratchpad/rerun07/posthoc/posthoc1_trains.csv
+a6c15ddd66d8e2d1043e5ee5c2ae457deb133733fe5e3f22faadd9a5f72077aa  results/phase-0.7/posthoc/posthoc1_trains.csv
+a6c15ddd66d8e2d1043e5ee5c2ae457deb133733fe5e3f22faadd9a5f72077aa  /tmp/claude-0/s/276044616672/scratchpad/rerun07/posthoc/posthoc1_trains.csv
+[IDENTICAL]
+
+$ sha256sum results/phase-0.7/posthoc/posthoc2_kplus4.csv /tmp/claude-0/s/276044616672/scratchpad/rerun07/posthoc/posthoc2_kplus4.csv
+4fef7b2053aca9e9d524085eb9b7ecd6256abf91dab38c133ea922ec1b51353d  results/phase-0.7/posthoc/posthoc2_kplus4.csv
+4fef7b2053aca9e9d524085eb9b7ecd6256abf91dab38c133ea922ec1b51353d  /tmp/claude-0/s/276044616672/scratchpad/rerun07/posthoc/posthoc2_kplus4.csv
+[IDENTICAL]
+
+$ sha256sum results/phase-0.7/posthoc/posthoc3_logslope.csv /tmp/claude-0/s/276044616672/scratchpad/rerun07/posthoc/posthoc3_logslope.csv
+2cb614fded85748d1e7de625794393176ecf3eef96e3ca269e012280afd60a19  results/phase-0.7/posthoc/posthoc3_logslope.csv
+2cb614fded85748d1e7de625794393176ecf3eef96e3ca269e012280afd60a19  /tmp/claude-0/s/276044616672/scratchpad/rerun07/posthoc/posthoc3_logslope.csv
+[IDENTICAL]
+
+$ sha256sum results/phase-0.7/posthoc/posthoc4_km.csv /tmp/claude-0/s/276044616672/scratchpad/rerun07/posthoc/posthoc4_km.csv
+241b8ba6d955d6d4845019a904431fa6beea7ca63d8c55ec9f5d471996af9b0c  results/phase-0.7/posthoc/posthoc4_km.csv
+241b8ba6d955d6d4845019a904431fa6beea7ca63d8c55ec9f5d471996af9b0c  /tmp/claude-0/s/276044616672/scratchpad/rerun07/posthoc/posthoc4_km.csv
+[IDENTICAL]
+
+$ sha256sum results/phase-0.7/posthoc/posthoc5_block_added.csv /tmp/claude-0/s/276044616672/scratchpad/rerun07/posthoc/posthoc5_block_added.csv
+2237a2962252d49eddcb9b444e2aaad3bd203e3731b7b67f39479dd73252d4e2  results/phase-0.7/posthoc/posthoc5_block_added.csv
+2237a2962252d49eddcb9b444e2aaad3bd203e3731b7b67f39479dd73252d4e2  /tmp/claude-0/s/276044616672/scratchpad/rerun07/posthoc/posthoc5_block_added.csv
+[IDENTICAL]
+
+$ sha256sum results/phase-0.7/posthoc/posthoc6_autobound_added.csv /tmp/claude-0/s/276044616672/scratchpad/rerun07/posthoc/posthoc6_autobound_added.csv
+5860479734831cea15a3c44e26d0f62e9b1cfe23eec5591bb2970ee8cfa906ff  results/phase-0.7/posthoc/posthoc6_autobound_added.csv
+5860479734831cea15a3c44e26d0f62e9b1cfe23eec5591bb2970ee8cfa906ff  /tmp/claude-0/s/276044616672/scratchpad/rerun07/posthoc/posthoc6_autobound_added.csv
+[IDENTICAL]
+
+$ sha256sum results/phase-0.7/posthoc/posthoc6_autobound_roots_added.csv /tmp/claude-0/s/276044616672/scratchpad/rerun07/posthoc/posthoc6_autobound_roots_added.csv
+8d2e0c1b9a3a461bf7acc31d9ffd5edf5f1471f7e9d944c3a49cc2b7288f9255  results/phase-0.7/posthoc/posthoc6_autobound_roots_added.csv
+8d2e0c1b9a3a461bf7acc31d9ffd5edf5f1471f7e9d944c3a49cc2b7288f9255  /tmp/claude-0/s/276044616672/scratchpad/rerun07/posthoc/posthoc6_autobound_roots_added.csv
+[IDENTICAL]
+
+$ sha256sum results/phase-0.7/posthoc/posthoc7_window_added_exploratory.csv /tmp/claude-0/s/276044616672/scratchpad/rerun07/posthoc/posthoc7_window_added_exploratory.csv
+882217ea74a088c34b15b83bff9bdf58259f4cd7c7aab2d9333faf1be114401c  results/phase-0.7/posthoc/posthoc7_window_added_exploratory.csv
+882217ea74a088c34b15b83bff9bdf58259f4cd7c7aab2d9333faf1be114401c  /tmp/claude-0/s/276044616672/scratchpad/rerun07/posthoc/posthoc7_window_added_exploratory.csv
+[IDENTICAL]
+
+$ sha256sum results/phase-0.7/posthoc/posthoc_manifest.json /tmp/claude-0/s/276044616672/scratchpad/rerun07/posthoc/posthoc_manifest.json
+7dd6ff0515ec08a3102f1986893b52125e012f9e5c5ee511e68698a2425770f5  results/phase-0.7/posthoc/posthoc_manifest.json
+702805859b66f062a6f0357e088ebeb1a311956e21f6f25345286337ae99ece9  /tmp/claude-0/s/276044616672/scratchpad/rerun07/posthoc/posthoc_manifest.json
+[DIFFERS]
+
+== log files ==
+$ sha256sum results/phase-0.7/run_stdout.log /tmp/claude-0/s/276044616672/scratchpad/rerun07/run_stdout.log
+e0f12ae1f585fd0c604687517f67a804945da0b2f9c8e60e2316762580c416a6  results/phase-0.7/run_stdout.log
+7e4e4ff4bc2fd85c43ddab30f04bb66b5b659cff5408b6209b67303cba7af729  /tmp/claude-0/s/276044616672/scratchpad/rerun07/run_stdout.log
+[DIFFERS]
+
+$ sha256sum results/phase-0.7/score_stdout.log /tmp/claude-0/s/276044616672/scratchpad/rerun07/score_stdout.log
+7759a1379b5c80fdfc399388e58c8cacf29d416d4292d2edd74f9dae838f4774  results/phase-0.7/score_stdout.log
+2e40274503788266db02e3493cc68b5c5914a990a43d1450282276b22e459686  /tmp/claude-0/s/276044616672/scratchpad/rerun07/score_stdout.log
+[DIFFERS]
+
+$ sha256sum results/phase-0.7/posthoc_stdout.log /tmp/claude-0/s/276044616672/scratchpad/rerun07/posthoc_stdout.log
+155349e8a4ad8170e73fe5d16ecf442e5a533c6c7c297b3819c6199b52889662  results/phase-0.7/posthoc_stdout.log
+48e41f8a1156ea9a378f59360f2497ab6445e448c037caba68a5ba1de33d3249  /tmp/claude-0/s/276044616672/scratchpad/rerun07/posthoc_stdout.log
+[DIFFERS]
+
+== what differs ==
+$ diff results/phase-0.7/run/gate8_scorer_tests.log /tmp/claude-0/s/276044616672/scratchpad/rerun07/run/gate8_scorer_tests.log
+27c27
+< Ran 13 tests in 0.143s
+---
+> Ran 13 tests in 0.131s
+
+$ diff results/phase-0.7/run_stdout.log /tmp/claude-0/s/276044616672/scratchpad/rerun07/run_stdout.log
+1,2d0
+< start 2026-12-15T21:10:08Z
+< 13a2f3f835e32e6aa05010e547156a36b477f316
+4,6c2,4
+< bath x1: 15 arms, 5.4 s, failures 0
+< bath x0.1: 15 arms, 5.6 s, failures 0
+< bath x10: 15 arms, 5.9 s, failures 0
+---
+> bath x1: 15 arms, 5.6 s, failures 0
+> bath x0.1: 15 arms, 5.7 s, failures 0
+> bath x10: 15 arms, 6.2 s, failures 0
+15,17c13
+< done in 17.6 s; rows 4950; numerical failures 0; gates failed: none
+< exit status: 0
+< end 2026-12-15T21:10:26Z
+---
+> done in 18.1 s; rows 4950; numerical failures 0; gates failed: none
+
+$ diff results/phase-0.7/score_stdout.log /tmp/claude-0/s/276044616672/scratchpad/rerun07/score_stdout.log
+1d0
+< $ python -m experiments.phase07.score --run results/phase-0.7/run
+7d5
+< exit status: 0
+
+$ diff results/phase-0.7/posthoc_stdout.log /tmp/claude-0/s/276044616672/scratchpad/rerun07/posthoc_stdout.log
+1,4c1
+< start 2026-12-15T21:13:01Z
+< post hoc written to results/phase-0.7/posthoc
+< exit status: 0
+< end 2026-12-15T21:13:29Z
+---
+> post hoc written to /tmp/claude-0/s/276044616672/scratchpad/rerun07/posthoc
+
+run/run_manifest.json: 52 keys, 6 differ
+   /command
+     committed: /tmp/claude-0/s/276044616672/scratchpad/venv/bin/python -m experiments.phase07.run --out results/phase-0.7/run
+     rerun    : /tmp/claude-0/s/276044616672/scratchpad/venv/bin/python -m experiments.phase07.run --out /tmp/claude-0/s/276044616672/scratchpad/rerun07/run
+   /elapsed_s
+     committed: 17.6
+     rerun    : 18.1
+   /git_head
+     committed: 13a2f3f835e32e6aa05010e547156a36b477f316
+     rerun    : d8c7d0a815f250ce00019c7742d9294c69542c61
+   /protocol_sha256_now
+     committed: 9d780d9d44e4e64d29a07eba314e4ade72722365c847bc7e7f9ec4312ef57f50
+     rerun    : 216826b1be9c3d2159ce098e4faed60b01a2462e0ee64dab18484b405318c0d6
+   /source_sha256/experiments/phase07/PROTOCOL.md
+     committed: 9d780d9d44e4e64d29a07eba314e4ade72722365c847bc7e7f9ec4312ef57f50
+     rerun    : 216826b1be9c3d2159ce098e4faed60b01a2462e0ee64dab18484b405318c0d6
+   /uncommitted_in_run_paths
+     committed: none
+     rerun    : M evidence/discoveries.json /  M experiments/phase07/PROTOCOL.md / ?? experiments/phase07/figures.py / ?? experiments/phase07/report_tables.py / ?? tests/test_p
+
+run/score_manifest.json: 7 keys, 1 differ
+   /inputs/run_manifest.json
+     committed: 2961df0dc53cae31ead9e5f0161e8d8c951ebe2973bcba0c146674936c235604
+     rerun    : db9590f0a3f4757a01834e52931b746d66239eadfce7bc77f3f66482e4567ae9
+
+posthoc/posthoc_manifest.json: 27 keys, 3 differ
+   /command
+     committed: /tmp/claude-0/s/276044616672/scratchpad/venv/bin/python -m experiments.phase07.posthoc --run results/phase-0.7/run --out results/phase-0.7/posthoc
+     rerun    : /tmp/claude-0/s/276044616672/scratchpad/venv/bin/python -m experiments.phase07.posthoc --run /tmp/claude-0/s/276044616672/scratchpad/rerun07/run --out /tmp/clau
+   /git_head
+     committed: 692380c4863033b3c60782a06a26f83da3b6c576
+     rerun    : d8c7d0a815f250ce00019c7742d9294c69542c61
+   /uncommitted_in_run_paths
+     committed: ?? experiments/phase07/posthoc.py
+     rerun    : M evidence/discoveries.json /  M experiments/phase07/PROTOCOL.md / ?? experiments/phase07/README.md / ?? experiments/phase07/figures.py / ?? experiments/phase07
+
+Reading: every data file of the run, the scorer and the post hoc job is byte-identical to the committed one. Only logs (timings, start and end lines,
+output paths) and manifests (git HEAD, protocol hash after Erratum 1, uncommitted-path list, hash of the run manifest, command path) differ.
