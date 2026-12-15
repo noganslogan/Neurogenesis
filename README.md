@@ -17,6 +17,9 @@ Neurogenesis reproduces the nine-state dopaminergic nerve terminal model of Best
 | [Phase 0.6 evidence record](docs/PHASE_0_6_EVIDENCE.md) | The independent iron-deficiency benchmark (Wang, Gu and Ewing 2022) transcribed with provenance, its applicability to the model and what was not read |
 | [Phase 0.6 structural audit](docs/PHASE_0_6_AUDIT.md) | What the reference equations can and cannot represent in a repeated-stimulation benchmark, written before any benchmark schedule was integrated |
 | [Phase 0.6 report](docs/PHASE_0_6.md) | The frozen benchmark run and scored once: the unchanged model cannot show control facilitation, a fitted exocytotic extension can, DAT-capacity insufficiency is neither sufficient nor necessary, and the DDRI hypothesis stays unvalidated and not falsified |
+| [Phase 0.7 evidence record](docs/PHASE_0_7_EVIDENCE.md) | Measurements in DAT heterozygous mice and iron-deficient rat striatum transcribed with provenance, the lesion sizes taken from them, their applicability to the model and what was not read |
+| [Phase 0.7 structural audit](docs/PHASE_0_7_AUDIT.md) | Why no store-proportional arm of the reference can meet both the basal extracellular rise and the evoked-release deficit of the heterozygote, with the algebra, written before any run |
+| [Phase 0.7 report](docs/PHASE_0_7.md) | The frozen benchmark run and scored once: the reference ties tonic and evoked release to one store, a transporter-only lesion of the measured size meets three of four held-out rat features, the sustained-release deficit it predicts is small, and the DDRI hypothesis stays unvalidated and not falsified |
 | [Scientific charter](SCIENTIFIC_CHARTER.md) | Evidence and acceptance standards |
 | [Redistribution](docs/REDISTRIBUTION.md) | Rights, attribution and recommended license |
 | [Roadmap](ROADMAP.md) | Scientific milestone sequence |
@@ -43,3 +46,5 @@ Best JA, Nijhout HF, Reed MC. *Homeostatic mechanisms in dopamine synthesis and 
 [Phase 0.2C-1 scientific report](docs/PHASE_0_2C_1.md) · [Pulse records and verification outputs](results/phase-0.2C-1) · [Reproduction commands](experiments/phase02c1/README.md)
 
 [Phase 0.2C-2 scientific report](docs/PHASE_0_2C_2.md) · [Reuptake-reduction outputs](results/phase-0.2C-2) · [Reproduction commands](experiments/phase02c2/README.md)
+
+[Phase 0.7 scientific report](docs/PHASE_0_7.md) · [Phase 0.7 outputs](results/phase-0.7) · [Reproduction commands](experiments/phase07/README.md)

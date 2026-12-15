@@ -140,3 +140,7 @@ python -m unittest discover -s tests
 ```
 
 Raw outputs (systems, observables, gates, manifest) are committed before scoring; the scorer's outputs are committed before they are inspected.
+
+## Errata
+
+**Erratum 1 (15 December 2026, appended after the frozen run, about a difference noticed while the engine was written and before the run).** Section 3 states a Brent tolerance of 1e-10 "on the resting store" for the store-compensation solves. The implemented root solve uses `xtol` = 1e-12 on log x (`constants.COMP_XTOL`), and the acceptance test is gate 9 of section 7 (the store within 1e-8 µM of the target; measured 5.2e-12 µM). No verdict depends on the difference. Separately, the primary block fraction of R4 (b = 0.5) was an arbitrary choice: the printed cocaine effect in slices (Jones 1998, Table 1: clearance reduced 21 to 22-fold, b of about 0.95) was not used to set it. The frozen choice stands and the report states the consequence; b = 0.9 is a frozen variant and b = 0.95 and 0.99 were added post hoc.
