@@ -1,0 +1,62 @@
+{
+ "variants": {
+  "printed_1.10": {
+   "lewy_P1b_met": 7,
+   "of": 26,
+   "E12_kMAO_DA_met_rounding_aware": false,
+   "dominant_failures": [
+    "amount DAc",
+    "amount DOPACc",
+    "amount DAv",
+    "amount NEv",
+    "amount NEc",
+    "amount DHPGc",
+    "amount NEe",
+    "rate MAO_DA",
+    "rate VMAT_DA",
+    "rate DBH",
+    "rate Leak_DA",
+    "rate NE_Release",
+    "rate Leak_NE",
+    "rate VMAT_NE",
+    "rate MAO_NE",
+    "rate U1",
+    "rate DOPAC_Loss",
+    "rate DHPG_Loss",
+    "rate NE_Loss"
+   ]
+  },
+  "implied_by_tables_5_and_6_0.08": {
+   "lewy_P1b_met": 26,
+   "of": 26,
+   "E12_kMAO_DA_met_rounding_aware": true,
+   "dominant_failures": []
+  },
+  "text_27_percent_of_control_0.081": {
+   "lewy_P1b_met": 26,
+   "of": 26,
+   "E12_kMAO_DA_met_rounding_aware": true,
+   "dominant_failures": []
+  }
+ },
+ "dynamics": {
+  "control": {
+   "relaxation_times_min": [
+    0.053796003680400085,
+    0.13711087546933629,
+    0.246291308392878
+   ],
+   "slowest_relaxation_time_min": 839.534351555316,
+   "largest_abs_sensitivity": 1.0000000000000002
+  },
+  "lewy": {
+   "relaxation_times_min": [
+    0.25591787187296766,
+    0.4830319072673152,
+    1.748185981105726
+   ],
+   "slowest_relaxation_time_min": 1369.8630136986303,
+   "largest_abs_sensitivity": 1.0
+  }
+ }
+}

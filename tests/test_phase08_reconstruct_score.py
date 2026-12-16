@@ -76,5 +76,17 @@ class Runner(unittest.TestCase):
             self.assertEqual(R.main(['--out', d]), 2)
 
 
+class PostHoc(unittest.TestCase):
+    def test_the_variant_builder_changes_only_the_lewy_body_kmao_da(self):
+        from experiments.phase08 import posthoc as P
+        base = {g: G.constants(g) for g in R.GROUPS}
+        v = P.with_lewy_mao_da(base, '0.08')
+        self.assertEqual(v['control'], base['control'])
+        j = G.NAMES.index('MAO_DA')
+        self.assertEqual(v['lewy'][j], '0.08')
+        self.assertEqual([x for i, x in enumerate(v['lewy']) if i != j], [x for i, x in enumerate(base['lewy']) if i != j])
+        self.assertEqual(P.with_lewy_mao_da(base, None)['lewy'], base['lewy'])
+
+
 if __name__ == '__main__':
     unittest.main()

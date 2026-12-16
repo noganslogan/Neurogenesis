@@ -1,0 +1,15 @@
+{
+ "command": "/tmp/claude-0/s/276044616672/scratchpad/venv/bin/python -m experiments.phase08.posthoc --run results/phase-0.8/reconstruction --out results/phase-0.8/posthoc",
+ "git_head": "983b3dae7b4bea44832cdfdf508a5488f0dc876b",
+ "inputs_sha256": {
+  "verdict.json": "20407b3e9ad5db9ef949ca7849b76ed6ab862fdbe1d00e3c1b1f32f78b9ecb26",
+  "goldstein2019_tables.tsv": "0693c19875ecd552caab56937a1e4ff691fa48dcd045f80f863dcdc0b312b7ce"
+ },
+ "outputs_sha256": {
+  "lewy_kMAO_DA_variants.csv": "50caa87e33fd80dd360a3fd7be1fc7ffdfd2ae63c6a78dc38f0dbd977051c166",
+  "sensitivities_control.csv": "240422f431ccd8616efcf40ae94f54be6f6473aa19346cf3b128d38674928100",
+  "sensitivities_lewy.csv": "f61ab03bf6cd060165476b1dcc60ca4c73fa1cde96111bb00df7bfcc4770d5c0",
+  "summary.json": "97dd42a6e25afed99062e5e89bddb564ec4a2cdedbac99eacef9c9165c883b06"
+ },
+ "note": "written after the frozen verdicts were read; changes none of them"
+}
