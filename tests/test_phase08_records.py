@@ -41,11 +41,14 @@ class Candidates(unittest.TestCase):
             for k in self.MECH:
                 self.assertIn(r[k], {'Y', 'P', 'N', 'U'}, (r['candidate_id'], k))
 
-    def test_goldstein_rows_do_not_claim_alpha2_or_a_retrievable_parameter_table(self):
+    def test_goldstein_rows_do_not_claim_alpha2_and_only_the_2019_row_has_retrievable_parameters(self):
         for r in tsv(EV / 'model_candidates.tsv'):
             if r['family'] == 'F1 Goldstein':
                 self.assertEqual(r['alpha2_autoreceptor'], 'U')
-                self.assertTrue(r['H2_parameters_published'].startswith('no in this session'))
+                if r['candidate_id'] == 'C01':
+                    self.assertTrue(r['H2_parameters_published'].startswith('yes'))
+                else:
+                    self.assertTrue(r['H2_parameters_published'].startswith('no in this session'))
                 self.assertEqual(r['S6'] in {'0', '1'}, True)
 
     def test_dopamine_analogues_are_not_scored(self):
@@ -59,7 +62,7 @@ class GoldsteinExtract(unittest.TestCase):
         rows = tsv(EV / 'goldstein2019_text_extract.tsv')
         self.assertEqual(len({r['item_id'] for r in rows}), len(rows))
         for r in rows:
-            self.assertIn(r['retrieval_level'], {'verbatim (tool)', 'summary (tool)', 'verbatim (tool) and summary (tool)', 'verbatim (script, publisher page)'}, r['item_id'])
+            self.assertIn(r['retrieval_level'], {'verbatim (tool)', 'summary (tool)', 'verbatim (tool) and summary (tool)', 'verbatim (script, publisher page)', 'verbatim (script, supplement PDF)'}, r['item_id'])
 
     def test_printed_arithmetic_of_the_source_is_consistent_within_rounding(self):
         # arithmetic on printed numbers only: this is not a model reproduction
