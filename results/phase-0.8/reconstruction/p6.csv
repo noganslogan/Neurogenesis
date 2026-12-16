@@ -1,0 +1,13 @@
+group,rate,derivation,printed,derived,abs_difference,half_unit,met
+control,MAO_DA,DOPAC spillover,0.18,0.18,0,0.005,True
+control,NE_Loss,2.135 x NE spillover,0.21,0.211365,0.001365,0.005,True
+control,MAO_NE,1.5789 x DHPG spillover,1.2,1.15733,0.0426663,0.05,True
+control,TYR_Uptake,flow x tyrosine x 1% x 90%,56,55.575,0.425,0.5,True
+control,Leak_DA,1.14 percent x DAv from Table 2,0.87,0.86982,0.00018,0.005,True
+control,Leak_NE,1.14 percent x NEv from Table 2,13,13.1094,0.10943,0.5,True
+lewy,MAO_DA,DOPAC spillover,0.004,0.004,0,0.0005,True
+lewy,NE_Loss,2.135 x NE spillover,0.04,0.040565,0.000565,0.005,True
+lewy,MAO_NE,1.5789 x DHPG spillover,0.06,0.0599982,1.8e-06,0.005,True
+lewy,TYR_Uptake,flow x tyrosine x 1% x 90% x 0.256,14.2,14.2272,0.0272,0.05,True
+lewy,Leak_DA,2.33 percent x DAv from Table 2,0.04,0.0393654,0.00063465,0.005,True
+lewy,Leak_NE,2.33 percent x NEv from Table 2,0.57,0.571433,0.0014325,0.005,True
