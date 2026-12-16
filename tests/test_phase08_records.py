@@ -59,18 +59,66 @@ class GoldsteinExtract(unittest.TestCase):
         rows = tsv(EV / 'goldstein2019_text_extract.tsv')
         self.assertEqual(len({r['item_id'] for r in rows}), len(rows))
         for r in rows:
-            self.assertIn(r['retrieval_level'], {'verbatim (tool)', 'summary (tool)', 'verbatim (tool) and summary (tool)'}, r['item_id'])
+            self.assertIn(r['retrieval_level'], {'verbatim (tool)', 'summary (tool)', 'verbatim (tool) and summary (tool)', 'verbatim (script, publisher page)'}, r['item_id'])
 
     def test_printed_arithmetic_of_the_source_is_consistent_within_rounding(self):
         # arithmetic on printed numbers only: this is not a model reproduction
         self.assertAlmostEqual(0.30 * 0.08 * 0.74, 0.019, delta=0.0015)       # printed product of percentages 1.9 percent
         self.assertAlmostEqual(1 - 0.0031 / 0.140, 0.98, delta=0.005)         # printed empirical decrease 98 percent
         self.assertAlmostEqual(1 - 0.74, 0.254, delta=0.007)                  # printed 25.4 percent against 74 percent of control
+        self.assertTrue(0.295 * 0.075 * 0.735 <= 0.019 <= 0.305 * 0.085 * 0.745)   # printed 1.9 percent lies inside the rounding range of its printed inputs
+        lo, hi = 0.2535 * 2.075, 0.2545 * 2.085
+        self.assertFalse(lo <= 0.532 <= hi)                                    # printed 53.2 percent for 25.4 percent x 208 percent is outside the range: kept as a finding
 
     def test_rows_that_a_reconstruction_would_need_are_marked_not_retrieved(self):
         rows = {r['item_id']: r for r in tsv(EV / 'goldstein2019_text_extract.tsv')}
         self.assertIn('not retrieved', rows['E24']['note'])
         self.assertIn('not retrieved', rows['E25']['note'])
+
+
+class VerificationTool(unittest.TestCase):
+    """The verifier of the Goldstein statements, exercised on synthetic pages only (the real page is third-party content and is not stored)."""
+
+    @classmethod
+    def setUpClass(cls):
+        import importlib.util
+        spec = importlib.util.spec_from_file_location('verify_phase08_sources', ROOT / 'tools' / 'verify_phase08_sources.py')
+        cls.mod = importlib.util.module_from_spec(spec)
+        spec.loader.exec_module(cls.mod)
+
+    def page(self, drop=None, title=True):
+        body = ''.join(f'<p>{ph}</p>' for k, ph in self.mod.PHRASES if k != drop)
+        head = '<h1>Computational modeling reveals multiple abnormalities of myocardial noradrenergic function in Lewy body diseases</h1>' if title else ''
+        return f'<html><head><script>var x = "captcha";</script></head><body>{head}{body}</body></html>'
+
+    def run_on(self, html):
+        import io
+        import tempfile
+        from contextlib import redirect_stdout
+        with tempfile.TemporaryDirectory() as d:
+            f = Path(d) / 'page.html'
+            f.write_text(html, encoding='utf-8')
+            buf = io.StringIO()
+            with redirect_stdout(buf):
+                code = self.mod.main(['--goldstein-html', str(f)])
+        return code, buf.getvalue()
+
+    def test_a_page_with_every_phrase_passes_and_reports_the_arithmetic_finding(self):
+        code, out = self.run_on(self.page())
+        self.assertEqual(code, 0)
+        self.assertIn('FINDING the printed 53.2 percent', out)
+
+    def test_a_missing_phrase_or_a_wrong_page_fails(self):
+        self.assertEqual(self.run_on(self.page(drop='E04'))[0], 1)
+        self.assertEqual(self.run_on(self.page(title=False))[0], 1)
+
+    def test_every_phrase_id_exists_in_the_text_extract_and_is_marked_verified(self):
+        import re
+        rows = {r['item_id']: r for r in tsv(EV / 'goldstein2019_text_extract.tsv')}
+        for k, _ in self.mod.PHRASES:
+            base = re.match(r'E\d+', k).group(0)
+            self.assertIn(base, rows, k)
+            self.assertEqual(rows[base]['retrieval_level'], 'verbatim (script, publisher page)', k)
 
 
 class CentralEvidence(unittest.TestCase):
