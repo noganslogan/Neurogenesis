@@ -20,7 +20,7 @@ Neurogenesis reproduces the nine-state dopaminergic nerve terminal model of Best
 | [Phase 0.7 evidence record](docs/PHASE_0_7_EVIDENCE.md) | Measurements in DAT heterozygous mice and iron-deficient rat striatum transcribed with provenance, the lesion sizes taken from them, their applicability to the model and what was not read |
 | [Phase 0.7 structural audit](docs/PHASE_0_7_AUDIT.md) | Why no store-proportional arm of the reference can meet both the basal extracellular rise and the evoked-release deficit of the heterozygote, with the algebra, written before any run |
 | [Phase 0.7 report](docs/PHASE_0_7.md) | The frozen benchmark run and scored once: the reference ties tonic and evoked release to one store, a transporter-only lesion of the measured size meets three of four held-out rat features, the sustained-release deficit it predicts is small, and the DDRI hypothesis stays unvalidated and not falsified |
-| [Phase 0.8 report](docs/PHASE_0_8.md) | The norepinephrine reference audit: the only fully mechanistic model found is cardiac, no central terminal model was found, its specification could not be retrieved, so no reconstruction was run; frozen criteria, evidence inventories and human dataset map |
+| [Phase 0.8 report](docs/PHASE_0_8.md) | The norepinephrine reference audit and the stage A reconstruction of the only fully mechanistic model found (human cardiac, Goldstein 2019): control values reproduced within the rounding of the printed constants, frozen decision Not reproduced because of one inconsistent printed constant; no central terminal model found; frozen criteria, evidence inventories and human dataset map |
 | [Phase 0.8 executive summary](docs/PHASE_0_8_EXECUTIVE_SUMMARY.md) | The same in plain English, with the decisions needed from the owner |
 | [Norepinephrine reference audit](docs/NOREPINEPHRINE_REFERENCE_AUDIT.md) | Candidate models, mechanism coverage, selection rubric and the specification-sufficiency test |
 | [Norepinephrine parameter provenance](docs/NOREPINEPHRINE_PARAMETER_PROVENANCE.md) | Class, source and applicability of every quantity that could be read, and what is unknown |
@@ -54,4 +54,4 @@ Best JA, Nijhout HF, Reed MC. *Homeostatic mechanisms in dopamine synthesis and 
 
 [Phase 0.7 scientific report](docs/PHASE_0_7.md) · [Phase 0.7 outputs](results/phase-0.7) · [Reproduction commands](experiments/phase07/README.md)
 
-[Phase 0.8 report](docs/PHASE_0_8.md) · [Phase 0.8 records](evidence/phase08) · [Reproduction commands](experiments/phase08/README.md)
+[Phase 0.8 report](docs/PHASE_0_8.md) · [Phase 0.8 records](evidence/phase08) · [Norepinephrine reconstruction outputs](results/phase-0.8/reconstruction) · [Reproduction commands](experiments/phase08/README.md)

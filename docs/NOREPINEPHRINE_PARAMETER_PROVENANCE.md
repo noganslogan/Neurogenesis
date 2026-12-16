@@ -1,37 +1,45 @@
 # Norepinephrine parameter provenance
 
-Phase 0.8 / NE-R0, 15 December 2026. Provenance of the quantities of the selected reference family (Goldstein et al. 2019, 2022; [audit](NOREPINEPHRINE_REFERENCE_AUDIT.md)) as far as they could be retrieved, and the central parameters that have no source yet. Each row carries its evidence class from the [scientific charter](../SCIENTIFIC_CHARTER.md) and its read level: *verbatim (tool)* means the text came through the web-fetch tool as page text; *summary (tool)* means the tool replaced the text by a model-written summary and the row is unverified. Nothing here was checked against a downloaded copy of the article, because the scripted page download returned a reCAPTCHA page and the publisher download was refused ([retrieval log](../results/phase-0.8/retrieval_log.tsv)). **No parameter of these models is established for central noradrenergic neurons; none is transferred here.**
+Phase 0.8 / NE-R0, updated 16 December 2026. Provenance of the quantities of the selected reference (Goldstein et al. 2019, stage A) and of its 2022 extension, and the central parameters that have no source yet. Each row carries its evidence class from the [scientific charter](../SCIENTIFIC_CHARTER.md). For the 2019 model the sources are the article text (verified by script against the publisher's page), Appendix 2 of the supplement (text extracted by script) and the images of Tables 1 to 7 (read visually; transcribed values in [neurogenesis_ne/data/goldstein2019_tables.tsv](../neurogenesis_ne/data/goldstein2019_tables.tsv) with a [source note](../neurogenesis_ne/data/SOURCE.md); image hashes in the [retrieval log](../results/phase-0.8/retrieval_log.tsv)). The other papers were read in part through a web-fetch tool (*verbatim (tool)* = page text; *summary (tool)* = model-written summary, unverified). **No parameter of these models is established for central noradrenergic neurons; none is transferred here.**
 
 How the classes map to the words of the task: measured = *Direct measurement or assay estimate*; derived = *Inferred or derived value*; fitted = *Calibrated or phenomenological input*; assumed = *Structural assumption or fixed input* or *Selected or transferred value*; unknown = *Unresolved*.
 
-## 1. Goldstein 2019: rate constants named in the retrieved text
+## 1. Goldstein 2019: the 17 rate constants (Table 7, per minute; tyrosine uptake in nmol per minute)
 
-The 17 rate constants are computed from equilibrium amounts and reaction rates (Tables 3, 4 and 7 of the paper, not retrieved). Twelve are named in the retrieved text; five of the 17 reactions are not named in it.
+All are unidirectional first-order constants computed as the equilibrium rate divided by the substrate amount, except TYR_Uptake (a constant rate). Species and tissue: human left-ventricular myocardium, sympathetic nerves. Applicability to central neurons: none shown. The two groups are controls and Lewy body disease (patients with neurogenic orthostatic hypotension).
 
-| Quantity | Control value | Lewy body disease, percent of control | Class | Species and tissue | Source and read level | Applicability to central neurons |
-|---|---|---|---|---|---|---|
-| kTH | about 0.00020 per minute | 30 | derived (from equilibrium amount and rate) | human left-ventricular myocardium | Discussion, verbatim (tool) | none shown |
-| kLAAAD (AADC) | not retrieved (kTH is 1.9 percent of it) | 8 | derived | as above | Results, verbatim (tool) | none shown |
-| kDBH | not retrieved | 320 | derived | as above | Results, verbatim (tool) | none shown |
-| kVMAT_DA | not retrieved (about 7 x kMAO_DA) | 74 | derived | as above | Results, verbatim (tool) | none shown |
-| kVMAT_NE | not retrieved (about 11 x kMAO_NE) | 28 | derived | as above | Results, verbatim (tool) | none shown |
-| kMAO_DA | not retrieved | 27 | derived | as above | Results, verbatim (tool) | none shown |
-| kMAO_NE | not retrieved | 35 | derived | as above | Results, verbatim (tool) | none shown |
-| kLeak_DA | not retrieved | 208 | derived or set (see leakage below) | as above | Results, verbatim (tool) | none shown |
-| kLeak_NE | not retrieved (about 5 x kNE_Release) | 205 | derived or set | as above | Results and Discussion, verbatim (tool) | none shown |
-| kNE_Release | not retrieved | 141 | derived | as above | Results, verbatim (tool) | none shown |
-| kU1 (neuronal reuptake, uptake-1) | almost 20 per minute (about 11.5 x kNE_Loss) | 2 | derived | as above | Discussion, verbatim (tool) | none shown; NET in cortex also clears dopamine (Moron et al. 2002) |
-| kNE_Loss (loss of extracellular NE) | not retrieved | 19 | derived | as above | Results, verbatim (tool) | none shown |
-
-## 2. Goldstein 2019: inputs and assumptions
-
-| Input | Value | Class | Source and read level | Note |
+| Constant | Process | Control | Lewy body | Class and source of the underlying rate |
 |---|---|---|---|---|
-| vesicular leakage in controls | 1.14 percent per minute | Selected or transferred value | Discussion, verbatim (tool): "based on previously published data" | the source was not retrieved; the paper states the model cannot separate lower vesicular uptake from higher leakage |
-| control rates | from Eisenhofer et al. 1996, with one minor adjustment of the NE production rate for conservation of mass | Selected or transferred value; Inferred or derived value | Methods, summary (tool) | unverified; the adjustment is a model-internal fix |
-| patient rates | coronary sinus spillover and arterial-coronary sinus concentration differences | Direct measurement or assay estimate | Methods, summary (tool) | unverified; cohorts of 45 controls and 13 patients are reported by the tool summary only |
-| extracellular NE amount | 0.14 nmol, "calculated indirectly" from 0.001 nmol/mL in rat microdialysate | Selected or transferred value (cross-species, cross-tissue) | Discussion, summary (tool) | a rat measurement sets a human heart input |
-| postmortem catechols used to test predictions | apical left ventricle, NE n = 11 and 11, dopamine n = 11 and 7, DHPG n = 11 and 7, DOPA n = 11 and 7 | Direct measurement or assay estimate | Figures 4 and 5 legends, verbatim (tool) | independent of the kinetic inputs according to the abstract; not verified |
+| kTYR_Uptake | into TYRc | 56 | 14 | Selected or transferred value: 95 mL/min coronary sinus flow x 65 nmol/mL plasma tyrosine x 1 percent nerves x 90 percent cytoplasm = 55.6 nmol/min; Lewy body x 0.256 from a 74.4 percent decrease of immunoreactive TH across 6 studies |
+| kTYR_Loss | TYRc out | 0.0062 | 0.0063 | Inferred or derived value: TYR_Uptake minus TH |
+| kTH | TYRc to DOPAc | 0.00020 | 0.000062 | Inferred or derived value: LAAAD plus DOPA_Loss |
+| kLAAAD | DOPAc to DAc | 0.011 | 0.00091 | Inferred or derived value: MAO_DA plus MAO_NE plus NE_Release |
+| kDOPA_Loss | DOPAc out | 0.0016 | 0.00031 | Direct measurement: DOPA spillover (219 and 35 pmol/min) with an extraction term |
+| kMAO_DA | DAc to DOPACc | 0.30 | **1.10 as printed** | Direct measurement: DOPAC spillover (180 and 4 pmol/min); **the Lewy body value contradicts Tables 5 and 6 (0.08) and the text (27 percent of control)** |
+| kVMAT_DA | DAc to DAv | 3.75 | 2.79 | Inferred or derived value: LAAAD minus MAO_DA plus Leak_DA |
+| kDBH | DAv to NEv | 0.018 | 0.058 | Inferred or derived value: NE_Leak plus NE_Release minus VMAT_NE |
+| kLeak_DA | DAv to DAc | 0.011 | 0.024 | Selected or transferred value: 1.14 percent per minute of DAv from earlier published data; Lewy body 2.33 percent (2.04 x) from unpublished updated 18F-dopamine data |
+| kNE_Release | NEv to NEe | 0.0023 | 0.0032 | Inferred or derived value: U1 plus NE_Loss |
+| kLeak_NE | NEv to NEc | 0.011 | 0.023 | Selected or transferred value: same percentage as for dopamine |
+| kVMAT_NE | NEc to NEv | 6.72 | 1.85 | Inferred or derived value: U1 plus NE_Leak minus MAO_NE |
+| kMAO_NE | NEc to DHPGc | 0.56 | 0.20 | Direct measurement: DHPG spillover (733 and 38 pmol/min) x 1.5789 (57.89 percent extraneuronal loss) |
+| kU1 | NEe to NEc | 17.1 | 0.29 | Direct measurement: (1 - E) x arterial NE, from a tracer extraction study; amount of NEe assumed |
+| kDOPAC_Loss | DOPACc out | 0.0072 | 0.00073 | Structural assumption: equal to MAO_DA |
+| kDHPG_Loss | DHPGc out | 0.020 | 0.0043 | Structural assumption: equal to MAO_NE |
+| kNE_Loss | NEe out | 1.49 | 0.28 | Direct measurement: NE spillover (99 and 19 pmol/min) x 2.135 (extraneuronal loss included) |
+
+## 2. Goldstein 2019: amounts and other inputs
+
+| Quantity | Control | Lewy body | Class | Source and note |
+|---|---|---|---|---|
+| NEv, DAv, DOPAc, DOPACc, DHPGc (Table 3 and 5) | 1150, 76, 142, 25, 60 nmol | 25, 1.7, 114, 5.5, 14 nmol | Direct measurement (tissue concentration, pmol/mg) x a mass of 545 g | all NE and DA assumed to be in vesicles and all DOPA, DOPAC and DHPG in the cytoplasm of nerves; density 1.0 g/mL; the tissue concentrations are from earlier postmortem studies (21 to 28 subjects per cell) |
+| DAc, NEc (Table 3 and 5) | 0.6, 2.1 nmol | 0.05, 0.3 nmol | Inferred or derived value | from the ratios DOPACc/DAc = 41.6 and DHPGc/NEc = 33.8 (metabolite ratios and a vesicular transport constant 3.08 per minute = 2.50 per minute for 18F-dopamine x 1.23, the latter a rat brain vesicle result used for human heart); the printed values do not follow the printed relations (see below) |
+| NEe | 0.14 nmol | 0.14 nmol | Selected or transferred value | derived indirectly from a rat myocardial microdialysate value (0.001 nmol/mL); the authors note that microdialysate NE may underestimate NE at uptake sites, in which case kU1 is overestimated |
+| TYRc | 8747 nmol | 2239 nmol | Inferred or derived value | equilibrium of tyrosine uptake and loss |
+| rates of the nine reactions of Table 4 and 6 | see report | see report | Inferred or derived value | the empirical rate estimates are adjusted by a scaled least-squares projection onto A r = 0 (Appendix 1); ranges printed are the 25 to 75 percent quartiles of the empirical medians |
+| source of the control rates | - | - | Selected or transferred value | an earlier human catheterization study (Eisenhofer et al. 1996) with one adjustment of the NE production rate for conservation of mass |
+
+**Printed inconsistencies of the source kept** (not corrected; Erratum 1 of the protocol lists them before the run): Lewy body kMAO_DA 1.10 (Table 7) against 0.08 (Tables 5 and 6) and 27 percent of control (Results); the Results ratios "about 7 times" (kVMAT_DA over kMAO_DA) and "about 11 times" (kVMAT_NE over kMAO_NE) against 12.5 and 12.0 from Table 7; Appendix 2 sets Lewy body DAc from a DOPACc of 2 nmol while Table 5 prints 5.5 (0.05 against 0.13 nmol); NEc = DHPGc/33.8 gives 1.8, 0.41 against the printed 2.1 and 0.3; a 25.4 percent drop in vesicular uptake (Discussion) against 26 percent from Table 7 (74 percent of control); a 53.2 percent figure for 25.4 x 208 percent (52.8).
 
 ## 3. Goldstein 2022 extension: values stated in the verbatim part
 
@@ -64,4 +72,4 @@ None is used. They are listed so that a later central model knows which numbers 
 
 ## 5. Unknown and unresolved
 
-Norepinephrine uptake kinetics (Km, Vmax) of NET in prefrontal cortical tissue; regional DBH kinetics; cortical NE synthesis, storage and turnover constants; alpha-2 autoreceptor parameters in cortex; basal extracellular NE with its calibration; and every rate constant of the Goldstein 2019 tables (not retrieved). The first-pass search found no cortical NE turnover constant or recovery time course ([central_ne_evidence.tsv](../evidence/phase08/central_ne_evidence.tsv), CE04 and CE14).
+Norepinephrine uptake kinetics (Km, Vmax) of NET in prefrontal cortical tissue; regional DBH kinetics; cortical NE synthesis, storage and turnover constants; alpha-2 autoreceptor parameters in cortex; basal extracellular NE with its calibration; and the front-end values of the Goldstein 2019 pipeline that are not in the retrieved text (arterial concentrations, the extraction fraction). The first-pass search found no cortical NE turnover constant or recovery time course ([central_ne_evidence.tsv](../evidence/phase08/central_ne_evidence.tsv), CE04 and CE14).

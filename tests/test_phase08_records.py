@@ -231,20 +231,27 @@ class Documents(unittest.TestCase):
         for k in ('DR01', 'DR02', 'DR03', 'DR04'):
             self.assertIn(k, t)
 
-    def test_audit_lists_every_candidate_and_names_the_conditional_target(self):
+    def test_audit_lists_every_candidate_and_names_the_target_and_the_sufficiency_outcome(self):
         t = self.text('NOREPINEPHRINE_REFERENCE_AUDIT.md')
         for r in tsv(EV / 'model_candidates.tsv'):
             self.assertIn(r['candidate_id'], t)
-        self.assertIn('Selected target, conditional: Goldstein 2019', t)
-        self.assertIn('The specification is insufficient.', t)
+        self.assertIn('Selected target: Goldstein 2019 (stage A)', t)
+        self.assertIn('The specification is sufficient for stage A', t)
 
-    def test_report_states_that_nothing_was_reproduced_and_that_the_next_phase_is_not_started(self):
+    def test_report_numbers_agree_with_the_committed_verdict_and_the_next_phase_is_not_started(self):
+        v = json.loads((ROOT / 'results' / 'phase-0.8' / 'reconstruction' / 'verdict.json').read_text())
+        frozen = v['P1_frozen']['met'] + v['P2_frozen']['met']
+        aware = v['P1b_rounding_aware']['met'] + v['P2b_rounding_aware']['met']
+        total = v['P1_frozen']['of'] + v['P2_frozen']['of']
         t = self.text('PHASE_0_8.md')
-        self.assertIn('No, and no reproduction was attempted.', t)
+        self.assertIn(f'{frozen} of {total}', t)
+        self.assertIn(f'{aware} of {total}', t)
+        self.assertEqual((v['decision_frozen_P1_P2'], v['decision_rounding_aware_P1b_P2b']), ('Not reproduced', 'Not reproduced'))
+        self.assertIn('**Not reproduced**', t)
         self.assertIn('not started; owner approval needed', t)
-        self.assertIn('No NE equation was implemented', t)
+        self.assertIn('does not import or modify `neurogenesis/`', t)
         s = self.text('PHASE_0_8_EXECUTIVE_SUMMARY.md')
-        self.assertIn('did not invent them', s)
+        self.assertIn('wrong number', s)
         self.assertIn('submitted nothing', s)
 
 
