@@ -13,13 +13,14 @@ cmp "$dest/registry.csv" evidence/phase010/registry.csv
 python -m experiments.phase010.run "$dest/raw"
 python -m experiments.phase010.score "$dest/raw" "$dest/scores"
 python -m experiments.phase010.diagnose "$dest"
+python -m experiments.phase010.geometry "$dest"
 python - "$dest" <<'PY'
 import sys, hashlib
 from pathlib import Path
 root=Path(sys.argv[1])
-files=[p for d in ('raw','scores','diagnostics') for p in (root/d).glob('*')]
+files=[p for d in ('raw','scores','diagnostics','anatomy') for p in (root/d).glob('*')]
 other=Path('results/phase-0.10')
-assert {p.relative_to(root) for p in files}=={p.relative_to(other) for d in ('raw','scores','diagnostics') for p in (other/d).glob('*')}
+assert {p.relative_to(root) for p in files}=={p.relative_to(other) for d in ('raw','scores','diagnostics','anatomy') for p in (other/d).glob('*')}
 changed=[str(p) for p in files if p.read_bytes()!=(other/p.relative_to(root)).read_bytes()]
 print('Compared',len(files),'files. Changed:',changed)
 assert not changed, 'Inspect platform, serialization, solver and numerical drift before interpretation'

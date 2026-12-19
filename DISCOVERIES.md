@@ -58,3 +58,7 @@ Status vocabulary includes Established prior knowledge, Reproduced computational
 * NG-033 • H5/H10: halving NET raises sampled DA peak more in the PFC scenario than in striatum. 1.5393 vs 1.0011 control ratio, alternate partitions narrow the contrast.
 * NG-034 • H12: smaller fractional late DA loss under DAT reduction with coupling in PFC. 0.8921 vs 0.5948. Absolute baseline late output is lower with coupling.
 * NG-035 • H6 and post hoc fate test: sensitivity to TH depends on captured DA reaching the NE pathway. Half shared TH leaves late NE at 99.0% with mixing versus 77.0% with disposal.
+
+## Phase 0.10 | Scope of NG-033 through NG-035
+
+[Machine-readable follow-up](evidence/phase010/discoveries.json) · [Results](docs/PHASE_0_10.md). All three remain computational findings. The original H5, H10, H6 and H12 contrasts reproduced exactly. Their transfer depends on tissue normalization, affinity, partition and fate. There is no independently validated central parameter set. Historical entries remain frozen.

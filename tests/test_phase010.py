@@ -100,3 +100,14 @@ class Verification(unittest.TestCase):
         agree=rows(RES/'scores/agreement.csv')
         self.assertEqual(len(agree),3)
         self.assertLess(max(float(v) for r in agree for k,v in r.items() if k!='check' and v),1e-4)
+
+    def test_anatomical_denominators(self):
+        data=rows(RES/'anatomy/results.csv')
+        self.assertEqual(len(data),12)
+        g=rows(SRC/'anatomy/geometry.csv')
+        for r in data:
+            for j,k,carrier in [(0,'D','dat'),(1,'N','net')]:
+                fraction=float(g[j]['density_per_um3'])*np.pi*float(g[j]['diameter_um'])**3/6
+                self.assertAlmostEqual(float(r[k])*1.05,fraction)
+                expected=float(r[k])/.01 if r['capacity_per']=='host' else 1
+                self.assertAlmostEqual(float(r[carrier]),expected)

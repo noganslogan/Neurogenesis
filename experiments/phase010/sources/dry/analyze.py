@@ -96,7 +96,7 @@ def optical():
                          dff_p90=dff.quantile(.9)))
     assert len(rows)==10
     pd.DataFrame(rows).to_csv(HOME/'optical.csv',index=False,float_format='%.9g')
-    
+
 if __name__=='__main__':
     verify()
     provenance()

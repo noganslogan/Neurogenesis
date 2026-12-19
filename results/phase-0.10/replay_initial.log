@@ -1,0 +1,167 @@
+Python 3.12.14
+WARNING: The directory '/home/agent/.cache/pip' or its parent directory is not owned or is not writable by the current user. The cache has been disabled. Check the permissions and owner of that directory. If executing pip with sudo, you should use sudo's -H flag.
+41 records, 6 requested records. All evidence paths verified.
+['/workspace/Neurogenesis/experiments/phase010/run.py', '../replay010/raw'] 3.12.14 2.3.5 1.17.0
+pfc0 ok True
+pfc1 ok True
+pfc2 ok True
+pfc3 ok None
+pfc4 ok True
+pfc5 ok True
+pfc6 ok True
+pfc7 ok None
+pfc8 ok True
+pfc9 ok True
+pfc10 ok True
+pfc11 ok None
+pfc12 ok True
+pfc13 ok True
+pfc14 ok True
+pfc15 ok None
+pfc16 ok True
+pfc17 ok True
+pfc18 ok True
+pfc19 ok None
+pfc20 ok True
+pfc21 ok True
+pfc22 ok True
+pfc23 ok None
+pfc24 ok True
+pfc25 ok True
+pfc26 ok True
+pfc27 ok None
+pfc28 ok True
+pfc29 ok True
+pfc30 ok True
+pfc31 ok None
+pfc32 ok True
+pfc33 ok True
+pfc34 ok True
+pfc35 ok None
+pfc36 ok True
+pfc37 ok True
+pfc38 ok True
+pfc39 ok None
+pfc40 ok True
+pfc41 ok True
+pfc42 ok True
+pfc43 ok None
+pfc44 ok True
+pfc45 ok True
+pfc46 ok True
+pfc47 ok None
+pfc48 ok True
+pfc49 ok True
+pfc50 ok True
+pfc51 ok None
+pfc52 ok True
+pfc53 ok True
+pfc54 ok True
+pfc55 ok None
+pfc56 ok True
+pfc57 ok True
+pfc58 ok True
+pfc59 ok None
+pfc60 ok True
+pfc61 ok True
+pfc62 ok True
+pfc63 ok None
+pfc64 ok True
+pfc65 ok True
+pfc66 ok True
+pfc67 ok None
+pfc68 ok True
+pfc69 ok True
+pfc70 ok True
+pfc71 ok None
+striatum0 ok None
+striatum3 ok None
+striatum4 ok None
+striatum7 ok None
+striatum8 ok None
+striatum11 ok None
+striatum12 ok None
+striatum15 ok None
+striatum16 ok None
+striatum19 ok None
+striatum20 ok None
+striatum23 ok None
+striatum24 ok None
+striatum27 ok None
+striatum28 ok None
+striatum31 ok None
+striatum32 ok None
+striatum35 ok None
+striatum36 ok None
+striatum39 ok None
+striatum40 ok None
+striatum43 ok None
+striatum44 ok None
+striatum47 ok None
+striatum48 ok None
+striatum51 ok None
+striatum52 ok None
+striatum55 ok None
+striatum56 ok None
+striatum59 ok None
+striatum60 ok None
+striatum63 ok None
+striatum64 ok None
+striatum67 ok None
+striatum68 ok None
+striatum71 ok None
+  study   region analyte              role  pred_nM  obs_nM  printed_pm   error_nM    ratio  log2_ratio scale printed
+  PAN95      pfc      DA       calibration 0.330560    2.38        0.70  -2.049440 0.138891   -2.847978 False   False
+  PAN95      pfc      NE       calibration 0.412274    1.59        0.37  -1.177726 0.259292   -1.947353 False   False
+  ENG06      pfc      DA external transfer 0.330560    4.80        0.40  -4.469440 0.068867   -3.860051 False   False
+J98 M04 striatum      DA           overlap 0.108394    6.95        0.51  -6.841606 0.015596   -6.002652 False   False
+J98 M05 striatum      DA           overlap 0.189242   12.20        0.79 -12.010758 0.015512   -6.010506 False   False
+J98 M06 striatum      DA           overlap 2.011663   34.50        3.22 -32.488337 0.058309   -4.100136 False   False
+  SAM96 striatum      DA       descriptive 0.108394    6.50        0.11  -6.391606 0.016676   -5.906079  None    None
+  panel         cohort  n   H5  H10   H6  H12  cal  external  both_regions
+   PC12            all 18  5.0  5.0 12.0  0.0  0.0       0.0           0.0
+   PC12 cal_compatible  0  NaN  NaN  NaN  NaN  NaN       NaN           NaN
+   PC12 joint_regional  0  NaN  NaN  NaN  NaN  NaN       NaN           NaN
+   PC12    split0_f0.0  3  2.0  2.0  3.0  0.0  0.0       0.0           0.0
+   PC12   split0_f0.05  3  2.0  2.0  3.0  0.0  0.0       0.0           0.0
+   PC12    split0_f1.0  3  1.0  1.0  3.0  0.0  0.0       0.0           0.0
+   PC12    split1_f0.0  3  0.0  0.0  0.0  0.0  0.0       0.0           0.0
+   PC12   split1_f0.05  3  0.0  0.0  0.0  0.0  0.0       0.0           0.0
+   PC12    split1_f1.0  3  0.0  0.0  3.0  0.0  0.0       0.0           0.0
+forward            all 54 54.0 27.0 36.0 35.0  0.0       0.0           0.0
+forward cal_compatible  0  NaN  NaN  NaN  NaN  NaN       NaN           NaN
+forward joint_regional  0  NaN  NaN  NaN  NaN  NaN       NaN           NaN
+forward    split0_f0.0  9  9.0  9.0  0.0  9.0  0.0       0.0           0.0
+forward   split0_f0.05  9  9.0  9.0  9.0  9.0  0.0       0.0           0.0
+forward    split0_f1.0  9  9.0  9.0  9.0  9.0  0.0       0.0           0.0
+forward    split1_f0.0  9  9.0  0.0  0.0  5.0  0.0       0.0           0.0
+forward   split1_f0.05  9  9.0  0.0  9.0  3.0  0.0       0.0           0.0
+forward    split1_f1.0  9  9.0  0.0  9.0  0.0  0.0       0.0           0.0
+inverse            all 54  0.0  0.0 45.0 27.0 54.0       0.0           0.0
+inverse cal_compatible 54  0.0  0.0 45.0 27.0 54.0       0.0           0.0
+inverse joint_regional  0  NaN  NaN  NaN  NaN  NaN       NaN           NaN
+inverse    split0_f0.0  9  0.0  0.0  9.0  9.0  9.0       0.0           0.0
+inverse   split0_f0.05  9  0.0  0.0  9.0  9.0  9.0       0.0           0.0
+inverse    split0_f1.0  9  0.0  0.0  9.0  9.0  9.0       0.0           0.0
+inverse    split1_f0.0  9  0.0  0.0  0.0  0.0  9.0       0.0           0.0
+inverse   split1_f0.05  9  0.0  0.0  9.0  0.0  9.0       0.0           0.0
+inverse    split1_f1.0  9  0.0  0.0  9.0  0.0  9.0       0.0           0.0
+maximum absolute agreement error 1.9396642181312984e-08
+842 traces, worst residual 9.490008778811898e-09 worst balance 8.704148513061227e-14
+inverse max relative error 3.2341906930355435e-11
+   f     kn    kx       DA       NE   str_DA       H5      H10       H6      H12  str_net     th_D     th_N  dat_coupled  dat_uncoupled
+0.00 0.0395 0.060 0.331188 0.189827 0.108615 1.572693 0.571461 0.064768 0.322626 1.001233 0.705035 0.769803     0.917166       0.594541
+0.00 0.1790 0.219 0.889969 0.717369 0.108814 1.220319 0.219972 0.139925 0.089926 1.000347 0.617975 0.757900     0.684466       0.594541
+0.05 0.0395 0.060 0.331504 0.223190 0.108615 1.568287 0.567055 0.131366 0.321812 1.001232 0.706047 0.837413     0.916352       0.594541
+0.05 0.1790 0.219 0.890323 0.812717 0.108814 1.218604 0.218257 0.183720 0.089604 1.000347 0.618407 0.802126     0.684144       0.594541
+1.00 0.0395 0.060 0.334136 0.412999 0.108617 1.546692 0.545474 0.275732 0.315413 1.001218 0.714540 0.990273     0.909954       0.594541
+1.00 0.1790 0.219 0.893710 1.453350 0.108814 1.210684 0.210339 0.360854 0.086967 1.000345 0.622778 0.983632     0.681508       0.594541
+ index   panel  sampled    dense  acute_early   wt_peak  wt_sec   wt_onset  wt_net_share  wt_store  net_peak  net_sec  net_onset  net_net_share  net_store
+     0 forward 1.539266 1.577416     1.515580  8.315907   0.945  21.315534      0.821758 88.743390 13.117645    1.300  22.132798       0.668355  94.999887
+     0 inverse 1.106301 1.095551     1.256578 57.638134   0.830 145.869768      0.720580 24.497633 63.145493    1.135 117.041875       0.537199  21.445095
+              min       max  <lambda_0>
+panel                                  
+PC12     1.126712  1.181688           0
+forward  1.383106  1.611936          54
+inverse  1.078656  1.110582           0
+Compared 289 files. Changed: []

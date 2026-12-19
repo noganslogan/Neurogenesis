@@ -13,7 +13,7 @@ ln -s "$root/results" "$dest/results"
 exec > >(tee "$dest/sources.log") 2>&1
 cd "$dest/$base"
 if [[ -n ${SOURCE_CACHE:-} ]]; then
-  for d in zen dry atlas evoked fate dialysis; do
+  for d in anatomy zen dry atlas evoked fate dialysis; do
     mkdir -p "$d/raw"
     cp -R "$SOURCE_CACHE/$d/raw/." "$d/raw/"
   done
@@ -22,6 +22,7 @@ else
   opts=(--fetch)
   python prior/acquire.py
 fi
+python anatomy/anatomy.py
 python prior/extract.py
 python dialysis/extract.py "${opts[@]}"
 python zen/west.py --repo "$root"
@@ -34,7 +35,7 @@ python evoked/evoked.py "${opts[@]}"
 python evoked/compare.py "$root"
 python fate/process.py "${opts[@]}" --root "$root"
 python fate/first_pass.py --root "$root"
-for f in prior/measurements dialysis/measurements zen/{west_summary,west_animals,kuiper_table6,kuiper_figures,lopez_summary} dry/{optical,photometry,units,mice} atlas/{allen_inventory,allen_by_probe,allen_region_probe,hansen_summary} evoked/{measurements,recovery} fate/{net,phase09,tracer,first_pass}; do
+for f in anatomy/geometry prior/measurements dialysis/measurements zen/{west_summary,west_animals,kuiper_table6,kuiper_figures,lopez_summary} dry/{optical,photometry,units,mice} atlas/{allen_inventory,allen_by_probe,allen_region_probe,hansen_summary} evoked/{measurements,recovery} fate/{net,phase09,tracer,first_pass}; do
   cmp "$f.csv" "$root/$base/$f.csv"
 done
-echo 'Matched all 21 numerical source tables'
+echo 'Matched all 22 numerical source tables'
