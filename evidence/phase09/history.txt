@@ -1,0 +1,40 @@
+1c8b41f Phase 0.8 report, registry, checkpoint and manifest after the reconstruction: stage A of Goldstein 2019
+0abd132 Phase 0.8 post hoc analyses of the reconstruction, written after the frozen verdicts were read
+983b3da Phase 0.8 frozen reconstruction run: raw outputs, committed before they were inspected
+9a398fc Phase 0.8 reconstruction pre-run milestone: engine, transcribed tables, scorer, Erratum 1 and tests, before the run
+326502a Phase 0.8: Goldstein 2019 publisher page read in full and 46 statements verified by script
+6820cb1 Phase 0.8 norepinephrine reference audit, parameter provenance, human dataset access, report and executive summary
+abc0bc2 Phase 0.8 source records, retrieval log, candidate audit table, frozen protocol and record tests
+89278db Link separate catecholamine expansion roadmap without changing prior milestones
+fcdd9d9 Document owner-approved catecholamine and human ADHD evidence roadmap
+010dadc Link separate catecholamine expansion roadmap without changing prior milestones
+c1b5168 Document owner-approved catecholamine and human ADHD evidence roadmap
+924b4e8 Phase 0.7 figure 3 label fix and figure manifest without a self-hash; suite and manifest regenerated
+8d08716 Phase 0.7 report, registry, checkpoint and manifest: DAT-expressing striatum benchmark
+208a10f Phase 0.7 figures, report tables, tests and a rerun record, written after the frozen scoring had been read
+d8c7d0a Phase 0.7 post hoc analyses, written after the frozen verdicts were read
+692380c Phase 0.7 scorer outputs, committed before they were inspected
+d87a704 Phase 0.7 frozen grid raw outputs, committed before any scoring
+13a2f3f Phase 0.7 engine, runner, scorer and tests, committed before the frozen grid is run
+63b69dc Register NG-H6 and NG-H7 before the Phase 0.7 run
+c0f4a9c Phase 0.7 evidence record, structural audit and frozen protocol, written before any model run
+afa8ccd Phase 1.5: final manuscript corrections (4)
+744f1ef Phase 1.5: final manuscript corrections (3)
+2f11262 Phase 1.5: final manuscript corrections (2)
+4f7766b Phase 1.5: final manuscript corrections (1)
+56b08ab Phase 1.3: revised replication manuscript for human review (text files; binaries local-only)
+07ae25c Phase 1.2: record clean-clone reproduction check
+3dace25 Phase 1.2: scientific report, updated claim-evidence matrix, manuscript revision list, checkpoint
+c3b0eb3 Phase 1.2: execute E-A..E-F, NG-013-C1 appended correction, figures
+e13fb13 Phase 1.2: Amendment 3 (E-D Octave solver) before any E-D result
+bd2f6e7 Phase 1.2: digitizer (Amendments 1-2) validated against Phase 0.1 B/C readings; panel D readings frozen before any panel-D simulation
+ed8cb9c Phase 1.2: record second failed digitizer validation (rule v2) and Amendment 2 before any panel-D simulation
+99d8f6c Phase 1.2: record failed digitizer validation (rule v1) and Amendment 1 before any panel-D simulation
+2cc0219 Phase 1.2: freeze protocol, acceptance criteria and printed-target inventory before execution
+b866a16 Add AI-assisted adversarial review of ReScience C manuscript (Phase 1.1)
+bf5f8b4 Add ReScience C manuscript package (Phase 1.0) — text files 6/6
+26372bf Add ReScience C manuscript package (Phase 1.0) — text files 5/6
+6d4d899 Add ReScience C manuscript package (Phase 1.0) — text files 4/6
+47bef83 Add ReScience C manuscript package (Phase 1.0) — text files 3/6
+ac2afac Add ReScience C manuscript package (Phase 1.0) — text files 2/6
+6227bc5 Add ReScience C manuscript package (Phase 1.0) — text files 1/6
