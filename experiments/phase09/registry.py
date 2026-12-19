@@ -21,6 +21,9 @@ add('kn', .0395, 'uM', 'NET NE half saturation', 'Q1','transferred','39.5 ±7.5 
 add('kx', .06, 'uM', 'NET DA apparent half saturation','Q2','proxy','unknown','60 nM /1000 mixed uptake')
 add('str_slope', 16, '1/s', 'WT DAT scale','phase07 M01 10.1073/pnas.95.7.4029 Fig 1 inset','proxy','unknown','mouse striatal slice FCV, slope assumed DAT, multiplied by 3600')
 for key, v, u, meaning in [
+ ('instant',0,'switch','use instantaneous DA sensing in TH'),
+ ('density_d',1,'ratio','DA volume multiplier at fixed carrier capacity'),
+ ('density_n',1,'ratio','NE volume multiplier at fixed carrier capacity'),
  ('ves',.05,'ratio','vesicular volume per cytosol'),
  ('tyr',100,'uM','supplied tyrosine'),('kt',100,'uM','tyrosine carrier Km'),
  ('supply',120,'uM/h','carrier ceiling'),('tloss',.5,'1/h','tyrosine efflux'),

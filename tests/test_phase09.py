@@ -36,3 +36,70 @@ class CentralTests(unittest.TestCase):
         self.assertAlmostEqual((v-w)[6]*m.N,j[4])
         self.assertAlmostEqual((v-w)[4]*m.N,-j[4])
         self.assertAlmostEqual(m.amount(v),m.budget(j))
+
+
+class CoupledTests(unittest.TestCase):
+    def test_factorization(self):
+        from neurogenesis_ca import CentralDAModel, CoupledCatecholamineModel
+        for region in ['pfc','striatum']:
+            opts=dict(cross=0,corelease=0,dn=0)
+            m=CoupledCatecholamineModel(region,opts)
+            x=m.equilibrium()
+            protocol=[(10,9,5,10),(90,1,1,9)]
+            joint=m.simulate(protocol,initial=x)
+            for model,idx in [(CentralDAModel,slice(11,None)),(CentralNEModel,slice(0,11))]:
+                arm=model(region,opts)
+                a=arm.simulate(protocol)
+                np.testing.assert_allclose(a.states[:,idx],joint.states[:,idx],rtol=4e-6,atol=1e-8)
+
+    def test_original(self):
+        from neurogenesis_ca import CentralDAModel
+        from neurogenesis_ca.coupled import BEST_INDEX
+        from neurogenesis import model as b
+        m=CentralDAModel('striatum',dict(d2=0,activation=0,instant=1,density_d=21,
+                           dat=b.BASE.dat_v/(3600*16*b.BASE.dat_k)))
+        y=m.seed()
+        np.testing.assert_allclose(m.rhs(0,y)[BEST_INDEX],b.derivative(0,y[BEST_INDEX]),atol=1e-11)
+        x=m.equilibrium()
+        np.testing.assert_allclose(x[BEST_INDEX],b.equilibrium(),rtol=1e-8)
+        a=m.simulate([(.3,900,1,30)],initial=x)
+        z=b.integrate(x[BEST_INDEX],.3/3600,b.BASE._replace(fire=900),method='Radau',t_eval=a.seconds/3600)
+        np.testing.assert_allclose(a.states[:,BEST_INDEX],z.y.T,rtol=2e-6,atol=1e-8)
+
+    def test_numerics(self):
+        from neurogenesis_ca import CoupledCatecholamineModel
+        for region in ['pfc','striatum']:
+            m=CoupledCatecholamineModel(region)
+            x=m.equilibrium()
+            self.assertLess(max(abs(m.rhs(0,x))),1e-8)
+            for i in range(len(x)):
+                y=x.copy()
+                y[i]=0
+                self.assertGreaterEqual(m.rhs(0,y)[i],-1e-12)
+            np.testing.assert_allclose(x,m.equilibrium('Radau'),rtol=1e-7,atol=1e-10)
+            protocol=[(.3,900,30,6),(12,6,30,8),(300,1,1,12)]
+            a=m.simulate(protocol,initial=x)
+            self.assertTrue(np.array_equal(a.states,m.simulate(protocol,initial=x).states))
+            for opts in [dict(method='Radau',rtol=1e-10,atol=1e-13),
+                         dict(max_step=.25),dict(rtol=2e-10,atol=1e-13)]:
+                b=m.simulate(protocol,initial=x,**opts)
+                np.testing.assert_allclose(a.states,b.states,rtol=1e-5,atol=2e-8)
+                np.testing.assert_allclose(a.cumulative,b.cumulative,rtol=1e-5,atol=2e-8)
+                self.assertLess(max(abs(b.balance)),1e-9)
+
+    def test_transfers(self):
+        from neurogenesis_ca import CoupledCatecholamineModel, REGIONS
+        for key,r in REGIONS.items():
+            m=CoupledCatecholamineModel(key,dict(dn=1,density_d=1.3,density_n=.8))
+            y=m.seed()
+            y[11]=.1
+            v,j=m.evaluate(y,(100,70))
+            self.assertAlmostEqual(m.amount(v),m.budget(j))
+            a,_=m.changed(cross=0).evaluate(y,(100,70))
+            self.assertAlmostEqual((v-a)[3]*m.N,j[9])
+            self.assertAlmostEqual((v-a)[11]*m.E,-j[9])
+            y[8]=0
+            _,j=m.evaluate(y)
+            self.assertAlmostEqual(j[18]/(j[18]+j[9]),r['dat_share'])
+            self.assertLessEqual(j[9]+j[10],m.net)
+            self.assertLessEqual(j[18]+j[19],m.dat)

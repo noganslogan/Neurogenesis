@@ -14,7 +14,7 @@ DATA = Path(__file__).resolve().parents[1] / 'evidence/phase09'
 with (DATA/'parameters.tsv').open() as fp:
     DEFAULT = {r['name']: float(r['value']) for r in csv.DictReader(fp, delimiter='\t')}
 REGIONS = json.loads((DATA/'regions.json').read_text())
-DEFAULT.update(instant=0., density_d=1., density_n=1.)
+
 NAMES = 'tyr_n bh4_n ldopa_n da_n vda_n ne_n vne_n product_n ene sense_n act_n eda'.split()
 FLUX = ('th_n aadc_n load_da load_ne dbh leak_da leak_ne rel_cross rel_ne net_da net_ne '
         'loss_n escape_n th_d aadc_d load_d leak_d rel_d dat_da dat_ne loss_d cat_d escape_d').split()
@@ -121,7 +121,10 @@ class CentralNEModel:
         if self.has_d:
             self.dopamine(y, drive[0], dd, dn, dy, j)
         else:
-            j.extend([0.]*10)
+            cat = self.dp.cat_v*ed/(self.dp.cat_k+ed)
+            removal = self.dp.remove*ed
+            dy[11] -= cat+removal
+            j.extend([0.]*8+[E*cat,E*removal])
         return np.asarray(dy), np.asarray(j)
 
     def rhs(self, time, y):

@@ -42,6 +42,9 @@ ecs	0.21	fraction	extracellular volume	Q4	transferred	0.18–0.24 slice	fraction
 kn	0.0395	uM	NET NE half saturation	Q1	transferred	39.5 ±7.5 nM assay	divide by 1000
 kx	0.06	uM	NET DA apparent half saturation	Q2	proxy	unknown	60 nM /1000 mixed uptake
 str_slope	16	1/s	WT DAT scale	phase07 M01 10.1073/pnas.95.7.4029 Fig 1 inset	proxy	unknown	mouse striatal slice FCV, slope assumed DAT, multiplied by 3600
+instant	0	switch	use instantaneous DA sensing in TH	design	assumed	unknown	Unidentified. Round scale for mechanism tests only.
+density_d	1	ratio	DA volume multiplier at fixed carrier capacity	design	assumed	unknown	Unidentified. Round scale for mechanism tests only.
+density_n	1	ratio	NE volume multiplier at fixed carrier capacity	design	assumed	unknown	Unidentified. Round scale for mechanism tests only.
 ves	0.05	ratio	vesicular volume per cytosol	design	assumed	unknown	Unidentified. Round scale for mechanism tests only.
 tyr	100	uM	supplied tyrosine	design	assumed	unknown	Unidentified. Round scale for mechanism tests only.
 kt	100	uM	tyrosine carrier Km	design	assumed	unknown	Unidentified. Round scale for mechanism tests only.
