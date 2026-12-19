@@ -1,5 +1,10 @@
 # Neurogenesis
 
+**Experimental branch • December 19, 2026.** Separate central norepinephrine and coupled dopamine scenarios are available in neurogenesis_ca. Numerical verification passed. Biological scale checks failed. The reference packages remain unchanged.
+
+[PI briefing](docs/PHASE_0_9_EXECUTIVE_SUMMARY.md) · [Technical report](docs/PHASE_0_9.md) · [Equations](docs/PHASE_0_9_SPEC.md) · [Run the experiments](experiments/phase09/README.md) · [Raw archive](results/phase-0.9/)
+
+
 Neurogenesis reproduces the nine-state dopaminergic nerve terminal model of Best, Nijhout & Reed (2009). It models one effective terminal and a well-mixed local extracellular compartment using published kinetics and documented reconstruction assumptions. The reference results are preserved on GitHub at `05b742bf1a5469d0fc60adbc29703a3d2f436369`.
 
 | Read | Purpose |
