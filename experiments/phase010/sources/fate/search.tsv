@@ -1,0 +1,22 @@
+key	query	page_size	hits	records_returned_first_page
+a	"TITLE_ABS:""3H-dopamine"" AND TITLE_ABS:""3H-noradrenaline"""	100	121	100
+b	"TITLE_ABS:""3H-dopamine"" AND TITLE_ABS:""3H-norepinephrine"""	100	131	100
+c	"TITLE_ABS:""conversion of dopamine"" AND TITLE_ABS:""noradrenaline"" AND FIRST_PDATE:[1950-01-01 TO 1995-01-01]"	100	13	13
+d	"TITLE_ABS:""dopamine uptake"" AND TITLE_ABS:""norepinephrine transporter"" AND OPEN_ACCESS:Y"	100	3	3
+e	"TITLE_ABS:""exogenous dopamine"" AND TITLE_ABS:""noradrenergic"""	100	4	4
+f	"TITLE_ABS:""dopamine"" AND TITLE_ABS:""norepinephrine transporter"" AND TITLE_ABS:""uptake"" AND TITLE_ABS:""dopamine transporter"" AND FIRST_PDATE:[1980-01-01 TO 2005-01-01]"	35	56	35
+g	"TITLE_ABS:""3H-dopamine"" AND TITLE_ABS:""3H-noradrenaline"" AND TITLE_ABS:""conversion"""	35	3	3
+h	"TITLE_ABS:""3H-dopamine"" AND TITLE_ABS:""3H-norepinephrine"" AND TITLE_ABS:""conversion"""	35	4	4
+i	"TITLE_ABS:""dopamine"" AND TITLE_ABS:""hydroxylation"" AND TITLE_ABS:""synaptosomes"" AND TITLE_ABS:""noradrenaline"""	35	5	5
+j	"TITLE_ABS:""dopamine"" AND TITLE_ABS:""hydroxylation"" AND TITLE_ABS:""synaptosomes"" AND TITLE_ABS:""norepinephrine"""	35	4	4
+k	"TITLE_ABS:""dopamine"" AND TITLE_ABS:""noradrenergic"" AND TITLE_ABS:""converted"" AND TITLE_ABS:""release"" AND FIRST_PDATE:[1955-01-01 TO 2026-01-01]"	35	3	3
+l	"TITLE_ABS:""dopamine"" AND TITLE_ABS:""noradrenergic"" AND TITLE_ABS:""noradrenaline"" AND TITLE_ABS:""taken up"" "	35	11	11
+m	"TITLE_ABS:""3H-dopamine"" AND TITLE_ABS:""noradrenergic"" AND TITLE_ABS:""hippocampus"""	35	2	2
+n	"TITLE_ABS:""3H-dopamine"" AND TITLE_ABS:""noradrenergic"" AND TITLE_ABS:""cortex"""	35	12	12
+o	"TITLE_ABS:""dopamine"" AND TITLE_ABS:""norepinephrine transporter"" AND TITLE_ABS:""Km"" AND OPEN_ACCESS:Y"	35	0	0
+p	"TITLE_ABS:""noradrenergic"" AND TITLE_ABS:""dopamine"" AND TITLE_ABS:""hippocampus"" AND TITLE_ABS:""uptake"" AND TITLE_ABS:""release"""	35	8	8
+q	"TITLE_ABS:""noradrenergic"" AND TITLE_ABS:""dopamine"" AND TITLE_ABS:""release"" AND TITLE_ABS:""uptake"" AND TITLE_ABS:""prefrontal"""	35	11	11
+r	"TITLE_ABS:""dopamine"" AND TITLE_ABS:""norepinephrine"" AND TITLE_ABS:""isotope"" AND TITLE_ABS:""conversion"""	35	3	3
+s	"TITLE_ABS:""tritiated dopamine"" AND TITLE_ABS:""noradrenaline"" AND TITLE_ABS:""release"""	35	1	1
+t	"TITLE_ABS:""dopamine"" AND TITLE_ABS:""noradrenergic"" AND TITLE_ABS:""converted"" AND TITLE_ABS:""dopamine beta-hydroxylase"""	35	5	5
+u	SRC:MED AND (EXT_ID:6619880 OR EXT_ID:9252021 OR EXT_ID:2725706 OR EXT_ID:6725249 OR EXT_ID:11784783 OR EXT_ID:11150317 OR EXT_ID:836996 OR EXT_ID:36170295 OR EXT_ID:26516613 OR EXT_ID:37680715)	35	10	10

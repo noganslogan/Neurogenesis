@@ -1,0 +1,14 @@
+test_absolute_mass_budgets (test_phase010.Verification.test_absolute_mass_budgets) ... ok
+test_absorbing_outcomes (test_phase010.Verification.test_absorbing_outcomes) ... ok
+test_domain_and_solver (test_phase010.Verification.test_domain_and_solver) ... ok
+test_grid (test_phase010.Verification.test_grid) ... ok
+test_hypotheses_from_raw (test_phase010.Verification.test_hypotheses_from_raw) ... ok
+test_inverse_root_and_replay (test_phase010.Verification.test_inverse_root_and_replay) ... ok
+test_role_boundaries (test_phase010.Verification.test_role_boundaries) ... ok
+test_scale_decisions (test_phase010.Verification.test_scale_decisions) ... ok
+test_west_aggregation (test_phase010.Verification.test_west_aggregation) ... ok
+
+----------------------------------------------------------------------
+Ran 9 tests in 1.368s
+
+OK

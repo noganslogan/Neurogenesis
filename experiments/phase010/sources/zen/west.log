@@ -1,0 +1,6 @@
+evidence/validation/West2024-Mouse_Data.xlsx sha256 738bd335fbb03e03ad33d753d4560353e23ec38bfdd6ae00439bb783127a6580
+3600 rows, 240 placements, 205 paired usable
+60 animal-region means reproduced from v1 within 1e-12 uM/s of Phase 0.1
+Model capacity in extracellular volume per second 3.1999999999999997 uM/s, DAT Km 0.2 uM
+Female dlCPu 6 peak median uM 1.65875 Vmax median uM/s 3.561625 model/median 0.8984662899659566
+Male dlCPu 6 peak median uM 1.6491666666666667 Vmax median uM/s 2.1779141666666666 model/median 1.469295736708326

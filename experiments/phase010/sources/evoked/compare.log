@@ -1,0 +1,8 @@
+F344 assay conditional striatal-to-PFC DAT Vmax and low-substrate slope ratios 22.25 40.701219512195124
+CA-R0 DAT striatal-to-PFC Vmax and low-substrate slope ratios 33.93703703703703 33.93703703703703
+Nominal CA-R0 DAT Km / assay fit for PFC and striatum 2.6666666666666665 4.878048780487805
+DAT Vmax per litre ECS in µM/s (striatum) 3.2
+Striatal model DA store (mol/L tissue) 1.3400614432807242e-06
+Conditional vesicles per µm³ tissue assuming uniform measured cargo 0.024454662540864477
+WT striatal store recovery time in s, None means censored None
+WT striatal final store / rest 0.9167414449756245

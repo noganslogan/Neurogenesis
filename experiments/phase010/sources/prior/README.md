@@ -1,0 +1,3 @@
+# Previously exposed controls
+
+Run `python acquire.py` with requests and BeautifulSoup for online numerical landmark checks. run.log records hashes of the four parsed MED abstracts and the full Jones article response. Dynamic HTML can change. Run `python extract.py` for the fixed historical numerical extract. Q1, Q2 and Q4 were checked against the same DOIs used in evidence/phase09/sources.tsv. Jones measurements and locator details originate in evidence/phase07/measurements.tsv. Q3 is the Morón entry in the tracer module, Q5 the López entry in the Zenodo module. No reclassification as validation.

@@ -1,0 +1,4 @@
+pmid,pretreatment_h,group,x,y,labelled_NE_nCi_g,relative_to_control
+836996,2,control,544,156,88.0,1.0
+836996,2,MMI 20 mg/kg,542,260,51.4,0.584
+836996,2,MMI 40 mg/kg,543,317,31.3,0.356

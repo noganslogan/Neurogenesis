@@ -1,0 +1,25 @@
+{
+  "curationStatus": "Published",
+  "identifier": "doi:10.5061/dryad.h44j0zpwk",
+  "license": "https://spdx.org/licenses/CC0-1.0.html",
+  "relatedWorks": [
+    {
+      "identifier": "https://doi.org/10.1101/2024.01.23.576893",
+      "identifierType": "DOI",
+      "relationship": "preprint"
+    },
+    {
+      "identifier": "https://doi.org/10.5281/zenodo.14298235",
+      "identifierType": "DOI",
+      "relationship": "software"
+    },
+    {
+      "identifier": "https://doi.org/10.1126/sciadv.adr9916",
+      "identifierType": "DOI",
+      "relationship": "primary_article"
+    }
+  ],
+  "storageSize": 22190228360,
+  "title": "Data from: Frontal noradrenergic and cholinergic transients exhibit distinct spatiotemporal dynamics during competitive decision-making",
+  "versionNumber": 5
+}
