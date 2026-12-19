@@ -1,0 +1,12 @@
+file,sha256,url
+pan95.json,37393f281c8d31a8652ba787e6cb7b414fe29126fb6af7d9aff79aed43c0fde6,https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID%3A8525466+AND+SRC%3AMED&format=json&resultType=core&pageSize=100
+eng06.json,ce86bd04f866cfb56bc17d2f1a526f164b51d3a28b519156c8194f9de8c78709,https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID%3A16762687+AND+SRC%3AMED&format=json&resultType=core&pageSize=100
+sam96.json,985d1c4d4e5ceedc854f812d3603d8d67b29d27f5ea1f0216abb1fa5cb7651a8,https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID%3A8779439+AND+SRC%3AMED&format=json&resultType=core&pageSize=100
+dev20.json,6995ee78495c72c5d8e13171c0ae35844ce996504dab9684e4f5dc0563b81280,https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID%3A33071798+AND+SRC%3AMED&format=json&resultType=core&pageSize=100
+PMC7538903.html,56fd4015f24deb7d221a1b6ad3857f539b7c71aefe65b9f878ac80e08feb7578,https://pmc.ncbi.nlm.nih.gov/articles/PMC7538903/
+per20.json,1fecddd42cd35af280e086579600e08ed7e21b6fd3a614f80ca8a21f48f7b69c,https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID%3A32710782+AND+SRC%3AMED&format=json&resultType=core&pageSize=100
+PMC7710918.html,f735392f3e375ae9d4a526e037a55f88747bf7cabe2b00d5e521d42944816b7b,https://pmc.ncbi.nlm.nih.gov/articles/PMC7710918/
+bro17.json,35f57a74e4e7455dbff5a732255701abd66d97563649fb29e030f5d503ea83c9,https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID%3A28571714+AND+SRC%3AMED&format=json&resultType=core&pageSize=100
+PMC5544352.html,b944908ae0776364a16e39e04a16c66db5bb9aca79e13cff5b11b55f89e8e5af,https://pmc.ncbi.nlm.nih.gov/articles/PMC5544352/
+ger03.json,48a2af354dc96021399d7d900d24aa83c0bb34a435e8083fac9b0d9a160a7d09,https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID%3A14550918+AND+SRC%3AMED&format=json&resultType=core&pageSize=100
+gli94.json,dc00a38cd04b01e0a43a8ebd95ab39d0bd8e112455100a545a4aa54f306c0c3a,https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID%3A8158149+AND+SRC%3AMED&format=json&resultType=core&pageSize=100
