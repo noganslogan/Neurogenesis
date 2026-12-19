@@ -1,0 +1,39 @@
+  study   region analyte              role  pred_nM  obs_nM  printed_pm   error_nM    ratio  log2_ratio scale printed
+  PAN95      pfc      DA       calibration 0.330560    2.38        0.70  -2.049440 0.138891   -2.847978 False   False
+  PAN95      pfc      NE       calibration 0.412274    1.59        0.37  -1.177726 0.259292   -1.947353 False   False
+  ENG06      pfc      DA external transfer 0.330560    4.80        0.40  -4.469440 0.068867   -3.860051 False   False
+J98 M04 striatum      DA           overlap 0.108394    6.95        0.51  -6.841606 0.015596   -6.002652 False   False
+J98 M05 striatum      DA           overlap 0.189242   12.20        0.79 -12.010758 0.015512   -6.010506 False   False
+J98 M06 striatum      DA           overlap 2.011663   34.50        3.22 -32.488337 0.058309   -4.100136 False   False
+  SAM96 striatum      DA       descriptive 0.108394    6.50        0.11  -6.391606 0.016676   -5.906079  None    None
+  panel         cohort  n   H5  H10   H6  H12  cal  external  both_regions
+   PC12            all 18  5.0  5.0 12.0  0.0  0.0       0.0           0.0
+   PC12 cal_compatible  0  NaN  NaN  NaN  NaN  NaN       NaN           NaN
+   PC12 joint_regional  0  NaN  NaN  NaN  NaN  NaN       NaN           NaN
+   PC12    split0_f0.0  3  2.0  2.0  3.0  0.0  0.0       0.0           0.0
+   PC12   split0_f0.05  3  2.0  2.0  3.0  0.0  0.0       0.0           0.0
+   PC12    split0_f1.0  3  1.0  1.0  3.0  0.0  0.0       0.0           0.0
+   PC12    split1_f0.0  3  0.0  0.0  0.0  0.0  0.0       0.0           0.0
+   PC12   split1_f0.05  3  0.0  0.0  0.0  0.0  0.0       0.0           0.0
+   PC12    split1_f1.0  3  0.0  0.0  3.0  0.0  0.0       0.0           0.0
+forward            all 54 54.0 27.0 36.0 35.0  0.0       0.0           0.0
+forward cal_compatible  0  NaN  NaN  NaN  NaN  NaN       NaN           NaN
+forward joint_regional  0  NaN  NaN  NaN  NaN  NaN       NaN           NaN
+forward    split0_f0.0  9  9.0  9.0  0.0  9.0  0.0       0.0           0.0
+forward   split0_f0.05  9  9.0  9.0  9.0  9.0  0.0       0.0           0.0
+forward    split0_f1.0  9  9.0  9.0  9.0  9.0  0.0       0.0           0.0
+forward    split1_f0.0  9  9.0  0.0  0.0  5.0  0.0       0.0           0.0
+forward   split1_f0.05  9  9.0  0.0  9.0  3.0  0.0       0.0           0.0
+forward    split1_f1.0  9  9.0  0.0  9.0  0.0  0.0       0.0           0.0
+inverse            all 54  0.0  0.0 45.0 27.0 54.0       0.0           0.0
+inverse cal_compatible 54  0.0  0.0 45.0 27.0 54.0       0.0           0.0
+inverse joint_regional  0  NaN  NaN  NaN  NaN  NaN       NaN           NaN
+inverse    split0_f0.0  9  0.0  0.0  9.0  9.0  9.0       0.0           0.0
+inverse   split0_f0.05  9  0.0  0.0  9.0  9.0  9.0       0.0           0.0
+inverse    split0_f1.0  9  0.0  0.0  9.0  9.0  9.0       0.0           0.0
+inverse    split1_f0.0  9  0.0  0.0  0.0  0.0  9.0       0.0           0.0
+inverse   split1_f0.05  9  0.0  0.0  9.0  0.0  9.0       0.0           0.0
+inverse    split1_f1.0  9  0.0  0.0  9.0  0.0  9.0       0.0           0.0
+maximum absolute agreement error 1.9396642181312984e-08
+842 traces, worst residual 9.490008778811898e-09 worst balance 8.704148513061227e-14
+inverse max relative error 3.2341906930355435e-11
