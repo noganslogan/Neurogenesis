@@ -1,0 +1,4 @@
+pfc 74 max separate host or ECS balance discrepancy 2.042810365310288e-14
+raw ratios {5: [np.float64(1.539265508466358)], 6: [[np.float64(0.715247947231758), np.float64(0.9903804657023478)]], 12: [np.float64(0.8920631937681083), np.float64(0.5947987916787936)]} matched 8 independent Radau reruns
+striatum 74 max separate host or ECS balance discrepancy 4.1494585545365226e-14
+raw ratios {5: [np.float64(1.0011253127899273)], 6: [[np.float64(0.9505282341208507), np.float64(0.9134572456289521)]], 12: [np.float64(0.888200550876099), np.float64(0.8900613509317047)]} matched 8 independent Radau reruns
