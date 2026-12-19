@@ -1,0 +1,17 @@
+id	doi_or_id	species_preparation_region	locator_and_evidence	use_and_limit
+Q1	10.1016/0006-8993(90)91474-U	rat cerebral cortex and hypothalamus synaptosomes, high affinity NA uptake	Zaczek et al abstract, substrate comparison 39.5 ±7.5 and 100 ±12.1 nM	cortical effective Km /1000, uncertainty type unknown here, regional transfer unverified
+Q2	10.1016/j.jneumeth.2004.02.022	rat mPFC crude synaptosomes, DA transport	abstract saturation analysis ~60 nM, ~6.5 pmol/min/mg, nisoxetine sensitive	60/1000 as mixed DA Km proxy, no conversion of specific activity to tissue rate
+Q3	10.1523/JNEUROSCI.22-02-00389.2002	female mouse frontal and caudate synaptosomes, radiotracer 0.1 uM DA 37 C 4 min	Morón et al Results and Discussion, phase08 CE01-03, 0.45 and 3.44 pmol/min/mg, FC NET deletion loss 55%, caudate DAT deletion loss 76%, NET deletion loss 40%	regional contrast only, deletion fractions nonadditive, no expression inference
+Q4	10.1152/jn.1991.65.2.264	rat neostriatal slice, normoxic, good evoked field, iontophoretic TMA	Rice & Nicholson abstract point 2, ECS 0.21 range 0.18–0.24	geometry proxy, PFC transfer unknown
+Q5	10.1038/s41593-026-02379-w	mouse M1 and dorsal striatum, immunostaining 40 slices/8 mice per region	López et al Fig 1c,d and results, M1 NET labeling ~90x striatal, striatal DA labeling ~500x M1, Fig 1f–r fluorescence	striatal dilution scenario only, M1 differs from PFC, pixels neither volume nor transport, sensor mixing
+Q6	10.1016/S0021-9258(17)37256-3	cloned transporters LLC-PK1 cell lines	Gu et al abstract both substrates transported with smaller DA Km in both lines	use shared occupancy, alternative affinity order, equal turnover unverified, contrast Q1/Q2
+Q7	10.1007/BF00508408	central noradrenergic stimulation	abstract, TH activation	motivates optional lagged gain only
+Q8	10.1111/jnc.12287	mouse brain biopterin deficiency	abstract, developmental TH response	cofactor plus protein regulation confounded
+Q9	10.1073/pnas.1402134111	mouse VMAT2 overexpression	abstract, increased storage and DA release	VMAT2 pathway, no NE rate
+Q10	10.1038/s41589-018-0062-z	locus coeruleus copper regulation	abstract, copper and LC-NE system	cofactor hypothesis only
+Q11	PMID3932336	bovine chromaffin culture	abstract, ascorbate supplementation enhanced NE synthesis	peripheral direction only, no central rate
+Q12	10.1111/j.1471-4159.2010.06889.x	freely moving mice PFC	abstract, COMT contribution to DA clearance	lumped extracell loss is not a COMT estimate
+Q13	10.1038/nn.2862	mouse D2 autoreceptor deletion	Bello et al abstract, DA release and synthesis	inhibitory sign, regional gain unknown
+Q14	10.1186/1742-4682-6-21	heterogeneous mammalian DA model	Best et al Tables 1–2 and equations, neurogenesis/data/parameters.tsv, evidence/studies.tsv, docs/MODEL.md	DA parameters inherited exactly with original limitations and later redox inputs, no identified cortical transfer
+Q15	10.1038/sj.npp.1301000	Dbh null mice	abstract, altered DA signaling	chronic genetic adaptation outside scope
+Q16	10.1111/j.1471-4159.2011.07494.x	rat brain DA and NE in distinct regions	FSCV simultaneous comparison, abstract	kinetic contrast confounded by region and stimulation
