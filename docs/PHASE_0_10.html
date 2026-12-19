@@ -1,0 +1,496 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Neurogenesis Phase 0.10 | Quantitative discrepancy report</title>
+<style>body{margin:0 auto;padding:3em 5%;max-width:940px;background:white;color:#173548;font:17px/1.6 system-ui,sans-serif}
+h1,h2{line-height:1.18;letter-spacing:-.025em}h1{font-size:2.15em;border-top:6px solid #006e67;padding:.65em 0 .2em}h2{margin-top:2em;font-size:1.55em;border-top:1px solid #adc7c5;padding-top:.8em}
+a{color:#02685e;text-decoration-thickness:1px;text-underline-offset:3px}strong{color:#134759}
+table{border-collapse:collapse;display:block;width:100%;overflow-x:auto;font-size:.86em;font-variant-numeric:tabular-nums;line-height:1.43}
+col{width:auto!important}thead{background:#143c52;color:white}td,th{text-align:left;vertical-align:top;padding:.65em .75em;border-bottom:1px solid #dce8eb}
+tr:nth-child(even){background:#edf5f5}thead tr{background:#143c52}ul{padding-left:1.25em}li{margin-bottom:.9em}code{overflow-wrap:anywhere}
+@media print{body{font-size:10pt;max-width:none;padding:0}h2{break-after:avoid}table{display:table}tr{break-inside:avoid}a{color:inherit}}
+</style></head><body><main><h1
+id="neurogenesis-phase-010--experimental-data-integration">Neurogenesis
+Phase 0.10 | Experimental data integration</h1>
+<p><strong>Decision for the PI — retain CA-R0 as exploratory.</strong>
+The existing model predicts only 14% of measured cortical dopamine (DA),
+26% of cortical norepinephrine (NE), and 1.6% of mouse striatal DA in
+the principal comparisons. The discrepancy persists after transferring
+measured transporter affinities. The basal data constrain the ratio of
+release to clearance, but cannot separate the two. None of the four
+prior candidate effects can be called independently validated.</p>
+<p><a href="PHASE_0_10_PI.pdf">PI briefing</a> · <a
+href="../evidence/phase010/registry.xlsx">45-entry registry</a> · <a
+href="../evidence/phase010/registry.csv">CSV</a> · <a
+href="../experiments/phase010/PROTOCOL.md">Frozen rules</a> · <a
+href="../experiments/phase010/README.md">Code and replay</a> · <a
+href="../results/phase-0.10/scores/">Scores</a></p>
+<h2 id="1-what-could-be-compared">1. What could be compared</h2>
+<p>The <a
+href="https://github.com/noganslogan/Neurogenesis/tree/4c9ce8def3f94e86bbee9015c8cc7225e3362f59">Phase
+0.9 research branch</a> contains the provisional coupled central model
+and its historical verdicts. The main branch did not contain that work.
+This local continuation uses its exact engine with the existing
+captured-DA split. The Best and Goldstein references, CA-R0 code,
+previous results and manifests remain unchanged. No parameters were
+promoted.</p>
+<p>The <a href="../evidence/phase010/registry.csv">registry</a> is an
+inventory of the evidence used and evaluated, including exclusions. Its
+45 entries are not 45 independent experiments. One paper can supply
+several records. Search and access were limited to retrievable
+materials, including article-level aggregates and abstracts when those
+were all that could be verified. The registry records access depth,
+original work, rights evidence, units, species, region, preparation,
+scope, limitations, allocation and numerical file. No open license is
+assumed from readability.</p>
+<table>
+<thead>
+<tr class="header">
+<th>Requested record</th>
+<th>Evidence inspected</th>
+<th>Permitted comparison</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><a href="https://zenodo.org/records/10630239">Zenodo
+10630239</a></td>
+<td>API 403. Verified prior CC0 mouse workbook v1 and <a
+href="https://doi.org/10.1111/ejn.16495">Kuiper et al.</a> Rat workbook
+absent. 3,600 repeated records → 240 placements → 205 usable → 60
+animal-region means from 12 mice.</td>
+<td><a href="../experiments/phase010/sources/zen/README.md">Evoked slice
+DA and fitted uptake</a>. Earlier Phase 0.1 use. No tonic
+calibration.</td>
+</tr>
+<tr class="even">
+<td><a href="https://doi.org/10.5061/dryad.h44j0zpwk">Dryad
+h44j0zpwk</a></td>
+<td>CC0 v5 listing. Sign-in prompt and HTTP 403 on four files. <a
+href="https://doi.org/10.1126/sciadv.adr9916">Wang, Ortega et al.</a>
+link example arrays. Five regions of interest per sensor in separate
+mouse M2 sessions. NE example 143,539 frames, median ΔF/F 0.12244.</td>
+<td><a href="../experiments/phase010/sources/dry/README.md">Optical
+variation only</a>. Example identity to ZIPs unverified. Moving baseline
+removes tonic information.</td>
+</tr>
+<tr class="odd">
+<td><a href="https://dandiarchive.org/dandiset/001950">DANDI
+001950</a></td>
+<td>CC BY 4.0 v0.260928.2230. <a
+href="https://doi.org/10.1038/s41586-026-11026-0">Su et al.</a> 107 of
+385 assets, including 106 LC electrophysiology sessions, 231 unit
+records in four mice. Median rates 1.84 to 4.30 Hz around go cue.
+Separate prelimbic axon calcium trace of 41,149 samples.</td>
+<td><a href="../experiments/phase010/sources/dry/README.md">Drive timing
+context</a>. Counts aggregated within sessions and animals. No direct
+firing-to-release mapping.</td>
+</tr>
+<tr class="even">
+<td><a href="https://github.com/netneurolab/hansen_receptors">Hansen
+receptors</a></td>
+<td><a href="https://doi.org/10.1038/s41593-022-01186-3">Hansen et
+al.</a> CC BY-NC-SA 4.0 repository. 100 × 19 matrix and five
+contributing maps. Human DAT is SPECT. NET PET has 32 negative
+estimates.</td>
+<td><a href="../experiments/phase010/sources/atlas/README.md">Spatial
+context</a>. Binding, reference region, tracer and cohort differ. No DA
+or NE concentration, kinetic capacity or volume.</td>
+</tr>
+<tr class="odd">
+<td><a href="https://zenodo.org/records/20255735">Zenodo
+20255735</a></td>
+<td>API 403. CC BY 4.0 DataCite metadata and <a
+href="https://doi.org/10.1038/s41593-026-02379-w">López et al.</a>
+figures and article summaries. Mouse M1 versus dorsal striatum
+approximately 90-fold NET-positive pixel contrast. Opposite
+approximately 500-fold reporter contrast.</td>
+<td><a
+href="../experiments/phase010/sources/zen/lopez_summary.csv">Prior
+Q5</a>. No source spreadsheet. M1 is distinct from PFC. Pixels and
+cross-reactive fluorescent responses do not estimate carrier flux.</td>
+</tr>
+<tr class="even">
+<td><a href="https://human.brain-map.org/">Allen Human Brain
+Atlas</a></td>
+<td><a href="https://doi.org/10.1038/nn.4171">Hawrylycz et al.</a> Six
+postmortem donor archives under Allen research terms. 3,702 samples, 438
+selected and 73 probes. Three putamen SLC6A3 probes detected 0/62,
+another 60/62.</td>
+<td><a
+href="../experiments/phase010/sources/atlas/README.md">Transcription
+context</a>. Detection varies across probes and cell types. Somatic
+expression does not measure axonal protein or uptake.</td>
+</tr>
+</tbody>
+</table>
+<h2 id="2-absolute-concentration-test">2. Absolute concentration
+test</h2>
+<p>The <a href="../experiments/phase010/PROTOCOL.md">study split</a> was
+committed at a26004e, with an auxiliary affinity comparison at 05719f5,
+before running or fitting. The aggregate means were
+<strong>known</strong> at design time. PAN95 was already examined post
+hoc in Phase 0.9, so the conscious rat medial PFC measurements formed
+one calibration pair. Same-animal pairing could not be verified. Jones
+WT clearance informed the striatal scale and that series remains an
+overlap diagnostic. ENG06 was excluded in full from estimation. A search
+of the base project evidence, docs, code and Best reference text found
+no Engleman citation or identifier. A different study and strain offer
+an external transfer challenge. The available evidence cannot certify
+matched preparation, animal-level independence from all historical
+sources or a fully specified uncertainty model.</p>
+<p>Using tonic equilibrium at unit drive, multiply extracellular µM by
+1,000. Compare to the no-net-flux intercept in nM, without applying
+recovery a second time. With zero infused analyte, collected dialysate
+instead scales approximately as recovery × extracellular level in a
+linear probe model. In a separate anesthetized striatal series, 1.51 ×
+0.38 = 0.574 nM versus observed 0.55 nM dialysate. Assay and anesthesia
+matter. <a
+href="../experiments/phase010/sources/dialysis/README.md">Extraction,
+sample volumes and limits</a></p>
+<table>
+<thead>
+<tr class="header">
+<th>Study and endpoint</th>
+<th style="text-align: right;">Observed nM</th>
+<th style="text-align: right;">CA-R0 nM</th>
+<th style="text-align: right;">Error nM</th>
+<th style="text-align: right;">Model / observed</th>
+<th style="text-align: right;">log₂ ratio</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><a href="https://pubmed.ncbi.nlm.nih.gov/8525466/">Pan &amp;
+Lai</a>, conscious Sprague-Dawley mPFC DA</td>
+<td style="text-align: right;">2.38 ± 0.70</td>
+<td style="text-align: right;">0.331</td>
+<td style="text-align: right;">−2.049</td>
+<td style="text-align: right;">0.139</td>
+<td style="text-align: right;">−2.85</td>
+</tr>
+<tr class="even">
+<td>Same study, NE</td>
+<td style="text-align: right;">1.59 ± 0.37</td>
+<td style="text-align: right;">0.412</td>
+<td style="text-align: right;">−1.178</td>
+<td style="text-align: right;">0.259</td>
+<td style="text-align: right;">−1.95</td>
+</tr>
+<tr class="odd">
+<td><a href="https://pubmed.ncbi.nlm.nih.gov/16762687/">Engleman et
+al.</a>, Wistar mPFC DA</td>
+<td style="text-align: right;">4.80 ± 0.40</td>
+<td style="text-align: right;">0.331</td>
+<td style="text-align: right;">−4.469</td>
+<td style="text-align: right;">0.069</td>
+<td style="text-align: right;">−3.86</td>
+</tr>
+<tr class="even">
+<td><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC19957/">Jones et
+al.</a>, mouse striatal DA WT</td>
+<td style="text-align: right;">6.95 ± 0.51</td>
+<td style="text-align: right;">0.108</td>
+<td style="text-align: right;">−6.842</td>
+<td style="text-align: right;">0.0156</td>
+<td style="text-align: right;">−6.00</td>
+</tr>
+<tr class="odd">
+<td>Same series, DAT heterozygote at 9/16 proxy</td>
+<td style="text-align: right;">12.20 ± 0.79</td>
+<td style="text-align: right;">0.189</td>
+<td style="text-align: right;">−12.011</td>
+<td style="text-align: right;">0.0155</td>
+<td style="text-align: right;">−6.01</td>
+</tr>
+<tr class="even">
+<td>Same series, DAT deletion proxy</td>
+<td style="text-align: right;">34.50 ± 3.22</td>
+<td style="text-align: right;">2.012</td>
+<td style="text-align: right;">−32.488</td>
+<td style="text-align: right;">0.0583</td>
+<td style="text-align: right;">−4.10</td>
+</tr>
+<tr class="odd">
+<td><a href="https://pubmed.ncbi.nlm.nih.gov/8779439/">Sam &amp;
+Justice</a>, Wistar striatum, descriptive reserve</td>
+<td style="text-align: right;">6.50 ± 0.11</td>
+<td style="text-align: right;">0.108</td>
+<td style="text-align: right;">−6.392</td>
+<td style="text-align: right;">0.0167</td>
+<td style="text-align: right;">−5.91</td>
+</tr>
+</tbody>
+</table>
+<p>The <a href="../results/phase-0.10/scores/default.csv">original
+point</a> missed every scored factor-of-two band and every single
+printed ± band. Jones WT also missed the prior two-SEM criterion. Jones
+errors are SEM. Other ± statistics here are unspecified in the retrieved
+abstracts. No confidence intervals or significance tests were inferred.
+The nearly correct mouse heterozygote/WT ratio, 1.746 versus 1.755,
+conceals a roughly 64-fold deficit in both. The deletion proxy omits
+chronic compensation. The Wistar studies used different animals and
+regions. Their descriptive striatal/cortical ratio of 1.35 contrasts
+with the model's 0.33. No paired test follows from that contrast.</p>
+<p><strong>Calibration and transfer.</strong> None of 54 primary
+profiles or 18 paired-affinity profiles jointly passed PAN95. There is
+no compatible subset in which to claim validated robustness. All 54
+inverse solutions reproduced both inputs by construction. All then
+predict 2.38 nM against the Wistar 4.80 nM, a ratio of 0.4958 and error
+of −2.42 nM. This misses the frozen 2.40 nM lower limit by just 0.02 nM,
+smaller than the precision of the Wistar mean. The decision stays
+failed. It is weak evidence against cross-strain transfer at that
+boundary. Repeating the same calibrated point 54 times supplies no extra
+independent information. No eligible separate NE replication was
+found.</p>
+<h2 id="3-where-the-scale-error-enters">3. Where the scale error
+enters</h2>
+<p>Write E for extracellular volume fraction, D and N for DA and NE host
+cytosol fractions and e for concentration per extracellular volume. The
+amount per litre of tissue is E × e. On a tissue basis, E deDA/dt = D
+release + N DA co-release − DAT uptake − NET DA uptake − extracellular
+metabolism − escape. For NE the two sources reduce to N release, with
+NET, optional DAT and escape losses. Host uptake gains divide by the
+receiving host fraction. The captured DA split gives f × NET DA uptake
+to the N pool and the remainder to product, preserving the total. See <a
+href="PHASE_0_9_SPEC.md">equations</a>.</p>
+<p>Replace extracellular concentrations only by the PAN95 pair or Jones
+WT DA at fixed striatal NE. Retain resting stores and feedback states.
+The resulting instantaneous <a
+href="../results/phase-0.10/scores/flux.csv">tissue balances</a> have
+units µmol/L tissue/h. A negative balance would drive the concentration
+down.</p>
+<table>
+<thead>
+<tr class="header">
+<th>Target</th>
+<th style="text-align: right;">Baseline source</th>
+<th style="text-align: right;">DAT sink</th>
+<th style="text-align: right;">NET sink</th>
+<th style="text-align: right;">Other sinks</th>
+<th style="text-align: right;">Net balance</th>
+<th style="text-align: right;">Sink / source</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Cortical DA</td>
+<td style="text-align: right;">0.856</td>
+<td style="text-align: right;">0.838</td>
+<td style="text-align: right;">4.810</td>
+<td style="text-align: right;">0.205</td>
+<td style="text-align: right;">−4.997</td>
+<td style="text-align: right;">6.84</td>
+</tr>
+<tr class="even">
+<td>Cortical NE</td>
+<td style="text-align: right;">1.354</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">4.881</td>
+<td style="text-align: right;">0.033</td>
+<td style="text-align: right;">−3.561</td>
+<td style="text-align: right;">3.63</td>
+</tr>
+<tr class="odd">
+<td>Striatal DA</td>
+<td style="text-align: right;">1.322</td>
+<td style="text-align: right;">81.244</td>
+<td style="text-align: right;">0.151</td>
+<td style="text-align: right;">0.598</td>
+<td style="text-align: right;">−80.671</td>
+<td style="text-align: right;">62.00</td>
+</tr>
+</tbody>
+</table>
+<p>Transport accounts for 96.5%, 99.3% and 99.3% of these sinks. Setting
+the two feedback sensors to the target concentrations while holding
+stores fixed raises the ratios to 8.50, 4.42 and 113.71. Cortical
+DA-terminal TH input drops from 1.051 to 0.164. These two instantaneous
+interventions isolate feedback and removal. Neither yields a new
+equilibrium. A single concentration multiplier, recovery correction or
+loss adjustment cannot explain all three discrepancies.</p>
+<p><strong>Uptake evidence.</strong> The model transfers a mouse slice
+slope of 16/s to a tissue capacity with a 0.2 µM DAT Km and a reference
+E of 0.21. It partitions uptake with a mouse synaptosome contrast,
+combines rat cortical assay proxies, and scales release by assumed host
+volumes. At low concentrations the clearance slope is approximately
+Vmax/Km. West mouse dorsolateral caudate-putamen medians give 22.26 and
+13.61/s in females and males at a fixed 0.16 µM Km. CA-R0 capacity of
+3.20 µM/s lies between their 3.562 and 2.178 µM/s estimates. These slice
+fits do not identify in vivo clearance, but do not support a blanket
+62-fold reduction either.</p>
+<p><a href="https://doi.org/10.1007/s13365-015-0391-6">Zhu et al.</a>
+found apparent DAT Km of 75 and 41 nM and Vmax of 0.8 and 17.8
+pmol/mg/min in control rat PFC and striatum. Their striatal/PFC Vmax
+ratio is 22.25 and slope ratio 40.70. The model uses 33.94 for both. A
+<a href="../results/phase-0.10/diagnostics/paired.csv">post hoc paired
+transfer</a> assumed equal protein-to-tissue factors, retained the
+striatal slope, and changed DAT Km and relative capacity together.
+Across both NET affinity pairs and all three f, PFC DA remained
+0.331–0.894 nM and striatal DA 0.109 nM. Regional kinetics alone did not
+rescue resting scale under these assumptions.</p>
+<p><strong>Geometry.</strong> The <a
+href="../results/phase-0.10/scores/inverse.csv">diagnostic inverse</a>
+holds tissue carrier ceilings fixed. It replaces the two free
+extracellular values by measured targets, solves the steady equations
+for two effective host fractions and the remaining coupled states in log
+space, and verifies each result by re-equilibrating from the original
+seed without clamps. D was 23.4–31.3% of tissue and N 2.38–11.89%,
+versus 1% each. Solutions satisfy the mathematical volume bound. Two
+fitted fractions and two means leave no independent cortical check.
+Terminal identity, source strength, feedback and clearance normalization
+remain confounded.</p>
+<p><a href="../experiments/phase010/sources/anatomy/README.md">Four
+adult rat microscopy studies</a> provide a useful scale check. Combining
+density ρ with mean diameter d as ρπd³/6 gives approximate whole-bouton
+fractions of 0.0180% DA and 0.0173% NE. This combines preparations,
+neglects axon shafts and size variance, and uses broader rostral cortex
+for NE. It is not a hard bound on effective cytosol. In a <a
+href="../results/phase-0.10/anatomy/results.csv">post hoc stress</a>,
+dividing those volumes by 1.05 for vesicles yields DA 0.0057–0.0163 nM
+with fixed tissue capacity or 0.109–0.138 nM with fixed capacity per
+host. The latter removes the ≥20% peak effect in all six cases, the
+former preserves it in all six. The discrepancy concerns how tissue
+source and carrier scales are related. These data cannot assign a unique
+cause.</p>
+<h2 id="4-mechanistic-findings">4. Mechanistic findings</h2>
+<p>The <a href="../results/phase-0.10/scores/pairs.csv">primary grid</a>
+crosses ECS 0.18/0.21/0.24, cortical NE Km 32/39.5/47 nM, two
+conditional regional DAT shares and captured fractions f of 0/0.05/1.
+The striatal pair uses the corresponding regional split and default NE
+Km. <a href="https://doi.org/10.1371/journal.pone.0275182">Strauss et
+al.</a> give the auxiliary DA/NE NET Km pair 219/179 nM measured
+separately in the same human NET cell system. Its 18 runs replace the
+default 60/39.5 nM proxies in both regions, keeping capacities fixed. No
+random draws, population weights or measured distribution of f. These
+are partly constrained stress tests.</p>
+<p>Each chronic arm equilibrates before the same 900 s drive at
+multiplier 25 followed by 1,800 s tonic recovery. The DA peak is the
+maximum sampled extracellular concentration during drive. Late release
+is the gross host-specific flux integrated over the final 300 drive
+seconds divided by duration. Ratios use the matching control. Counts
+below require the previously observed direction in addition to its
+magnitude. They do not replace the original absolute-value scores.</p>
+<table>
+<thead>
+<tr class="header">
+<th>Local criterion</th>
+<th style="text-align: right;">Original</th>
+<th style="text-align: right;">Primary 54</th>
+<th style="text-align: right;">Cell affinity 18</th>
+<th style="text-align: right;">Diagnostic inverse 54</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>H5, peak DA ratio ≥1.20 after half NET</td>
+<td style="text-align: right;">1.539</td>
+<td style="text-align: right;">54</td>
+<td style="text-align: right;">5</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr class="even">
+<td>H10, cortical minus striatal peak ratio ≥0.20</td>
+<td style="text-align: right;">0.538</td>
+<td style="text-align: right;">27</td>
+<td style="text-align: right;">5</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr class="odd">
+<td>H6, late NE minus DA retention ≥0.10 after half shared TH</td>
+<td style="text-align: right;">0.275</td>
+<td style="text-align: right;">36</td>
+<td style="text-align: right;">12</td>
+<td style="text-align: right;">45</td>
+</tr>
+<tr class="even">
+<td>H12, coupled minus uncoupled late DA retention ≥0.10 after half
+DAT</td>
+<td style="text-align: right;">0.297</td>
+<td style="text-align: right;">35</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">27</td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li><strong>NG-033, NET and regional contrast.</strong> H10 survived
+only the original partition in the primary grid. In 27 inverse cases the
+regional contrast reversed. The cortical peak ratio stayed above one
+even when below 1.20. At the original split and full mixing, a <a
+href="../results/phase-0.10/diagnostics/onset.csv">finer onset grid</a>
+gave 1.577 before inversion and 1.096 after. In the inverse example the
+control store was 24.50 µM and the equilibrated half-NET store 21.45 µM.
+Gross initial D release fell from 145.87 to 117.04 µmol/L tissue/h. An
+acute change at the same control state gave 1.257. Both history and
+sampling matter. On the finer grid none of the five marginal cell-assay
+H5 cases retained the threshold. Frozen counts stand.</li>
+<li><strong>NG-034, DAT recycling.</strong> The apparent fractional
+advantage depends on partition. In the inverse it survived all 27
+original-split cases and none of the alternate cases. In nine
+cell-affinity cases the sign reversed. The original late output was
+already 1.842 with coupling versus 5.530 without. Smaller fractional
+loss is not evidence of greater absolute release or biological
+protection.</li>
+<li><strong>NG-035, synthesis and fate.</strong> All 18 primary
+immediate-disposal cases missed the ten-point gap. All 36 cases with f
+of 0.05 or 1 met it. Nine inverse cases met it even with complete
+diversion. Observing a gap alone would therefore not identify
+conversion.</li>
+</ul>
+<p>The <a href="../experiments/phase010/sources/evoked/README.md">evoked
+evidence</a> also limits interpretation. Ducrot mouse dorsal slice
+recordings averaged 1.326 µM peak DA and 0.363 s decay time constant
+over 48 observations. Animal clusters were unresolved. Separate adult
+mouse repeated KCl results showed seventh/first peak ratios of 0.724 in
+females and 0.317 in males after 15 minutes of rest. The striatal model
+store reached 91.7% of rest after a different drive and 30 minutes of
+recovery. These are different readouts. Isolated mouse striatal cargo
+around 33,000 molecules per vesicle would require 0.02445 such
+vesicles/µm³ for the model's tissue store. Neither varicosity counts nor
+peak voltammetry supply that missing vesicle density. No
+stimulation-to-drive or gross-to-net conversion was fitted.</p>
+<h2 id="5-where-captured-dopamine-goes">5. Where captured dopamine
+goes</h2>
+<p><a href="../experiments/phase010/sources/fate/README.md">Primary
+studies, tracer digitization, and equations</a> distinguish uptake from
+chemical fate. Morón found a 55% uptake reduction in NET-deleted frontal
+synaptosomes. Hashizume detected about 88 nCi/g labelled NE in rat brain
+10 minutes after labelled DA, versus approximately 31 in the high
+methimazole group. Racké and Muscholl found 92% of retained pituitary
+radioactivity in catecholamines and 30% of that as NE. Desipramine
+prevented NE formation. Labelled DA and NE were both released from
+peripheral preparations. None supplies a denominator of DA entering
+identified cortical NE terminals through NET with simultaneous
+downstream chemical and release measurements.</p>
+<p>At rest the split fraction f enters the NE host's DA pool. A post hoc
+competing-flux calculation follows one capture through repeated leakage
+and loading until release or metabolism, before recapture. Under
+complete mixing, <strong>94.51% converts</strong>, 62.10% exits as NE,
+32.42% is lost after conversion, 0.44% exits as DA and 5.05% is lost as
+DA, subject to rounding. At f = 0.05 only 4.15% exits as NE. The
+separate perfect-mixing calculation assigns <strong>85.95% of NE to
+DA-terminal synthesis</strong> at f = 1. This is a different
+denominator. All are model predictions. No reviewed tracer result
+identifies a cortical conversion probability or warrants fitting f.</p>
+<p><strong>Decisive evidence still missing.</strong> A matched
+experiment would need chemically resolved label in NET-specific uptake,
+retained DA and NE, metabolites and released transmitter with background
+and isotope dilution accounted for. D-terminal provenance additionally
+requires a source-selective label. A matched basal, evoked and recovery
+series with uptake kinetics and tissue geometry would separate the
+competing source and clearance explanations. Reserve independent animals
+for validation. Until then, keep the competing mechanisms and the prior
+negative results visible.</p>
+<h2 id="6-audit">6. Audit</h2>
+<p>The <a href="../experiments/phase010/README.md">commands</a> preserve
+the original branch and separate primary scoring from later exploration.
+Of 842 primary and numerical cross-check traces, the maximum resting
+residual was 9.49 × 10⁻⁹ per hour and the largest weighted live-balance
+error was 8.71 × 10⁻¹⁴ µmol/L tissue. The four original contrast
+differences were zero at stored precision. The largest absolute
+difference against Radau was 1.94 × 10⁻⁸, below 10⁻⁴. <a
+href="../tests/test_phase010.py">Independent arithmetic checks</a>
+recompute the contrasts from raw arrays. These establish numerical
+reproducibility only. No earlier hypothesis verdict, clinical claim,
+reference parameter or Phase 0.9 result changed.</p>
+</main></body></html>

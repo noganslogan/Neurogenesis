@@ -67,3 +67,5 @@ Third-party rights remain attached. The West et al. mouse workbook, DOI 10.5061/
 | bc2b53d | Additional geometry comparisons specified before execution |
 
 No upstream reference code has been modified. The machine-readable [discovery addendum](../../evidence/phase010/discoveries.json) is separate because the Phase 0.9 digest includes the previous discovery file.
+
+The browser-readable [report](../../docs/PHASE_0_10.html) has inline styles and relative links within the package. To regenerate it with Pandoc installed, run `python -m experiments.phase010.report`.
