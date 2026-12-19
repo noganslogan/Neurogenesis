@@ -49,3 +49,12 @@ The [machine-readable register](evidence/discoveries.json) contains protocols, c
 [Phase 0.2C-1 follow-up on NG-H2D and NG-007](docs/PHASE_0_2C_1.md) · [Phase 0.2C-2 reuptake reduction, NG-008 and NG-009](docs/PHASE_0_2C_2.md) · [Phase 0.3 reconstruction check and store-sign limitation, NG-010 and NG-011](docs/PHASE_0_3.md) · [Phase 0.4 attribution, retraction of NG-011, NG-012 and NG-013](docs/PHASE_0_4.md) · [Phase 0.5 Stage A, NG-H3, NG-014 and NG-015](docs/PHASE_0_5.md) · [Phase 0.6 benchmark evidence](docs/PHASE_0_6_EVIDENCE.md), [structural audit](docs/PHASE_0_6_AUDIT.md) and [frozen protocol](experiments/phase06/PROTOCOL.md), NG-H5 · [Phase 0.5 Stage A3 audit and frozen protocol, NG-H4](docs/PHASE_0_5_A3_AUDIT.md) · [Phase 0.5 Stage A3 result, NG-H4 rejected, NG-017 and NG-018](docs/PHASE_0_5_A3.md) · [Phase 0.6 report: benchmark results, the NG-H5 outcome and NG-019 to NG-026](docs/PHASE_0_6.md) · [Phase 0.7 evidence](docs/PHASE_0_7_EVIDENCE.md), [structural audit](docs/PHASE_0_7_AUDIT.md) and [frozen protocol](experiments/phase07/PROTOCOL.md), NG-H6 and NG-H7 · [Phase 0.7 report: the DAT-expressing striatum benchmark, NG-H6, NG-H7 and NG-027 to NG-030](docs/PHASE_0_7.md) · [Phase 0.8 norepinephrine reference audit](docs/NOREPINEPHRINE_REFERENCE_AUDIT.md), [parameter provenance](docs/NOREPINEPHRINE_PARAMETER_PROVENANCE.md), [report](docs/PHASE_0_8.md) and [frozen protocol](experiments/phase08/PROTOCOL.md), NG-031 and NG-032
 
 Status vocabulary includes Established prior knowledge, Reproduced computational finding, Numerical or methodological discrepancy, Experimental contradiction, Unvalidated mechanistic hypothesis, Candidate novel prediction, Independently supported prediction, Falsified hypothesis and Inconclusive.
+
+
+## NE-R1 and CA-R0 experimental track
+
+[All twelve local criteria and failures](docs/PHASE_0_9.md) · [Machine scores](results/phase-0.9/scores/pfc.json). These entries are model-specific.
+
+* NG-033 • H5/H10: halving NET raises sampled DA peak more in the PFC scenario than in striatum. 1.5393 vs 1.0011 control ratio, alternate partitions narrow the contrast.
+* NG-034 • H12: smaller fractional late DA loss under DAT reduction with coupling in PFC. 0.8921 vs 0.5948. Absolute baseline late output is lower with coupling.
+* NG-035 • H6 and post hoc fate test: sensitivity to TH depends on captured DA reaching the NE pathway. Half shared TH leaves late NE at 99.0% with mixing versus 77.0% with disposal.

@@ -1,0 +1,10 @@
+field	unit	class	sources	derivation_and_uncertainty
+pfc.da_fraction	fraction	assumed	design	0.01 normalized host cytosol, no histological estimate
+pfc.ne_fraction	fraction	assumed	design	0.01 matched host, no histological estimate
+striatum.da_fraction	fraction	assumed	design	0.01 held constant to separate transport from source strength
+striatum.ne_fraction	fraction	derived scenario	Q5	0.01/90 using M1 contrast as proxy, unsupported as PFC ratio, tested equal fractions
+pfc.dat_share	fraction	assumed	Q3	0.225 midpoint of conditional [0,0.45] at 0.1 uM, upper tested
+striatum.dat_share	fraction	derived scenario	Q3 Q5	1−0.45×0.775/(90×3.44), challenged at 0.76
+pfc.uptake	pmol/min/mg protein	transferred	Q3	0.45, frontal not isolated mPFC, relative normalization only
+striatum.uptake	pmol/min/mg protein	transferred	Q3	3.44, caudate, relative normalization only
+D.BH_total	uM	derived	Q14	41+319=360 effective pterin from Figure 1, held for D equilibria
