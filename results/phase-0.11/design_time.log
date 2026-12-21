@@ -1,0 +1,28 @@
+python 3.13.18 numpy 2.3.5 scipy 1.17.0
+
+[1] DA reference native resting eDA = 2.023684 nM
+    PAN95-DA  observed  2.38 nM  log2(reference/observed) = -0.2340
+    PAN95-NE  observed  1.59 nM  log2(reference/observed) = +0.3480
+    ENG06-DA  observed  4.80 nM  log2(reference/observed) = -1.2461
+    J98-DA    observed  6.95 nM  log2(reference/observed) = -1.7800
+    SAM96-DA  observed  6.50 nM  log2(reference/observed) = -1.6835
+    NE parity bound = largest |log2| among PFC DA series = 1.2461 (factor 2.372)
+
+[2] Default-geometry arms: resting concentrations and implied tissue content
+    coupled PFC  D=0.0100 N=0.010000 E=0.21  eDA=0.3306 nM eNE=0.4123 nM  tissue DA=0.92721 NE=1.54291 umol/L  max|rhs|=5.83e-13
+    DA-only PFC  D=0.0100 N=0.010000 E=0.21  eDA=1.6146 nM eNE=0.0000 nM  tissue DA=0.88071 NE=0.00000 umol/L  max|rhs|=3.41e-13
+    coupled STR  D=0.0100 N=0.000111 E=0.21  eDA=0.1084 nM eNE=0.1243 nM  tissue DA=1.44377 NE=0.00749 umol/L  max|rhs|=8.53e-13
+    DA-only STR  D=0.0100 N=0.000111 E=0.21  eDA=0.1087 nM eNE=0.0000 nM  tissue DA=1.44475 NE=0.00000 umol/L  max|rhs|=3.13e-13
+
+[3] DA-only striatal arm: eDA against host fraction D (all else default)
+    D=0.0050  D/E=0.0238  eDA=   0.0547 nM  tissue DA=0.7223 umol/L
+    D=0.0100  D/E=0.0476  eDA=   0.1087 nM  tissue DA=1.4447 umol/L
+    D=0.0200  D/E=0.0952  eDA=   0.2147 nM  tissue DA=2.8903 umol/L
+    D=0.0500  D/E=0.2381  eDA=   0.5184 nM  tissue DA=7.2188 umol/L
+    D=0.1000  D/E=0.4762  eDA=   0.9646 nM  tissue DA=14.0167 umol/L
+    D=0.1875  D/E=0.8929  eDA=   1.4516 nM  tissue DA=21.6922 umol/L
+    D=0.2000  D/E=0.9524  eDA=   1.5017 nM  tissue DA=22.5093 umol/L
+
+[4] Tissue carrier capacities do not depend on D or N
+    dat capacity (tissue units) default 2419.2 vs D=0.05 2419.2; equal: True
+    DAT low-concentration rate constant: reference 11.1111 per s; striatal arm 16.0000 per s
