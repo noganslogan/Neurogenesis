@@ -62,3 +62,14 @@ Status vocabulary includes Established prior knowledge, Reproduced computational
 ## Phase 0.10 | Scope of NG-033 through NG-035
 
 [Machine-readable follow-up](evidence/phase010/discoveries.json) · [Results](docs/PHASE_0_10.md). All three remain computational findings. The original H5, H10, H6 and H12 contrasts reproduced exactly. Their transfer depends on tissue normalization, affinity, partition and fate. There is no independently validated central parameter set. Historical entries remain frozen.
+
+## Phase 0.11 | Tissue-content anchoring of the coupled model
+
+[Report](docs/PHASE_0_11.md) · [Frozen protocol](experiments/phase011/PROTOCOL.md) · [Evidence](evidence/phase011/) · [Scores](results/phase-0.11/scores/) · [Machine-readable entries](evidence/discoveries.json). Computational comparisons of the Phase 0.9 engine with eight sourced tissue-content values; none is independent biological validation.
+
+* NG-H8 • Registered before any extraction: the resting-scale miss is an amount-scale artefact in striatum and a flux-structure miss in prefrontal cortex. **Inconclusive** by the frozen decision table (prefrontal cortex neither A nor B supported, striatum indeterminate with two eligible sources). C1, C2 and C3-NE met; C3-DA, C4 and C6 not met; C5 conditional.
+* NG-036 • Anchoring striatal D to sourced tissue DA raises resting DA 16- and 20-fold (0.109 to 1.74 and 2.17 nM), leaving observed over predicted 4.0 and 3.2 against the DA reference's own 3.4; two rat sources near 75 nmol/g are infeasible (the model holds at most 48.2 µmol/L at the volume bound). Reproduced computational finding.
+* NG-037 • In rat prefrontal cortex, anchoring to the three ordinary tissue DA values (0.13 to 0.30 nmol/g) lowers predicted resting DA to 0.05 to 0.11 nM, 22 to 49 times below 2.38 nM, in all 72 designs and 48 draws; NET carries 82 to 83 percent of DA clearance; no single multiplier within 0.001 to 30 repairs it (post hoc). The one 8.28 nmol/g source agrees. Experimental contradiction (conditional on the three values).
+* NG-038 • Rat prefrontal tissue DA across four open-access control arms spans 63-fold (0.132 to 8.28 nmol/g), NE 2.7-fold; the prefrontal DA amount scale is not identifiable from them. Inconclusive.
+* NG-039 • Prefrontal amount scale implied by tissue NE lies within 2.8-fold of the Phase 0.10 extracellular-implied range; for DA the three ordinary values lie 71 to 220-fold below it. Reproduced computational finding.
+

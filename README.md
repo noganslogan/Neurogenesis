@@ -2,6 +2,8 @@
 
 **Experimental branch • December 19, 2026.** Separate central norepinephrine and coupled dopamine scenarios are available in neurogenesis_ca. Numerical verification passed. Biological scale checks failed. The reference packages remain unchanged.
 
+**Phase 0.11 • December 21, 2026.** Anchoring the coupled model's host fractions to sourced tissue content lifts striatal resting dopamine to the dopamine reference's own error, but does not repair prefrontal dopamine, where the model sits 22 to 49 times below the observed value for three of four tissue sources. The coupled model does not yet meet the owner's yardstick (no worse than the dopamine reference) in the prefrontal cortex. [Report](docs/PHASE_0_11.md) · [Protocol](experiments/phase011/PROTOCOL.md) · [Reproduce](experiments/phase011/README.md)
+
 [PI briefing](docs/PHASE_0_9_EXECUTIVE_SUMMARY.md) · [Technical report](docs/PHASE_0_9.md) · [Equations](docs/PHASE_0_9_SPEC.md) · [Run the experiments](experiments/phase09/README.md) · [Raw archive](results/phase-0.9/)
 
 

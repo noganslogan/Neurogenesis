@@ -253,5 +253,68 @@ class MeasurementTable(unittest.TestCase):
             self.assertEqual(an, {"DA", "NE"} if q == "Q-PFC" else {"DA"}, sid)
 
 
+class RegistryAndReplay(unittest.TestCase):
+    def test_registry_entries(self):
+        import json
+        entries = json.loads((ROOT / "evidence/discoveries.json").read_text())
+        ids = [e["id"] for e in entries]
+        self.assertEqual(len(ids), len(set(ids)), "duplicate registry ids")
+        for need in ("NG-H8", "NG-036", "NG-037", "NG-038", "NG-039"):
+            e = next(x for x in entries if x["id"] == need)
+            for key in ("date_registered", "originating_commit", "claim", "protocol", "numerical_evidence", "status",
+                        "falsification_conditions", "reproduction_command", "independent_validation_requirements"):
+                self.assertTrue(str(e.get(key, "")).strip(), f"{need} lacks {key}")
+        index = (ROOT / "DISCOVERIES.md").read_text()
+        for need in ("NG-H8", "NG-036", "NG-037", "NG-038", "NG-039"):
+            self.assertIn(need, index)
+
+    def test_scorer_replay_is_byte_identical(self):
+        import tempfile
+        from experiments.phase011 import score
+        with tempfile.TemporaryDirectory() as tmp:
+            out = Path(tmp) / "scores"
+            import contextlib
+            import io
+            with contextlib.redirect_stdout(io.StringIO()):
+                score.main(ROOT / "results/phase-0.11/raw", out)
+            committed = ROOT / "results/phase-0.11/scores"
+            names = sorted(f.name for f in committed.glob("*.csv"))
+            self.assertEqual(names, sorted(f.name for f in out.glob("*.csv")))
+            for n in names:
+                self.assertEqual((committed / n).read_bytes(), (out / n).read_bytes(), n)
+
+    def test_one_anchored_solve_replays(self):
+        import json
+        raw = json.loads((ROOT / "results/phase-0.11/raw/e1_PMC13361798-STR.json").read_text())
+        r = engine.anchor("STR", raw["target_da"])
+        self.assertTrue(r["feasible"])
+        self.assertAlmostEqual(r["D"] / raw["D"], 1.0, places=6)
+        self.assertAlmostEqual(r["eda_nM"] / raw["eda_nM"], 1.0, places=6)
+
+    def test_infeasible_sources_are_recorded_not_dropped(self):
+        import json
+        for sid in ("PMC12984789-STR", "PMC13130313-STR"):
+            raw = json.loads((ROOT / f"results/phase-0.11/raw/e1_{sid}.json").read_text())
+            self.assertFalse(raw["feasible"])
+            self.assertAlmostEqual(raw["D"], 0.75, places=6)
+            self.assertTrue(raw["reason"])
+
+    def test_evidence_sources_hashes_recorded(self):
+        rows = list(csv.DictReader((ROOT / "evidence/phase011/sources.tsv").open(), delimiter="\t"))
+        self.assertEqual(len(rows), 8)
+        for r in rows:
+            self.assertEqual(len(r["xml_sha256"]), 64)
+
+
+class Manifest(unittest.TestCase):
+    def test_manifest_matches_files(self):
+        path = ROOT / "manifests/phase011-sha256.txt"
+        if not path.exists():
+            self.skipTest("manifest not written yet")
+        for line in path.read_text().splitlines():
+            digest, name = line.split("  ", 1)
+            self.assertEqual(hashlib.sha256((ROOT / name).read_bytes()).hexdigest(), digest, name)
+
+
 if __name__ == "__main__":
     unittest.main()
