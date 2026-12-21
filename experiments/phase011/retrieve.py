@@ -69,9 +69,17 @@ def search(query, purpose, log, cache, page_size=25, cursor="*", core=True):
     return status, (json.loads(body) if body and status == 200 else None)
 
 
-def full_text_xml(pmcid, purpose, log, cache):
+def full_text_xml(pmcid, purpose, log, cache, waits=(5, 15, 30)):
+    """Full-text XML. Server-side 5xx and 429 answers are transient, not 'unavailable':
+    retry after each wait in `waits`, logging every attempt (Erratum 1 of PROTOCOL.md)."""
     url = f"{BASE}/{pmcid}/fullTextXML"
-    return fetch(url, purpose, log, cache)
+    status, body = fetch(url, purpose, log, cache)
+    for wait in waits:
+        if not (isinstance(status, int) and (status >= 500 or status == 429)):
+            break
+        time.sleep(wait)
+        status, body = fetch(url, purpose + f" (retry after {wait} s)", log, cache)
+    return status, body
 
 
 if __name__ == "__main__":

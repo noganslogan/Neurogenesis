@@ -1,0 +1,31 @@
+test_carrier_capacity_independent_of_host_fractions (tests.test_phase011.Accounting.test_carrier_capacity_independent_of_host_fractions) ... ok
+test_default_contents_reproduce_design_time_log (tests.test_phase011.Accounting.test_default_contents_reproduce_design_time_log) ... ok
+test_partitions_make_up_the_engine_amount (tests.test_phase011.Accounting.test_partitions_make_up_the_engine_amount) ... ok
+test_reference_value (tests.test_phase011.Accounting.test_reference_value) ... ok
+test_mass_units (tests.test_phase011.Conversions.test_mass_units) ... ok
+test_molar_units_and_density (tests.test_phase011.Conversions.test_molar_units_and_density) ... ok
+test_per_protein_units_refused (tests.test_phase011.Conversions.test_per_protein_units_refused) ... ok
+test_salt_flag_and_weight (tests.test_phase011.Conversions.test_salt_flag_and_weight) ... ok
+test_frozen_part_hash (tests.test_phase011.FrozenProtocol.test_frozen_part_hash) ... ok
+test_queries_match_protocol_text (tests.test_phase011.FrozenProtocol.test_queries_match_protocol_text) ... ok
+test_ledger_balances_at_equilibrium (tests.test_phase011.Ledger.test_ledger_balances_at_equilibrium) ... ok
+test_retrieval_log_rows_complete (tests.test_phase011.Records.test_retrieval_log_rows_complete) ... FAIL
+test_screening_ranks_consecutive_and_decided (tests.test_phase011.Records.test_screening_ranks_consecutive_and_decided) ... skipped 'screening not started'
+test_cross_integrator (tests.test_phase011.Solver.test_cross_integrator) ... ok
+test_impossible_content_is_retained_not_clipped (tests.test_phase011.Solver.test_impossible_content_is_retained_not_clipped) ... ok
+test_round_trip_pfc (tests.test_phase011.Solver.test_round_trip_pfc) ... ok
+test_round_trip_striatum_one_unknown (tests.test_phase011.Solver.test_round_trip_striatum_one_unknown) ... ok
+
+======================================================================
+FAIL: test_retrieval_log_rows_complete (tests.test_phase011.Records.test_retrieval_log_rows_complete)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/user/Neurogenesis/tests/test_phase011.py", line 153, in test_retrieval_log_rows_complete
+    self.assertTrue(r["utc"], r["url"])
+    ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^
+AssertionError: '' is not true : https://pmc.ncbi.nlm.nih.gov/articles/PMC19957/
+
+----------------------------------------------------------------------
+Ran 17 tests in 5.036s
+
+FAILED (failures=1, skipped=1)
