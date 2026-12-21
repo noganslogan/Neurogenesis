@@ -1,0 +1,28 @@
+PMC12984789-PFC  NET capacity               to match DA 2.38 nM  : xnone in [1e-3, 30]
+PMC12984789-PFC  NET capacity               to match NE 1.59 nM  : x0.2807 -> eDA 0.290 eNE 1.590 nM; content DA 1.15x NE 0.93x of target
+PMC12984789-PFC  DAT capacity               to match DA 2.38 nM  : xnone in [1e-3, 30]
+PMC12984789-PFC  DAT capacity               to match NE 1.59 nM  : xnone in [1e-3, 30]
+PMC12984789-PFC  DA tonic release (d_fire)  to match DA 2.38 nM  : xnone in [1e-3, 30]
+PMC12984789-PFC  NE tonic release (fire)    to match NE 1.59 nM  : x4.008 -> eDA 0.107 eNE 1.590 nM; content DA 1.00x NE 0.82x of target
+PMC6861655-PFC   NET capacity               to match DA 2.38 nM  : xnone in [1e-3, 30]
+PMC6861655-PFC   NET capacity               to match NE 1.59 nM  : x0.1179 -> eDA 0.502 eNE 1.590 nM; content DA 1.28x NE 0.80x of target
+PMC6861655-PFC   DAT capacity               to match DA 2.38 nM  : xnone in [1e-3, 30]
+PMC6861655-PFC   DAT capacity               to match NE 1.59 nM  : xnone in [1e-3, 30]
+PMC6861655-PFC   DA tonic release (d_fire)  to match DA 2.38 nM  : xnone in [1e-3, 30]
+PMC6861655-PFC   NE tonic release (fire)    to match NE 1.59 nM  : x11.82 -> eDA 0.118 eNE 1.590 nM; content DA 1.01x NE 0.57x of target
+PMC7653031-PFC   NET capacity               to match DA 2.38 nM  : x1.086 -> eDA 2.380 eNE 0.619 nM; content DA 1.03x NE 1.01x of target
+PMC7653031-PFC   NET capacity               to match NE 1.59 nM  : x0.3676 -> eDA 4.233 eNE 1.590 nM; content DA 0.92x NE 0.93x of target
+PMC7653031-PFC   DAT capacity               to match DA 2.38 nM  : x3.126 -> eDA 2.380 eNE 0.665 nM; content DA 1.25x NE 0.99x of target
+PMC7653031-PFC   DAT capacity               to match NE 1.59 nM  : xnone in [1e-3, 30]
+PMC7653031-PFC   DA tonic release (d_fire)  to match DA 2.38 nM  : x0.7658 -> eDA 2.380 eNE 0.665 nM; content DA 1.25x NE 0.99x of target
+PMC7653031-PFC   NE tonic release (fire)    to match NE 1.59 nM  : x3.081 -> eDA 2.491 eNE 1.590 nM; content DA 0.99x NE 0.90x of target
+PMC9921060-PFC   NET capacity               to match DA 2.38 nM  : xnone in [1e-3, 30]
+PMC9921060-PFC   NET capacity               to match NE 1.59 nM  : x0.3572 -> eDA 0.116 eNE 1.590 nM; content DA 1.11x NE 0.96x of target
+PMC9921060-PFC   DAT capacity               to match DA 2.38 nM  : xnone in [1e-3, 30]
+PMC9921060-PFC   DAT capacity               to match NE 1.59 nM  : xnone in [1e-3, 30]
+PMC9921060-PFC   DA tonic release (d_fire)  to match DA 2.38 nM  : xnone in [1e-3, 30]
+PMC9921060-PFC   NE tonic release (fire)    to match NE 1.59 nM  : x3.113 -> eDA 0.051 eNE 1.590 nM; content DA 1.00x NE 0.86x of target
+
+real	0m42.193s
+user	0m41.961s
+sys	0m0.530s

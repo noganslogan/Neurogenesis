@@ -1,0 +1,3 @@
+series verdicts: [('PAN95-DA', 'conditional'), ('PAN95-NE', 'conditional'), ('ENG06-DA', 'conditional'), ('J98-DA', 'indeterminate'), ('SAM96-DA', 'descriptive only')]
+claims: [('C1', 'met'), ('C2', 'met'), ('C3-DA', 'not met'), ('C3-NE', 'met'), ('C4', 'not met'), ('C5-PAN95-DA', 'conditional'), ('C5-ENG06-DA', 'conditional'), ('C5-PAN95-NE', 'conditional'), ('C6', 'not met')]
+decisions: [('PFC', 'not supported', 'not supported'), ('STR', 'indeterminate', 'indeterminate')]

@@ -1,0 +1,10 @@
+claim,text,result,detail
+C1,default striatal DA content at least 10x below every sourced value,met,PMC10294933-STR: sourced/default=18.3; PMC12984789-STR: sourced/default=52.6; PMC13130313-STR: sourced/default=52.0; PMC13361798-STR: sourced/default=23.6
+C2,striatum: anchored DA at least 10x the unanchored and J98 parity met for at least one mouse source,met,rise PMC10294933-STR=16.0x; PMC13361798-STR=20.0x; J98 parity 1/1
+C3-DA,PFC default DA content within 3x of every sourced value,not met,PMC12984789-PFC: 3.31; PMC6861655-PFC: 3.09; PMC7653031-PFC: 0.11; PMC9921060-PFC: 7.04
+C3-NE,PFC default NE content within 3x of every sourced value,met,PMC12984789-PFC: 0.73; PMC6861655-PFC: 1.47; PMC7653031-PFC: 0.55; PMC9921060-PFC: 0.60
+C4,PFC anchored eDA and eNE within 2x of the unanchored for every source,not met,PMC12984789-PFC: |log2| DA 1.69 NE 0.45; PMC6861655-PFC: |log2| DA 1.60 NE 0.50; PMC7653031-PFC: |log2| DA 2.90 NE 0.69; PMC9921060-PFC: |log2| DA 2.77 NE 0.71
+C5-PAN95-DA,PFC parity on PAN95-DA,conditional,1/4 eligible sources meet |log2| <= 0.2340
+C5-ENG06-DA,PFC parity on ENG06-DA,conditional,1/4 eligible sources meet |log2| <= 1.2461
+C5-PAN95-NE,PFC parity on PAN95-NE,conditional,1/4 eligible sources meet |log2| <= 1.2461
+C6,PFC D from tissue DA within a factor 2 of the Phase 0.10 range 0.234 to 0.313,not met,PMC12984789-PFC: D=0.0031 N=0.0219; PMC6861655-PFC: D=0.0033 N=0.0085; PMC7653031-PFC: D=0.3397 N=0.0138; PMC9921060-PFC: D=0.0014 N=0.0330; N reference 0.0238 to 0.1189 (information only)

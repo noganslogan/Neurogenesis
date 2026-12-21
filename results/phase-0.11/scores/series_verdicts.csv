@@ -1,0 +1,6 @@
+series,scored,eligible_sources,parity_met,verdict,bound_abs_log2
+PAN95-DA,True,4,1,conditional,0.23397734482137514
+PAN95-NE,True,4,1,conditional,1.24605017712195
+ENG06-DA,True,4,1,conditional,1.24605017712195
+J98-DA,True,1,1,indeterminate,1.7800287491243016
+SAM96-DA,False,1,0,descriptive only,1.6834554894292486
