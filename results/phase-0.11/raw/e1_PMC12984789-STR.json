@@ -1,0 +1,32 @@
+{
+  "source_id": "PMC12984789-STR",
+  "kind": "STR",
+  "species": "rat",
+  "strain": "Wistar",
+  "region": "striatum",
+  "flags": [
+    "comparator strain; behavioural tests before sampling (Erratum 5); same animals as the PFC rows"
+  ],
+  "target_da": 75.94,
+  "target_ne": null,
+  "feasible": false,
+  "reason": "content residual above 1e-6 relative",
+  "D": 0.7499999999999856,
+  "N": 0.00011111111111111112,
+  "solver": "least_squares fallback",
+  "content_da": 48.18021570103212,
+  "content_ne": 0.0,
+  "rel_err_da": 0.3655489109687632,
+  "rel_err_ne": 0.0,
+  "rhs_max": 2.6290081223123707e-13,
+  "eda_nM": 2.8809999177760153,
+  "ene_nM": null,
+  "gates": {
+    "G1": null,
+    "G2": null,
+    "G4": null,
+    "G5": null,
+    "all_pass": false,
+    "note": "infeasible"
+  }
+}

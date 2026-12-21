@@ -1,0 +1,107 @@
+{
+  "source_id": "PMC13361798-STR",
+  "kind": "STR",
+  "species": "mouse",
+  "strain": "C57/Black (C57BL/6)",
+  "region": "striatum",
+  "flags": [
+    "vehicle arm with cannulation surgery; behavioural tests before sampling (Erratum 5); error type not stated in the table"
+  ],
+  "target_da": 34.1594,
+  "target_ne": null,
+  "feasible": true,
+  "reason": "",
+  "D": 0.43109154754098605,
+  "N": 0.00011111111111111112,
+  "solver": "root hybr",
+  "content_da": 34.159400000000005,
+  "content_ne": 0.0,
+  "rel_err_da": 2.220446049250313e-16,
+  "rel_err_ne": 0.0,
+  "rhs_max": 1.9895196601282805e-13,
+  "eda_nM": 2.1682782665833162,
+  "ene_nM": null,
+  "gates": {
+    "G1": true,
+    "G2": true,
+    "G4": true,
+    "radau_rel": 1.5543122344752192e-15,
+    "balance": 8.326672684688674e-17,
+    "G5": true,
+    "all_pass": true
+  },
+  "ledger_at_rest": {
+    "da_source": 26.132886464141432,
+    "da_sinks": {
+      "dat": 25.94620099401318,
+      "net": 0.0,
+      "other": 0.18668547012825895
+    },
+    "ne_source": 0.0,
+    "ne_sinks": {
+      "net": 0.0,
+      "dat": 0.0,
+      "other": 0.0
+    },
+    "da_ratio": 1.0000000000000002,
+    "ne_ratio": null
+  },
+  "state": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0021682782665833162,
+    37.256656403137356,
+    322.74334359686264,
+    127.49094653732521,
+    0.31613625681006513,
+    2.3826126747734353,
+    76.85564856326755,
+    6.909183064488056,
+    956.1820990299391,
+    0.0021682782665833162,
+    0.0
+  ],
+  "ledger_at_observed": {
+    "J98-DA": {
+      "da_source": 26.132886464141432,
+      "da_sinks": {
+        "dat": 81.24397197390674,
+        "net": 0.0,
+        "other": 0.5983612663995078
+      },
+      "ne_source": 0.0,
+      "ne_sinks": {
+        "net": 0.0,
+        "dat": 0.0,
+        "other": 0.0
+      },
+      "da_ratio": 3.131775487281408,
+      "ne_ratio": null
+    },
+    "SAM96-DA": {
+      "da_source": 26.132886464141432,
+      "da_sinks": {
+        "dat": 76.14915254237286,
+        "net": 0.0,
+        "other": 0.5596204889406287
+      },
+      "ne_source": 0.0,
+      "ne_sinks": {
+        "net": 0.0,
+        "dat": 0.0,
+        "other": 0.0
+      },
+      "da_ratio": 2.9353348753330555,
+      "ne_ratio": null
+    }
+  }
+}

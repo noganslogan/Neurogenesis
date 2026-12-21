@@ -1,0 +1,78 @@
+{
+  "defaults": {
+    "PFC": {
+      "eda_nM": 0.3305598945694135,
+      "ene_nM": 0.4122735690425785,
+      "content_da": 0.9272119611806406,
+      "content_ne": 1.5429062287674131
+    },
+    "STR": {
+      "eda_nM": 0.10866433076216417,
+      "ene_nM": null,
+      "content_da": 1.4447458163832616,
+      "content_ne": 0.0
+    }
+  },
+  "per_source": [
+    {
+      "source_id": "PMC12984789-PFC",
+      "kind": "PFC",
+      "contents": {
+        "DA": 0.28,
+        "NE": 2.1
+      }
+    },
+    {
+      "source_id": "PMC9921060-PFC",
+      "kind": "PFC",
+      "contents": {
+        "DA": 0.13174043608826216,
+        "NE": 2.5612956614257003
+      }
+    },
+    {
+      "source_id": "PMC7653031-PFC",
+      "kind": "PFC",
+      "contents": {
+        "DA": 8.278626452539495,
+        "NE": 2.81457619103913
+      }
+    },
+    {
+      "source_id": "PMC6861655-PFC",
+      "kind": "PFC",
+      "contents": {
+        "DA": 0.3,
+        "NE": 1.05
+      }
+    },
+    {
+      "source_id": "PMC13361798-STR",
+      "kind": "STR",
+      "contents": {
+        "DA": 34.1594
+      }
+    },
+    {
+      "source_id": "PMC12984789-STR",
+      "kind": "STR",
+      "contents": {
+        "DA": 75.94
+      }
+    },
+    {
+      "source_id": "PMC13130313-STR",
+      "kind": "STR",
+      "contents": {
+        "DA": 75.17
+      }
+    },
+    {
+      "source_id": "PMC10294933-STR",
+      "kind": "STR",
+      "contents": {
+        "DA": 26.5
+      }
+    }
+  ]
+}

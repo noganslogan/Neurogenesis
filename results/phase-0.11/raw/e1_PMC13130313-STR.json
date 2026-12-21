@@ -1,0 +1,32 @@
+{
+  "source_id": "PMC13130313-STR",
+  "kind": "STR",
+  "species": "rat",
+  "strain": "Wistar",
+  "region": "striatum",
+  "flags": [
+    "behavioural tests before sampling (Erratum 5); error type and n per group not printed for the assay"
+  ],
+  "target_da": 75.17,
+  "target_ne": null,
+  "feasible": false,
+  "reason": "content residual above 1e-6 relative",
+  "D": 0.75,
+  "N": 0.00011111111111111112,
+  "solver": "least_squares fallback",
+  "content_da": 48.18021570103278,
+  "content_ne": 0.0,
+  "rel_err_da": 0.359049944112907,
+  "rel_err_ne": 0.0,
+  "rhs_max": 3.197442310920451e-13,
+  "eda_nM": 2.880999917776047,
+  "ene_nM": null,
+  "gates": {
+    "G1": null,
+    "G2": null,
+    "G4": null,
+    "G5": null,
+    "all_pass": false,
+    "note": "infeasible"
+  }
+}

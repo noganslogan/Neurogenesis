@@ -1,0 +1,107 @@
+{
+  "source_id": "PMC10294933-STR",
+  "kind": "STR",
+  "species": "rat",
+  "strain": "Wistar (outbred)",
+  "region": "striatum",
+  "flags": [
+    "error type and n not stated in the extracted sentence; value is low against other rat striatal sources, kept"
+  ],
+  "target_da": 26.5,
+  "target_ne": null,
+  "feasible": true,
+  "reason": "",
+  "D": 0.26946866140681797,
+  "N": 0.00011111111111111112,
+  "solver": "root hybr",
+  "content_da": 26.499999999999996,
+  "content_ne": 0.0,
+  "rel_err_da": 1.1102230246251565e-16,
+  "rel_err_ne": 0.0,
+  "rhs_max": 1.3073986337985843e-12,
+  "eda_nM": 1.739720026568715,
+  "ene_nM": null,
+  "gates": {
+    "G1": true,
+    "G2": true,
+    "G4": true,
+    "radau_rel": 8.881784197001252e-16,
+    "balance": 8.326672684688674e-17,
+    "G5": true,
+    "all_pass": true
+  },
+  "ledger_at_rest": {
+    "da_source": 21.011969442048535,
+    "da_sinks": {
+      "dat": 20.862181665171107,
+      "net": 0.0,
+      "other": 0.14978777687742703
+    },
+    "ne_source": 0.0,
+    "ne_sinks": {
+      "net": 0.0,
+      "dat": 0.0,
+      "other": 0.0
+    },
+    "da_ratio": 1.0,
+    "ne_ratio": null
+  },
+  "state": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0017397200265687148,
+    53.19764941709337,
+    306.8023505829066,
+    120.20538143205637,
+    0.478132424083653,
+    3.6088776946212526,
+    94.73144329278962,
+    10.464442586956205,
+    901.5403607404227,
+    0.0017397200265687148,
+    0.0
+  ],
+  "ledger_at_observed": {
+    "J98-DA": {
+      "da_source": 21.011969442048535,
+      "da_sinks": {
+        "dat": 81.24397197390674,
+        "net": 0.0,
+        "other": 0.5983612663995078
+      },
+      "ne_source": 0.0,
+      "ne_sinks": {
+        "net": 0.0,
+        "dat": 0.0,
+        "other": 0.0
+      },
+      "da_ratio": 3.8950338979898653,
+      "ne_ratio": null
+    },
+    "SAM96-DA": {
+      "da_source": 21.011969442048535,
+      "da_sinks": {
+        "dat": 76.14915254237286,
+        "net": 0.0,
+        "other": 0.5596204889406287
+      },
+      "ne_source": 0.0,
+      "ne_sinks": {
+        "net": 0.0,
+        "dat": 0.0,
+        "other": 0.0
+      },
+      "da_ratio": 3.650717903568151,
+      "ne_ratio": null
+    }
+  }
+}

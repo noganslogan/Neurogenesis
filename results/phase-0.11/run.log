@@ -1,0 +1,16 @@
+python 3.13.18 numpy 2.3.5 scipy 1.17.0 ['/home/user/Neurogenesis/experiments/phase011/run.py', 'results/phase-0.11/raw']
+E0 defaults {'PFC': (np.float64(0.3306), np.float64(0.9272)), 'STR': (np.float64(0.1087), np.float64(1.4447))}
+E1 PMC12984789-PFC PFC feasible True D 0.00305 N 0.02189 eDA 0.10267621442903455 eNE 0.5624283071987687 gates True
+E1 PMC9921060-PFC PFC feasible True D 0.00142 N 0.03296 eDA 0.04851799469018838 eNE 0.6759267396542687 gates True
+E1 PMC7653031-PFC PFC feasible True D 0.33975 N 0.01378 eDA 2.4620424829938776 eNE 0.6668493535764297 gates True
+E1 PMC6861655-PFC PFC feasible True D 0.00328 N 0.00848 eDA 0.1093879819285612 eNE 0.29105110113838895 gates True
+E1 PMC13361798-STR STR feasible True D 0.43109 N 0.00011 eDA 2.1682782665833162 eNE nan gates True
+E1 PMC12984789-STR STR feasible False D 0.75 N 0.00011 eDA 2.8809999177760153 eNE nan gates False
+E1 PMC13130313-STR STR feasible False D 0.75 N 0.00011 eDA 2.880999917776047 eNE nan gates False
+E1 PMC10294933-STR STR feasible True D 0.26947 N 0.00011 eDA 1.739720026568715 eNE nan gates True
+E2 grid 288 errors 0 feasible 288
+E2 envelope 384 errors 0 feasible 295
+
+real	6m18.762s
+user	23m2.805s
+sys	0m3.397s

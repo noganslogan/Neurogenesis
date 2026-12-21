@@ -1,0 +1,126 @@
+{
+  "source_id": "PMC7653031-PFC",
+  "kind": "PFC",
+  "species": "rat",
+  "strain": "Wistar",
+  "region": "prefrontal cortex",
+  "flags": [
+    "DA: free-base weight assumed; salt unstated",
+    "region label: table row 'Prefrontal cortex' while Methods list 'frontal cortex'; DA value is 5 to 60 times other sources, kept (no outcome-based selection); n not printed in the extracted footnote",
+    "NE: free-base weight assumed; salt unstated",
+    "region label: table row 'Prefrontal cortex' while Methods list 'frontal cortex'; DA value is 5 to 60 times other sources, kept (no outcome-based selection); n not printed in the extracted footnote"
+  ],
+  "target_da": 8.278626452539495,
+  "target_ne": 2.81457619103913,
+  "feasible": true,
+  "reason": "",
+  "D": 0.3397490366853719,
+  "N": 0.01378423262344832,
+  "solver": "root hybr",
+  "content_da": 8.278626452539498,
+  "content_ne": 2.814576191039131,
+  "rel_err_da": 4.440892098500626e-16,
+  "rel_err_ne": 2.220446049250313e-16,
+  "rhs_max": 2.8421709430404007e-13,
+  "eda_nM": 2.4620424829938776,
+  "ene_nM": 0.6668493535764297,
+  "gates": {
+    "G1": true,
+    "G2": true,
+    "G4": true,
+    "radau_rel": 1.2212453270876722e-15,
+    "balance": 2.8796409701215e-16,
+    "G5": true,
+    "all_pass": true
+  },
+  "ledger_at_rest": {
+    "da_source": 6.15819633823153,
+    "da_sinks": {
+      "dat": 0.8668616299236546,
+      "net": 5.079357090199911,
+      "other": 0.2119776181079635
+    },
+    "ne_source": 2.1037574869598563,
+    "ne_sinks": {
+      "net": 2.089753650534752,
+      "dat": 0.0,
+      "other": 0.014003836425105023
+    },
+    "da_ratio": 0.9999999999999999,
+    "ne_ratio": 1.0000000000000002
+  },
+  "state": [
+    96.8857754044952,
+    28.442887702247603,
+    0.5778556148876199,
+    6.5626791344309385,
+    1.5651984303114468,
+    31.20237545405533,
+    172.97555955026624,
+    188.82527294243133,
+    0.0006668493535764297,
+    0.0006668493535764297,
+    3.4601337622470364e-32,
+    0.0024620424829938778,
+    32.7565336528769,
+    327.2434663471231,
+    129.86322308650966,
+    0.26347493701058683,
+    0.47080948445151394,
+    23.564793230422495,
+    1.3690725598388962,
+    973.9741731488225,
+    0.0024620424829938778,
+    0.0
+  ],
+  "ledger_at_observed": {
+    "PAN95-DA": {
+      "da_source": 6.15819633823153,
+      "da_sinks": {
+        "dat": 0.838314961054362,
+        "net": 4.916452599368379,
+        "other": 0.20491403806313654
+      },
+      "ne_source": 2.1037574869598563,
+      "ne_sinks": {
+        "net": 2.0924581881361313,
+        "dat": 0.0,
+        "other": 0.014003836425105023
+      },
+      "da_ratio": 0.9677641424789875,
+      "ne_ratio": 1.0012855747956426
+    },
+    "PAN95-NE": {
+      "da_source": 6.15819633823153,
+      "da_sinks": {
+        "dat": 0.8668616299236546,
+        "net": 4.969572050326655,
+        "other": 0.2119776181079635
+      },
+      "ne_source": 2.1037574869598563,
+      "ne_sinks": {
+        "net": 4.875001213047113,
+        "dat": 0.0,
+        "other": 0.033389999999999996
+      },
+      "da_ratio": 0.982172533345245,
+      "ne_ratio": 2.3331544835713163
+    },
+    "ENG06-DA": {
+      "da_source": 6.15819633823153,
+      "da_sinks": {
+        "dat": 1.6707410236822,
+        "net": 9.550931653302758,
+        "other": 0.41326389776357825
+      },
+      "ne_source": 2.1037574869598563,
+      "ne_sinks": {
+        "net": 2.0155166452713944,
+        "dat": 0.0,
+        "other": 0.014003836425105023
+      },
+      "da_ratio": 1.8893416084375414,
+      "ne_ratio": 0.964712184877052
+    }
+  }
+}
