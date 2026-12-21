@@ -1,0 +1,35 @@
+[
+  {
+    "id": "NG-033",
+    "originating_commit": "72f2e83b615a436e3959243a521f59b42d7eb4af",
+    "phase": "0.10",
+    "status": "Reproduced computational finding",
+    "scope": "Signed H5 and H10 thresholds retained in 54/54 and 27/54 primary cases. Both 0/54 in diagnostic volume solutions. Transfer unvalidated.",
+    "alternative": "Equilibration history, absolute source and regional uptake partition alter the contrast.",
+    "falsifier": "Compare matched acute and equilibrated NET perturbations with chemically resolved DA and measured uptake in both regions.",
+    "evidence": "results/phase-0.10/scores/pairs.csv",
+    "command": "bash experiments/phase010/replay.sh ../new-010"
+  },
+  {
+    "id": "NG-034",
+    "originating_commit": "72f2e83b615a436e3959243a521f59b42d7eb4af",
+    "phase": "0.10",
+    "status": "Reproduced computational finding",
+    "scope": "Signed H12 in 35/54 primary, 0/18 auxiliary and 27/54 inverse cases. Conditional computational result only.",
+    "alternative": "Absolute release can already be lower at the coupled baseline.",
+    "falsifier": "Cross calibrated DAT and NET changes and quantify absolute late release and recaptured substrate in the same preparation.",
+    "evidence": "results/phase-0.10/scores/pairs.csv",
+    "command": "bash experiments/phase010/replay.sh ../new-010"
+  },
+  {
+    "id": "NG-035",
+    "originating_commit": "72f2e83b615a436e3959243a521f59b42d7eb4af",
+    "phase": "0.10",
+    "status": "Reproduced computational finding",
+    "scope": "Signed H6 in 36/54 primary and 45/54 inverse cases. The gap is insufficient to infer captured-DA conversion.",
+    "alternative": "The same gap can occur with diversion under another volume assumption.",
+    "falsifier": "Quantify released label relative to NET-specific DA uptake and distinguish metabolized and retained pools.",
+    "evidence": "experiments/phase010/sources/fate/first_pass.csv",
+    "command": "bash experiments/phase010/replay.sh ../new-010 && python experiments/phase010/sources/fate/first_pass.py"
+  }
+]

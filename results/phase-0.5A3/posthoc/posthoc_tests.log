@@ -1,0 +1,17 @@
+test_dat_flux_factors_of_the_two_block_forms (tests.test_phase05a3_posthoc.BlockAlgebra.test_dat_flux_factors_of_the_two_block_forms) ... ok
+test_engine_block_forms_apply_the_same_factors (tests.test_phase05a3_posthoc.BlockAlgebra.test_engine_block_forms_apply_the_same_factors) ... ok
+test_net_inflow_matches_integrated_vesicular_flux (tests.test_phase05a3_posthoc.CycleAccounting.test_net_inflow_matches_integrated_vesicular_flux)
+MAT_in(n) = vda_offset(n+1) - vda_offset(n) + gross(n+1) equals the integral of ... ok
+test_independent_loop_matches_the_engine (tests.test_phase05a3_posthoc.NewIntegrationHelpers.test_independent_loop_matches_the_engine) ... ok
+test_match_phi_reports_a_missing_root (tests.test_phase05a3_posthoc.NewIntegrationHelpers.test_match_phi_reports_a_missing_root) ... ok
+test_matched_th_gain_has_a_root_above_one (tests.test_phase05a3_posthoc.NewIntegrationHelpers.test_matched_th_gain_has_a_root_above_one) ... ok
+test_posthoc_outputs_are_outside_the_scored_run (tests.test_phase05a3_posthoc.NewIntegrationHelpers.test_posthoc_outputs_are_outside_the_scored_run) ... ok
+test_retention_from_gross_uses_the_common_length (tests.test_phase05a3_posthoc.NewIntegrationHelpers.test_retention_from_gross_uses_the_common_length) ... ok
+test_extremum_is_one_based_and_windowed (tests.test_phase05a3_posthoc.RetentionAndWindow.test_extremum_is_one_based_and_windowed) ... ok
+test_retention_is_normalised_by_each_first_pulse (tests.test_phase05a3_posthoc.RetentionAndWindow.test_retention_is_normalised_by_each_first_pulse) ... ok
+test_retention_of_a_slower_decay (tests.test_phase05a3_posthoc.RetentionAndWindow.test_retention_of_a_slower_decay) ... ok
+
+----------------------------------------------------------------------
+Ran 11 tests in 1.200s
+
+OK

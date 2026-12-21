@@ -1,0 +1,8 @@
+python 3.12.16 numpy 2.3.5 scipy 1.17.0 ['/workspace/scratch/70013007eaaf/repo/experiments/phase09/analysis.py', 'results/phase-0.9/analysis']
+pfc local 38 failed 0
+SVD {2: {'s': array([2.16099684, 1.52500581]), 'rank': 2}, 4: {'s': array([2.32407143, 1.64347116, 0.98892133, 0.58860852]), 'rank': 4}, 10: {'s': array([3.29450529, 2.21421138, 1.30668703, 0.8453564 , 0.69501589,
+       0.6225123 , 0.29657185, 0.24144833, 0.16245941, 0.14084652]), 'rank': 10}}
+pfc global 48 failed 0
+pfc max budget 1.8540724511240114e-14
+striatum global 48 failed 0
+striatum max budget 2.1538326677728037e-14

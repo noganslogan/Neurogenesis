@@ -1,0 +1,9 @@
+id	evidence	access_reference	read_level	new_use	limitation
+HA1	ADHD bulk RNA, ACC and caudate	https://nda.nih.gov/study.html?id=2395	official listing and DOI 10.1038/s41380-022-01844-9 abstract	study-level link for HD01, verify permissions for donor data	check donor overlap, treatment and cell mix, no terminal rates
+HA2	human DLPFC proteome	10.1002/pmic.201000718	abstract, 12 BA9 brains	paper and supplement inquiry for protein detectability	unverified raw access, no ADHD contrast established here
+HA3	human striatal voltammetry	10.1371/journal.pone.0023291	article record	surgical timescale comparator, contact authors for traces	clinical sampling and electrode specificity, no paired NE
+HA4	treatment-naive ADHD pharmacological challenge	10.1038/npp.2013.349	article record	aggregate PET challenge, request regional estimates	displacement requires receptor and tracer model
+HA5	ADHD iron-sensitive MRI	10.1148/radiol.14140047	abstract	published group comparison, raw access unverified	iron proxy cannot specify TH flux or development
+HA6	ADHD methylation	PMC11009227	partial text	check paired donors with HD01 before replication, obtain access terms	bulk confounding, no protein turnover
+HA7	sensor cross-reactivity	10.1038/s41593-026-02379-w Fig 1 and data availability	partial text	mouse comparator only, Zenodo 10.5281/zenodo.20255734 study metadata lead	license and files not checked, no human calibration
+HA8	ADHD adult longitudinal PET	10.1111/pcn.13911	abstract and prior HD04	21 baseline and 12 after treatment, requests via authors	DAT caudate/putamen and NET thalamus/pons, no cortical Vmax

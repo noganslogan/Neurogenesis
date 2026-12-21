@@ -1,0 +1,23 @@
+id,region,condition,analyte,compartment,nM,plus_minus_nM,uncertainty,n,recovery_pct,plus_minus_pct,role
+PAN95,pfc,conscious,DA,extracellular,2.38,0.70,unspecified,,41,6,calibration
+PAN95,pfc,chloral hydrate,DA,extracellular,1.51,0.55,unspecified,,41,9,context
+PAN95,pfc,pentobarbital,DA,extracellular,2.81,1.20,unspecified,,42,4,context
+PAN95,pfc,conscious,NE,extracellular,1.59,0.37,unspecified,,51,8,calibration
+PAN95,pfc,chloral hydrate,NE,extracellular,4.38,1.39,unspecified,,16,2,context
+PAN95,pfc,pentobarbital,NE,extracellular,3.67,0.90,unspecified,,27,5,context
+ENG06,pfc,P,DA,extracellular,2.0,0.4,unspecified,,69,3,context
+ENG06,pfc,Wistar,DA,extracellular,4.8,0.4,unspecified,,65,3,validation
+SAM96,striatum,Wistar,DA,extracellular,6.5,0.11,unspecified,,,,reserve
+DEV20,pfc,T1 Control,NE,dialysate,0.8570753,0.08866296,SEM,26,,,context
+DEV20,pfc,T1 Control,DA,dialysate,0.6201854,0.06528267,SEM,26,,,context
+DEV20,pfc,T2 CONTR,NE,dialysate,0.64723963,0.23643457,SEM,9,,,context
+DEV20,pfc,T2 CONTR,DA,dialysate,0.6397702,0.13056535,SEM,9,,,context
+DEV20,pfc,T2 NIS,NE,dialysate,4.55136541,0.32509753,SEM,11,,,context
+DEV20,pfc,T2 NIS,DA,dialysate,1.74957566,0.13056535,SEM,11,,,context
+PER20,striatum,vehicle,DA,dialysate,0.55,0.11,SEM,6,38,7,context
+PER20,striatum,vehicle,DA,extracellular,1.51,0.13,SEM,6,38,7,context
+PER20,striatum,WIN,DA,dialysate,1,0.12,SEM,6,42,6,context
+PER20,striatum,WIN,DA,extracellular,2.42,0.35,SEM,6,42,6,context
+BRO17,pfc,baseline,DA,dialysate,0.31,0.02,unspecified,,,,context
+BRO17,pfc,baseline,NE,dialysate,0.315,0.3,unspecified,,,,context
+BRO17,striatum,baseline,DA,dialysate,3.5,0.3,unspecified,,,,context

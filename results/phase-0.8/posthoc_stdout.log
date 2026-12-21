@@ -1,0 +1,5 @@
+$ python -m experiments.phase08.posthoc --run results/phase-0.8/reconstruction --out results/phase-0.8/posthoc
+start 2026-12-16T01:29:58Z HEAD 983b3dae7b4bea44832cdfdf508a5488f0dc876b
+post hoc written to results/phase-0.8/posthoc
+exit status: 0
+end 2026-12-16T01:29:59Z

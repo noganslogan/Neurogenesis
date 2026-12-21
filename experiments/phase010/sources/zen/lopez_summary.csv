@@ -1,0 +1,7 @@
+figure,endpoint,approximate_value,unit
+1c,NET+ pixels M1 / dorsal striatum,90,fold
+1d,RFP+ pixels dorsal striatum / M1,500,fold
+"1g,h",M1 GRABNE peak 20 stimuli (20 Hz) / 1,5,fold
+2f–h,dorsal striatum nLightG RIM cKO DA reduction,90,%
+3l–o,M1 GRABDA LC lesion reduction,70,%
+ED10e–h,mPFC GRABNE LC lesion reduction,50,%

@@ -1,0 +1,21 @@
+test_conversion (test_phase09.CentralTests.test_conversion) ... ok
+test_ne (test_phase09.CentralTests.test_ne) ... ok
+test_occupancy (test_phase09.CentralTests.test_occupancy) ... ok
+test_factorization (test_phase09.CoupledTests.test_factorization) ... ok
+test_numerics (test_phase09.CoupledTests.test_numerics) ... ok
+test_original (test_phase09.CoupledTests.test_original) ... ok
+test_transfers (test_phase09.CoupledTests.test_transfers) ... ok
+test_alternative_fates (test_phase09.ScientificRecords.test_alternative_fates) ... ok
+test_archive_amounts (test_phase09.ScientificRecords.test_archive_amounts) ... ok
+test_archived_compatibility (test_phase09.ScientificRecords.test_archived_compatibility) ... ok
+test_dbh_null_no_ne_source (test_phase09.ScientificRecords.test_dbh_null_no_ne_source) ... ok
+test_parameter_handling (test_phase09.ScientificRecords.test_parameter_handling) ... ok
+
+----------------------------------------------------------------------
+Ran 12 tests in 4.502s
+
+OK
+pfc 74 max separate host or ECS balance discrepancy 2.042810365310288e-14
+raw ratios {5: [np.float64(1.539265508466358)], 6: [[np.float64(0.715247947231758), np.float64(0.9903804657023478)]], 12: [np.float64(0.8920631937681083), np.float64(0.5947987916787936)]} matched 8 independent Radau reruns
+striatum 74 max separate host or ECS balance discrepancy 4.1494585545365226e-14
+raw ratios {5: [np.float64(1.0011253127899273)], 6: [[np.float64(0.9505282341208507), np.float64(0.9134572456289521)]], 12: [np.float64(0.888200550876099), np.float64(0.8900613509317047)]} matched 8 independent Radau reruns

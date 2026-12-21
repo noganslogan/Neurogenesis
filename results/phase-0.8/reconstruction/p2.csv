@@ -1,0 +1,20 @@
+id,target,printed,value_from_printed_Table_7,half_unit,met_frozen_P2,rounding_interval_low,rounding_interval_high,met_rounding_aware_P2b,tag
+E04,"kTH / kLAAAD, controls, percent",1.9,1.81818,0.05,False,1.69565,1.95238,True,
+E05,"kVMAT_DA / kMAO_DA, controls, fold",7,12.5,0.5,False,12.2787,12.7288,False,source-inconsistent
+E06,"kVMAT_NE / kMAO_NE, controls, fold",11,12,0.5,False,11.885,12.1171,False,source-inconsistent
+E07a,"kU1 / kNE_Loss, controls, fold (Results)",11,11.4765,0.5,True,11.4047,11.5488,True,
+E07b,"kU1 / kNE_Loss, controls, fold (Discussion)",11.5,11.4765,0.05,True,11.4047,11.5488,True,
+E11,"kLeak_NE / kNE_Release, controls, fold",5,4.78261,0.5,True,4.46809,5.11111,True,
+E12,"kU1 Lewy body, percent of control",2,1.69591,0.5,True,1.66181,1.73021,True,
+E12,"kLAAAD Lewy body, percent of control",8,8.27273,0.5,True,7.86957,8.71429,True,
+E12,"kTH Lewy body, percent of control",30,31,0.5,False,30,32.0513,True,
+E12,"kNE_Loss Lewy body, percent of control",19,18.7919,0.5,True,18.3946,19.1919,True,
+E12,"kMAO_DA Lewy body, percent of control",27,366.667,0.5,False,359.016,374.576,False,source-inconsistent
+E12,"kVMAT_NE Lewy body, percent of control",28,27.5298,0.5,True,27.4349,27.6247,True,
+E12,"kMAO_NE Lewy body, percent of control",35,35.7143,0.5,False,34.5133,36.9369,True,
+E12,"kVMAT_DA Lewy body, percent of control",74,74.4,0.5,True,74.1678,74.6328,True,
+E13,"kDBH Lewy body, percent of control",320,322.222,0.5,False,310.811,334.286,True,
+E13,"kLeak_DA Lewy body, percent of control",208,218.182,0.5,False,204.348,233.333,True,
+E13,"kLeak_NE Lewy body, percent of control",205,209.091,0.5,False,195.652,223.81,True,
+E13,"kNE_Release Lewy body, percent of control",141,139.13,0.5,False,134.043,144.444,True,
+E14,"product of the Lewy body percentages of control of kTH, kLAAAD and kVMAT_DA, percent",1.9,1.90802,0.05,True,1.751,2.08453,True,

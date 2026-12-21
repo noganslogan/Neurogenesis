@@ -1,0 +1,24 @@
+Human context verified. No calibration or validation rows.
+3702 samples, 438 selected by anatomical acronym
+{'acronym': 'LC', 'gene': 'SLC6A2', 'probe': '1023146', 'donors': 4, 'donors_present': 4, 'samples': 13, 'present': 13, 'donor_median_log2': 13.746579694615193, 'donor_median_log2_present': 13.746579694615193}
+{'acronym': 'LC', 'gene': 'SLC6A2', 'probe': '1023147', 'donors': 4, 'donors_present': 4, 'samples': 13, 'present': 13, 'donor_median_log2': 8.115561284687589, 'donor_median_log2_present': 8.115561284687589}
+{'acronym': 'Pu', 'gene': 'SLC6A3', 'probe': '1051500', 'donors': 6, 'donors_present': 0, 'samples': 62, 'present': 0, 'donor_median_log2': 1.3176484332900729, 'donor_median_log2_present': ''}
+{'acronym': 'Pu', 'gene': 'SLC6A3', 'probe': '1051501', 'donors': 6, 'donors_present': 1, 'samples': 62, 'present': 2, 'donor_median_log2': 1.4501639911914177, 'donor_median_log2_present': 3.829455942197015}
+{'acronym': 'Pu', 'gene': 'SLC6A3', 'probe': '1051502', 'donors': 6, 'donors_present': 0, 'samples': 62, 'present': 0, 'donor_median_log2': 1.4969323572159614, 'donor_median_log2_present': ''}
+{'acronym': 'Pu', 'gene': 'SLC6A3', 'probe': '1051510', 'donors': 6, 'donors_present': 1, 'samples': 62, 'present': 1, 'donor_median_log2': 1.3655875111328424, 'donor_median_log2_present': 7.042164621546931}
+{'acronym': 'Pu', 'gene': 'SLC6A3', 'probe': '1051517', 'donors': 6, 'donors_present': 0, 'samples': 62, 'present': 0, 'donor_median_log2': 1.3128304632389851, 'donor_median_log2_present': ''}
+{'acronym': 'Pu', 'gene': 'SLC6A3', 'probe': '1051520', 'donors': 6, 'donors_present': 6, 'samples': 62, 'present': 60, 'donor_median_log2': 5.735660211507218, 'donor_median_log2_present': 5.735660211507218}
+{'acronym': 'SNC', 'gene': 'SLC6A3', 'probe': '1051500', 'donors': 6, 'donors_present': 6, 'samples': 28, 'present': 28, 'donor_median_log2': 9.813280281345445, 'donor_median_log2_present': 9.813280281345445}
+{'acronym': 'SNC', 'gene': 'SLC6A3', 'probe': '1051501', 'donors': 6, 'donors_present': 6, 'samples': 28, 'present': 28, 'donor_median_log2': 11.332555504098146, 'donor_median_log2_present': 11.332555504098146}
+{'acronym': 'SNC', 'gene': 'SLC6A3', 'probe': '1051502', 'donors': 6, 'donors_present': 6, 'samples': 28, 'present': 28, 'donor_median_log2': 10.343527980217441, 'donor_median_log2_present': 10.343527980217441}
+{'acronym': 'SNC', 'gene': 'SLC6A3', 'probe': '1051510', 'donors': 6, 'donors_present': 6, 'samples': 28, 'present': 28, 'donor_median_log2': 9.22664266812304, 'donor_median_log2_present': 9.22664266812304}
+{'acronym': 'SNC', 'gene': 'SLC6A3', 'probe': '1051517', 'donors': 6, 'donors_present': 6, 'samples': 28, 'present': 28, 'donor_median_log2': 10.944993667559803, 'donor_median_log2_present': 10.944993667559803}
+{'acronym': 'SNC', 'gene': 'SLC6A3', 'probe': '1051520', 'donors': 6, 'donors_present': 6, 'samples': 28, 'present': 28, 'donor_median_log2': 10.93302611758885, 'donor_median_log2_present': 10.93302611758885}
+{'target': 'D1', 'parcels': '100', 'minimum': '7.1045166773157', 'median': '13.763607240873164', 'maximum': '20.358451068807486', 'negative_count': '0'}
+{'target': 'D2', 'parcels': '100', 'minimum': '-1.651739832582417', 'median': '-0.3157923769797694', 'maximum': '3.571068944760761', 'negative_count': '61'}
+{'target': 'DAT', 'parcels': '100', 'minimum': '21.312478372741445', 'median': '27.034507136407804', 'maximum': '36.329769700523315', 'negative_count': '0'}
+{'target': 'NET', 'parcels': '100', 'minimum': '-0.14442606724734203', 'median': '0.0181814103530374', 'maximum': '0.18168200670006687', 'negative_count': '32'}
+allen_by_probe.csv: OK
+allen_inventory.csv: OK
+allen_region_probe.csv: OK
+hansen_summary.csv: OK

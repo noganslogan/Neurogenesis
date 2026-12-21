@@ -1,0 +1,12 @@
+Run 50456557820
+2026-12-19T06:51:09.0607227Z   fetch-depth: 1
+2026-12-19T06:52:25.4389229Z FAIL: test_the_freeze_commit_names_a_real_commit_with_this_protocol (test_phase07_protocol.Protocol.test_the_freeze_commit_names_a_real_commit_with_this_protocol)
+2026-12-19T06:52:25.4397281Z AssertionError: '' != 'commit'
+2026-12-19T06:52:25.4398145Z Ran 419 tests in 50.760s
+2026-12-19T06:52:25.4398407Z FAILED (failures=1, skipped=3)
+
+Run 50456722626
+2026-12-19T06:53:01.0397552Z   fetch-depth: 0
+2026-12-19T06:53:56.2268852Z test_the_freeze_commit_names_a_real_commit_with_this_protocol (test_phase07_protocol.Protocol.test_the_freeze_commit_names_a_real_commit_with_this_protocol) ... ok
+2026-12-19T06:54:02.8455774Z Ran 419 tests in 42.106s
+2026-12-19T06:54:02.8455993Z OK

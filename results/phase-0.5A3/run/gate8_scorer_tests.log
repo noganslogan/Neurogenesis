@@ -1,0 +1,41 @@
+$ /tmp/claude-0/s/276044616672/scratchpad/venv/bin/python -m unittest discover -s tests -p test_phase05a3.py -k ScorerOnSyntheticArrays -v
+exit status 0
+
+--- stdout ---
+
+--- stderr ---
+test_a_failed_job_makes_every_claim_that_needs_it_not_evaluable (test_phase05a3.ScorerOnSyntheticArrays.test_a_failed_job_makes_every_claim_that_needs_it_not_evaluable) ... ok
+test_a_missing_compensation_job_or_root_makes_its_claims_not_evaluable (test_phase05a3.ScorerOnSyntheticArrays.test_a_missing_compensation_job_or_root_makes_its_claims_not_evaluable) ... ok
+test_a_train_that_breaks_acceptance_counts_as_failed (test_phase05a3.ScorerOnSyntheticArrays.test_a_train_that_breaks_acceptance_counts_as_failed) ... ok
+test_c10_clearance_ranges_and_missing_s0 (test_phase05a3.ScorerOnSyntheticArrays.test_c10_clearance_ranges_and_missing_s0) ... ok
+test_c11_recovery_ordering (test_phase05a3.ScorerOnSyntheticArrays.test_c11_recovery_ordering) ... ok
+test_c12_counts_use_integer_ceilings_and_need_18_evaluable_variants (test_phase05a3.ScorerOnSyntheticArrays.test_c12_counts_use_integer_ceilings_and_need_18_evaluable_variants) ... ok
+test_c12c_ladder_and_c12d_secant_ratio (test_phase05a3.ScorerOnSyntheticArrays.test_c12c_ladder_and_c12d_secant_ratio) ... ok
+test_c13_interval_claims (test_phase05a3.ScorerOnSyntheticArrays.test_c13_interval_claims) ... ok
+test_c1_flat_step_or_missing_step_fails_the_claim_and_rejects (test_phase05a3.ScorerOnSyntheticArrays.test_c1_flat_step_or_missing_step_fails_the_claim_and_rejects) ... ok
+test_c2_a_fade_for_gain_is_not_met (test_phase05a3.ScorerOnSyntheticArrays.test_c2_a_fade_for_gain_is_not_met) ... ok
+test_c3_ordering_cells (test_phase05a3.ScorerOnSyntheticArrays.test_c3_ordering_cells) ... ok
+test_c4_route_timing_gives_route_not_discriminated (test_phase05a3.ScorerOnSyntheticArrays.test_c4_route_timing_gives_route_not_discriminated) ... ok
+test_c5_criterion_failure_is_not_evaluable_and_low_share_is_not_met (test_phase05a3.ScorerOnSyntheticArrays.test_c5_criterion_failure_is_not_evaluable_and_low_share_is_not_met) ... ok
+test_c6_and_c6n (test_phase05a3.ScorerOnSyntheticArrays.test_c6_and_c6n) ... ok
+test_c7_early_phase_under_ablation (test_phase05a3.ScorerOnSyntheticArrays.test_c7_early_phase_under_ablation) ... ok
+test_c8a_late_fade_vanishing_alone_is_noted_and_does_not_reject (test_phase05a3.ScorerOnSyntheticArrays.test_c8a_late_fade_vanishing_alone_is_noted_and_does_not_reject) ... ok
+test_c8a_persistence_conditional_and_vanishing_fade_rejects (test_phase05a3.ScorerOnSyntheticArrays.test_c8a_persistence_conditional_and_vanishing_fade_rejects) ... ok
+test_c8b_steps_bracket_and_floor_level (test_phase05a3.ScorerOnSyntheticArrays.test_c8b_steps_bracket_and_floor_level) ... ok
+test_c9_block_effects (test_phase05a3.ScorerOnSyntheticArrays.test_c9_block_effects) ... ok
+test_hand_checked_values_on_the_ideal_dataset (test_phase05a3.ScorerOnSyntheticArrays.test_hand_checked_values_on_the_ideal_dataset) ... ok
+test_scoring_is_deterministic_and_does_not_change_the_run (test_phase05a3.ScorerOnSyntheticArrays.test_scoring_is_deterministic_and_does_not_change_the_run) ... ok
+test_the_ideal_dataset_meets_every_claim_and_survives (test_phase05a3.ScorerOnSyntheticArrays.test_the_ideal_dataset_meets_every_claim_and_survives) ... ok
+test_claim_status_rule_and_surprise_flags (test_phase05a3.ScorerOnSyntheticArraysDecisionAndIO.test_claim_status_rule_and_surprise_flags) ... ok
+test_decision_table_rows_and_precedence (test_phase05a3.ScorerOnSyntheticArraysDecisionAndIO.test_decision_table_rows_and_precedence) ... ok
+test_failures_survive_the_file_round_trip (test_phase05a3.ScorerOnSyntheticArraysDecisionAndIO.test_failures_survive_the_file_round_trip) ... ok
+test_files_round_trip_and_a_run_is_scored_once (test_phase05a3.ScorerOnSyntheticArraysDecisionAndIO.test_files_round_trip_and_a_run_is_scored_once) ... ok
+test_gate_enforcement (test_phase05a3.ScorerOnSyntheticArraysDecisionAndIO.test_gate_enforcement) ... ok
+test_metric_and_budget_tables_are_complete_for_the_ideal_run (test_phase05a3.ScorerOnSyntheticArraysDecisionAndIO.test_metric_and_budget_tables_are_complete_for_the_ideal_run) ... ok
+test_priors_and_text_cover_the_22_frozen_claims (test_phase05a3.ScorerOnSyntheticArraysDecisionAndIO.test_priors_and_text_cover_the_22_frozen_claims) ... ok
+test_vanishing_early_fade_rejects_at_the_frozen_threshold (test_phase05a3.ScorerOnSyntheticArraysDecisionAndIO.test_vanishing_early_fade_rejects_at_the_frozen_threshold) ... ok
+
+----------------------------------------------------------------------
+Ran 30 tests in 2.863s
+
+OK

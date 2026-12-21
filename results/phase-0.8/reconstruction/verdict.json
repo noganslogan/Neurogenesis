@@ -1,0 +1,50 @@
+{
+ "gates_G1_G2_G3_G4_G6_G7_G8_pass": true,
+ "G5_frozen": {
+  "met": 21,
+  "of": 34
+ },
+ "G5b_rounding_aware": {
+  "met": 33,
+  "of": 34
+ },
+ "P1_frozen": {
+  "met": 16,
+  "of": 52
+ },
+ "P2_frozen": {
+  "met": 9,
+  "of": 19
+ },
+ "P1b_rounding_aware": {
+  "met": 33,
+  "of": 52
+ },
+ "P2b_rounding_aware": {
+  "met": 16,
+  "of": 19
+ },
+ "decision_frozen_P1_P2": "Not reproduced",
+ "decision_rounding_aware_P1b_P2b": "Not reproduced",
+ "P3_claim_holds_for_each_single_change": {
+  "VMAT_DA": true,
+  "LAAAD": true,
+  "U1": true,
+  "TH": true
+ },
+ "P5_derived_amounts": {
+  "met": 11,
+  "of": 14
+ },
+ "P6_derived_rates": {
+  "met": 12,
+  "of": 12
+ },
+ "P4": "not attempted",
+ "source_inconsistent_P2_targets": [
+  "E05 kVMAT_DA / kMAO_DA, controls, fold",
+  "E06 kVMAT_NE / kMAO_NE, controls, fold",
+  "E12 kMAO_DA Lewy body, percent of control"
+ ],
+ "note": "decisions follow section D3 of the protocol; the rule for Reproduced includes all gates, with G5 (frozen) or G5b (rounding-aware) respectively"
+}

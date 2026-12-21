@@ -1,0 +1,37 @@
+{
+ "command": "/tmp/claude-0/s/276044616672/scratchpad/venv/bin/python -m experiments.phase07.posthoc --run results/phase-0.7/run --out results/phase-0.7/posthoc",
+ "git_head": "692380c4863033b3c60782a06a26f83da3b6c576",
+ "uncommitted_in_run_paths": "?? experiments/phase07/posthoc.py",
+ "python": "3.13.18",
+ "numpy": "2.3.5",
+ "scipy": "1.17.0",
+ "solver": {
+  "method": "LSODA",
+  "rtol": 2e-09,
+  "atol": 1e-12
+ },
+ "label": "post hoc: written after the frozen verdicts were read; items 5 to 7 added after the scored results",
+ "source_sha256": {
+  "experiments/phase07/posthoc.py": "8db93cc8b262964f2bf240fabb8077fa3b7a9a1313f5d91b4ab4faa0250d6f78",
+  "experiments/phase07/engine.py": "45c3f656ec5287a9a949496841b1ba07042823f18b9ddc9d5ba1c337f9fff4fd",
+  "experiments/phase07/constants.py": "ff699b0b22b89249a686b72be12bb32f5740c36c9880f0b0b242bd35ab7aedb8",
+  "experiments/phase07/score.py": "d1ad03fa669b71204217d9e89f4cdab4a5a27b5d4722e5cc9505ece8a4d806dd",
+  "experiments/phase06/engine.py": "bc37bc81b3bfeca623efb383452fabbc66622a171418524b71a8a7bb5c19d0c9",
+  "neurogenesis/model.py": "8ba9f0afaeb5562bbff61780eb6a95cd93af2e4879e27788f1fe1b94eedd171d"
+ },
+ "input_sha256": {
+  "observables.csv": "a39a423ace6adf9ea495962ed6a5d67b13b429ea9e5e6f5f33e424602e1b4191",
+  "claims.csv": "529001e74fb1681d84ed2f3043a2ef9b0425a1999bddd732a5028fe27ce9c4ec",
+  "verdict.json": "d605b8e5d71cc2e4fbf3ea1fdcb533083ec2b7a3e87b9d3bf195ded2e7148699"
+ },
+ "outputs": {
+  "posthoc1_trains.csv": "a6c15ddd66d8e2d1043e5ee5c2ae457deb133733fe5e3f22faadd9a5f72077aa",
+  "posthoc2_kplus4.csv": "4fef7b2053aca9e9d524085eb9b7ecd6256abf91dab38c133ea922ec1b51353d",
+  "posthoc3_logslope.csv": "2cb614fded85748d1e7de625794393176ecf3eef96e3ca269e012280afd60a19",
+  "posthoc4_km.csv": "241b8ba6d955d6d4845019a904431fa6beea7ca63d8c55ec9f5d471996af9b0c",
+  "posthoc5_block_added.csv": "2237a2962252d49eddcb9b444e2aaad3bd203e3731b7b67f39479dd73252d4e2",
+  "posthoc6_autobound_added.csv": "5860479734831cea15a3c44e26d0f62e9b1cfe23eec5591bb2970ee8cfa906ff",
+  "posthoc6_autobound_roots_added.csv": "8d2e0c1b9a3a461bf7acc31d9ffd5edf5f1471f7e9d944c3a49cc2b7288f9255",
+  "posthoc7_window_added_exploratory.csv": "882217ea74a088c34b15b83bff9bdf58259f4cd7c7aab2d9333faf1be114401c"
+ }
+}

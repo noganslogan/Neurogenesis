@@ -1,0 +1,135 @@
+gate  8 PASS  scorer tests on synthetic arrays passed: 0
+gate 1a PASS  V0 WT equals the reference equilibrium (max abs, uM): 0.0
+gate 1b PASS  A3 train loop equals Stage A train() over 50 pulses (max rel): 0.0
+gate  2 PASS  feedback arms by parameters equal Feedback switches (max abs derivative): 0.0
+gate  3 PASS  autoreceptor variants keep auto(auto_ref) = 1 and resting TH flux: {'auto': 0.0, 'th_rel': 9.486238710909589e-05}
+gate  4 PASS  first ten pulses of the archived low-turnover b = 0.5 trains (max abs, uM-eq): 2.0401191846985967e-10
+roots: {"phi_star": {"0.75": {"phi": 0.59835017793339, "target_ratio": 0.8695089742164797, "got_ratio": 0.8695089742164845, "abs_diff": 4.884981308350689e-15}, "0.6": {"phi": 0.41480300699265843, "target_ratio": 0.7870566732928742, "got_ratio": 0.7870566732930451, "abs_diff": 1.708633234898116e-13}, "0.5": {"phi": 0.31995891812537147, "target_ratio": 0.732264591509647, "got_ratio": 0.7322645915096484, "abs_diff": 1.4432899320127035e-15}}, "c_star": {"c": 1.4816957576947334, "th_ratio_got": 0.9999999999998118, "abs_diff": 1.8818280267396403e-13}, "m_star": {"V0/d0.75": {"m": 1.1265014289717015, "target": 5.175481109194123, "got": 5.175481109194121, "rel_mismatch": 3.4322545130047787e-16}, "V0/d0.5": {"m": 1.3122554977572796, "target": 5.175481109194123, "got": 5.175481109194125, "rel_mismatch": 5.148381769507168e-16}, "V0/phi0.5": {"m": 1.2172566342119089, "target": 5.175481109194123, "got": 5.1754811091941235, "rel_mismatch": 1.7161272565023893e-16}, "V0/phi0.9": {"m": 1.0305218257042825, "target": 5.175481109194123, "got": 5.175481109194131, "rel_mismatch": 1.5445145308521503e-15}, "V0/phi0.6": {"m": 1.1559321026023912, "target": 5.175481109194123, "got": 5.175481109194122, "rel_mismatch": 1.7161272565023893e-16}}, "g1_wt": 5.8511523177603095, "th_rest_wt": 27.299192999451186, "peak_target_wt": 5.175481109194123}
+120 jobs on 4 workers; 0 dropped for a missing root
+V0/d1.5                               29.9s ok
+V0/d1.25                              28.7s ok
+V0/d1                                 26.1s ok
+V0/d0.9                               26.1s ok
+V0/d0.75                              23.3s ok
+V0/d0.6                               24.3s ok
+V0/d0.5                               19.9s ok
+V0/d0.25                              17.0s ok
+V0/phi0.9                             27.4s ok
+V0/phi0.75                            28.3s ok
+V0/phi0.6                             28.6s ok
+V0/phi0.5                             28.2s ok
+V0/phi0.25                            31.4s ok
+V0/thstar_d0.75                       26.9s ok
+V0/thstar_d0.6                        27.4s ok
+V0/thstar_d0.5                        29.7s ok
+F1/wt                                 25.4s ok
+F1/d0.75                              22.9s ok
+F1/d0.5                               20.2s ok
+F1/phi0.75                            25.4s ok
+F2/wt                                 26.4s ok
+F2/d0.75                              24.8s ok
+F2/d0.5                               20.8s ok
+F2/phi0.75                            28.3s ok
+F3/wt                                 26.3s ok
+F3/d0.75                              22.4s ok
+F3/d0.5                               18.0s ok
+F3/phi0.75                            24.3s ok
+C/c1.25                               22.8s ok
+C/c1.5                                24.2s ok
+C/c2                                  24.5s ok
+C/cstar                               24.7s ok
+B/capacity_b0.25/wt                   24.4s ok
+B/capacity_b0.25/d0.75                20.8s ok
+B/capacity_b0.5/wt                    18.5s ok
+B/capacity_b0.5/d0.75                 16.9s ok
+B/capacity_b0.75/wt                   14.5s ok
+B/capacity_b0.75/d0.75                14.2s ok
+B/competitive_b0.25/wt                24.1s ok
+B/competitive_b0.25/d0.75             21.1s ok
+B/competitive_b0.5/wt                 19.7s ok
+B/competitive_b0.5/d0.75              16.7s ok
+B/competitive_b0.75/wt                14.2s ok
+B/competitive_b0.75/d0.75             13.0s ok
+I0.5/wt                                3.9s ok
+I0.5/d0.75                             4.1s ok
+I0.5/d0.5                              3.2s ok
+I0.5/thstar0.75                        4.2s ok
+I3/wt                                 10.1s ok
+I3/d0.75                               9.4s ok
+I3/d0.5                                9.9s ok
+I3/thstar0.75                         11.9s ok
+S/dat_v_x0.5/wt                       22.5s ok
+S/dat_v_x0.5/d0.75                    19.6s ok
+S/dat_v_x0.5/phi0.75                  21.6s ok
+S/dat_v_x2/wt                         39.2s ok
+S/dat_v_x2/d0.75                      32.7s ok
+S/dat_v_x2/phi0.75                    34.0s ok
+S/dat_k_1.6/wt                        13.8s ok
+S/dat_k_1.6/d0.75                     12.7s ok
+S/dat_k_1.6/phi0.75                   13.2s ok
+S/dat_k_2/wt                          12.2s ok
+S/dat_k_2/d0.75                       10.5s ok
+S/dat_k_2/phi0.75                     11.0s ok
+S/auto_amp_3/wt                       26.4s ok
+S/auto_amp_3/d0.75                    26.4s ok
+S/auto_amp_3/phi0.75                  28.0s ok
+S/auto_amp_1.5/wt                     28.7s ok
+S/auto_amp_1.5/d0.75                  23.7s ok
+S/auto_amp_1.5/phi0.75                26.8s ok
+S/auto_power_2/wt                     25.5s ok
+S/auto_power_2/d0.75                  21.9s ok
+S/auto_power_2/phi0.75                23.9s ok
+S/auto_power_8/wt                     29.9s ok
+S/auto_power_8/d0.75                  24.4s ok
+S/auto_power_8/phi0.75                28.1s ok
+S/auto_floor_0.25/wt                  27.4s ok
+S/auto_floor_0.25/d0.75               21.9s ok
+S/auto_floor_0.25/phi0.75             26.7s ok
+S/auto_floor_0.75/wt                  26.3s ok
+S/auto_floor_0.75/d0.75               24.4s ok
+S/auto_floor_0.75/phi0.75             27.6s ok
+S/th_ki_c_55/wt                       31.3s ok
+S/th_ki_c_55/d0.75                    26.0s ok
+S/th_ki_c_55/phi0.75                  32.0s ok
+S/th_ki_c_220/wt                      27.9s ok
+S/th_ki_c_220/d0.75                   25.4s ok
+S/th_ki_c_220/phi0.75                 26.9s ok
+S/mat_v_x0.5/wt                       29.8s ok
+S/mat_v_x0.5/d0.75                    24.7s ok
+S/mat_v_x0.5/phi0.75                  27.6s ok
+S/mat_v_x2/wt                         28.6s ok
+S/mat_v_x2/d0.75                      26.4s ok
+S/mat_v_x2/phi0.75                    28.9s ok
+S/leak_x0.5/wt                        34.6s ok
+S/leak_x0.5/d0.75                     28.0s ok
+S/leak_x0.5/phi0.75                   34.2s ok
+S/leak_x2/wt                          29.2s ok
+S/leak_x2/d0.75                       25.3s ok
+S/leak_x2/phi0.75                     29.0s ok
+S/remove_x0.5/wt                      28.3s ok
+S/remove_x0.5/d0.75                   25.7s ok
+S/remove_x0.5/phi0.75                 29.0s ok
+S/remove_x2/wt                        30.1s ok
+S/remove_x2/d0.75                     27.5s ok
+S/remove_x2/phi0.75                   29.9s ok
+S/cat_v_x0.5/wt                       31.2s ok
+S/cat_v_x0.5/d0.75                    24.7s ok
+S/cat_v_x0.5/phi0.75                  27.0s ok
+S/cat_v_x2/wt                         28.1s ok
+S/cat_v_x2/d0.75                      24.6s ok
+S/cat_v_x2/phi0.75                    26.7s ok
+S/loss_c_x0.5/wt                      26.7s ok
+S/loss_c_x0.5/d0.75                   23.8s ok
+S/loss_c_x0.5/phi0.75                 27.3s ok
+S/loss_c_x2/wt                        28.0s ok
+S/loss_c_x2/d0.75                     22.9s ok
+S/loss_c_x2/phi0.75                   27.7s ok
+R6/wt                                360.8s ok
+R6/d0.75                             303.8s ok
+gate 1c PASS  A3 V0 gross equals archived Stage A gross at every pulse (max rel): 0.0
+gate 1d PASS  integrated systems are the intended ones: {'atlas_rest_store_rel': 2.3778756741421603e-12, 'matched_d0.75': {'phi': 0.59835017793339, 'first_release_th': 0.8695089742164845, 'first_release_dat': 0.8695089742164797}, 'matched_d0.6': {'phi': 0.41480300699265843, 'first_release_th': 0.7870566732930451, 'first_release_dat': 0.7870566732928742}, 'matched_d0.5': {'phi': 0.31995891812537147, 'first_release_th': 0.7322645915096484, 'first_release_dat': 0.732264591509647}, 'c_star': {'c': 1.4816957576947334, 'th_ratio': 0.9999999999998118}}
+gate  5 PASS  atlas cross-code agreement of pulse-1000 gross ratios (max rel): {'full_precision': 5.861793517247804e-08, 'frozen_4dp': 0.00011862324497891041}
+gate  6 PASS  Radau replays equal LSODA gross at sampled pulses (max rel): 2.895907237054445e-07
+gate  7 PASS  root finds meet their tolerances: {'phi_star_d0.75': 4.884981308350689e-15, 'phi_star_d0.6': 1.708633234898116e-13, 'phi_star_d0.5': 1.4432899320127035e-15, 'c_star': 1.8818280267396403e-13, 'm_star_V0/d0.75': 3.4322545130047787e-16, 'm_star_V0/d0.5': 5.148381769507168e-16, 'm_star_V0/phi0.5': 1.7161272565023893e-16}
+done in 1062.8 s; jobs 120; failures 0; gates failed: none
+pipeline exit status: 0

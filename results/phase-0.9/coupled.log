@@ -1,0 +1,12 @@
+test_conversion (test_phase09.CentralTests.test_conversion) ... ok
+test_ne (test_phase09.CentralTests.test_ne) ... ok
+test_occupancy (test_phase09.CentralTests.test_occupancy) ... ok
+test_factorization (test_phase09.CoupledTests.test_factorization) ... ok
+test_numerics (test_phase09.CoupledTests.test_numerics) ... ok
+test_original (test_phase09.CoupledTests.test_original) ... ok
+test_transfers (test_phase09.CoupledTests.test_transfers) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 3.636s
+
+OK

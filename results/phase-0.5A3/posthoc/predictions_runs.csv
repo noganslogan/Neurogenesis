@@ -1,0 +1,7 @@
+id,status,rule,value
+PA1,MET,"TH gain matched to d=1.5 first release: min R(11..300) <= 0.90 at n in [40,120]",phi*=2.03945; min R=0.8313 at n=79; matched ratio 1.22157 vs 1.22157
+PD1,MET,"min R(d=1.1) in (0.9208, 1.0] and min R(d=2.0) < 0.8552",min R(1.1)=0.9672@65; min R(2.0)=0.7639@73
+PB2,MET,"dP_competitive non-increasing in m over (0.03, 0.1, 0.3, 1) and dP(0.03) >= 0.10",m=0.03:+0.5493; m=0.1:+0.2850; m=0.3:+0.2783; m=1:+0.0162
+RA,MET,gross and R_n within 1e-05 of the archive at the sampled n,worst relative difference 4.24e-08
+RB,MET,gross within 1e-05 at every n <= 150,worst relative difference 6.99e-10
+RC,MET,dP within 1e-6 of the scored values,capacity diff 1.64e-10; competitive diff 5.30e-11

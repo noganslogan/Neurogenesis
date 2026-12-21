@@ -1,0 +1,36 @@
+id,locator,group,observable,unit,mean,spread,spread_type,n
+ZHU16,Fig 1,PFC,DAT Km,nM,75,3.9,SEM,5 experiments per caption
+ZHU16,Fig 1,PFC,DAT Vmax,pmol/mg/min,0.8,0.04,SEM,5 experiments per caption
+ZHU16,Fig 2,striatum,DAT Km,nM,41,3.9,SEM,5 experiments per caption
+ZHU16,Fig 2,striatum,DAT Vmax,pmol/mg/min,17.8,1.89,SEM,5 experiments per caption
+DEAL18,Fig 3,naive nonstress,DA/pulse,nM/pulse,504.4,49.4,SEM,10 by caption
+DEAL18,Fig 3,naive nonstress,Vmax,nM/s,1251,162,SEM,10 by caption
+SHN14,Fig 1 baseline,saline,DA-assigned peak,nM,122,7,SEM,6
+SHN14,Fig 1 baseline,ethanol,DA-assigned peak,nM,87,14,SEM,7
+PARK09,Results vBNST predrug,VNB,evoked half-life,s,2.45,0.19,SEM,8
+PARK09,Results vBNST predrug,DNB,evoked half-life,s,2.19,0.16,SEM,9
+OMI13,Results,control,DA cargo,molecules/vesicle,33000,300 or 100,conflict,3 isolations
+COL26,Table 3,layer 1,TH-ir varicosity density,per 1000 µm³,0.42,0.19,SD,11 rats overall
+COL26,Table 3,layer 2,TH-ir varicosity density,per 1000 µm³,0.24,0.04,SD,11 rats overall
+COL26,Table 3,layer 3,TH-ir varicosity density,per 1000 µm³,0.24,0.06,SD,11 rats overall
+COL26,Table 3,layer 4,TH-ir varicosity density,per 1000 µm³,0.28,0.03,SD,11 rats overall
+COL26,Table 3,layer 5,TH-ir varicosity density,per 1000 µm³,0.23,0.02,SD,11 rats overall
+COL26,Table 3,layer 6,TH-ir varicosity density,per 1000 µm³,0.21,0.05,SD,11 rats overall
+ARV14,Fig 2,adult female,amplitude 1,µM,15.33,1.02,printed ± unspecified,8
+ARV14,Fig 2,adult female,amplitude 6,µM,3.77,0.75,printed ± unspecified,8
+ARV14,Fig 2,adult female,amplitude 7,µM,11.10,2.12,printed ± unspecified,8
+ARV14,Fig 2,adult male,amplitude 1,µM,7.76,1.52,printed ± unspecified,6
+ARV14,Fig 2,adult male,amplitude 6,µM,4.07,0.58,printed ± unspecified,6
+ARV14,Fig 2,adult male,amplitude 7,µM,2.46,0.25,printed ± unspecified,6
+ARV14,Fig 2,young female,amplitude 1,µM,9.55,0.63,printed ± unspecified,8
+ARV14,Fig 2,young female,amplitude 6,µM,1.88,0.50,printed ± unspecified,8
+ARV14,Fig 2,young female,amplitude 7,µM,5.72,0.78,printed ± unspecified,8
+ARV14,Fig 2,young male,amplitude 1,µM,3.40,0.72,printed ± unspecified,7
+ARV14,Fig 2,young male,amplitude 6,µM,0.47,0.15,printed ± unspecified,7
+ARV14,Fig 2,young male,amplitude 7,µM,1.04,0.36,printed ± unspecified,7
+DUC23,Fig 4 I10:I62,ventral,peak,nM,974.52375,388.67764294009515,observational SD,48
+DUC23,Fig 4 M10:M62,ventral,tau,s,0.3498157083333333,0.1326554983730187,observational SD,48
+DUC23,Fig 4 Q10:Q62,ventral,increment ratio,ratio,0.16010833333333332,0.06624736644279576,observational SD,12
+DUC23,Fig 4 I65:I116,dorsal,peak,nM,1326.3352235208333,399.0251677592408,observational SD,48
+DUC23,Fig 4 M65:M116,dorsal,tau,s,0.36297364583333336,0.14762964952542412,observational SD,48
+DUC23,Fig 4 Q65:Q116,dorsal,increment ratio,ratio,0.04276666666666667,0.035630868469331306,observational SD,12

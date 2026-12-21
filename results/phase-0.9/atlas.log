@@ -1,0 +1,5 @@
+python 3.12.16 numpy 2.3.5 scipy 1.17.0 ['/workspace/scratch/70013007eaaf/repo/experiments/phase09/atlas.py', 'results/phase-0.9/atlas']
+pfc single 57 failed 0
+striatum single 57 failed 0
+pfc combined 11 failed 0
+striatum combined 11 failed 0

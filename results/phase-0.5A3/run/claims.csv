@@ -1,0 +1,23 @@
+claim,prior,status,cells,cells_met,cells_not_met,cells_not_evaluable,note,text
+C1,0.75,MET,15,15,0,0,,"Graded depth: R_n falls by >= 0.005 at every step along d = 1 > 0.9 > 0.75 > 0.6 > 0.5 > 0.25 at n = 300, 1000, 3600"
+C2,0.85,NOT MET,4,3,1,0,,"No fade for gain: R_n >= 0.98 for d in {1.25, 1.5}, n in {300, 3600}"
+C3,0.6,MET,5,5,0,0,,Onset ordering: n_0.9(0.5) < n_0.9(0.6) < n_0.9(0.75) < n_0.9(0.9); n_0.9(0.25) <= n_0.9(0.5); n_0.9(0.5) <= 165
+C4,0.85,MET,6,6,0,0,,"Route timing: n_0.9(d) <= 1200 and n_0.9(TH*(d)) >= 3 n_0.9(d) for d in {0.75, 0.6, 0.5}"
+C5,0.65,MET,4,4,0,0,,"Floor supply share: steady-floor criterion holds and s >= 0.5 at d in {0.6, 0.5}"
+C6,0.6,NOT MET,2,0,2,0,,Autoreceptor ablation removes the floor deficit: F(0.75; F1) >= 0.85 and F(0.75; F3) >= 0.85
+C6n,0.9,MET,1,1,0,0,,Product inhibition is a negative control: |F(0.75; F2) - F(0.75; V0)| <= 0.02
+C7,0.7,MET,2,2,0,0,,Early phase survives autoreceptor ablation: R300(0.75; F1) <= 0.90 and R300(0.75; F3) <= 0.90
+C8a,0.75,MET,2,2,0,0,,Compensation persistence: R300 <= 0.90 and R1000 <= 0.90 at c* (against the V0 WT)
+C8b,0.55,MET,6,6,0,0,,"Compensation dose-response: F rises >= 0.005 per step along c = 1, 1.25, 1.5, 2; F(c*) bracketed; F(2) >= 0.80"
+C9a,0.9,NOT MET,2,1,1,0,,Acute block b = 0.5: peak-excess change dP >= 0.10 for WT under each form
+C9b,0.85,MET,2,2,0,0,,Acute block b = 0.5: late-release loss L1000 >= 0.20 for WT under each form
+C9c,0.65,MET,2,2,0,0,,Acute block b = 0.5: |L1000(d = 0.75) - L1000(WT)| <= 0.15 under each form
+C10,0.85,MET,3,3,0,0,,"Amplitude-matched clearance ratio in [1.15, 1.45] (d = 0.75), [1.5, 2.3] (d = 0.5), [0.93, 1.07] (TH 0.5)"
+C11,0.55,MET,2,2,0,0,,"Recovery discriminates routes: A_rec(TH*(d)) < A_rec(d) for d in {0.75, 0.5}"
+C12a,0.55,NOT MET,1,0,1,0,,Robustness: R300(0.75) <= 0.90 in at least ceil(0.9 N_eval) variants
+C12b,0.55,MET,1,1,0,0,,Robustness: R1000(0.75) <= 0.90 in at least ceil(0.9 N_eval) variants
+C12c,0.65,MET,3,3,0,0,,"Robustness: F(0.75) rises >= 0.005 along auto_amp 4.5, 3.0, 1.5, then arm F1"
+C12d,0.6,MET,1,1,0,0,,"Robustness: k1000(DAT) >= 3 max(k1000(TH), 0.05) in at least ceil(0.75 N_eval) variants"
+C13a,0.55,MET,2,2,0,0,,Interval: R300(0.75) <= 0.90 at both 0.5 s and 3.0 s
+C13b,0.55,NOT MET,2,1,1,0,,Interval: R1000(0.75) <= 0.90 at both 0.5 s and 3.0 s
+C13c,0.65,NOT MET,2,0,2,0,,Interval: n_0.9(0.75) at 0.5 s <= 220 <= n_0.9(0.75) at 3.0 s

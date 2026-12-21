@@ -1,0 +1,88 @@
+name	value	unit	meaning	locator	class	biological_range	rationale
+d_aadc_k	130	uM	aadc_k in Best fluxes (regional DAT V replaced)	Q14 Table 2 AADC	inherited reported_assay_value	see source or unknown	Human placental recombinant decarboxylase. Model cites 130. BRENDA 653356 indexes 0.13 mM at pH 8 and 37°C. Transfer to terminal assumed.
+d_aadc_v	10000	uM/h	aadc_v in Best fluxes (regional DAT V replaced)	Q14 Table 2 AADC	inherited model_choice	see source or unknown	Starred capacity. Specific estimation procedure and assay abundance unknown.
+d_dat_k	0.2	uM	dat_k in Best fluxes (regional DAT V replaced)	Q14 Table 2 DAT and Results D	inherited selected_from_range	see source or unknown	Rat regional uptake and review. Chosen low end of 0.2 to 2. Figure 7D separately uses 1.6.
+d_dat_v	8000	uM/h	dat_v in Best fluxes (regional DAT V replaced)	Q14 Table 2 DAT and Results B	inherited model_choice	see source or unknown	Starred capacity compared to stimulation clearance. No measured per-terminal capacity or fit uncertainty given.
+d_drr_k2	100	uM	drr_k2 in Best fluxes (regional DAT V replaced)	Q14 Table 2 DRR	inherited selected_from_range	see source or unknown	Reported range 4 to 754 across substrates and preparations including synthetic pterins.
+d_drr_kred	75	uM	drr_kred in Best fluxes (regional DAT V replaced)	Q14 Table 2 DRR	inherited selected_from_range	see source or unknown	Reported 29 to 770. Printed 70-80 includes unrelated studies. Support of individual endpoints unresolved.
+d_drr_f	200	uM/h	drr_f in Best fluxes (regional DAT V replaced)	Q14 Table 2 DRR	inherited model_choice	see source or unknown	Starred forward capacity. Experimental origin unknown.
+d_drr_k4	10	uM	drr_k4 in Best fluxes (regional DAT V replaced)	Q14 Table 2 DRR	inherited selected_from_range	see source or unknown	Reported range 1.1 to 17. Sheep and human liver studies. Transfer to terminal untested.
+d_drr_kox	75	uM	drr_kox in Best fluxes (regional DAT V replaced)	Q14 Table 2 DRR	inherited selected_from_range	see source or unknown	Same printed range 29 to 770 and anomalous references as for NADPH.
+d_drr_b	80	uM/h	drr_b in Best fluxes (regional DAT V replaced)	Q14 Table 2 DRR	inherited model_choice	see source or unknown	Starred reverse capacity. Experimental origin unknown.
+d_mat_k	3	uM	mat_k in Best fluxes (regional DAT V replaced)	Q14 Table 2 MAT	inherited selected_from_range	see source or unknown	Reported 0.2 to 10. Granule binding and dopamine uptake are different observables.
+d_mat_v	7082	uM/h	mat_v in Best fluxes (regional DAT V replaced)	Q14 Methods storage and Table 2	inherited target_calibrated	see source or unknown	Chosen to obtain cytosolic dopamine 2 to 3 uM.
+d_leak	40	1/h	leak in Best fluxes (regional DAT V replaced)	Q14 Methods storage and Table 2	inherited target_calibrated	see source or unknown	Linear backflux chosen for approximately 97 percent vesicular storage. References support leakage mechanism.
+d_th_kt	46	uM	th_kt in Best fluxes (regional DAT V replaced)	Q14 Table 2 TH	inherited reported_assay_value	see source or unknown	Primary ref 60 Table I: wild-type recombinant human TH, 46 ±1 uM. See studies.tsv for assay conditions.
+d_th_k4	60	uM	th_k4 in Best fluxes (regional DAT V replaced)	Q14 Table 2 TH	inherited model_choice	see source or unknown	Literature column prints 13 followed by a comma. Ref 60 Table I gives 13 ±2 uM for WT. No numerical justification for 60 located.
+d_th_v	125	uM/h	th_v in Best fluxes (regional DAT V replaced)	Q14 Table 2 TH	inherited model_choice	see source or unknown	Starred capacity. Mechanism of estimation unknown.
+d_th_ki_c	110	uM	th_ki_c in Best fluxes (regional DAT V replaced)	Q14 Table 2 TH	inherited reported_assay_value	see source or unknown	Model cites 110. Primary numerical assay conditions unconfirmed.
+d_th_ki_t	160	uM	th_ki_t in Best fluxes (regional DAT V replaced)	Q14 Methods TH and Table 2	inherited author_inference	see source or unknown	Authors infer 160 from ref 23 Fig 2. Table also lists 46 and text gives 37 to 74 from ref 60. No pooling.
+d_tyrin_k	64	uM	tyrin_k in Best fluxes (regional DAT V replaced)	Q14 Methods tyrosine and Table 2	inherited secondary_report_of_measurement	see source or unknown	BBB transporter affinity. Reference is a book. Original measurement unresolved.
+d_tyrin_v	400	uM/h	tyrin_v in Best fluxes (regional DAT V replaced)	Q14 Methods tyrosine and Table 2	inherited target_calibrated	see source or unknown	Model choice anchored to brain import near 4 uM/min. Blood to brain to terminal represented in one step.
+d_pool_in	6	1/h	pool_in in Best fluxes (regional DAT V replaced)	Q14 Table 2 and Methods tyrosine	inherited target_calibrated	see source or unknown	Chosen pool exchange. Equation requires inverse hours despite concentration rate in prose.
+d_pool_out	0.6	1/h	pool_out in Best fluxes (regional DAT V replaced)	Q14 Table 2 and Methods tyrosine	inherited target_calibrated	see source or unknown	Pool-to-tyrosine return. Net equilibrium ratio also depends on pool degradation.
+d_loss_t	0.2	1/h	loss_t in Best fluxes (regional DAT V replaced)	Q14 Table 2 catabolism	inherited model_choice	see source or unknown	Starred first-order tyrosine loss. Original estimate unknown.
+d_loss_c	10	1/h	loss_c in Best fluxes (regional DAT V replaced)	Q14 Methods metabolism and Table 2	inherited target_calibrated	see source or unknown	Selected for cda catabolism just below synthesis. MAO Km 210 to 230 uM motivates linear form only.
+d_cat_v	30	uM/h	cat_v in Best fluxes (regional DAT V replaced)	Q14 Table 2 catabolism	inherited model_choice	see source or unknown	Starred effective extracellular capacity. Experimental origin unknown.
+d_cat_k	3	uM	cat_k in Best fluxes (regional DAT V replaced)	Q14 Table 2 catabolism	inherited rounded_assay_proxy	see source or unknown	Human brain membrane-bound COMT dopamine Km 3.3 uM in primary abstract. Model rounds to 3 and lumps enzymes.
+d_loss_h	3.45	1/h	loss_h in Best fluxes (regional DAT V replaced)	Q14 Methods metabolism and Table 2	inherited author_inference	see source or unknown	Based on approximately 0.2 h HVA half-life. Ref 69 gives approximately 13 min in rat after pargyline. ln(2)/0.2 is 3.466.
+d_loss_p	0.2	1/h	loss_p in Best fluxes (regional DAT V replaced)	Q14 Table 2 catabolism	inherited model_choice	see source or unknown	Starred effective loss from pooled tyrosine. Original estimate unknown.
+d_remove	400	1/h	remove in Best fluxes (regional DAT V replaced)	Q14 Methods removal and Table 2	inherited target_calibrated	see source or unknown	Selected through trial fits. Glial uptake, loss to blood and diffusion lumped. These targets are calibration data.
+d_blood	97	uM	blood in Best fluxes (regional DAT V replaced)	Q14 Methods tyrosine	inherited model_choice	see source or unknown	Human serum range reported as 39 to 180 with mean near 100. 97 is a model input.
+d_fire	1	1/h	fire in Best fluxes (regional DAT V replaced)	Q14 Methods storage	inherited model_assumption	see source or unknown	Baseline fractional release of the store per hour. Comparison with turnover. Printed prose unit is inconsistent.
+d_sub_gain	0.56	1	sub_gain in Best fluxes (regional DAT V replaced)	Q14 Methods TH equation	inherited author_normalization	see source or unknown	As printed. At tyr 126 this factor divided by (1+126/160) does not equal 1.
+d_auto_amp	4.5	1	auto_amp in Best fluxes (regional DAT V replaced)	Q14 Methods TH equation	inherited phenomenological_fit	see source or unknown	Amplitude of feedback allowing upper limit 5 and lower limit 0.5. Ref 63 reports much smaller disinhibition.
+d_auto_weight	8	1	auto_weight in Best fluxes (regional DAT V replaced)	Q14 Methods TH equation	inherited author_normalization	see source or unknown	Denominator coefficient gives unit feedback at reference eda with published amplitude and floor.
+d_auto_ref	0.002024	uM	auto_ref in Best fluxes (regional DAT V replaced)	Q14 Methods TH equation	inherited model_reference	see source or unknown	Reference concentration in transfer function. Figure 1 reports rounded eda 0.002.
+d_auto_power	4	1	auto_power in Best fluxes (regional DAT V replaced)	Q14 Methods TH equation	inherited phenomenological_fit	see source or unknown	Exponent selected to approximate Fig 2 of ref 30. No receptor cooperativity measurement implied.
+d_auto_floor	0.5	1	auto_floor in Best fluxes (regional DAT V replaced)	Q14 Methods TH equation	inherited phenomenological_fit	see source or unknown	High-eda limiting activity chosen from synthesis inhibition evidence.
+d_nadph	330	uM	nadph in Best fluxes (regional DAT V replaced)	Q14 Yao and Kim 2025 section 4.1 after Eq 14	inherited later_model_input	see source or unknown	Not specified in 2009. Fixed chemostat from 2025 reconstruction. Original value unknown.
+d_nadp	26	uM	nadp in Best fluxes (regional DAT V replaced)	Q14 Yao and Kim 2025 section 4.1 after Eq 14	inherited later_model_input	see source or unknown	Not specified in 2009. Fixed oxidized cofactor from 2025 reconstruction. Original value unknown.
+ecs	0.21	fraction	extracellular volume	Q4	transferred	0.18–0.24 slice	fraction as reported
+kn	0.0395	uM	NET NE half saturation	Q1	transferred	39.5 ±7.5 nM assay	divide by 1000
+kx	0.06	uM	NET DA apparent half saturation	Q2	proxy	unknown	60 nM /1000 mixed uptake
+str_slope	16	1/s	WT DAT scale	phase07 M01 10.1073/pnas.95.7.4029 Fig 1 inset	proxy	unknown	mouse striatal slice FCV, slope assumed DAT, multiplied by 3600
+instant	0	switch	use instantaneous DA sensing in TH	design	assumed	unknown	Unidentified. Round scale for mechanism tests only.
+density_d	1	ratio	DA volume multiplier at fixed carrier capacity	design	assumed	unknown	Unidentified. Round scale for mechanism tests only.
+density_n	1	ratio	NE volume multiplier at fixed carrier capacity	design	assumed	unknown	Unidentified. Round scale for mechanism tests only.
+ves	0.05	ratio	vesicular volume per cytosol	design	assumed	unknown	Unidentified. Round scale for mechanism tests only.
+tyr	100	uM	supplied tyrosine	design	assumed	unknown	Unidentified. Round scale for mechanism tests only.
+kt	100	uM	tyrosine carrier Km	design	assumed	unknown	Unidentified. Round scale for mechanism tests only.
+supply	120	uM/h	carrier ceiling	design	assumed	unknown	Unidentified. Round scale for mechanism tests only.
+tloss	0.5	1/h	tyrosine efflux	design	assumed	unknown	Unidentified. Round scale for mechanism tests only.
+th	40	uM/h	NE TH ceiling	design	assumed	unknown	Unidentified. Round scale for mechanism tests only.
+kty	100	uM	TH Tyr half point	design	assumed	unknown	Unidentified. Round scale for mechanism tests only.
+kb	20	uM	TH pterin half point	design	assumed	unknown	Unidentified. Round scale for mechanism tests only.
+bh	40	uM	total NE pterin	design	assumed	unknown	Unidentified. Round scale for mechanism tests only.
+regen	1	1/h	reduction of oxidized pterin	design	assumed	unknown	Unidentified. Round scale for mechanism tests only.
+aadc	20	1/h	low substrate AADC	design	assumed	unknown	Unidentified. Round scale for mechanism tests only.
+vm	2000	uM/h	shared vesicular loading ceiling	design	assumed	unknown	Unidentified. Round scale for mechanism tests only.
+km	2	uM	VMAT half point	design	assumed	unknown	Unidentified. Round scale for mechanism tests only.
+leak	10	1/h	passive return from vesicles	design	assumed	unknown	Unidentified. Round scale for mechanism tests only.
+dbh	200	1/h	effective vesicular conversion	design	assumed	unknown	Unidentified. Round scale for mechanism tests only.
+loss	10	1/h	cytosolic metabolism	design	assumed	unknown	Unidentified. Round scale for mechanism tests only.
+out	2	1/h	metabolite export	design	assumed	unknown	Unidentified. Round scale for mechanism tests only.
+clear	100	1/h	NE escape and disposal	design	assumed	unknown	Unidentified. Round scale for mechanism tests only.
+fire	1	1/h	tonic NE fractional release	design	assumed	unknown	Unidentified. Round scale for mechanism tests only.
+ka	0.005	uM	alpha2 response scale	design	assumed	unknown	Unidentified. Round scale for mechanism tests only.
+alpha	1	ratio	alpha2 inhibitory gain	design	assumed	unknown	Unidentified. Round scale for mechanism tests only.
+d2	0.25	ratio	additional D2 release gain	design	assumed	unknown	Unidentified. Round scale for mechanism tests only.
+tau_n	2	s	alpha2 response	design	assumed	unknown	Unidentified. Round scale for mechanism tests only.
+tau_d	2	s	D2 response	design	assumed	unknown	Unidentified. Round scale for mechanism tests only.
+tau_th	60	s	activation lag	design	assumed	unknown	Unidentified. Round scale for mechanism tests only.
+activation	0.5	ratio	extra TH gain at maximal drive	design	assumed	unknown	Unidentified. Round scale for mechanism tests only.
+net	1	ratio	NET capacity fraction	design	assumed	unknown	Unidentified. Round scale for mechanism tests only.
+dat	1	ratio	DAT capacity fraction	design	assumed	unknown	Unidentified. Round scale for mechanism tests only.
+net_i	0	ratio	competitive NET inhibitor I/Ki	design	assumed	unknown	Unidentified. Round scale for mechanism tests only.
+dat_i	0	ratio	competitive DAT inhibitor I/Ki	design	assumed	unknown	Unidentified. Round scale for mechanism tests only.
+cross	1	ratio	NET access to DA	design	assumed	unknown	Unidentified. Round scale for mechanism tests only.
+corelease	1	ratio	relative release of NE-terminal DA	design	assumed	unknown	Unidentified. Round scale for mechanism tests only.
+copper	1	ratio	DBH copper competence	design	assumed	unknown	Unidentified. Round scale for mechanism tests only.
+asc	1	ratio	ascorbate competence	design	assumed	unknown	Unidentified. Round scale for mechanism tests only.
+local	1	ratio	fractional active DBH localization	design	assumed	unknown	Unidentified. Round scale for mechanism tests only.
+acid	1	ratio	VMAT proton gradient competence	design	assumed	unknown	Unidentified. Round scale for mechanism tests only.
+dopa	0	uM/h	external L-DOPA per cytosol	design	assumed	unknown	Unidentified. Round scale for mechanism tests only.
+d_auto	1	ratio	D2 synthesis feedback interpolation	design	assumed	unknown	Unidentified. Round scale for mechanism tests only.
+n_auto	0	ratio	optional NE synthesis inhibition gain	design	assumed	unknown	Unidentified. Round scale for mechanism tests only.
+dn	0	ratio	experimental DAT access to NE	design	assumed	unknown	Unidentified. Round scale for mechanism tests only.
+kdn	0.4	uM	experimental DAT NE half point	design	assumed	unknown	Unidentified. Round scale for mechanism tests only.

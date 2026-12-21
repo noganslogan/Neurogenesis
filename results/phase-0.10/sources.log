@@ -1,0 +1,134 @@
+registry 8
+measurements 22
+downloads 11
+evidence/validation/West2024-Mouse_Data.xlsx sha256 738bd335fbb03e03ad33d753d4560353e23ec38bfdd6ae00439bb783127a6580
+3600 rows, 240 placements, 205 paired usable
+60 animal-region means reproduced from v1 within 1e-12 uM/s of Phase 0.1
+Model capacity in extracellular volume per second 3.1999999999999997 uM/s, DAT Km 0.2 uM
+Female dlCPu 6 peak median uM 1.65875 Vmax median uM/s 3.561625 model/median 0.8984662899659566
+Male dlCPu 6 peak median uM 1.6491666666666667 Vmax median uM/s 2.1779141666666666 model/median 1.469295736708326
+Verified metadata, rights, article identifiers and reviewed file checksums.
+Extracted 30 Table 6 entries, 20 figure summaries and six López observations.
+Verified 127 SHA256 values including the selected Dryad metadata fields
+DANDI 107 NWB of 385 assets. Dryad 4 metadata entries, ZIPs excluded.
+Units qualified 231 of 231 sessions represented 106
+Whole-record rate zero despite spikes 1
+          rate_Hz      pre_Hz     post_Hz   change_Hz
+count  231.000000  231.000000  231.000000  231.000000
+mean     2.413323    2.168241    4.979444    2.811203
+std      1.952128    1.312284    6.431519    5.931374
+min      0.000000    0.017429    0.039216   -0.532872
+25%      1.564013    1.404584    2.995384    1.255719
+50%      1.989757    1.832061    4.015345    2.101942
+75%      2.738833    2.570202    5.293130    2.953574
+max     22.970792    8.715493   90.043478   84.633540
+          rate_Hz    pre_Hz   post_Hz  change_Hz  sessions
+subject                                                   
+ZS059    1.999529  1.771593  4.888179   3.105566        19
+ZS060    1.802045  1.832061  5.436620   2.876011         5
+ZS061    1.934843  1.849371  3.575646   1.976311        38
+ZS062    2.156984  2.060282  3.702701   1.772001        44
+rate_Hz      1.967186
+pre_Hz       1.840716
+post_Hz      4.295440
+change_Hz    2.426161
+dtype: float64
+file,n,raw_min,raw_median,raw_max,finite_neuropil,n_centered,dff_p10,dff_p50,dff_p90
+ACh001.mat,106235,143.890625,271.515625,441.40625,0,102631,0.000351044357,0.170510187,0.354429802
+ACh196.mat,106235,189.328125,331.515625,509.90625,0,102631,8.74823668e-05,0.156292146,0.323219158
+ACh392.mat,106235,406.9375,630.828125,987.8125,0,102631,0.000187700498,0.112507224,0.230857625
+ACh588.mat,106235,435.03125,683.9375,1049.0625,0,102631,0.000409527089,0.108318673,0.221534982
+ACh784.mat,106235,281.8125,507.703125,803.234375,0,102631,0.000641301207,0.126616464,0.262872369
+NE001.mat,143539,265.640625,482.328125,715.078125,0,139935,0.000212754145,0.122436441,0.253323095
+NE196.mat,143539,385.71875,599.703125,927.859375,0,139935,0.000275014679,0.109719145,0.226786224
+NE392.mat,143539,388.890625,633.5,981.734375,0,139935,0.000205872343,0.104838977,0.215296376
+NE588.mat,143539,275.53125,482.609375,866.25,0,139935,0.000611960438,0.118679979,0.246340623
+NE784.mat,143539,77.09375,185.15625,471.328125,0,139935,0.000229323088,0.194499388,0.416295024
+
+channel,unit,n,n_finite,median_dt_s,lo,median,hi
+G_PL-L,a.u.,41149,40749,0.0499860421,-0.044015008,-0.00230066665,0.0667910321
+Iso_PL-L,a.u.,41149,40749,0.0499860421,-0.0263651423,-4.28799276e-05,0.0287572003
+G_PL-L_tri-exp_mc,a.u.,41149,41149,0.0499860421,-0.0404018149,0.00478305888,0.0667512442
+
+Human context verified. No calibration or validation rows.
+3702 samples, 438 selected by anatomical acronym
+{'acronym': 'LC', 'gene': 'SLC6A2', 'probe': '1023146', 'donors': 4, 'donors_present': 4, 'samples': 13, 'present': 13, 'donor_median_log2': 13.746579694615193, 'donor_median_log2_present': 13.746579694615193}
+{'acronym': 'LC', 'gene': 'SLC6A2', 'probe': '1023147', 'donors': 4, 'donors_present': 4, 'samples': 13, 'present': 13, 'donor_median_log2': 8.115561284687589, 'donor_median_log2_present': 8.115561284687589}
+{'acronym': 'Pu', 'gene': 'SLC6A3', 'probe': '1051500', 'donors': 6, 'donors_present': 0, 'samples': 62, 'present': 0, 'donor_median_log2': 1.3176484332900729, 'donor_median_log2_present': ''}
+{'acronym': 'Pu', 'gene': 'SLC6A3', 'probe': '1051501', 'donors': 6, 'donors_present': 1, 'samples': 62, 'present': 2, 'donor_median_log2': 1.4501639911914177, 'donor_median_log2_present': 3.829455942197015}
+{'acronym': 'Pu', 'gene': 'SLC6A3', 'probe': '1051502', 'donors': 6, 'donors_present': 0, 'samples': 62, 'present': 0, 'donor_median_log2': 1.4969323572159614, 'donor_median_log2_present': ''}
+{'acronym': 'Pu', 'gene': 'SLC6A3', 'probe': '1051510', 'donors': 6, 'donors_present': 1, 'samples': 62, 'present': 1, 'donor_median_log2': 1.3655875111328424, 'donor_median_log2_present': 7.042164621546931}
+{'acronym': 'Pu', 'gene': 'SLC6A3', 'probe': '1051517', 'donors': 6, 'donors_present': 0, 'samples': 62, 'present': 0, 'donor_median_log2': 1.3128304632389851, 'donor_median_log2_present': ''}
+{'acronym': 'Pu', 'gene': 'SLC6A3', 'probe': '1051520', 'donors': 6, 'donors_present': 6, 'samples': 62, 'present': 60, 'donor_median_log2': 5.735660211507218, 'donor_median_log2_present': 5.735660211507218}
+{'acronym': 'SNC', 'gene': 'SLC6A3', 'probe': '1051500', 'donors': 6, 'donors_present': 6, 'samples': 28, 'present': 28, 'donor_median_log2': 9.813280281345445, 'donor_median_log2_present': 9.813280281345445}
+{'acronym': 'SNC', 'gene': 'SLC6A3', 'probe': '1051501', 'donors': 6, 'donors_present': 6, 'samples': 28, 'present': 28, 'donor_median_log2': 11.332555504098146, 'donor_median_log2_present': 11.332555504098146}
+{'acronym': 'SNC', 'gene': 'SLC6A3', 'probe': '1051502', 'donors': 6, 'donors_present': 6, 'samples': 28, 'present': 28, 'donor_median_log2': 10.343527980217441, 'donor_median_log2_present': 10.343527980217441}
+{'acronym': 'SNC', 'gene': 'SLC6A3', 'probe': '1051510', 'donors': 6, 'donors_present': 6, 'samples': 28, 'present': 28, 'donor_median_log2': 9.22664266812304, 'donor_median_log2_present': 9.22664266812304}
+{'acronym': 'SNC', 'gene': 'SLC6A3', 'probe': '1051517', 'donors': 6, 'donors_present': 6, 'samples': 28, 'present': 28, 'donor_median_log2': 10.944993667559803, 'donor_median_log2_present': 10.944993667559803}
+{'acronym': 'SNC', 'gene': 'SLC6A3', 'probe': '1051520', 'donors': 6, 'donors_present': 6, 'samples': 28, 'present': 28, 'donor_median_log2': 10.93302611758885, 'donor_median_log2_present': 10.93302611758885}
+{'target': 'D1', 'parcels': '100', 'minimum': '7.1045166773157', 'median': '13.763607240873164', 'maximum': '20.358451068807486', 'negative_count': '0'}
+{'target': 'D2', 'parcels': '100', 'minimum': '-1.651739832582417', 'median': '-0.3157923769797694', 'maximum': '3.571068944760761', 'negative_count': '61'}
+{'target': 'DAT', 'parcels': '100', 'minimum': '21.312478372741445', 'median': '27.034507136407804', 'maximum': '36.329769700523315', 'negative_count': '0'}
+{'target': 'NET', 'parcels': '100', 'minimum': '-0.14442606724734203', 'median': '0.0181814103530374', 'maximum': '0.18168200670006687', 'negative_count': '32'}
+verified PMC10409506.xml 306255 874601a8f968a0e6d41d8610f4852f5bc06b38b13c1b10663ef24e7c640e732d
+verified PMC13345462.xml 334843 eaf173f82cf17b26ac17e1158e85ccd720f24fdfcd54212fe8d314ed3bcd7cfa
+verified PMC2852115.xml 130125 88f604443412d807139b6178f30efe12ff567c314bd609e4792c4145cabf4ebb
+verified PMC3596796.xml 73915 f30cba8329ea4df2061df62af306a54cfa46ab8aa4ebe205bf3b08fdb5078893
+verified PMC4055716.xml 75211 48fe6c6db9a34e083bd83dfa6c0e4272ef35ae09c0dbd77b438b7e1f59c8fd31
+verified PMC4293045.xml 99516 c217906662c3bc8b5d4e7557ac3701908a6fa3fbf37136ac69cd436f85a4e895
+verified PMC5330645.xml 150142 3ee20d8e9614b367fddb31c91fee9609fb72b1a5b0e22062052826ff15ee6c2f
+verified PMC5762836.xml 89948 6c1310e0ca01bff81086a5e8c72edec9f25c45d9f25cbdea6124fb3724c6b6a2
+verified fig4.xlsx 35459 99616e0d68762bf7fa7d5b895371a979e7bc5500ffd1211af8f150546e167848
+ZHU16 10.1007/s13365-015-0391-6 Figs 1–2, PFC then striatum Km 75 and 41, Vmax 0.8 and 17.8, Vmax ratio 22.25, Vmax/Km ratio 40.701
+DEAL18 10.1038/s41598-017-18706-y Fig 3a,b control fitted DA/pulse 504.4 ±49.4 and Vmax 1251 ±162 (SEM)
+SHN14 10.1111/acer.12587 Fig 1 baseline in saline group 122 ±7 nM, ethanol-assigned group 87 ±14 nM
+PARK09 10.1111/j.1460-9568.2009.07005.x Results before drugs, vBNST t1/2 VNB 2.45 ±0.19 and DNB 2.19 ±0.16 (SEM)
+OMI13 10.1038/srep01447 Results mean 33000 ±300. Another passage gives ±100. 5.48e-20 mol per vesicle.
+COL26 10.1371/journal.pcbi.1014460 Table 3 layers 1–6 means 0.42, 0.24, 0.24, 0.28, 0.23, 0.21
+ARV14 10.1371/journal.pone.0099592 Fig 2 adult females 15.33→3.77→11.10 vs adult males 7.76→4.07→2.46 for stimulations 1,6,7
+DUC23 10.7554/eLife.87902 Fig 4 WT ventral and dorsal means peak/tau/increment ratio 974.52/0.3498/0.1601 and 1326.34/0.3630/0.0428
+8 studies, 35 measurements
+F344 assay conditional striatal-to-PFC DAT Vmax and low-substrate slope ratios 22.25 40.701219512195124
+CA-R0 DAT striatal-to-PFC Vmax and low-substrate slope ratios 33.93703703703703 33.93703703703703
+Nominal CA-R0 DAT Km / assay fit for PFC and striatum 2.6666666666666665 4.878048780487805
+DAT Vmax per litre ECS in µM/s (striatum) 3.2
+Striatal model DA store (mol/L tissue) 1.3400614432807242e-06
+Conditional vesicles per µm³ tissue assuming uniform measured cargo 0.024454662540864477
+WT striatal store recovery time in s, None means censored None
+WT striatal final store / rest 0.9167414449756245
+36170295 10.1371/journal.pone.0275182 4 text checks passed
+11784783 10.1523/jneurosci.22-02-00389.2002 4 text checks passed
+11150317 10.1523/jneurosci.21-01-00035.2001 4 text checks passed
+836996 10.1111/j.1476-5381.1977.tb06990.x 2 text checks passed
+6619880 10.1111/j.1471-4159.1983.tb00850.x 4 text checks passed
+9252021 10.1016/s0006-8993(97)00313-2 3 text checks passed
+2725706 10.1007/bf00173580 3 text checks passed
+6725249 10.1016/s0021-9258(20)82127-9 2 text checks passed
+26516613 10.1002/brb3.393 4 text checks passed
+37680715 10.3389/fphar.2023.1238115 4 text checks passed
+3762736 10.1007/bf00512932 4 text checks passed
+8308458 10.1677/joe.0.1390213 3 text checks passed
+2117046 10.1111/j.1471-4159.1990.tb04599.x 3 text checks passed
+3877726 10.1016/s0021-9258(17)36300-7 3 text checks passed
+Pituitary retained total radioactivity fractions, NE 0.276 DA 0.644
+Devoto 2015 lesion/control basal DA (dialysate) 2.146666666666667
+pfc.json 7c49caa31363bfe49408d2b68b6f0f3a1d88c8965236ad15e323df4fb57d5704
+striatum.json 70f7df79c619dbc6f4840a615ddc3e889f753915f8277d029523f5ee628989e1
+pfc0.npz ac09acfe7715a196f834837e15ad9581f0378fa4fbc94a7064b1b9bdd9b5687e
+pfc0.01.npz bfe63861dd16574d684058591a1b8f8a98d3179de42ef6cb55348a8330b992af
+pfc0.05.npz c045b37761e550cbf559f6f5bf4b556cb2552629ae6c02441971a27b00000c03
+pfc0.1.npz 7e6f91d95b25421224fbf56ce61ca930d84e428b6da87bd1c117c6b136ee7283
+pfc0.25.npz 0bcfd0e8f02d3571aacf3c3a97b8496292b4adf29965bb94aef99aa90ee3d68b
+pfc0.5.npz a835a4c673e79f60c08f5efb8645fd6625f3f88ab84981ffa4ca0713c108e9e8
+pfc0.75.npz 92f642a88b0bb68f338d4fb109a631f60e2ac6e9e4430f0769f70195c6df5ea0
+pfc1.npz 4974c92c817c42ab8a3453243551a897413aed7fbf382c9ad313a43bd5e60d2a
+striatum0.npz f9390e18a5e2630afe933e39051ceebbe8e27d625a9ff784363c3cbd5c90c4b2
+striatum0.01.npz e145f67e0c9523d20cd8c5f540df3ae7560a7a17e60eff32c8d346c11b6c7823
+striatum0.05.npz d1485b06418032687c8d540f769029674613360e18ce1e826f5a9536035c1d4f
+striatum0.1.npz 755234a076b3febd72245659def6261f98738a2bfe1a4a5bfc54cdf4ca537b27
+striatum0.25.npz 58a270959eb81a6860ef1fe236a90407471a010133a2b78edd2941d9cfb373cc
+striatum0.5.npz c611909a324079a7d9984c3426b6f6f29d05cfe5fb859a4838f83d83a923ca65
+striatum0.75.npz 0e8ff351e23a733bc8c9015bc32a70054f2ac61777efd24690478db160a228a7
+striatum1.npz 6cc770845ef87bd9263a5432fa614158a44d05c677cb97c3c89c9641cd40f348
+16 stationary cases passed mass, probability and independent flux checks
+Matched all 21 numerical source tables

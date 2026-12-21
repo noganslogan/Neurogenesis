@@ -1,0 +1,17 @@
+start 2026-12-15T21:10:08Z
+13a2f3f835e32e6aa05010e547156a36b477f316
+gate   8 PASS  scorer tests on synthetic arrays (exit status of the unittest run, 0 = all passed): 0
+bath x1: 15 arms, 5.4 s, failures 0
+bath x0.1: 15 arms, 5.6 s, failures 0
+bath x10: 15 arms, 5.9 s, failures 0
+gate   1 PASS  every resting equilibrium has an absolute rate residual below the limit (max, uM/h): 8.86970497049333e-09
+gate   2 PASS  ref equals the committed Phase 0.6 control (max relative difference of V and E): 0.0
+gate   3 PASS  k_tot of ref equals its algebra from the printed parameters (relative): 2.220446049250313e-16
+gate   4 PASS  ref K+ pool fraction at m = 320 equals the committed Phase 0.6 value (relative): 0.0
+gate   5 PASS  largest total-dopamine balance error (uM-equivalent) and lowest state over all integrations: {'balance': 4.234390615920347e-13, 'minimum': 0.0016341142789566652}
+gate   6 PASS  G of a pulse equals (m - 1) fire V w (largest relative deviation): 0.010246198729689349
+gate   7 PASS  Radau replay of the primary-cell pulses agrees with LSODA on G and peak (max relative): 2.72066862753264e-09
+gate   9 PASS  store-compensation solves return the control store (max absolute difference, uM): 5.172751116333529e-12
+done in 17.6 s; rows 4950; numerical failures 0; gates failed: none
+exit status: 0
+end 2026-12-15T21:10:26Z

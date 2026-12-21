@@ -1,0 +1,6 @@
+$ python -I tools/verify_phase07_sources.py --jones <copy of https://pmc.ncbi.nlm.nih.gov/articles/PMC19957/ downloaded 2026-12-15>
+derived.tsv: 42 numbers recomputed from measurements.tsv, 0 differ
+S01 page sha256 5cc64dfa5e8fe5f1513f852083cebc03eee26b99d762983089618052f9a7063a; matches the hash recorded in sources.tsv
+S01: 26 printed phrases checked against the page text, 0 not found
+28 rows of sources S02 to S10 are not script-verified (web-fetch tool or search-quoted text)
+exit status: 0

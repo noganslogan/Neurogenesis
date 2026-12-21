@@ -1,0 +1,79 @@
+{
+ "analyses": [
+  "drive",
+  "watch",
+  "lags",
+  "isi",
+  "variants"
+ ],
+ "command": "python -m experiments.phase06.posthoc --run results/phase-0.6/run --out results/phase-0.6/posthoc --workers 4",
+ "git_head": "0e707cd4d0f6975d84b09763e6f295657e8560c0",
+ "input_sha256": {
+  "results/phase-0.6/run/arms.csv": "d3b75574c76c7d54d1c77337567ec0b70473fdafb863614c7aab8587988a3a5b",
+  "results/phase-0.6/run/calibrations.csv": "357ae4aa6f65f3a113f76616e01b796fefb8b28482c704e1fd4787fa3049e56a",
+  "results/phase-0.6/run/claims.csv": "3cfa6a5a4e317f983c81079d319c93b631656a7b432aa586b0c7474148f729bb",
+  "results/phase-0.6/run/drive_selection.json": "fc93184cd1aefa75fae687f4fb0b3468ec140bfb5e9dffa1bdf972306e4badc2",
+  "results/phase-0.6/run/failures.csv": "e8887b6d26853f30d796dd9c161f44d09b33afafa54ddc8a81221e5a834c5707",
+  "results/phase-0.6/run/gate8_scorer_tests.log": "c6d4dcbb8599b68d005dc49d0557bec80cbb62564b5fcafe4f29e19f82c749f6",
+  "results/phase-0.6/run/gates.json": "23a35dfabc905ea582b779d9cdd2b177822ad36844517c3b4c1a704a3284f51f",
+  "results/phase-0.6/run/observables.csv": "595ed02e5c3cddaf1e9c0cb7b2c302d4f8097982c84559b8a2962d9e012cd538",
+  "results/phase-0.6/run/reference_drive.csv": "4ed75d77db101c62473b56135ec9f541d8253de2af8708311e7bffa7c0f86239",
+  "results/phase-0.6/run/rescue.csv": "264c76e387ee1c5301b3e6a68e3737b6ae4a682062001c3309990382743be88e",
+  "results/phase-0.6/run/robustness.csv": "aaf791108c9317810b7c6263e4e395563e0c8257dd8a76100e266e00723b19a8",
+  "results/phase-0.6/run/run_manifest.json": "36f5e35cb8260ecb49c5b6df4eb71ab1b0e55013400decdd9a45a2658437f7af",
+  "results/phase-0.6/run/scenario_schedules.csv": "f0b314be5bb161cb583689fb083620d55688f92d85fa7a39506964fa2393e73a",
+  "results/phase-0.6/run/scenarios.csv": "4ecb7ec079fd6b6ed7c3f26fcdff4a7e04dbc1d2c7c04caf821eec5c23b7efd9",
+  "results/phase-0.6/run/schedules.csv": "baf20da552a169439f2f8dc9ee48e48a7e81a4f686e2cf83e119d3c156989500",
+  "results/phase-0.6/run/score_manifest.json": "0a57bbd680a76afe0282b3efc3c8de5abb26ad0bab53518030ed7b138fc6320c",
+  "results/phase-0.6/run/severity_table.csv": "015db45f25d8e22e1be2eeddd2a20cac9478181a7d6b551a56a3afe1d94d6583",
+  "results/phase-0.6/run/surprises.csv": "fc2a8d05472e44f2fe29212fbe27a4725aa1542ae595a264c18b0b50d47a2d9f",
+  "results/phase-0.6/run/systems.csv": "838ad5b22957be43a0980b4d5abd324083d678c38637052e6c67fd9f4e903375",
+  "results/phase-0.6/run/verdict.json": "b5aca46ca7d6955e88c15de51655839375c9914860dc269664fccb748fe27ac9"
+ },
+ "label": "post hoc: written after the frozen scoring had been read",
+ "output_sha256": {
+  "results/phase-0.6/posthoc/conceal.csv": "fdb220039e0fa70cf9c2f75ac0b7bc401c100a48288334169d78f929c66aa1b0",
+  "results/phase-0.6/posthoc/drive_fine.csv": "2941f1049f35baf4f696bd7130c5eece6fbc2bd4486ab86c271574cf27d284b8",
+  "results/phase-0.6/posthoc/drive_fine_summary.csv": "b07798abeb7f22621d63fcf19872f8a4d948b1c267ab8affc53f66778dfc94e9",
+  "results/phase-0.6/posthoc/isi.csv": "ad806ca2592a207e6bcdd2f0d6c21ff65355a53902216c6889f4686ef1bc06b5",
+  "results/phase-0.6/posthoc/lags.csv": "f93e7c248676ee867ebfc61c326acb67d306e7d96152f92e4f397de866f1ccad",
+  "results/phase-0.6/posthoc/variants.csv": "37120a839ea5f6de232d12aa567f78895b883591d91dc94af1da48265b705158",
+  "results/phase-0.6/posthoc/watch.csv": "f1a709e119e4bd0b8a1a5263db504a901eebae271a4d88b0f6226337b5d3eaa3"
+ },
+ "random_seeds": "none; deterministic",
+ "solver": {
+  "atol": 1e-12,
+  "method": "LSODA",
+  "rtol": 2e-09
+ },
+ "source_sha256": {
+  "experiments/phase05a3/engine.py": "45359eaf2c43674c622063cd55e331ce28ec04c98bdfa55b49e3effb4f3e729c",
+  "experiments/phase06/arms.py": "3e7c2060066dadd79eb78bca389292212814415172d3a109234585722c08be3b",
+  "experiments/phase06/catalog.py": "1df6974856c06b4d1a58c5c894598409958b62470f4cc4f376e73515f9631a40",
+  "experiments/phase06/cells.py": "af0ce67072f6df8fa24bb951fbdadf63891cf3ce0ffa1c90c071f5e0667ef507",
+  "experiments/phase06/engine.py": "bc37bc81b3bfeca623efb383452fabbc66622a171418524b71a8a7bb5c19d0c9",
+  "experiments/phase06/posthoc.py": "78cd46bd4c527b443b2df7023bc27cb3e3171b705b68c38e947da3488dab7c92",
+  "experiments/phase06/protocol_constants.py": "bae8d232ec9f77bf3755d49282ac7eb40dbe8edcd8b20e49f513c7233c02a6de",
+  "experiments/phase06/provenance.py": "2521e0229fdd2efacadf9dddee2ac9a1861735be16ced73112d9c0c1d3bc4720",
+  "experiments/phase06/reference_data.py": "e64935ae8ad186ccf3e65c0dfc4fcb3bf83bf241c8b43e62cab84f91bf97b710",
+  "experiments/phase06/score.py": "ec6741214a0a0394d7ded1a4ae7d872b5ca91c6215fd316391b7e88895a99811",
+  "neurogenesis/model.py": "8ba9f0afaeb5562bbff61780eb6a95cd93af2e4879e27788f1fe1b94eedd171d"
+ },
+ "uncommitted_in_code_paths": [
+  "M experiments/phase06/posthoc.py",
+  "M tests/test_phase06_posthoc.py",
+  "?? experiments/phase06/figures.py",
+  "?? experiments/phase06/provenance.py",
+  "?? experiments/phase06/report_tables.py",
+  "?? tests/test_phase06_figures.py",
+  "?? tests/test_phase06_provenance.py"
+ ],
+ "versions": {
+  "matplotlib": "3.10.8",
+  "numpy": "2.3.5",
+  "platform": "Linux-6.18.44-fc-v1478-x86_64-with-glibc2.39",
+  "python": "3.13.18",
+  "scipy": "1.17.0"
+ },
+ "workers": 4
+}

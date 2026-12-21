@@ -1,0 +1,428 @@
+{
+ "meta": {
+  "inventory": "Human ADHD research dataset inventory, Phase 0.8 (NE-R0 parallel track)",
+  "date": "2026-12-15",
+  "policy": "Metadata and permitted public aggregate information only. No participant-level data from controlled-access sources were requested, downloaded or stored. Participant-level rows of an open dataset (ds002424) were read once for aggregate counts and not stored. No application, agreement, payment or contact with researchers was made; draft requests are in docs/HUMAN_ADHD_DATA_REQUEST_DRAFTS.md and are marked not submitted.",
+  "record_evidence_levels": {
+   "official page read": "the access or description text was read from the operator page or public files by script, with the hash recorded in results/phase-0.8/retrieval_log.tsv",
+   "paper read in part": "the open-access paper was read through the web-fetch tool; about the first 40,000 characters verbatim and the rest model-summarized by the tool",
+   "search summary only": "facts come from web-search result summaries; the primary page was not opened",
+   "not read": "no content was obtained"
+  },
+  "caution": "PET binding is not functional transporter capacity; gene expression is not enzyme activity; imaging activity is not neurotransmitter concentration; risk loci are not kinetic values. Contradictory results are kept."
+ },
+ "datasets": [
+  {
+   "id": "HD01",
+   "roadmap_order": 1,
+   "name": "NIH postmortem cortico-striatal transcriptome of ADHD",
+   "kind": "postmortem RNA sequencing",
+   "identifiers": {
+    "paper": "Mol Psychiatry 2022;28(2):792-800, doi 10.1038/s41380-022-01844-9",
+    "nda_collection": "https://nda.nih.gov/edit_collection.html?id=3151",
+    "companion": "Transl Psychiatry 2024 cortico-striatal methylome in 58 donors (search summary)"
+   },
+   "evidence_level": "search summary only",
+   "sources": [
+    "S14",
+    "S09"
+   ],
+   "available_measurements": "gene expression (RNA sequencing) in two regions; reported: significant differential expression in anterior cingulate cortex and less in caudate, downregulated neurotransmitter-gene pathways (glutamatergic in particular), overlap with transcriptomic changes of other neurodevelopmental and mood disorders (abstract-level)",
+   "sample_population": "60 postmortem donors with and without ADHD (abstract-level; the split, age, sex and ancestry were not retrieved)",
+   "adhd_diagnostic_criteria": "not verified in this phase",
+   "brain_regions": "caudate nucleus and anterior cingulate cortex (abstract); press material says caudate and frontal cortex",
+   "medication_history": "not verified in this phase (stimulant exposure and toxicology to be read in the paper methods)",
+   "access_requirements": "owner roadmap points to NIMH Data Archive collection 3151; the page is a sign-in shell without collection content; donor-level access is presumed controlled through an archive account and a data access request (not verified); summary tables may be public in the paper supplement (not verified)",
+   "licensing_and_redistribution": "unknown; third-party data are not redistributed here",
+   "potential_confounders": [
+    "postmortem interval and RNA quality",
+    "age and sex",
+    "ancestry",
+    "stimulant medication and toxicology",
+    "comorbidity and cause of death",
+    "tissue cell-type composition",
+    "small sample (60)",
+    "gene expression is not enzyme activity or transporter capacity"
+   ],
+   "relevance_to_neurogenesis": "first-priority molecular data on catecholamine pathway genes (TH, DDC, DBH, SLC6A2, SLC6A3, SLC18A2, ADRA2A, DRD2, MAOA, COMT) in human cortico-striatal tissue",
+   "can_independently_constrain": {
+    "parameter": "none (no kinetic parameter)",
+    "prediction": "direction and size of regional mRNA differences for pathway genes specified before looking, with negative-control genes; at most a weak prior on relative enzyme or transporter abundance",
+    "limits": "mRNA is not activity; low power; medication confound"
+   },
+   "retrieved_in_phase08": "nothing (paper and archive pages unreadable in this session)",
+   "verification_needed": [
+    "paper methods: donors, diagnosis, medication and toxicology, covariates",
+    "whether differential-expression tables are public and where",
+    "archive collection description and access terms"
+   ],
+   "draft_request": "DR01",
+   "approvals_needed": [
+    "owner approval to apply",
+    "eligible investigator and institutional sign-off"
+   ]
+  },
+  {
+   "id": "HD02",
+   "roadmap_order": 2,
+   "name": "Human NET PET in adult ADHD, Vanicek et al. 2014",
+   "kind": "PET study",
+   "identifiers": {
+    "pubmed": "https://pubmed.ncbi.nlm.nih.gov/25338091/"
+   },
+   "evidence_level": "search summary only",
+   "sources": [
+    "S11"
+   ],
+   "available_measurements": "regional NET availability by PET; reported: no significant group difference in any region and no association with symptom severity (abstract-level); tracer is probably (S,S)-O-[11C]methylreboxetine (unverified)",
+   "sample_population": "22 adults with ADHD (mean age 30.7 years; 15 men) and 22 age- and sex-matched healthy controls (abstract-level)",
+   "adhd_diagnostic_criteria": "not verified in this phase",
+   "brain_regions": "all investigated regions (names not retrieved)",
+   "medication_history": "not verified in this phase",
+   "access_requirements": "published article; participant-level or regional summary data would have to be requested from the authors (not verified)",
+   "licensing_and_redistribution": "unknown",
+   "potential_confounders": [
+    "tracer and kinetic-model choice",
+    "reference-region choice",
+    "smoking, age, sex",
+    "medication history",
+    "small sample",
+    "PET binding is not transporter capacity"
+   ],
+   "relevance_to_neurogenesis": "null NET-binding result for adult ADHD; a counterweight to any assumed NET deficit",
+   "can_independently_constrain": {
+    "parameter": "none",
+    "prediction": "bounds the plausible between-group NET binding difference for an adult ADHD sample",
+    "limits": "binding potential mixes density and affinity"
+   },
+   "retrieved_in_phase08": "nothing beyond search-summary facts",
+   "verification_needed": [
+    "tracer, regions, medication history, diagnostic criteria, uncertainty from the paper"
+   ],
+   "draft_request": "DR04",
+   "approvals_needed": [
+    "owner approval to contact authors"
+   ]
+  },
+  {
+   "id": "HD03",
+   "roadmap_order": 3,
+   "name": "Human NET PET in adult ADHD, Ulke et al. 2019",
+   "kind": "PET-MRI study",
+   "identifiers": {
+    "doi": "10.1038/s41398-019-0619-y",
+    "pmc": "PMC6858438",
+    "pubmed": "https://pubmed.ncbi.nlm.nih.gov/31732713/"
+   },
+   "evidence_level": "search summary only",
+   "sources": [
+    "S12"
+   ],
+   "available_measurements": "NET distribution volume ratios from (S,S)-O-[11C]methylreboxetine, reference-tissue model MRTM2 with occipital cortex as reference; reported: lower NET availability in fronto-parietal-thalamic-cerebellar regions, right F(1,25)=12.30, p=.002, left F(1,41)=6.80, p=.013, Benjamini-Hochberg corrected (abstract-level)",
+   "sample_population": "unmedicated adults: 20 patients and 20 controls in the abstract (a conference abstract of the same group reports 18 per group)",
+   "adhd_diagnostic_criteria": "not verified in this phase",
+   "brain_regions": "whole brain; effects in right and left fronto-parietal, thalamic and cerebellar regions",
+   "medication_history": "unmedicated (abstract-level); history details not verified in this phase",
+   "access_requirements": "open-access article (licence not verified); participant-level data from the authors on request (not verified)",
+   "licensing_and_redistribution": "unknown",
+   "potential_confounders": [
+    "tracer and reference region differ from HD02 and HD04",
+    "small sample",
+    "age and sex matching",
+    "smoking",
+    "PET binding is not transporter capacity"
+   ],
+   "relevance_to_neurogenesis": "contradicts HD02 in direction; the two are kept side by side",
+   "can_independently_constrain": {
+    "parameter": "none",
+    "prediction": "an effect-size range for NET availability in attention networks",
+    "limits": "not a prefrontal terminal measurement of uptake"
+   },
+   "retrieved_in_phase08": "nothing beyond search-summary facts",
+   "verification_needed": [
+    "full text: sample, exclusions, uncertainty, medication washout"
+   ],
+   "draft_request": "DR04",
+   "approvals_needed": [
+    "owner approval to contact authors"
+   ]
+  },
+  {
+   "id": "HD04",
+   "roadmap_order": 4,
+   "name": "Longitudinal dual-tracer DAT and NET PET with methylphenidate in adult ADHD, Oya et al. 2025",
+   "kind": "PET study",
+   "identifiers": {
+    "doi": "10.1111/pcn.13911",
+    "pmc": "PMC12757760",
+    "pmid": "41128391"
+   },
+   "evidence_level": "paper read in part",
+   "sources": [
+    "S06"
+   ],
+   "available_measurements": "SUVR-1 for DAT ([18F]FEPE2I; caudate and putamen; cerebellum reference) and NET ((S,S)-[18F]FMeNER-D2; thalamus and pons; caudate reference) at baseline and on extended-release methylphenidate; occupancy and plasma-concentration relations; CANTAB outcomes. Baseline caudate DAT 6.078 +/- 0.958; occupancy DAT 55 +/- 14 percent (caudate), NET 29 +/- 10 (thalamus) and 54 +/- 18 (pons); EC50 3.76 ng/mL (caudate), 11.16 ng/mL (thalamus; 6 participants); NET in pons higher in ADHD than controls at baseline (adjusted P 0.029), thalamus not different",
+   "sample_population": "21 adults with ADHD at baseline (14 men, 7 women; age 24.6 +/- 5.5), 12 rescanned on methylphenidate (27.0 +/- 11.5 mg per day); number of typically developing controls not stated in the part read",
+   "adhd_diagnostic_criteria": "DSM-5 by participant interviews (developmental history, current illness, life and family history); no structured instrument named in the part read; serious comorbid psychiatric disorders and organic brain disease excluded by structured interviews",
+   "brain_regions": "caudate, putamen (DAT); thalamus, pons (NET); no prefrontal region",
+   "medication_history": "15 drug-naive and 6 drug-withdrawn (minimum withdrawal 1 week) at baseline",
+   "access_requirements": "data on reasonable request to the corresponding author (tool summary of the data statement; not verified)",
+   "licensing_and_redistribution": "article CC BY-NC 4.0 (verbatim); participant data not public",
+   "potential_confounders": [
+    "semi-quantitative SUVR-1 rather than binding potential",
+    "different reference regions (NET uses the caudate)",
+    "small sample and 12 rescans",
+    "withdrawn versus naive participants",
+    "no multiple-comparison correction described for 10 cognitive outcomes",
+    "printed t value inconsistency (-2.656 table, -0.2656 text)",
+    "PET binding is not transporter capacity"
+   ],
+   "relevance_to_neurogenesis": "regional DAT and NET binding with occupancy by a transporter blocker: a later pharmacological benchmark where binding and occupancy are modeled separately from uptake capacity",
+   "can_independently_constrain": {
+    "parameter": "drug-binding relations (EC50 of methylphenidate at DAT and NET) for a later drug model",
+    "prediction": "relative DAT and NET occupancy at clinical doses",
+    "limits": "no Vmax, no release, no prefrontal data"
+   },
+   "retrieved_in_phase08": "published summary statistics in the article text (recorded in central_ne_evidence.tsv CE18 and CE19)",
+   "verification_needed": [
+    "number of controls and their source",
+    "diagnostic instrument",
+    "data availability statement wording"
+   ],
+   "draft_request": "DR04",
+   "approvals_needed": [
+    "owner approval to contact authors"
+   ]
+  },
+  {
+   "id": "HD05",
+   "roadmap_order": 5,
+   "name": "Psychiatric Genomics Consortium ADHD genome-wide association summary statistics (Demontis et al. 2023)",
+   "kind": "GWAS summary statistics",
+   "identifiers": {
+    "doi": "10.1038/s41588-022-01285-8",
+    "pmc": "PMC10914347",
+    "download_page": "https://www.med.unc.edu/pgc/download-results/ (redirects to a host the session does not allow)"
+   },
+   "evidence_level": "search summary only",
+   "sources": [
+    "S13",
+    "S17"
+   ],
+   "available_measurements": "common-variant association statistics for ADHD; reported: 27 genome-wide significant loci and 76 prioritised genes enriched among genes expressed in early brain development (abstract-level)",
+   "sample_population": "38,691 cases and 186,843 controls (abstract and Table 1; a Figure 1 legend gives 38,899 cases) from iPSYCH (25,895 cases, 37,148 controls), deCODE (8,281 cases, 137,993 controls) and PGC cohorts (4,515 cases) (search summary)",
+   "adhd_diagnostic_criteria": "cohort-specific; iPSYCH is register-based (clinical diagnoses in registers); details not verified in this phase",
+   "brain_regions": "not applicable",
+   "medication_history": "not applicable",
+   "access_requirements": "summary statistics are described as downloadable from the consortium site (page not read); iPSYCH individual-level data only on a secure Danish server after approval (search summary)",
+   "licensing_and_redistribution": "terms of use not verified in this phase",
+   "potential_confounders": [
+    "ancestry (European-ancestry meta-analysis; not verified)",
+    "register-based case definitions",
+    "linkage disequilibrium and gene mapping",
+    "multiple testing",
+    "risk loci do not establish causation or kinetic values"
+   ],
+   "relevance_to_neurogenesis": "gene and pathway prioritisation with prespecified catecholamine genes and negative controls",
+   "can_independently_constrain": {
+    "parameter": "none",
+    "prediction": "whether catecholamine-pathway genes are enriched among ADHD risk loci, a prior on relevance",
+    "limits": "no direction of effect, no kinetics"
+   },
+   "retrieved_in_phase08": "nothing",
+   "verification_needed": [
+    "download terms and citation requirements",
+    "exact release and sample table"
+   ],
+   "draft_request": null,
+   "approvals_needed": [
+    "none for public summary statistics if terms allow; owner review of terms"
+   ]
+  },
+  {
+   "id": "HD06",
+   "roadmap_order": 6,
+   "name": "ADHD-200 consortium",
+   "kind": "structural and resting-state MRI with phenotypes",
+   "identifiers": {
+    "pcp": "https://preprocessed-connectomes-project.org/adhd200/",
+    "paper": "ADHD-200 Consortium 2012 (PMC3433679 listed by search)"
+   },
+   "evidence_level": "search summary only",
+   "sources": [
+    "S15"
+   ],
+   "available_measurements": "resting-state fMRI and structural MRI; phenotypes: diagnostic status, dimensional ADHD measures, age, sex, IQ, lifetime medication status; no catecholamine measurement",
+   "sample_population": "the owner roadmap states 947 datasets (362 ADHD, 585 controls); search-result sources state 973 participants at eight sites (training 776: 491 controls, 285 ADHD; test 197). Both counts are kept; the difference is unresolved",
+   "adhd_diagnostic_criteria": "site-specific (not retrieved)",
+   "brain_regions": "whole brain imaging",
+   "medication_history": "lifetime medication status is a phenotype field (search summary)",
+   "access_requirements": "search summaries say no data use agreement and open download; the official page could not be read (certificate name mismatch)",
+   "licensing_and_redistribution": "a search summary says CC BY-NC; unverified",
+   "potential_confounders": [
+    "site and scanner",
+    "head motion",
+    "age",
+    "medication",
+    "diagnostic heterogeneity",
+    "imaging activity is not neurotransmitter concentration"
+   ],
+   "relevance_to_neurogenesis": "circuit-level covariates only",
+   "can_independently_constrain": {
+    "parameter": "none",
+    "prediction": "none for terminal kinetics",
+    "limits": "no direct neurochemical measurement"
+   },
+   "retrieved_in_phase08": "nothing",
+   "verification_needed": [
+    "participant counts after exclusions (947 or 973)",
+    "licence and terms from the official page"
+   ],
+   "draft_request": null,
+   "approvals_needed": [
+    "none expected if open; owner review of terms"
+   ]
+  },
+  {
+   "id": "HD07",
+   "roadmap_order": 7,
+   "name": "Child Mind Institute Healthy Brain Network",
+   "kind": "community-referred pediatric MRI, EEG, genetics and psychiatric phenotypes",
+   "identifiers": {
+    "portal": "https://data.healthybrainnetwork.org/",
+    "data_descriptor": "Sci Data 2017 (PMC5735921 listed by search)"
+   },
+   "evidence_level": "search summary only",
+   "sources": [
+    "S16"
+   ],
+   "available_measurements": "psychiatric, behavioral, cognitive and lifestyle phenotypes, MRI (structural, diffusion, resting and naturalistic fMRI), EEG, genetics, voice and video",
+   "sample_population": "designed for about 10,000 New York area participants aged 5 to 21; first release n=664 (search summary)",
+   "adhd_diagnostic_criteria": "clinical evaluation including a computerized K-SADS (not confirmed)",
+   "brain_regions": "whole brain imaging",
+   "medication_history": "not verified in this phase",
+   "access_requirements": "owner roadmap: imaging subset open, complete phenotypes need a data use agreement and institutional sign-off; the portal could not be read (connection reset)",
+   "licensing_and_redistribution": "not verified in this phase",
+   "potential_confounders": [
+    "community referral and comorbidity",
+    "site and age",
+    "medication",
+    "imaging is not neurotransmitter concentration"
+   ],
+   "relevance_to_neurogenesis": "developmental covariates; no neurochemical measurement",
+   "can_independently_constrain": {
+    "parameter": "none",
+    "prediction": "none for terminal kinetics",
+    "limits": "phenotypic and imaging data only"
+   },
+   "retrieved_in_phase08": "nothing",
+   "verification_needed": [
+    "current data use terms",
+    "eligibility",
+    "release version"
+   ],
+   "draft_request": "DR02",
+   "approvals_needed": [
+    "owner approval to apply",
+    "institutional sign-off"
+   ]
+  },
+  {
+   "id": "HD08",
+   "roadmap_order": 8,
+   "name": "Adolescent Brain Cognitive Development (ABCD) Study",
+   "kind": "longitudinal cohort with imaging, genetics and assessments",
+   "identifiers": {
+    "data_sharing": "https://abcdstudy.org/scientists/data-sharing/",
+    "hub": "https://www.nbdc-datahub.org/access-data"
+   },
+   "evidence_level": "official page read",
+   "sources": [
+    "S07",
+    "S08"
+   ],
+   "available_measurements": "per the study page: imaging, whole-genome sequencing for about 80 percent of the cohort, longitudinal linked external data and substudies in release 7.0; ADHD-related assessments and medication records are not listed on the page",
+   "sample_population": "baseline n = 11,878 (48 percent female); release 7.0 spans baseline to the 7th follow-up visit (ages 9 to 17 years)",
+   "adhd_diagnostic_criteria": "not on the page read (to verify in the data dictionary)",
+   "brain_regions": "whole brain imaging",
+   "medication_history": "not on the page read",
+   "access_requirements": "Data Use Certification, required Responsible Data and Biospecimen Use training and attestation of compliance with NIH security standards (NIST SP 800-171 or ISO/IEC 27001/27002) through the NBDC Data Hub; the NIMH Data Archive stopped accepting new or renewal ABCD requests on 2 June 2025; a non-NIST workflow is announced for Fall 2026 after a delay",
+   "licensing_and_redistribution": "controlled access; participant-level data may not be redistributed or placed on GitHub",
+   "potential_confounders": [
+    "site",
+    "age and puberty",
+    "medication",
+    "socioeconomic factors",
+    "population sampling",
+    "no direct neurochemical measurement"
+   ],
+   "relevance_to_neurogenesis": "population-scale developmental covariates and genetics; no catecholamine measurement",
+   "can_independently_constrain": {
+    "parameter": "none",
+    "prediction": "none for terminal kinetics",
+    "limits": "would only enter a later human-level analysis under separate governance"
+   },
+   "retrieved_in_phase08": "public access and release statements from the study page (hash in the retrieval log); no data",
+   "verification_needed": [
+    "data dictionary for ADHD-related and medication variables",
+    "institutional eligibility"
+   ],
+   "draft_request": "DR03",
+   "approvals_needed": [
+    "owner approval",
+    "institutional sign-off and NIST-compliant environment or the later workflow"
+   ]
+  },
+  {
+   "id": "HD09",
+   "roadmap_order": 9,
+   "name": "OpenNeuro ds002424: working memory and reward in children with and without ADHD",
+   "kind": "task fMRI and standardized testing",
+   "identifiers": {
+    "doi": "10.18112/openneuro.ds002424.v1.2.0",
+    "url": "https://openneuro.org/datasets/ds002424",
+    "data_descriptor": "Lytle, Hammer and Booth 2020, Data in Brief 28:105801"
+   },
+   "evidence_level": "official page read",
+   "sources": [
+    "S10"
+   ],
+   "available_measurements": "task fMRI (eight task runs coded SLD, SLI, SSD, SSI, VLD, VLI, VSD, VSI), anatomical images (defaced) and standardized testing (BIDS 1.2.0); no neurochemical measurement",
+   "sample_population": "79 participants: 35 with a parent-reported previous ADHD diagnosis and 44 without; ages 8.6 to 12.0 years at session T1; 48 returned at T2 (ages 10.5 to 14.2); sex coded 1 (65) and 2 (14) (coding key not read)",
+   "adhd_diagnostic_criteria": "parent- or guardian-reported previous ADHD diagnosis at T1 (participants.json); no research diagnostic interview in the files read",
+   "brain_regions": "whole brain imaging",
+   "medication_history": "a field for prescribed ADHD medication at T1 (parent report) exists; values not tabulated here",
+   "access_requirements": "open download",
+   "licensing_and_redistribution": "CC0 (dataset_description.json); cite the dataset and the data descriptor",
+   "potential_confounders": [
+    "parent-reported diagnosis",
+    "small sample",
+    "sex imbalance",
+    "medication",
+    "imaging is not neurotransmitter concentration"
+   ],
+   "relevance_to_neurogenesis": "the owner roadmap listed identity, phenotype and licence as unverified; they are now verified. No terminal-kinetics relevance",
+   "can_independently_constrain": {
+    "parameter": "none",
+    "prediction": "none",
+    "limits": "behavioral and imaging data"
+   },
+   "retrieved_in_phase08": "dataset_description.json, README, participants.json, participants.tsv read; only aggregate counts kept",
+   "verification_needed": [
+    "sex coding key",
+    "medication field values if ever needed"
+   ],
+   "draft_request": null,
+   "approvals_needed": [
+    "none (open, CC0)"
+   ]
+  }
+ ],
+ "not_yet_investigated": [
+  "postmortem proteomics and methylome beyond the 2024 methylome companion",
+  "regional DAT PET and SPECT meta-analyses in medication-naive samples",
+  "quantitative MRI iron measures",
+  "other OpenNeuro ADHD accessions",
+  "accessible direct catecholamine measurements (cerebrospinal fluid or microdialysis in humans)"
+ ]
+}

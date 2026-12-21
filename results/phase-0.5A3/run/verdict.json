@@ -1,0 +1,118 @@
+{
+ "outcome": "rejected",
+ "registry_status": "Falsified hypothesis (tested variant: chronic DAT-capacity lesion)",
+ "notes": [
+  "C6 not met: the supply shortfall has another source; the traces must be inspected",
+  "C8b met: the late floor is compensation-sensitive"
+ ],
+ "surprises": [
+  "C2 (prior 0.85) is NOT MET: the DISCOVERIES.md inspection is triggered",
+  "C9a (prior 0.9) is NOT MET: the DISCOVERIES.md inspection is triggered"
+ ],
+ "n_eval_variants": 22,
+ "statuses": {
+  "C1": "MET",
+  "C2": "NOT MET",
+  "C3": "MET",
+  "C4": "MET",
+  "C5": "MET",
+  "C6": "NOT MET",
+  "C6n": "MET",
+  "C7": "MET",
+  "C8a": "MET",
+  "C8b": "MET",
+  "C9a": "NOT MET",
+  "C9b": "MET",
+  "C9c": "MET",
+  "C10": "MET",
+  "C11": "MET",
+  "C12a": "NOT MET",
+  "C12b": "MET",
+  "C12c": "MET",
+  "C12d": "MET",
+  "C13a": "MET",
+  "C13b": "NOT MET",
+  "C13c": "NOT MET"
+ },
+ "gates": {
+  "8": {
+   "passed": true,
+   "measured": 0
+  },
+  "1a": {
+   "passed": true,
+   "measured": 0.0
+  },
+  "1b": {
+   "passed": true,
+   "measured": 0.0
+  },
+  "2": {
+   "passed": true,
+   "measured": 0.0
+  },
+  "3": {
+   "passed": true,
+   "measured": {
+    "auto": 0.0,
+    "th_rel": 9.486238710909589e-05
+   }
+  },
+  "4": {
+   "passed": true,
+   "measured": 2.0401191846985967e-10
+  },
+  "1c": {
+   "passed": true,
+   "measured": 0.0
+  },
+  "1d": {
+   "passed": true,
+   "measured": {
+    "atlas_rest_store_rel": 2.3778756741421603e-12,
+    "matched_d0.75": {
+     "phi": 0.59835017793339,
+     "first_release_th": 0.8695089742164845,
+     "first_release_dat": 0.8695089742164797
+    },
+    "matched_d0.6": {
+     "phi": 0.41480300699265843,
+     "first_release_th": 0.7870566732930451,
+     "first_release_dat": 0.7870566732928742
+    },
+    "matched_d0.5": {
+     "phi": 0.31995891812537147,
+     "first_release_th": 0.7322645915096484,
+     "first_release_dat": 0.732264591509647
+    },
+    "c_star": {
+     "c": 1.4816957576947334,
+     "th_ratio": 0.9999999999998118
+    }
+   }
+  },
+  "5": {
+   "passed": true,
+   "measured": {
+    "full_precision": 5.861793517247804e-08,
+    "frozen_4dp": 0.00011862324497891041
+   }
+  },
+  "6": {
+   "passed": true,
+   "measured": 2.895907237054445e-07
+  },
+  "7": {
+   "passed": true,
+   "measured": {
+    "phi_star_d0.75": 4.884981308350689e-15,
+    "phi_star_d0.6": 1.708633234898116e-13,
+    "phi_star_d0.5": 1.4432899320127035e-15,
+    "c_star": 1.8818280267396403e-13,
+    "m_star_V0/d0.75": 3.4322545130047787e-16,
+    "m_star_V0/d0.5": 5.148381769507168e-16,
+    "m_star_V0/phi0.5": 1.7161272565023893e-16
+   }
+  }
+ }
+}

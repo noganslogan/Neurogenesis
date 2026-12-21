@@ -1,0 +1,39 @@
+sha256 of supplied page c1d2c1a51d350f62f87bd43f71a9093189df5d0191414b8723e6046860eff70c
+sha256 recorded         c1d2c1a51d350f62f87bd43f71a9093189df5d0191414b8723e6046860eff70c  -> MATCH
+PASS  W01  96900±8500
+PASS  W02  128000±9300
+PASS  W03  102000±8000
+PASS  W04  169000±11500
+PASS  W05  211000±17200
+PASS  W06  184000±12600
+PASS  W07  56±2
+PASS  W08  87±3
+PASS  W09  61±4
+PASS  W10  44±2
+PASS  W11  54±5
+PASS  W12  57±4
+FAIL  W13  45% with the sentence on vesicle number
+FAIL  W14  66% with the sentence on vesicle number
+PASS  Q01  phrases present
+FAIL  Q02  phrases missing ['asignificantdecreaseisobservediniron-deficientcells']
+FAIL  Q03  phrases missing ['aslightbutnotsignificantincreaseisfoundiniron-replete']
+PASS  Q04  phrases present
+FAIL  Q05  phrases missing ['remainsunaffectediniron-deficientaswellasiron-replete']
+PASS  Q07  phrases present
+FAIL  Q08  phrases missing ['asignificantdecreaseintheaveragenumberofexocyticeventsisobservediniron-deficientcellsatthe1ststimulation']
+FAIL  Q09  phrases missing ['significantlyelevatesthenumberofexocyticevents']
+FAIL  Q10  phrases missing ['allthreegroupsshowasimilarpatternofsignificantreductioninthenumberofexocyticevents']
+PASS  Q11  phrases present
+PASS  Q12  phrases present
+FAIL  Q13  phrases missing ['butdecreasediniron-deficientcellsfollowingrepetitivestimulation']
+PASS  Q14  phrases present
+PASS  Q15  phrases present
+PASS  P01  phrases present
+PASS  P02  phrases present
+PASS  P03  phrases present
+PASS  P04  phrases present
+PASS  P05  phrases present
+FAIL  P06  phrases missing ['dividingthenumberofexocyticreleasedmoleculesduringastimulationoverthetotalnumberofmoleculesstoredinsideindividualvesiclesbeforethestimulation']
+PASS  P07  phrases present
+PASS  legends reading n>18 cells: 5 (expected at least 5)
+26 of 36 checks passed

@@ -1,0 +1,12 @@
+{
+ "score_sha256": "d1ad03fa669b71204217d9e89f4cdab4a5a27b5d4722e5cc9505ece8a4d806dd",
+ "constants_sha256": "ff699b0b22b89249a686b72be12bb32f5740c36c9880f0b0b242bd35ab7aedb8",
+ "gates_failed": [],
+ "inputs": {
+  "systems.csv": "9c5332ab5f4f76b648626bdbef84dd73f12761ccb6cd9231e1406a3a371c775c",
+  "observables.csv": "a39a423ace6adf9ea495962ed6a5d67b13b429ea9e5e6f5f33e424602e1b4191",
+  "failures.csv": "84d203151a6a3762af7d8f32b68afefac07596e7ee0aedb7842f972c2c61eaad",
+  "gates.json": "1e5f1d0897d029a3b67ef069624c243cc107122147b3e10bb0c55f3509c1852f",
+  "run_manifest.json": "2961df0dc53cae31ead9e5f0161e8d8c951ebe2973bcba0c146674936c235604"
+ }
+}

@@ -1,0 +1,26 @@
+python 3.12.16 numpy 2.3.5 scipy 1.17.0 ['/workspace/scratch/70013007eaaf/repo/experiments/phase09/attribute.py', 'results/phase-0.9/attribute']
+pfc 102 failures 0
+component budget max 1.1601830607332886e-14
+reference base late D, half DAT ratio, half NET peak D ratio, half NET rest N ratio, half TH late D/N ratios 1.84242 0.89206 1.53927 1.85469 0.71525 0.99038
+dispose base late D, half DAT ratio, half NET peak D ratio, half NET rest N ratio, half TH late D/N ratios 1.86357 0.90079 1.56458 1.90451 0.70584 0.76981
+saturate base late D, half DAT ratio, half NET peak D ratio, half NET rest N ratio, half TH late D/N ratios 1.61943 0.77246 1.53894 1.85504 0.7609 1.06464
+no_core base late D, half DAT ratio, half NET peak D ratio, half NET rest N ratio, half TH late D/N ratios 1.86418 0.8987 1.54031 1.8548 0.70734 0.98849
+no_cross base late D, half DAT ratio, half NET peak D ratio, half NET rest N ratio, half TH late D/N ratios 5.53392 0.59489 0.99992 1.89781 0.85099 0.76971
+off base late D, half DAT ratio, half NET peak D ratio, half NET rest N ratio, half TH late D/N ratios 5.53008 0.5948 1.0 1.89763 0.85094 0.77055
+affinity base late D, half DAT ratio, half NET peak D ratio, half NET rest N ratio, half TH late D/N ratios 1.83693 0.95687 2.02502 1.88201 0.65873 0.99122
+density base late D, half DAT ratio, half NET peak D ratio, half NET rest N ratio, half TH late D/N ratios 1.84415 0.89544 1.55998 1.9073 0.71342 0.99911
+partition base late D, half DAT ratio, half NET peak D ratio, half NET rest N ratio, half TH late D/N ratios 2.63742 0.70626 1.37509 1.78156 0.70584 0.99032
+no_feedback base late D, half DAT ratio, half NET peak D ratio, half NET rest N ratio, half TH late D/N ratios 0.57026 0.87502 2.19754 1.95488 0.49614 0.94175
+paired H5,H6,H12 sign-specific counts [11 11 10]
+striatum 42 failures 0
+component budget max 6.594551293925832e-15
+reference base late D, half DAT ratio, half NET peak D ratio, half NET rest N ratio, half TH late D/N ratios 19.8627 0.8882 1.00113 0.7843 0.95053 0.91346
+dispose base late D, half DAT ratio, half NET peak D ratio, half NET rest N ratio, half TH late D/N ratios 19.85804 0.888 1.00114 1.09749 0.95043 0.55352
+saturate base late D, half DAT ratio, half NET peak D ratio, half NET rest N ratio, half TH late D/N ratios 19.87897 0.88904 1.00113 0.7846 0.95076 0.9064
+no_core base late D, half DAT ratio, half NET peak D ratio, half NET rest N ratio, half TH late D/N ratios 19.85929 0.8881 1.00113 0.78474 0.95046 0.91915
+no_cross base late D, half DAT ratio, half NET peak D ratio, half NET rest N ratio, half TH late D/N ratios 19.904 0.89006 1.0 1.09767 0.95145 0.5535
+off base late D, half DAT ratio, half NET peak D ratio, half NET rest N ratio, half TH late D/N ratios 19.90381 0.89006 1.0 1.09776 0.95145 0.55441
+affinity base late D, half DAT ratio, half NET peak D ratio, half NET rest N ratio, half TH late D/N ratios 19.78387 0.88482 1.00316 0.82454 0.94877 0.99485
+density base late D, half DAT ratio, half NET peak D ratio, half NET rest N ratio, half TH late D/N ratios 19.87865 0.88878 1.00094 1.11548 0.95055 0.68775
+partition base late D, half DAT ratio, half NET peak D ratio, half NET rest N ratio, half TH late D/N ratios 7.94625 0.57424 1.26865 1.99986 0.7549 1.00212
+no_feedback base late D, half DAT ratio, half NET peak D ratio, half NET rest N ratio, half TH late D/N ratios 17.61681 0.96038 1.00254 0.82393 0.68097 0.6918

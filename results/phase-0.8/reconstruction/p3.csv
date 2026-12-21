@@ -1,0 +1,5 @@
+single_change,max_abs_log2_model_over_observed,reactant_with_max_deviation,claim_holds_for_this_change,model_ratio_TYRc,model_ratio_DOPAc,model_ratio_DAc,model_ratio_DOPACc,model_ratio_DAv,model_ratio_NEv,model_ratio_NEc,model_ratio_DHPGc,model_ratio_NEe
+VMAT_DA,5.468,NEv,True,1,1,1.2933,1.2933,0.9622,0.9622,0.9622,0.9622,0.9622
+LAAAD,4.256,NEv,True,1,5.0199,0.41528,0.41528,0.41528,0.41528,0.41528,0.41528,0.41528
+U1,5.482,DAv,True,1,1,1,1,1,0.42612,0.36956,0.36956,4.4503
+TH,3.865,NEv,True,1.022,0.31683,0.31683,0.31683,0.31683,0.31683,0.31683,0.31683,0.31683

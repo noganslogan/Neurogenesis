@@ -1,0 +1,5 @@
+id,status,rule,value
+PA2,MET,R_50 >= 1.00 for TH phi 0.75 and 0.5,R50(phi0.75)=1.0719; R50(phi0.5)=1.1806
+PA3,MET,mean n=5..15: MAT_in ratio (d1.5/WT) <= 1.15 and dat_cycle ratio >= 1.4,MAT_in ratio=1.0221; dat_cycle ratio=1.4968
+PB1,MET,competitive dP rises with b; capacity dP > competitive dP at each b,cap0.25=0.2146; cap0.5=0.4264; cap0.75=0.6320; com0.25=0.0056; com0.5=0.0162; com0.75=0.0450
+PC1,MET,abs(ln A_r) <= 0.05 for F1 and F3 at d = 0.75,ln A_r(F1)=+0.0001; ln A_r(F3)=+0.0000

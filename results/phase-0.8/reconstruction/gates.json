@@ -1,0 +1,28 @@
+{
+ "control": {
+  "G1_ring_balance": {
+   "LSODA": 2.4528007992084335e-15,
+   "Radau": 3.584862706522706e-15
+  },
+  "G2_equilibrium_residual_nmol_per_min": 5.329070518200751e-15,
+  "G3_minimum_amount_nmol": 9.813066467294993e-32,
+  "G4_solver_agreement_max_relative": 2.886579864025407e-15,
+  "G6_linear_solve_vs_long_integration_max_relative": 2.7755575615628914e-15,
+  "G7_sensitivity_max_relative_discrepancy": 7.814380074994633e-09,
+  "G7_pass_rule_all_within_1_percent": true,
+  "G8_max_real_part_of_eigenvalues": -0.0011911364891113822
+ },
+ "lewy": {
+  "G1_ring_balance": {
+   "LSODA": 1.3905802588380128e-15,
+   "Radau": 2.9798148403468457e-15
+  },
+  "G2_equilibrium_residual_nmol_per_min": 5.551115123125783e-17,
+  "G3_minimum_amount_nmol": 1.4442991651227077e-34,
+  "G4_solver_agreement_max_relative": 6.661338147750939e-16,
+  "G6_linear_solve_vs_long_integration_max_relative": 6.661338147750939e-16,
+  "G7_sensitivity_max_relative_discrepancy": 9.234215423788566e-09,
+  "G7_pass_rule_all_within_1_percent": true,
+  "G8_max_real_part_of_eigenvalues": -0.00073
+ }
+}

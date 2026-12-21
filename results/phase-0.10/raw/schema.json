@@ -1,0 +1,72 @@
+{
+  "states": [
+    "tyr_n",
+    "bh4_n",
+    "ldopa_n",
+    "da_n",
+    "vda_n",
+    "ne_n",
+    "vne_n",
+    "product_n",
+    "ene",
+    "sense_n",
+    "act_n",
+    "eda",
+    "bh2_d",
+    "bh4_d",
+    "tyr_d",
+    "ldopa_d",
+    "da_d",
+    "vda_d",
+    "product_d",
+    "pool_d",
+    "sense_d",
+    "act_d"
+  ],
+  "flux": [
+    "th_n",
+    "aadc_n",
+    "load_da",
+    "load_ne",
+    "dbh",
+    "leak_da",
+    "leak_ne",
+    "rel_cross",
+    "rel_ne",
+    "net_da",
+    "net_ne",
+    "loss_n",
+    "escape_n",
+    "th_d",
+    "aadc_d",
+    "load_d",
+    "leak_d",
+    "rel_d",
+    "dat_da",
+    "dat_ne",
+    "loss_d",
+    "cat_d",
+    "escape_d"
+  ],
+  "protocol": [
+    [
+      30,
+      25,
+      25,
+      30
+    ],
+    [
+      870,
+      25,
+      25,
+      29
+    ],
+    [
+      1800,
+      1,
+      1,
+      60
+    ]
+  ],
+  "columns": "seconds, 2 drives, 22 states, 23 rates, 23 integrals, balance. Units as in experiments/phase09/README.md"
+}

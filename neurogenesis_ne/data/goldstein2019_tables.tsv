@@ -1,0 +1,120 @@
+table	item	group	value	unit	low	high	sem	n	locator
+T7	TYR_Uptake	control	56	nmol/min					Table 7 row 1
+T7	TYR_Uptake	lewy	14	nmol/min					Table 7 row 1
+T7	TYR_Loss	control	0.0062	1/min					Table 7 row 2
+T7	TYR_Loss	lewy	0.0063	1/min					Table 7 row 2
+T7	TH	control	0.00020	1/min					Table 7 row 3
+T7	TH	lewy	0.000062	1/min					Table 7 row 3
+T7	LAAAD	control	0.011	1/min					Table 7 row 4
+T7	LAAAD	lewy	0.00091	1/min					Table 7 row 4
+T7	DOPA_Loss	control	0.0016	1/min					Table 7 row 5
+T7	DOPA_Loss	lewy	0.00031	1/min					Table 7 row 5
+T7	MAO_DA	control	0.30	1/min					Table 7 row 6
+T7	MAO_DA	lewy	1.10	1/min					Table 7 row 6
+T7	VMAT_DA	control	3.75	1/min					Table 7 row 7
+T7	VMAT_DA	lewy	2.79	1/min					Table 7 row 7
+T7	DBH	control	0.018	1/min					Table 7 row 8
+T7	DBH	lewy	0.058	1/min					Table 7 row 8
+T7	Leak_DA	control	0.011	1/min					Table 7 row 9
+T7	Leak_DA	lewy	0.024	1/min					Table 7 row 9
+T7	NE_Release	control	0.0023	1/min					Table 7 row 10
+T7	NE_Release	lewy	0.0032	1/min					Table 7 row 10
+T7	Leak_NE	control	0.011	1/min					Table 7 row 11
+T7	Leak_NE	lewy	0.023	1/min					Table 7 row 11
+T7	VMAT_NE	control	6.72	1/min					Table 7 row 12
+T7	VMAT_NE	lewy	1.85	1/min					Table 7 row 12
+T7	MAO_NE	control	0.56	1/min					Table 7 row 13
+T7	MAO_NE	lewy	0.20	1/min					Table 7 row 13
+T7	U1	control	17.1	1/min					Table 7 row 14
+T7	U1	lewy	0.29	1/min					Table 7 row 14
+T7	DOPAC_Loss	control	0.0072	1/min					Table 7 row 15
+T7	DOPAC_Loss	lewy	0.00073	1/min					Table 7 row 15
+T7	DHPG_Loss	control	0.020	1/min					Table 7 row 16
+T7	DHPG_Loss	lewy	0.0043	1/min					Table 7 row 16
+T7	NE_Loss	control	1.49	1/min					Table 7 row 17
+T7	NE_Loss	lewy	0.28	1/min					Table 7 row 17
+T3	TYRc	control	8747	nmol					Table 3 row 1
+T3	DOPAc	control	142	nmol	105	200			Table 3 row 2
+T3	DAc	control	0.6	nmol					Table 3 row 3
+T3	DOPACc	control	25	nmol	10	75			Table 3 row 4
+T3	DAv	control	76	nmol	30	110			Table 3 row 5
+T3	NEv	control	1150	nmol	885	1771			Table 3 row 6
+T3	NEe	control	0.14	nmol					Table 3 row 7
+T3	NEc	control	2.1	nmol					Table 3 row 8
+T3	DHPGc	control	60	nmol	47	165			Table 3 row 9
+T5	TYRc	lewy	2239	nmol					Table 5 row 1
+T5	DOPAc	lewy	114	nmol	61	182			Table 5 row 2
+T5	DAc	lewy	0.05	nmol					Table 5 row 3
+T5	DOPACc	lewy	5.5	nmol	4.3	11.0			Table 5 row 4
+T5	DAv	lewy	1.7	nmol	1.3	2.6			Table 5 row 5
+T5	NEv	lewy	25	nmol	12	65			Table 5 row 6
+T5	NEe	lewy	0.14	nmol					Table 5 row 7
+T5	NEc	lewy	0.3	nmol					Table 5 row 8
+T5	DHPGc	lewy	14	nmol	4	40			Table 5 row 9
+T4	TYR_Uptake	control	56	nmol/min	34	89			Table 4 row 1 (printed as TYR_Uptake)
+T4	TYR_Loss	control	54	nmol/min	33	87			Table 4 row 2 (printed as TYR_Loss)
+T4	TH	control	1.8	nmol/min	1.1	2.8			Table 4 row 3 (printed as TH)
+T4	LAAAD	control	1.5	nmol/min	1.2	1.8			Table 4 row 4 (printed as LAAAD)
+T4	DOPA_Loss	control	0.22	nmol/min	0.15	0.33			Table 4 row 5 (printed as DOPAc_Loss)
+T4	VMAT_DA	control	2.2	nmol/min	1.8	2.7			Table 4 row 6 (printed as VMAT_DA)
+T4	Leak_DA	control	0.87	nmol/min	0.66	1.08			Table 4 row 7 (printed as Leak_DA)
+T4	DBH	control	1.4	nmol/min	1.4	3.6			Table 4 row 8 (printed as DBH)
+T4	MAO_DA	control	0.18	nmol/min	0.11	0.29			Table 4 row 9 (printed as MAO_DA)
+T4	DOPAC_Loss	control	0.18	nmol/min	0.11	0.29			Table 4 row 10 (printed as DOPACc_Loss)
+T4	VMAT_NE	control	14	nmol/min	11	22			Table 4 row 11 (printed as VMAT_NE)
+T4	Leak_NE	control	13	nmol/min	10	20			Table 4 row 12 (printed as Leak_NE)
+T4	NE_Release	control	2.6	nmol/min	1.4	3.7			Table 4 row 13 (printed as NE_Release)
+T4	U1	control	2.4	nmol/min	1.3	3.5			Table 4 row 14 (printed as U1)
+T4	MAO_NE	control	1.2	nmol/min	0.8	1.8			Table 4 row 15 (printed as MAO_NE)
+T4	DHPG_Loss	control	1.2	nmol/min	0.8	1.8			Table 4 row 16 (printed as DHPGc_Loss)
+T4	NE_Loss	control	0.21	nmol/min	0.11	0.29			Table 4 row 17 (printed as NEe_Loss)
+T6	TYR_Uptake	lewy	14.2	nmol/min	0	43			Table 6 row 1 (names as in Table 4)
+T6	TYR_Loss	lewy	14.1	nmol/min	0	43			Table 6 row 2 (names as in Table 4)
+T6	TH	lewy	0.14	nmol/min	0	0.42			Table 6 row 3 (names as in Table 4)
+T6	LAAAD	lewy	0.10	nmol/min	0	0.31			Table 6 row 4 (names as in Table 4)
+T6	DOPA_Loss	lewy	0.035	nmol/min	0.014	0.040			Table 6 row 5 (names as in Table 4)
+T6	VMAT_DA	lewy	0.14	nmol/min	0	0.42			Table 6 row 6 (names as in Table 4)
+T6	Leak_DA	lewy	0.04	nmol/min	0	0.12			Table 6 row 7 (names as in Table 4)
+T6	DBH	lewy	0.10	nmol/min	0.05	0.26			Table 6 row 8 (names as in Table 4)
+T6	MAO_DA	lewy	0.004	nmol/min	0	0.012			Table 6 row 9 (names as in Table 4)
+T6	DOPAC_Loss	lewy	0.004	nmol/min	0	0.012			Table 6 row 10 (names as in Table 4)
+T6	VMAT_NE	lewy	0.56	nmol/min	0.27	1.47			Table 6 row 11 (names as in Table 4)
+T6	Leak_NE	lewy	0.57	nmol/min	0.28	1.51			Table 6 row 12 (names as in Table 4)
+T6	NE_Release	lewy	0.08	nmol/min	0.03	0.11			Table 6 row 13 (names as in Table 4)
+T6	U1	lewy	0.04	nmol/min	0.02	0.06			Table 6 row 14 (names as in Table 4)
+T6	MAO_NE	lewy	0.06	nmol/min	0.01	0.10			Table 6 row 15 (names as in Table 4)
+T6	DHPG_Loss	lewy	0.06	nmol/min	0.01	0.10			Table 6 row 16 (names as in Table 4)
+T6	NE_Loss	lewy	0.04	nmol/min	0.01	0.05			Table 6 row 17 (names as in Table 4)
+T2	NE	control	2.11	pmol/mg wet weight			0.24	26	Table 2
+T2	NE	lewy	0.045	pmol/mg wet weight			0.013	28	Table 2
+T2	DA	control	0.140	pmol/mg wet weight			0.034	26	Table 2
+T2	DA	lewy	0.0031	pmol/mg wet weight			0.0006	22	Table 2
+T2	DHPG	control	0.111	pmol/mg wet weight			0.035	26	Table 2
+T2	DHPG	lewy	0.025	pmol/mg wet weight			0.017	21	Table 2
+T2	DOPAC	control	0.046	pmol/mg wet weight			0.010	25	Table 2
+T2	DOPAC	lewy	0.010	pmol/mg wet weight			0.003	26	Table 2
+T2	DOPA	control	0.26	pmol/mg wet weight			0.06	26	Table 2
+T2	DOPA	lewy	0.21	pmol/mg wet weight			0.03	28	Table 2
+T1	DHPG	control	733	pmol/min			51	45	Table 1 (spillover)
+T1	DHPG	lewy	38	pmol/min			25	13	Table 1 (spillover)
+T1	NE	control	99	pmol/min			9	45	Table 1 (spillover)
+T1	NE	lewy	19	pmol/min			4	13	Table 1 (spillover)
+T1	DOPA	control	219	pmol/min			28	45	Table 1 (spillover)
+T1	DOPA	lewy	35	pmol/min			7	11	Table 1 (spillover)
+T1	DOPAC	control	180	pmol/min			34	38	Table 1 (spillover)
+T1	DOPAC	lewy	4	pmol/min			15	11	Table 1 (spillover)
+A2	coronary_sinus_plasma_flow	both	95	mL/min					Appendix 2
+A2	plasma_tyrosine	both	65	nmol/mL					Appendix 2
+A2	tyrosine_delivery_to_myocardium	both	6175	nmol/min					Appendix 2
+A2	nerve_fraction_of_myocardium	both	0.01	1					Appendix 2
+A2	cytoplasm_fraction_of_nerve	both	0.90	1					Appendix 2
+A2	TYR_uptake_control	control	55.6	nmol/min					Appendix 2
+A2	TYR_uptake_lewy_factor	lewy	0.256	1					Appendix 2
+A2	leak_percent_control	control	1.14	percent per min					Appendix 2
+A2	leak_percent_lewy	lewy	2.33	percent per min					Appendix 2
+A2	myocardial_mass	both	545	g					Appendix 2
+A2	myocardial_density	both	1.0	g/mL					Appendix 2
+A2	DOPACc_over_DAc	both	41.6	1					Appendix 2
+A2	DHPGc_over_NEc	both	33.8	1					Appendix 2
+A2	MAO_NE_factor_on_DHPG_spillover	both	1.5789	1					Appendix 2
+A2	NE_Loss_factor_on_NE_spillover	both	2.135	1					Appendix 2

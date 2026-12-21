@@ -1,0 +1,18 @@
+{
+ "score_sha256": "ec6741214a0a0394d7ded1a4ae7d872b5ca91c6215fd316391b7e88895a99811",
+ "constants_sha256": "bae8d232ec9f77bf3755d49282ac7eb40dbe8edcd8b20e49f513c7233c02a6de",
+ "gates_failed": [],
+ "gates_failed_at_frozen_tolerance": [
+  "2b",
+  "3b"
+ ],
+ "inputs": {
+  "systems.csv": "838ad5b22957be43a0980b4d5abd324083d678c38637052e6c67fd9f4e903375",
+  "schedules.csv": "baf20da552a169439f2f8dc9ee48e48a7e81a4f686e2cf83e119d3c156989500",
+  "calibrations.csv": "357ae4aa6f65f3a113f76616e01b796fefb8b28482c704e1fd4787fa3049e56a",
+  "failures.csv": "e8887b6d26853f30d796dd9c161f44d09b33afafa54ddc8a81221e5a834c5707",
+  "scenario_schedules.csv": "f0b314be5bb161cb583689fb083620d55688f92d85fa7a39506964fa2393e73a",
+  "gates.json": "23a35dfabc905ea582b779d9cdd2b177822ad36844517c3b4c1a704a3284f51f",
+  "run_manifest.json": "36f5e35cb8260ecb49c5b6df4eb71ab1b0e55013400decdd9a45a2658437f7af"
+ }
+}

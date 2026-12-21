@@ -1,0 +1,8 @@
+test_conversion (test_phase09.CentralTests.test_conversion) ... ok
+test_ne (test_phase09.CentralTests.test_ne) ... ok
+test_occupancy (test_phase09.CentralTests.test_occupancy) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 0.522s
+
+OK

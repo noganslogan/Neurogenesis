@@ -1,0 +1,136 @@
+[
+ {
+  "gate": "8",
+  "name": "scorer tests on synthetic arrays passed",
+  "passed": true,
+  "measured": 0,
+  "tolerance": 0,
+  "detail": "{\"score_sha256\": \"f57b9cbf94e92c3124576407db59a9a17d3a0534c0f29bf7e7ad704cfaf7c6ee\", \"tests_sha256\": \"e4575cdece0fcef04dcb05c4220bb5ea2a98d29a3f3de81c7dc8f32a1a15c3b4\", \"log\": \"results/phase-0.5A3/run/gate8_scorer_tests.log\"}"
+ },
+ {
+  "gate": "1a",
+  "name": "V0 WT equals the reference equilibrium (max abs, uM)",
+  "passed": true,
+  "measured": 0.0,
+  "tolerance": 1e-06,
+  "detail": ""
+ },
+ {
+  "gate": "1b",
+  "name": "A3 train loop equals Stage A train() over 50 pulses (max rel)",
+  "passed": true,
+  "measured": 0.0,
+  "tolerance": 1e-12,
+  "detail": "{'V0/d1': 0.0, 'V0/d0.75': 0.0, 'V0/phi0.5': 0.0}"
+ },
+ {
+  "gate": "2",
+  "name": "feedback arms by parameters equal Feedback switches (max abs derivative)",
+  "passed": true,
+  "measured": 0.0,
+  "tolerance": 1e-09,
+  "detail": "{'F1/equilibrium': 0.0, 'F1/perturbed': 0.0, 'F2/equilibrium': 0.0, 'F2/perturbed': 0.0, 'F3/equilibrium': 0.0, 'F3/perturbed': 0.0}"
+ },
+ {
+  "gate": "3",
+  "name": "autoreceptor variants keep auto(auto_ref) = 1 and resting TH flux",
+  "passed": true,
+  "measured": {
+   "auto": 0.0,
+   "th_rel": 9.486238710909589e-05
+  },
+  "tolerance": {
+   "auto": 1e-12,
+   "th_rel": 0.002
+  },
+  "detail": "{'auto_amp_3': {'auto_error': 0.0, 'th_rel': 9.146117898928274e-06}, 'auto_amp_1.5': {'auto_error': 0.0, 'th_rel': 4.0454647611376515e-05}, 'auto_power_2': {'auto_error': 0.0, 'th_rel': 9.416786234950347e-05}, 'auto_power_8': {'auto_error': 0.0, 'th_rel': 9.486238710909589e-05}, 'auto_floor_0.25': {'auto_error': 0.0, 'th_rel': 4.794464270108101e-05}, 'auto_floor_0.75': {'auto_error': 0.0, 'th_rel': 8.648191500415514e-05}}"
+ },
+ {
+  "gate": "4",
+  "name": "first ten pulses of the archived low-turnover b = 0.5 trains (max abs, uM-eq)",
+  "passed": true,
+  "measured": 2.0401191846985967e-10,
+  "tolerance": 1e-05,
+  "detail": "{'capacity': 1.8737988938255512e-10, 'competitive': 2.0401191846985967e-10}"
+ },
+ {
+  "gate": "1c",
+  "name": "A3 V0 gross equals archived Stage A gross at every pulse (max rel)",
+  "passed": true,
+  "measured": 0.0,
+  "tolerance": 1e-06,
+  "detail": "{'V0/d1': 0.0, 'V0/d0.75': 0.0, 'V0/phi0.5': 0.0, 'V0/phi0.75': 0.0, 'V0/phi0.25': 0.0}"
+ },
+ {
+  "gate": "1d",
+  "name": "integrated systems are the intended ones",
+  "passed": true,
+  "measured": {
+   "atlas_rest_store_rel": 2.3778756741421603e-12,
+   "matched_d0.75": {
+    "phi": 0.59835017793339,
+    "first_release_th": 0.8695089742164845,
+    "first_release_dat": 0.8695089742164797
+   },
+   "matched_d0.6": {
+    "phi": 0.41480300699265843,
+    "first_release_th": 0.7870566732930451,
+    "first_release_dat": 0.7870566732928742
+   },
+   "matched_d0.5": {
+    "phi": 0.31995891812537147,
+    "first_release_th": 0.7322645915096484,
+    "first_release_dat": 0.732264591509647
+   },
+   "c_star": {
+    "c": 1.4816957576947334,
+    "th_ratio": 0.9999999999998118
+   }
+  },
+  "tolerance": {
+   "atlas_rest_store": 1e-08,
+   "first_release": 0.0005,
+   "th_rest": 1e-06
+  },
+  "detail": ""
+ },
+ {
+  "gate": "5",
+  "name": "atlas cross-code agreement of pulse-1000 gross ratios (max rel)",
+  "passed": true,
+  "measured": {
+   "full_precision": 5.861793517247804e-08,
+   "frozen_4dp": 0.00011862324497891041
+  },
+  "tolerance": 0.0001,
+  "detail": "{0.25: {'got': 0.14758249120904113, 'atlas': 0.14758249295882414, 'rel_full': 1.1856304715784916e-08, 'frozen_4dp': 0.1476, 'rel_4dp': 0.00011862324497891041}, 0.5: {'got': 0.3463597038101426, 'atlas': 0.34635970173792213, 'rel_full': 5.982856654540569e-09, 'frozen_4dp': 0.3464, 'rel_4dp': 0.00011632849265996725}, 0.75: {'got': 0.6335349235066621, 'atlas': 0.6335349267211541, 'rel_full': 5.073898634577745e-09, 'frozen_4dp': 0.6335, 'rel_4dp': 5.512787160566468e-05}, 1.25: {'got': 1.3607841584992941, 'atlas': 1.36078409073084, 'rel_full': 4.980103351925891e-08, 'frozen_4dp': 1.3608, 'rel_4dp': 1.1641314451749096e-05}, 1.5: {'got': 1.682688637889542, 'atlas': 1.6826885392538145, 'rel_full': 5.861793517247804e-08, 'frozen_4dp': 1.6827, 'rel_4dp': 6.752309061663908e-06}}"
+ },
+ {
+  "gate": "6",
+  "name": "Radau replays equal LSODA gross at sampled pulses (max rel)",
+  "passed": true,
+  "measured": 2.895907237054445e-07,
+  "tolerance": 1e-05,
+  "detail": "{'V0/d1': 2.895907237054445e-07, 'V0/d0.75': 6.563942681887555e-08}"
+ },
+ {
+  "gate": "7",
+  "name": "root finds meet their tolerances",
+  "passed": true,
+  "measured": {
+   "phi_star_d0.75": 4.884981308350689e-15,
+   "phi_star_d0.6": 1.708633234898116e-13,
+   "phi_star_d0.5": 1.4432899320127035e-15,
+   "c_star": 1.8818280267396403e-13,
+   "m_star_V0/d0.75": 3.4322545130047787e-16,
+   "m_star_V0/d0.5": 5.148381769507168e-16,
+   "m_star_V0/phi0.5": 1.7161272565023893e-16
+  },
+  "tolerance": {
+   "first_release": 0.0005,
+   "th_rest": 1e-06,
+   "peak": 1e-06
+  },
+  "detail": ""
+ }
+]

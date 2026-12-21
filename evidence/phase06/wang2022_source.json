@@ -1,0 +1,75 @@
+{
+ "source_id": "wang2022_angew",
+ "citation": {
+  "authors": "Wang Y; Gu C; Ewing AG",
+  "title": "Single-Vesicle Electrochemistry Following Repetitive Stimulation Reveals a Mechanism for Plasticity Changes with Iron Deficiency",
+  "journal": "Angewandte Chemie International Edition",
+  "year": 2022,
+  "volume": 61,
+  "issue": 20,
+  "article_number": "e202200716",
+  "doi": "10.1002/anie.202200716",
+  "pmcid": "PMC9315038",
+  "pmid": "35267233",
+  "received": "2022-01-14"
+ },
+ "license": {
+  "statement_in_source": "open access article under the terms of the Creative Commons Attribution-NonCommercial-NoDerivs 4.0 License (CC BY-NC-ND 4.0): use and distribution in any medium, provided the original work is properly cited, the use is non-commercial and no modifications or adaptations are made",
+  "consequence_for_this_repository": "This directory holds numerical facts and a few short descriptive notes extracted with locators. It does not reproduce article text, figures or tables. The downloaded HTML and any text converted from it stay outside the repository; the SHA-256 of the downloaded copy is recorded below so that the extraction can be checked against any copy of the page."
+ },
+ "retrieval": {
+  "date": "2026-12-10",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9315038/",
+  "method": "curl through the session proxy; HTML converted to text by a scratch script kept outside the repository",
+  "sha256_of_downloaded_html": "c1d2c1a51d350f62f87bd43f71a9093189df5d0191414b8723e6046860eff70c",
+  "bytes": 201934,
+  "verification_command": "python -I tools/verify_wang2022.py PATH_TO_DOWNLOADED_HTML (checks every printed value of wang2022_measurements.tsv against the text of that page)"
+ },
+ "read_status": {
+  "read_in_full": [
+   "abstract",
+   "introduction",
+   "results and discussion text",
+   "legends of Figures 1 to 6",
+   "conclusion",
+   "data availability statement (data available from the corresponding author on request)",
+   "reference list (75 entries) with DOI and PMC links"
+  ],
+  "not_read": [
+   "figure images (bar values of Figures 1 to 5 where not printed in the text, in particular the 4th-stimulation release per event, the content after 3 stimulations and the event counts)",
+   "Supporting Information PDF (Figures S1 to S4, Tables S1 to S9, any methods detail): the PMC link returns a 'Preparing to download' proof-of-work page for automated clients and was not bypassed",
+   "the full text of every cited reference, including Gu, Larsson and Ewing 2019 (PNAS 116:21409), which defines the repetitive-stimulation paradigm",
+   "any experimental section beyond what the main text states (the main text has no separate experimental section)"
+  ],
+  "access_notes": "A batch download of cited references from the same host and a helper-agent read of one of them were denied by the session's permission classifier; neither was retried or worked around. The corresponding facts below come from web-search summaries only and are marked as such."
+ },
+ "protocol_facts_verified_in_text": {
+  "cell_model": "PC12 cells",
+  "iron_deficiency": "100 uM deferoxamine mesylate (DFOM) for 24 h",
+  "iron_repletion": "100 uM DFOM for 24 h followed by 100 uM ferric ammonium citrate (FAC) for 24 h",
+  "stimulation": "5 s of 100 mM K+ solution",
+  "schedule": "every 2 min, four stimulations in total",
+  "single_cell_amperometry": "carbon fiber disk electrode above a single cell, +700 mV versus Ag/AgCl, one spike per exocytotic event",
+  "ivieC": "flame-etched carbon fiber nanotip electrode inserted into the cell, vesicles adsorb and rupture on the tip, charge converted to molecules by Faraday's law",
+  "group_size": "n>18 cells per comparison, per every figure legend",
+  "tests": "Wilcoxon matched-pairs signed rank within group (SCA); Mann-Whitney rank-sum between groups and for all IVIEC comparisons",
+  "plus_minus": "the text and legends read do not say whether the plus/minus values are SD or SEM; this record treats them as unknown and flags every derived uncertainty that assumes SEM"
+ },
+ "authors_proposed_explanations": [
+  "less stable fusion pore after repetitive stimulation in iron deficiency (shorter t_half, faster fall time), linked in the discussion to protein kinase C, actin density and cofilin",
+  "activity-induced exhaustion of the pool of releasable vesicles, seen in all three groups",
+  "increased tyrosine hydroxylase (TH and phosphorylated TH, from cited rat and PC12 work) raising synthesis and vesicular loading; decreased D2 receptor level raising TH activity",
+  "fewer intracellular vesicles in iron-deficient cells (rough IVIEC event-count estimate)"
+ ],
+ "authors_stated_limitations": [
+  "single-cell plasticity may be only part of network-level interactions",
+  "amperometry detects only electroactive species and has no chemical selectivity (dopamine and norepinephrine are not separated)",
+  "vesicle-number estimate from IVIEC event counts is rough because electrode shape and insertion depth vary"
+ ],
+ "authors_statements_on_persistence": [
+  "iron repletion did not return the fraction of release after repetitive stimulation to control, so the authors describe a persistent dysregulation of exocytosis within the 24 h repletion window",
+  "the authors cite rat work in which D2 receptor and dopamine transporter changes are reversed on repletion while TH and phosphorylated TH changes persisted after 35 days of iron-sufficient diet in post-weaning rats (refs 13a, 13b, 20)",
+  "the observation window is 24 h of repletion in a cell line; the paper does not test lifelong permanence or any critical window"
+ ],
+ "analyst_exposure_before_protocol_freeze": "The analyst read all printed values above and the statements listed. The unread items above were not examined. No model output had been compared with any of these values when this record was written."
+}

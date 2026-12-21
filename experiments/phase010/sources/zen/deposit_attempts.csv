@@ -1,0 +1,4 @@
+record,url,status,sha256
+10630239,https://zenodo.org/api/records/10630239,403,
+20255735,https://zenodo.org/api/records/20255735,403,
+dryad.sf7m0cgcn,https://datadryad.org/api/v2/datasets/doi:10.5061%2Fdryad.sf7m0cgcn/download,403,

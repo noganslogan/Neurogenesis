@@ -1,0 +1,594 @@
+gate        8 PASS  scorer tests on synthetic arrays passed: 0
+gate       1a PASS  control equilibrium of bath x1 equals the reference on all nine states (max abs, uM): 0.0
+gate       2a PASS  reduction identity: wrapper at q = 0, eps = 0 equals the reference arm (max rel): 1.9262749982833951e-10
+gate       2b PASS (frozen tolerance: FAIL)  first window equals Stage A advance on the control (max rel, V_end and evoked gross): 1.370946465878717e-09
+gate       3a PASS  S1: frozen-refill store equals exp(-integral of fire), reference and extension (max rel): 3.7040335018694154e-10
+gate       3b PASS (frozen tolerance: FAIL)  S4: equal (hazard x fraction) products give equal right-hand sides and trajectories: {'trajectory': 8.638891566688606e-11, 'rhs': 2.4837150351503926e-16}
+207 arm entries in 3 bath variants; 26 unreachable by construction or bound
+362 cells on 4 workers
+datx0.75               B1    P120     2.5s failures 0
+datx0.75               B1    P125     2.6s failures 0
+datx0.6                B1    P120     2.4s failures 0
+datx0.6                B1    P125     2.4s failures 0
+datx0.5                B1    P120     2.4s failures 0
+datx0.5                B1    P125     2.5s failures 0
+datx0.4                B1    P120     2.3s failures 0
+datx0.4                B1    P125     2.2s failures 0
+datx0.25               B1    P120     2.9s failures 0
+datx0.25               B1    P125     2.5s failures 0
+datx1.25               B1    P120     2.5s failures 0
+datx1.25               B1    P125     2.6s failures 0
+datx1.5                B1    P120     2.9s failures 0
+datx1.5                B1    P125     2.9s failures 0
+thx0.25                B1    P120     2.8s failures 0
+thx0.25                B1    P125     2.9s failures 0
+thx0.5                 B1    P120     2.6s failures 0
+thx0.5                 B1    P125     2.9s failures 0
+thx0.75                B1    P120     2.3s failures 0
+thx0.75                B1    P125     2.3s failures 0
+thx1.25                B1    P120     2.3s failures 0
+thx1.25                B1    P125     2.6s failures 0
+thx1.5                 B1    P120     2.3s failures 0
+thx1.5                 B1    P125     3.1s failures 0
+thx2                   B1    P120     2.6s failures 0
+thx2                   B1    P125     2.4s failures 0
+autox1.5               B1    P120     2.3s failures 0
+autox1.5               B1    P125     2.6s failures 0
+autox2                 B1    P120     2.2s failures 0
+autox2                 B1    P125     2.4s failures 0
+autox4                 B1    P120     2.6s failures 0
+autox4                 B1    P125     2.2s failures 0
+autox8                 B1    P120     3.1s failures 0
+autox8                 B1    P125     2.1s failures 0
+vmatx0.5               B1    P120     2.5s failures 0
+vmatx0.5               B1    P125     3.0s failures 0
+vmatx0.75              B1    P120     2.5s failures 0
+vmatx0.75              B1    P125     3.1s failures 0
+vmatx1.5               B1    P120     2.9s failures 0
+vmatx1.5               B1    P125     3.5s failures 0
+vmatx2                 B1    P120     2.6s failures 0
+vmatx2                 B1    P125     2.7s failures 0
+kmx0.5                 B1    P120     2.4s failures 0
+kmx0.5                 B1    P125     3.7s failures 0
+kmx2                   B1    P120     2.1s failures 0
+kmx2                   B1    P125     2.6s failures 0
+kmx4                   B1    P120     2.4s failures 0
+kmx4                   B1    P125     2.8s failures 0
+leakx0.5               B1    P120     2.9s failures 0
+leakx0.5               B1    P125     3.0s failures 0
+leakx2                 B1    P120     2.3s failures 0
+leakx2                 B1    P125     2.3s failures 0
+leakx4                 B1    P120     1.9s failures 0
+leakx4                 B1    P125     2.3s failures 0
+th@P                   B1    P120     1.9s failures 0
+th@P                   B1    P125     2.3s failures 0
+auto@P                 B1    P120     2.2s failures 0
+auto@P                 B1    P125     2.2s failures 0
+vmat@P                 B1    P120     2.5s failures 0
+vmat@P                 B1    P125     2.7s failures 0
+km@P                   B1    P120     2.4s failures 0
+km@P                   B1    P125     2.8s failures 0
+leak@P                 B1    P120     2.8s failures 0
+leak@P                 B1    P125     2.9s failures 0
+th@A                   B1    P120     2.9s failures 0
+th@A                   B1    P125     2.8s failures 0
+vmat@A                 B1    P120     2.2s failures 0
+vmat@A                 B1    P125     2.0s failures 0
+km@A                   B1    P120     2.0s failures 0
+km@A                   B1    P125     2.4s failures 0
+leak@A                 B1    P120     2.2s failures 0
+leak@A                 B1    P125     2.0s failures 0
+dat@A                  B1    P120     2.2s failures 0
+dat@A                  B1    P125     2.6s failures 0
+xa_k0.25               B1    P120     2.2s failures 0
+xa_k0.25               B1    P125     2.1s failures 0
+xa_k0.5                B1    P120     2.8s failures 0
+xa_k0.5                B1    P125     2.6s failures 0
+xa_k2                  B1    P120     2.4s failures 0
+xa_k2                  B1    P125     3.0s failures 0
+xb_s300                B1    P120     2.5s failures 0
+xb_s300                B1    P125     2.2s failures 0
+xb_s1800               B1    P120     2.2s failures 0
+xb_s1800               B1    P125     2.9s failures 0
+xc_p900_a1             B1    P120     2.0s failures 0
+xc_p900_a1             B1    P125     2.4s failures 0
+xc_p900_a4             B1    P120     2.1s failures 0
+xc_p900_a4             B1    P125     3.2s failures 0
+xc_p3600_a1            B1    P120     2.4s failures 0
+xc_p3600_a1            B1    P125     2.5s failures 0
+xc_p3600_a4            B1    P120     2.5s failures 0
+xc_p3600_a4            B1    P125     2.4s failures 0
+xc_p14400_a1           B1    P120     2.6s failures 0
+xc_p14400_a1           B1    P125     2.3s failures 0
+xc_p14400_a4           B1    P120     2.3s failures 0
+xc_p14400_a4           B1    P125     2.8s failures 0
+xd_s300_p900           B1    P120     2.3s failures 0
+xd_s300_p900           B1    P125     2.1s failures 0
+xd_s300_p3600          B1    P120     2.5s failures 0
+xd_s300_p3600          B1    P125     2.6s failures 0
+xd_s300_p14400         B1    P120     2.9s failures 0
+xd_s300_p14400         B1    P125     2.7s failures 0
+xd_s1800_p900          B1    P120     2.5s failures 0
+xd_s1800_p900          B1    P125     2.2s failures 0
+xd_s1800_p3600         B1    P120     2.5s failures 0
+xd_s1800_p3600         B1    P125     2.3s failures 0
+xd_s1800_p14400        B1    P120     2.1s failures 0
+xd_s1800_p14400        B1    P125     2.3s failures 0
+dat0.75+th@P           B1    P120     2.3s failures 0
+dat0.75+th@P           B1    P125     2.6s failures 0
+dat0.75+vmat@P         B1    P120     2.4s failures 0
+dat0.75+vmat@P         B1    P125     2.3s failures 0
+dat0.75+xd             B1    P120     2.4s failures 0
+dat0.75+xd             B1    P125     2.9s failures 0
+dat0.5+th@P            B1    P120     2.5s failures 0
+dat0.5+th@P            B1    P125     2.7s failures 0
+dat0.5+vmat@P          B1    P120     2.1s failures 0
+dat0.5+vmat@P          B1    P125     2.3s failures 0
+dat0.5+xd              B1    P120     2.6s failures 0
+dat0.5+xd              B1    P125     2.2s failures 0
+vmat@P+xd              B1    P120     2.5s failures 0
+vmat@P+xd              B1    P125     2.3s failures 0
+th@P+xd                B1    P120     2.3s failures 0
+th@P+xd                B1    P125     2.2s failures 0
+dat0.75+vmat@P+xd      B1    P120     2.7s failures 0
+dat0.75+vmat@P+xd      B1    P125     2.8s failures 0
+dat0.75+th@P+xd        B1    P120     2.6s failures 0
+dat0.75+th@P+xd        B1    P125     3.5s failures 0
+dat0.5+vmat@P+xd       B1    P120     2.4s failures 0
+dat0.5+vmat@P+xd       B1    P125     2.2s failures 0
+dat0.5+th@P+xd         B1    P120     2.5s failures 0
+dat0.5+th@P+xd         B1    P125     2.4s failures 0
+control                B1    P120     2.1s failures 0
+control                B1    P125     2.3s failures 0
+datx0.75               B10   P120     2.5s failures 0
+datx0.75               B10   P125     2.6s failures 0
+datx0.6                B10   P120     2.5s failures 0
+datx0.6                B10   P125     2.9s failures 0
+datx0.5                B10   P120     3.2s failures 0
+datx0.5                B10   P125     2.1s failures 0
+datx0.4                B10   P120     2.6s failures 0
+datx0.4                B10   P125     2.3s failures 0
+datx0.25               B10   P120     2.3s failures 0
+datx0.25               B10   P125     2.0s failures 0
+datx1.25               B10   P120     2.8s failures 0
+datx1.25               B10   P125     2.5s failures 0
+datx1.5                B10   P120     2.3s failures 0
+datx1.5                B10   P125     2.3s failures 0
+thx0.25                B10   P120     2.9s failures 0
+thx0.25                B10   P125     2.6s failures 0
+thx0.5                 B10   P120     2.7s failures 0
+thx0.5                 B10   P125     2.2s failures 0
+thx0.75                B10   P120     2.3s failures 0
+thx0.75                B10   P125     2.7s failures 0
+thx1.25                B10   P120     2.5s failures 0
+thx1.25                B10   P125     2.3s failures 0
+thx1.5                 B10   P120     2.6s failures 0
+thx1.5                 B10   P125     2.4s failures 0
+thx2                   B10   P120     2.3s failures 0
+thx2                   B10   P125     2.7s failures 0
+autox1.5               B10   P120     2.2s failures 0
+autox1.5               B10   P125     2.5s failures 0
+autox2                 B10   P120     2.5s failures 0
+autox2                 B10   P125     3.3s failures 0
+autox4                 B10   P120     2.8s failures 0
+autox4                 B10   P125     2.2s failures 0
+autox8                 B10   P120     3.5s failures 0
+autox8                 B10   P125     2.8s failures 0
+vmatx0.5               B10   P120     2.5s failures 0
+vmatx0.5               B10   P125     2.2s failures 0
+vmatx0.75              B10   P120     2.5s failures 0
+vmatx0.75              B10   P125     2.4s failures 0
+vmatx1.5               B10   P120     2.3s failures 0
+vmatx1.5               B10   P125     2.6s failures 0
+vmatx2                 B10   P120     2.3s failures 0
+vmatx2                 B10   P125     2.3s failures 0
+kmx0.5                 B10   P120     2.8s failures 0
+kmx0.5                 B10   P125     2.7s failures 0
+kmx2                   B10   P120     2.2s failures 0
+kmx2                   B10   P125     2.5s failures 0
+kmx4                   B10   P120     2.4s failures 0
+kmx4                   B10   P125     3.0s failures 0
+leakx0.5               B10   P120     3.0s failures 0
+leakx0.5               B10   P125     4.0s failures 0
+leakx2                 B10   P120     2.7s failures 0
+leakx2                 B10   P125     3.4s failures 0
+leakx4                 B10   P120     2.4s failures 0
+leakx4                 B10   P125     2.5s failures 0
+th@P                   B10   P120     2.4s failures 0
+th@P                   B10   P125     2.3s failures 0
+auto@P                 B10   P120     3.0s failures 0
+auto@P                 B10   P125     2.3s failures 0
+vmat@P                 B10   P120     2.2s failures 0
+vmat@P                 B10   P125     2.6s failures 0
+km@P                   B10   P120     2.9s failures 0
+km@P                   B10   P125     2.7s failures 0
+leak@P                 B10   P120     2.3s failures 0
+leak@P                 B10   P125     2.8s failures 0
+th@A                   B10   P120     2.9s failures 0
+th@A                   B10   P125     2.6s failures 0
+vmat@A                 B10   P120     2.6s failures 0
+vmat@A                 B10   P125     2.7s failures 0
+km@A                   B10   P120     2.0s failures 0
+km@A                   B10   P125     2.6s failures 0
+leak@A                 B10   P120     2.3s failures 0
+leak@A                 B10   P125     2.8s failures 0
+dat@A                  B10   P120     2.5s failures 0
+dat@A                  B10   P125     2.8s failures 0
+xa_k0.25               B10   P120     3.0s failures 0
+xa_k0.25               B10   P125     2.9s failures 0
+xa_k0.5                B10   P120     2.5s failures 0
+xa_k0.5                B10   P125     2.4s failures 0
+xa_k2                  B10   P120     2.5s failures 0
+xa_k2                  B10   P125     2.4s failures 0
+xb_s300                B10   P120     2.6s failures 0
+xb_s300                B10   P125     2.2s failures 0
+xb_s1800               B10   P120     2.9s failures 0
+xb_s1800               B10   P125     2.9s failures 0
+xc_p900_a1             B10   P120     2.6s failures 0
+xc_p900_a1             B10   P125     2.3s failures 0
+xc_p900_a4             B10   P120     2.2s failures 0
+xc_p900_a4             B10   P125     2.3s failures 0
+xc_p3600_a1            B10   P120     2.3s failures 0
+xc_p3600_a1            B10   P125     2.4s failures 0
+xc_p3600_a4            B10   P120     2.4s failures 0
+xc_p3600_a4            B10   P125     2.4s failures 0
+xc_p14400_a1           B10   P120     2.8s failures 0
+xc_p14400_a1           B10   P125     2.3s failures 0
+xc_p14400_a4           B10   P120     2.9s failures 0
+xc_p14400_a4           B10   P125     2.6s failures 0
+xd_s300_p900           B10   P120     2.5s failures 0
+xd_s300_p900           B10   P125     2.3s failures 0
+xd_s300_p3600          B10   P120     3.5s failures 0
+xd_s300_p3600          B10   P125     2.5s failures 0
+xd_s300_p14400         B10   P120     2.3s failures 0
+xd_s300_p14400         B10   P125     2.5s failures 0
+xd_s1800_p900          B10   P120     2.9s failures 0
+xd_s1800_p900          B10   P125     2.8s failures 0
+xd_s1800_p3600         B10   P120     2.7s failures 0
+xd_s1800_p3600         B10   P125     2.4s failures 0
+xd_s1800_p14400        B10   P120     3.1s failures 0
+xd_s1800_p14400        B10   P125     2.8s failures 0
+dat0.75+th@P           B10   P120     2.3s failures 0
+dat0.75+th@P           B10   P125     2.8s failures 0
+dat0.75+xd             B10   P120     2.6s failures 0
+dat0.75+xd             B10   P125     3.0s failures 0
+dat0.5+th@P            B10   P120     2.5s failures 0
+dat0.5+th@P            B10   P125     3.0s failures 0
+dat0.5+xd              B10   P120     2.3s failures 0
+dat0.5+xd              B10   P125     3.1s failures 0
+vmat@P+xd              B10   P120     2.1s failures 0
+vmat@P+xd              B10   P125     4.1s failures 0
+th@P+xd                B10   P120     2.9s failures 0
+th@P+xd                B10   P125     3.5s failures 0
+dat0.75+th@P+xd        B10   P120     3.1s failures 0
+dat0.75+th@P+xd        B10   P125     3.1s failures 0
+dat0.5+th@P+xd         B10   P120     3.9s failures 0
+dat0.5+th@P+xd         B10   P125     3.8s failures 0
+control                B10   P120     3.0s failures 0
+control                B10   P125     3.5s failures 0
+datx0.75               B100  P120     3.1s failures 0
+datx0.75               B100  P125     3.5s failures 0
+datx0.6                B100  P120     2.9s failures 0
+datx0.6                B100  P125     2.6s failures 0
+datx0.5                B100  P120     3.4s failures 0
+datx0.5                B100  P125     2.6s failures 0
+datx0.4                B100  P120     3.3s failures 0
+datx0.4                B100  P125     2.9s failures 0
+datx0.25               B100  P120     2.8s failures 0
+datx0.25               B100  P125     2.6s failures 0
+datx1.25               B100  P120     2.8s failures 0
+datx1.25               B100  P125     2.7s failures 0
+datx1.5                B100  P120     2.2s failures 0
+datx1.5                B100  P125     2.8s failures 0
+thx0.25                B100  P120     3.0s failures 0
+thx0.25                B100  P125     2.6s failures 0
+thx0.5                 B100  P120     2.4s failures 0
+thx0.5                 B100  P125     3.4s failures 0
+thx0.75                B100  P120     2.7s failures 0
+thx0.75                B100  P125     2.3s failures 0
+thx1.25                B100  P120     2.3s failures 0
+thx1.25                B100  P125     3.4s failures 0
+thx1.5                 B100  P120     2.4s failures 0
+thx1.5                 B100  P125     2.5s failures 0
+thx2                   B100  P120     2.9s failures 0
+thx2                   B100  P125     3.0s failures 0
+autox1.5               B100  P120     2.4s failures 0
+autox1.5               B100  P125     2.4s failures 0
+autox2                 B100  P120     3.4s failures 0
+autox2                 B100  P125     2.5s failures 0
+autox4                 B100  P120     3.3s failures 0
+autox4                 B100  P125     2.5s failures 0
+autox8                 B100  P120     2.9s failures 0
+autox8                 B100  P125     2.6s failures 0
+vmatx0.5               B100  P120     3.0s failures 0
+vmatx0.5               B100  P125     2.8s failures 0
+vmatx0.75              B100  P120     2.5s failures 0
+vmatx0.75              B100  P125     2.5s failures 0
+vmatx1.5               B100  P120     2.6s failures 0
+vmatx1.5               B100  P125     2.7s failures 0
+vmatx2                 B100  P120     2.8s failures 0
+vmatx2                 B100  P125     2.4s failures 0
+kmx0.5                 B100  P120     2.8s failures 0
+kmx0.5                 B100  P125     2.4s failures 0
+kmx2                   B100  P120     2.9s failures 0
+kmx2                   B100  P125     2.3s failures 0
+kmx4                   B100  P120     2.6s failures 0
+kmx4                   B100  P125     2.3s failures 0
+leakx0.5               B100  P120     2.9s failures 0
+leakx0.5               B100  P125     2.9s failures 0
+leakx2                 B100  P120     2.7s failures 0
+leakx2                 B100  P125     2.8s failures 0
+leakx4                 B100  P120     3.2s failures 0
+leakx4                 B100  P125     2.5s failures 0
+th@A                   B100  P120     2.5s failures 0
+th@A                   B100  P125     3.0s failures 0
+vmat@A                 B100  P120     2.6s failures 0
+vmat@A                 B100  P125     2.7s failures 0
+km@A                   B100  P120     2.3s failures 0
+km@A                   B100  P125     3.0s failures 0
+leak@A                 B100  P120     3.2s failures 0
+leak@A                 B100  P125     2.8s failures 0
+xa_k0.25               B100  P120     2.4s failures 0
+xa_k0.25               B100  P125     2.5s failures 0
+xa_k0.5                B100  P120     3.3s failures 0
+xa_k0.5                B100  P125     3.0s failures 0
+xa_k2                  B100  P120     2.7s failures 0
+xa_k2                  B100  P125     2.2s failures 0
+xb_s300                B100  P120     2.4s failures 0
+xb_s300                B100  P125     3.4s failures 0
+xb_s1800               B100  P120     2.8s failures 0
+xb_s1800               B100  P125     2.7s failures 0
+xc_p900_a1             B100  P120     2.2s failures 0
+xc_p900_a1             B100  P125     2.7s failures 0
+xc_p900_a4             B100  P120     2.2s failures 0
+xc_p900_a4             B100  P125     2.8s failures 0
+xc_p3600_a1            B100  P120     3.0s failures 0
+xc_p3600_a1            B100  P125     2.6s failures 0
+xc_p3600_a4            B100  P120     2.3s failures 0
+xc_p3600_a4            B100  P125     2.7s failures 0
+xc_p14400_a1           B100  P120     3.4s failures 0
+xc_p14400_a1           B100  P125     2.5s failures 0
+xc_p14400_a4           B100  P120     3.0s failures 0
+xc_p14400_a4           B100  P125     3.2s failures 0
+xd_s300_p900           B100  P120     3.0s failures 0
+xd_s300_p900           B100  P125     3.1s failures 0
+xd_s300_p3600          B100  P120     2.7s failures 0
+xd_s300_p3600          B100  P125     3.3s failures 0
+xd_s300_p14400         B100  P120     2.7s failures 0
+xd_s300_p14400         B100  P125     2.8s failures 0
+xd_s1800_p900          B100  P120     2.6s failures 0
+xd_s1800_p900          B100  P125     3.1s failures 0
+xd_s1800_p3600         B100  P120     3.1s failures 0
+xd_s1800_p3600         B100  P125     2.9s failures 0
+xd_s1800_p14400        B100  P120     2.9s failures 0
+xd_s1800_p14400        B100  P125     2.3s failures 0
+dat0.75+xd             B100  P120     2.8s failures 0
+dat0.75+xd             B100  P125     2.3s failures 0
+dat0.5+xd              B100  P120     2.8s failures 0
+dat0.5+xd              B100  P125     2.4s failures 0
+control                B100  P120     2.1s failures 0
+control                B100  P125     2.1s failures 0
+scenarios datx0.75                  1.5s rows 76
+scenarios datx0.6                   1.8s rows 76
+scenarios datx0.5                   1.6s rows 76
+scenarios datx0.4                   2.0s rows 76
+scenarios datx0.25                  1.5s rows 76
+scenarios datx1.25                  1.5s rows 76
+scenarios datx1.5                   1.8s rows 76
+scenarios thx0.25                   2.2s rows 76
+scenarios thx0.5                    1.5s rows 76
+scenarios thx0.75                   1.5s rows 76
+scenarios thx1.25                   2.0s rows 76
+scenarios thx1.5                    1.5s rows 76
+scenarios thx2                      2.2s rows 76
+scenarios autox1.5                  1.8s rows 76
+scenarios autox2                    1.6s rows 76
+scenarios autox4                    1.7s rows 76
+scenarios autox8                    1.6s rows 76
+scenarios vmatx0.5                  2.6s rows 76
+scenarios vmatx0.75                 2.4s rows 76
+scenarios vmatx1.5                  1.6s rows 76
+scenarios vmatx2                    1.8s rows 76
+scenarios kmx0.5                    1.8s rows 76
+scenarios kmx2                      2.1s rows 76
+scenarios kmx4                      2.2s rows 76
+scenarios leakx0.5                  1.8s rows 76
+scenarios leakx2                    1.7s rows 76
+scenarios leakx4                    2.4s rows 76
+scenarios th@P                      1.9s rows 76
+scenarios auto@P                    2.2s rows 76
+scenarios vmat@P                    2.0s rows 76
+scenarios km@P                      1.7s rows 76
+scenarios leak@P                    1.6s rows 76
+scenarios th@A                      1.9s rows 76
+scenarios vmat@A                    2.0s rows 76
+scenarios km@A                      1.9s rows 76
+scenarios leak@A                    2.0s rows 76
+scenarios dat@A                     1.8s rows 76
+scenarios xa_k0.25                  1.7s rows 76
+scenarios xa_k0.5                   1.6s rows 76
+scenarios xa_k2                     1.5s rows 76
+scenarios xb_s300                   1.8s rows 76
+scenarios xb_s1800                  1.6s rows 76
+scenarios xc_p900_a1                1.1s rows 56
+scenarios xc_p900_a4                1.5s rows 76
+scenarios xc_p3600_a1               1.2s rows 56
+scenarios xc_p3600_a4               1.4s rows 76
+scenarios xc_p14400_a1              1.2s rows 56
+scenarios xc_p14400_a4              1.6s rows 76
+scenarios xd_s300_p900              1.9s rows 76
+scenarios xd_s300_p3600             2.2s rows 76
+scenarios xd_s300_p14400            1.7s rows 76
+scenarios xd_s1800_p900             2.2s rows 76
+scenarios xd_s1800_p3600            2.0s rows 76
+scenarios xd_s1800_p14400           1.7s rows 76
+scenarios dat0.75+th@P              3.2s rows 100
+scenarios dat0.75+vmat@P            2.7s rows 100
+scenarios dat0.75+xd                2.9s rows 100
+scenarios dat0.5+th@P               2.6s rows 100
+scenarios dat0.5+vmat@P             2.9s rows 100
+scenarios dat0.5+xd                 2.5s rows 100
+scenarios vmat@P+xd                 2.8s rows 100
+scenarios th@P+xd                   2.8s rows 100
+scenarios dat0.75+vmat@P+xd         2.6s rows 132
+scenarios dat0.75+th@P+xd           3.7s rows 132
+scenarios dat0.5+vmat@P+xd          3.5s rows 132
+scenarios dat0.5+th@P+xd            4.0s rows 132
+replay Radau      datx0.75               max rel 1.17e-09
+replay BDF        datx0.75               max rel 2.09e-09
+replay Radau      datx0.6                max rel 1.76e-09
+replay BDF        datx0.6                max rel 2.03e-09
+replay Radau      datx0.5                max rel 1.97e-09
+replay BDF        datx0.5                max rel 2.14e-09
+replay DOP853     datx0.5                max rel 1.95e-09
+replay rtol2e-11  datx0.5                max rel 1.94e-09
+replay Radau      datx0.4                max rel 2.67e-09
+replay BDF        datx0.4                max rel 2.37e-09
+replay Radau      datx0.25               max rel 2.69e-09
+replay BDF        datx0.25               max rel 2.26e-09
+replay Radau      datx1.25               max rel 1.3e-09
+replay BDF        datx1.25               max rel 2.21e-09
+replay Radau      datx1.5                max rel 1.1e-09
+replay BDF        datx1.5                max rel 1.95e-09
+replay Radau      thx0.25                max rel 1.1e-09
+replay BDF        thx0.25                max rel 1.99e-09
+replay Radau      thx0.5                 max rel 1.1e-09
+replay BDF        thx0.5                 max rel 2.06e-09
+replay DOP853     thx0.5                 max rel 1.08e-09
+replay rtol2e-11  thx0.5                 max rel 1.08e-09
+replay Radau      thx0.75                max rel 1.37e-09
+replay BDF        thx0.75                max rel 2.21e-09
+replay Radau      thx1.25                max rel 1.39e-09
+replay BDF        thx1.25                max rel 1.99e-09
+replay Radau      thx1.5                 max rel 1.77e-09
+replay BDF        thx1.5                 max rel 2.36e-09
+replay Radau      thx2                   max rel 1.77e-09
+replay BDF        thx2                   max rel 2.36e-09
+replay Radau      autox1.5               max rel 2.27e-09
+replay BDF        autox1.5               max rel 2.93e-09
+replay Radau      autox2                 max rel 2.27e-09
+replay BDF        autox2                 max rel 2.93e-09
+replay rtol2e-11  autox2                 max rel 2.25e-09
+replay Radau      autox4                 max rel 2.27e-09
+replay BDF        autox4                 max rel 2.75e-09
+replay Radau      autox8                 max rel 2.44e-09
+replay BDF        autox8                 max rel 2.8e-09
+replay Radau      vmatx0.5               max rel 1.1e-09
+replay BDF        vmatx0.5               max rel 1.95e-09
+replay DOP853     vmatx0.5               max rel 1.08e-09
+replay rtol2e-11  vmatx0.5               max rel 1.08e-09
+replay Radau      vmatx0.75              max rel 1.1e-09
+replay BDF        vmatx0.75              max rel 1.95e-09
+replay Radau      vmatx1.5               max rel 1.56e-09
+replay BDF        vmatx1.5               max rel 2.05e-09
+replay Radau      vmatx2                 max rel 1.83e-09
+replay BDF        vmatx2                 max rel 2.04e-09
+replay Radau      kmx0.5                 max rel 1.42e-09
+replay BDF        kmx0.5                 max rel 2.18e-09
+replay Radau      kmx2                   max rel 1.1e-09
+replay BDF        kmx2                   max rel 1.98e-09
+replay rtol2e-11  kmx2                   max rel 1.08e-09
+replay Radau      kmx4                   max rel 1.1e-09
+replay BDF        kmx4                   max rel 1.95e-09
+replay Radau      leakx0.5               max rel 2.1e-09
+replay BDF        leakx0.5               max rel 2.58e-09
+replay Radau      leakx2                 max rel 1.1e-09
+replay BDF        leakx2                 max rel 2.44e-09
+replay rtol2e-11  leakx2                 max rel 1.08e-09
+replay Radau      leakx4                 max rel 1.1e-09
+replay BDF        leakx4                 max rel 2.44e-09
+replay Radau      th@P                   max rel 2.2e-09
+replay BDF        th@P                   max rel 2.71e-09
+replay Radau      auto@P                 max rel 2.1e-09
+replay BDF        auto@P                 max rel 2.64e-09
+replay Radau      vmat@P                 max rel 1.58e-09
+replay BDF        vmat@P                 max rel 2.05e-09
+replay Radau      km@P                   max rel 1.61e-09
+replay BDF        km@P                   max rel 2.25e-09
+replay Radau      leak@P                 max rel 1.63e-09
+replay BDF        leak@P                 max rel 2.09e-09
+replay Radau      th@A                   max rel 1.1e-09
+replay BDF        th@A                   max rel 2.11e-09
+replay Radau      vmat@A                 max rel 2.8e-09
+replay BDF        vmat@A                 max rel 2.15e-09
+replay Radau      km@A                   max rel 1.11e-09
+replay BDF        km@A                   max rel 2.46e-09
+replay Radau      leak@A                 max rel 1.1e-09
+replay BDF        leak@A                 max rel 1.96e-09
+replay Radau      dat@A                  max rel 2.63e-09
+replay BDF        dat@A                  max rel 2.02e-09
+replay Radau      xa_k0.25               max rel 8.02e-10
+replay BDF        xa_k0.25               max rel 1.44e-08
+replay Radau      xa_k0.5                max rel 8.02e-10
+replay BDF        xa_k0.5                max rel 1.44e-08
+replay Radau      xa_k2                  max rel 1.17e-09
+replay BDF        xa_k2                  max rel 3.46e-08
+replay Radau      xb_s300                max rel 3.32e-10
+replay BDF        xb_s300                max rel 1.31e-09
+replay Radau      xb_s1800               max rel 2.9e-10
+replay BDF        xb_s1800               max rel 1.61e-09
+replay DOP853     xb_s1800               max rel 2.85e-10
+replay Radau      xc_p900_a1             max rel 9.02e-10
+replay BDF        xc_p900_a1             max rel 1.51e-08
+replay Radau      xc_p900_a4             max rel 9.51e-10
+replay BDF        xc_p900_a4             max rel 1.51e-08
+replay Radau      xc_p3600_a1            max rel 9.51e-10
+replay BDF        xc_p3600_a1            max rel 1.51e-08
+replay Radau      xc_p3600_a4            max rel 1.16e-09
+replay BDF        xc_p3600_a4            max rel 1.52e-08
+replay Radau      xc_p14400_a1           max rel 1.16e-09
+replay BDF        xc_p14400_a1           max rel 1.52e-08
+replay Radau      xc_p14400_a4           max rel 2.08e-09
+replay BDF        xc_p14400_a4           max rel 1.52e-08
+replay Radau      xd_s300_p900           max rel 1.13e-09
+replay BDF        xd_s300_p900           max rel 1.71e-08
+replay Radau      xd_s300_p3600          max rel 1.21e-09
+replay BDF        xd_s300_p3600          max rel 1.71e-08
+replay Radau      xd_s300_p14400         max rel 2.24e-09
+replay BDF        xd_s300_p14400         max rel 1.71e-08
+replay Radau      xd_s1800_p900          max rel 9.07e-10
+replay BDF        xd_s1800_p900          max rel 1.63e-08
+replay Radau      xd_s1800_p3600         max rel 9.12e-10
+replay BDF        xd_s1800_p3600         max rel 1.63e-08
+replay DOP853     xd_s1800_p3600         max rel 9.04e-10
+replay rtol2e-11  xd_s1800_p3600         max rel 9.14e-10
+replay Radau      xd_s1800_p14400        max rel 1.3e-09
+replay BDF        xd_s1800_p14400        max rel 1.63e-08
+replay Radau      dat0.75+th@P           max rel 2.38e-09
+replay BDF        dat0.75+th@P           max rel 2.69e-09
+replay Radau      dat0.75+vmat@P         max rel 2.1e-09
+replay BDF        dat0.75+vmat@P         max rel 1.96e-09
+replay Radau      dat0.75+xd             max rel 9.16e-10
+replay BDF        dat0.75+xd             max rel 1.81e-08
+replay Radau      dat0.5+th@P            max rel 2.69e-09
+replay BDF        dat0.5+th@P            max rel 2.5e-09
+replay Radau      dat0.5+vmat@P          max rel 2.03e-09
+replay BDF        dat0.5+vmat@P          max rel 2.1e-09
+replay Radau      dat0.5+xd              max rel 1.06e-09
+replay BDF        dat0.5+xd              max rel 1.9e-08
+replay DOP853     dat0.5+xd              max rel 1.05e-09
+replay Radau      vmat@P+xd              max rel 8.96e-10
+replay BDF        vmat@P+xd              max rel 1.84e-08
+replay Radau      th@P+xd                max rel 1.15e-09
+replay BDF        th@P+xd                max rel 1.9e-08
+replay Radau      dat0.75+vmat@P+xd      max rel 8.96e-10
+replay BDF        dat0.75+vmat@P+xd      max rel 1.84e-08
+replay Radau      dat0.75+th@P+xd        max rel 1.07e-09
+replay BDF        dat0.75+th@P+xd        max rel 2.06e-08
+replay Radau      dat0.5+vmat@P+xd       max rel 8.96e-10
+replay BDF        dat0.5+vmat@P+xd       max rel 1.85e-08
+replay Radau      dat0.5+th@P+xd         max rel 1.31e-09
+replay BDF        dat0.5+th@P+xd         max rel 2.09e-08
+replay Radau      control                max rel 1.1e-09
+replay BDF        control                max rel 1.95e-09
+replay DOP853     control                max rel 1.08e-09
+replay rtol2e-11  control                max rel 1.08e-09
+gate       1b PASS  every equilibrium used by 10860 runs has absolute rate residual below 1e-8 uM/h: 9.987275007006247e-09
+gate        4 PASS  two-state subsystem, closed form against ODE, 840 distinct conditions (max rel): 8.647891809900745e-12
+gate        5 PASS  calibrations meet their targets; 4020 extension conditions, 0 unreachable: {'store': 1.199040866595169e-14, 'extension': 7.682743330406083e-14}
+gate  6-Radau PASS  Radau replay at m_cal agrees with LSODA on V_n, G_n, F_n (67 arms, max rel): 2.7957377998724767e-09
+gate    6-BDF PASS  BDF replay at m_cal agrees with LSODA on V_n, G_n, F_n (67 arms, max rel): 3.460926918982352e-08
+gate 6-DOP853 PASS  DOP853 replay at m_cal agrees with LSODA on V_n, G_n, F_n (7 arms, max rel): 1.951152115077056e-09
+gate        7 PASS  tolerance replay at rtol 2e-11 agrees (8 arms, max rel): 2.2523926725833554e-09
+done in 406.6 s; cells 414; numerical failures 0; gates failed: none
+exit status: 0

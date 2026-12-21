@@ -1,0 +1,12 @@
+file,sha256,bytes,url
+e.json,fb2c3b6ea845ab072203f688c961e63500c67d52ed7e2d6d082d27986b3fe852,24646,https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE_ABS%3A%22exogenous+dopamine%22+AND+TITLE_ABS%3A%22noradrenergic%22&format=json&resultType=core&pageSize=100
+h.json,d0748ed1735a2bfc200acbba576832bd8d9abbc9437a076970682732bc82deb8,22686,https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE_ABS%3A%223H-dopamine%22+AND+TITLE_ABS%3A%223H-norepinephrine%22+AND+TITLE_ABS%3A%22conversion%22&format=json&resultType=core&pageSize=35
+l.json,a38587e6e27b5f4ca0bd45987c04ce6177f22d3ea1d8686297afe5b6a9193a3a,68240,https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE_ABS%3A%22dopamine%22+AND+TITLE_ABS%3A%22noradrenergic%22+AND+TITLE_ABS%3A%22noradrenaline%22+AND+TITLE_ABS%3A%22taken+up%22+&format=json&resultType=core&pageSize=35
+u.json,7549f7f3694c6755e18b0e28a864e238896d717ef3a282955bd27376b876daf6,84084,https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=SRC%3AMED+AND+%28EXT_ID%3A6619880+OR+EXT_ID%3A9252021+OR+EXT_ID%3A2725706+OR+EXT_ID%3A6725249+OR+EXT_ID%3A11784783+OR+EXT_ID%3A11150317+OR+EXT_ID%3A836996+OR+EXT_ID%3A36170295+OR+EXT_ID%3A26516613+OR+EXT_ID%3A37680715%29&format=json&resultType=core&pageSize=35
+36170295.htm,dc5983fb2e9a83a9bfbdc413fee0fda9ceab2c9f7f280d8e33dfb5596821608b,266016,https://pmc.ncbi.nlm.nih.gov/articles/PMC9518868/
+11784783.htm,3f305893486d67096ce02554953ee5e0c09111d851ba579ce0bbacaee2d44a58,185348,https://pmc.ncbi.nlm.nih.gov/articles/PMC6758674/
+11150317.htm,39edb5bc55b8213c79e71c31f9ad4992fc48fe2d8b8b6231fa6f12c3f1aff6e0,235972,https://pmc.ncbi.nlm.nih.gov/articles/PMC6762449/
+836996.htm,1562436ef90a7aeba8bc4049ea20808f43f64c4417428e9745f92f09071eb160,107694,https://pmc.ncbi.nlm.nih.gov/articles/PMC1667704/
+figure1.png,a37e47a6f53656a022f9d90a69839aeb12fd6f7ccfd63a5e1594bca0c4133333,66189,https://cdn.ncbi.nlm.nih.gov/pmc/blobs/aec5/1667704/f04da161d832/brjpharm00497-0164.png
+26516613.htm,55b6868eac1c78770446030353b9748db1cdbf62620e131cb3d8cc27570a326a,189295,https://pmc.ncbi.nlm.nih.gov/articles/PMC4614051/
+37680715.htm,4cfa60b6d8b0549299c80b322bf7d7ec5f496f84207b3c3d14b77a9f194735a0,203287,https://pmc.ncbi.nlm.nih.gov/articles/PMC10482411/

@@ -1,0 +1,10 @@
+id	source	measurement	comparison
+B1	10.1016/S0893-133X(02)00346-9 Bymaster abstract	rat microdialysis PFC ~3x both after atomoxetine, striatal DA unchanged	competitive NET challenge PFC DA and NE >1.05, striatal DA within 5%, all required
+B2	10.1002/syn.890060113 Nomikos abstract	awake rats striatal perfusion GBR12909, dialysate DA increased	competitive DAT challenge striatal DA >1.05
+B3	10.1002/brb3.393 Devoto abstract Results	control rat mPFC nepicastat DA increase ~250%, attenuated by NE denervation	DBH x0.1 challenge PFC DA >1.05, no denervation calibration
+B4	10.1007/PL00005142 Schoffelmeer abstract	rat mPFC slices electrical tritium overflow ~25% agonism and ~250% blockade	alpha gain x4 and x0, instantaneous NE gross release <0.95 and >1.05
+B5	10.1038/nn.2862 Bello abstract	mouse D2 autoreceptor deletion enhanced release	striatum acute d2 and d_auto off DA terminal first release >1.05, chronic mismatch
+B6	PMID10098856 abstract	awake intact rat striatum L-DOPA small extracellular DA rise	add 10 uM/h DOPA to both, striatum DA >1
+B7	10.1186/1471-2202-6-31 Devoto abstract results	rat LC train raises PFC both, caudate NE only, PFC both recover within 20 min	NE drive alone x5 1200 s, both PFC and striatal NE >1.05, striatal DA within 5%, PFC both within 5% after 1200 s recovery
+B8	10.1073/pnas.95.7.4029 phase07 M04 M05 and J2	mouse striatum no-net-flux basal WT 6.95 ±0.51 nM, het/WT 1.755, evoked roughly half	WT within 2 SEM, DAT 9/16 equilibrated ED ratio 1.411806–2.098986, first DA terminal release ratio 0.4–0.6
+B9	10.1016/S0006-8993(96)00967-5 Florin-Lechner abstract	halothane rat LC tonic 5 and 10 Hz, PFC NE dialysate +49 and +66% over 20 min	conditional 1 Hz basal, 5x and 10x mean NE ordered higher than baseline

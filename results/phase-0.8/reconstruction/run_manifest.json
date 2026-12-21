@@ -1,0 +1,34 @@
+{
+ "command": "/tmp/claude-0/s/276044616672/scratchpad/venv/bin/python -m experiments.phase08.reconstruct --out results/phase-0.8/reconstruction",
+ "git_head": "9a398fcc0a66e7d9e9042999a06be495d8a1de12",
+ "python": "3.13.18",
+ "numpy": "2.3.5",
+ "scipy": "1.17.0",
+ "solver": {
+  "rtol": 1e-12,
+  "atol": 1e-14,
+  "t_gate": 1000.0,
+  "t_far": 1000000.0
+ },
+ "seed": 20261216,
+ "random_interior_points": 20000,
+ "source_sha256": {
+  "neurogenesis_ne/goldstein2019.py": "f14ff60b61af515b40da62c9f5075d6affc168a7f92c23e4c3449e17a1dedc9f",
+  "neurogenesis_ne/data/goldstein2019_tables.tsv": "0693c19875ecd552caab56937a1e4ff691fa48dcd045f80f863dcdc0b312b7ce",
+  "experiments/phase08/reconstruct.py": "616b89b515f867bfcf4c0cad915ffabe438c2799fa6f66a7cc00908113eb8c14",
+  "experiments/phase08/PROTOCOL.md": "b87cf64f39e93de366df2a816cfb1a5556f12abff25b9ac1233c993827fa6c97"
+ },
+ "protocol_frozen_text_sha256": "d600fca7f1d792b3d7a548fdcf1549ed2ba27511b365c881bad41d80d68082d7",
+ "protocol_erratum_1_present": true,
+ "outputs_sha256": {
+  "g5.csv": "5504c67e1d2d471a3259c575555f886e2570de96ad3fb3bdf3f8092755bbceee",
+  "p1.csv": "a231b13be3d5d69638da507293fcc708b448c4f914fa9739a8d59ecdef20dc93",
+  "p2.csv": "7453eeac904f022909b1b8501f319a58bc8b5c2522fa007c0a8006fee9f0e13b",
+  "p3.csv": "db99b708cad93bc9ed8ae0e2bc8cd1bb4bd243bae0fb1d97d4abdd402e5ee625",
+  "p3_observed_ratios.csv": "545b8ff75d6a681f9d63d2e357c92a1248206e939665962285ea539694c2459f",
+  "p5.csv": "b6d3f2c848351b42559848b962a7707e3a4af25288d9a9c4cba9eb35ed050fec",
+  "p6.csv": "2bb3a1e67220bcbb4fdd0a97383261f0e0fad66869ddbcccfe4bc566932f44d1",
+  "gates.json": "08987ebb280d9a272a56596a2dcaeb57fe65015fa4d018e88bbf5d6f22947953",
+  "verdict.json": "20407b3e9ad5db9ef949ca7849b76ed6ab862fdbe1d00e3c1b1f32f78b9ecb26"
+ }
+}

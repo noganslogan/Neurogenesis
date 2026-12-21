@@ -1,0 +1,149 @@
+[
+ {
+  "gate": "8",
+  "name": "scorer tests on synthetic arrays passed",
+  "passed": true,
+  "measured": 0,
+  "tolerance": 0,
+  "frozen_tolerance": 0,
+  "passed_frozen": true,
+  "detail": "{\"score_sha256\": \"1b35fac04f19c7248d57068bcb8a7b4757c72460aba2c319c535498499010594\", \"tests_sha256\": \"e4c8a71f10ff1acd50d477489916549522530f26c95b8a94aa56ce76111cebb6\", \"log\": \"results/phase-0.6/run/gate8_scorer_tests.log\"}"
+ },
+ {
+  "gate": "1a",
+  "name": "control equilibrium of bath x1 equals the reference on all nine states (max abs, uM)",
+  "passed": true,
+  "measured": 0.0,
+  "tolerance": 1e-06,
+  "frozen_tolerance": 1e-06,
+  "passed_frozen": true,
+  "detail": "residual 7.5e-09 uM/h"
+ },
+ {
+  "gate": "2a",
+  "name": "reduction identity: wrapper at q = 0, eps = 0 equals the reference arm (max rel)",
+  "passed": true,
+  "measured": 1.9262749982833951e-10,
+  "tolerance": 1e-09,
+  "frozen_tolerance": 1e-09,
+  "passed_frozen": true,
+  "detail": "{\"[('bath', 1.0)]/m20\": 4.207120845110368e-16, \"[('bath', 1.0)]/m160\": 1.2533114898055944e-11, \"[('bath', 1.0)]/m640\": 1.0824711540231883e-10, \"[('bath', 1.0), ('dat', 0.5)]/m20\": 2.5764854214186066e-13, \"[('bath', 1.0), ('dat', 0.5)]/m160\": 1.9262749982833951e-10, \"[('bath', 1.0), ('dat', 0.5)]/m640\": 7.934636311281676e-11, \"[('bath', 10.0), ('th', 0.5)]/m20\": 2.656579143323666e-15, \"[('bath', 10.0), ('th', 0.5)]/m160\": 6.829938901019957e-12, \"[('bath', 10.0), ('th', 0.5)]/m640\": 8.169369761075575e-11}"
+ },
+ {
+  "gate": "2b",
+  "name": "first window equals Stage A advance on the control (max rel, V_end and evoked gross)",
+  "passed": true,
+  "measured": 1.370946465878717e-09,
+  "tolerance": 1e-08,
+  "frozen_tolerance": 1e-09,
+  "passed_frozen": false,
+  "detail": "{\"m20\": 7.66137742462579e-12, \"m40\": 1.2632331206666676e-11, \"m80\": 1.770745786424074e-13, \"m160\": 9.147656510187456e-12, \"m320\": 4.5964100572835353e-10, \"m640\": 1.370946465878717e-09}"
+ },
+ {
+  "gate": "3a",
+  "name": "S1: frozen-refill store equals exp(-integral of fire), reference and extension (max rel)",
+  "passed": true,
+  "measured": 3.7040335018694154e-10,
+  "tolerance": 1e-09,
+  "frozen_tolerance": 1e-09,
+  "passed_frozen": true,
+  "detail": ""
+ },
+ {
+  "gate": "3b",
+  "name": "S4: equal (hazard x fraction) products give equal right-hand sides and trajectories",
+  "passed": true,
+  "measured": {
+   "trajectory": 8.638891566688606e-11,
+   "rhs": 2.4837150351503926e-16
+  },
+  "tolerance": {
+   "trajectory": 1e-08,
+   "rhs": 1e-14
+  },
+  "frozen_tolerance": {
+   "trajectory": 1e-12
+  },
+  "passed_frozen": false,
+  "detail": ""
+ },
+ {
+  "gate": "1b",
+  "name": "every equilibrium used by 10860 runs has absolute rate residual below 1e-8 uM/h",
+  "passed": true,
+  "measured": 9.987275007006247e-09,
+  "tolerance": 1e-08,
+  "frozen_tolerance": 1e-08,
+  "passed_frozen": true,
+  "detail": "('leakx0.5', 1.0, 120.0) m=20 R0.75"
+ },
+ {
+  "gate": "4",
+  "name": "two-state subsystem, closed form against ODE, 840 distinct conditions (max rel)",
+  "passed": true,
+  "measured": 8.647891809900745e-12,
+  "tolerance": 1e-08,
+  "frozen_tolerance": 1e-08,
+  "passed_frozen": true,
+  "detail": "xd_s300_p14400 m=80 I period=125"
+ },
+ {
+  "gate": "5",
+  "name": "calibrations meet their targets; 4020 extension conditions, 0 unreachable",
+  "passed": true,
+  "measured": {
+   "store": 1.199040866595169e-14,
+   "extension": 7.682743330406083e-14
+  },
+  "tolerance": {
+   "store": 1e-06,
+   "extension": 1e-09
+  },
+  "frozen_tolerance": {
+   "store": 1e-06,
+   "extension": 1e-09
+  },
+  "passed_frozen": true,
+  "detail": "th@P; ('xd_s300_p900', 1.0, 120.0) m=640 I"
+ },
+ {
+  "gate": "6-Radau",
+  "name": "Radau replay at m_cal agrees with LSODA on V_n, G_n, F_n (67 arms, max rel)",
+  "passed": true,
+  "measured": 2.7957377998724767e-09,
+  "tolerance": 1e-05,
+  "frozen_tolerance": 1e-05,
+  "passed_frozen": true,
+  "detail": "worst vmat@A; failing []"
+ },
+ {
+  "gate": "6-BDF",
+  "name": "BDF replay at m_cal agrees with LSODA on V_n, G_n, F_n (67 arms, max rel)",
+  "passed": true,
+  "measured": 3.460926918982352e-08,
+  "tolerance": 1e-05,
+  "frozen_tolerance": 1e-05,
+  "passed_frozen": true,
+  "detail": "worst xa_k2; failing []"
+ },
+ {
+  "gate": "6-DOP853",
+  "name": "DOP853 replay at m_cal agrees with LSODA on V_n, G_n, F_n (7 arms, max rel)",
+  "passed": true,
+  "measured": 1.951152115077056e-09,
+  "tolerance": 1e-05,
+  "frozen_tolerance": 1e-05,
+  "passed_frozen": true,
+  "detail": "worst datx0.5; failing []"
+ },
+ {
+  "gate": "7",
+  "name": "tolerance replay at rtol 2e-11 agrees (8 arms, max rel)",
+  "passed": true,
+  "measured": 2.2523926725833554e-09,
+  "tolerance": 1e-07,
+  "frozen_tolerance": 1e-07,
+  "passed_frozen": true,
+  "detail": "worst autox2"
+ }
+]

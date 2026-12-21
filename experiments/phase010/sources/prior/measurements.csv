@@ -1,0 +1,11 @@
+id,locator,group,measure,value,unit,uncertainty
+J98,M01,DAT+/+,clearance rate constant k = Vmax/Km,16,1/s, 
+J98,M02,DAT+/-,clearance rate constant k = Vmax/Km,9,1/s, 
+J98,M03,DAT-/-,clearance rate constant k = Vmax/Km,0.05,1/s, 
+J98,M04,DAT+/+,basal extracellular dopamine,6.95,nM,0.51 SEM
+J98,M05,DAT+/-,basal extracellular dopamine,12.2,nM,0.79 SEM
+J98,M06,DAT-/-,basal extracellular dopamine,34.5,nM,3.22 SEM
+Q1,abstract,cortex,NE Km,39.5,nM,±7.5 type unknown
+Q2,abstract,mPFC,DA apparent Km,60.0,nM,approximate
+Q2,abstract,mPFC,DA apparent Vmax,6.5,pmol/min/mg,approximate
+Q4,abstract point 2,normoxic,ECS,0.21,fraction,0.18–0.24 range
